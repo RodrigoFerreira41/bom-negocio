@@ -1,5 +1,9 @@
 import {fail} from './security.js';
+import {FREE_ZAI_MODELS,assertFreeZaiPrice} from './zai-free.js';
 const CATALOG=[
+  {id:'zai-glm-47',name:'GLM-4.7-Flash',origin:'China',prefix:'ZAI',model:'glm-4.7-flash',billing:'free',type:'compatible',url:'https://api.z.ai/api/paas/v4/chat/completions'},
+  {id:'zai-glm-45',name:'GLM-4.5-Flash',origin:'China',prefix:'ZAI',model:'glm-4.5-flash',billing:'free',type:'compatible',url:'https://api.z.ai/api/paas/v4/chat/completions'},
+  {id:'zai-glm-vision',name:'GLM-4.6V-Flash · texto',origin:'China',prefix:'ZAI',model:'glm-4.6v-flash',billing:'free',type:'compatible',url:'https://api.z.ai/api/paas/v4/chat/completions'},
   {id:'sabia',name:'Sabiá / Maritaca',origin:'Brasil',prefix:'MARITACA',type:'compatible',url:'https://chat.maritaca.ai/api/chat/completions'},
   {id:'claude',name:'Claude / Anthropic',origin:'Estados Unidos',prefix:'ANTHROPIC',type:'anthropic',url:'https://api.anthropic.com/v1/messages'},
   {id:'gemini',name:'Gemini / Google',origin:'Estados Unidos',prefix:'GEMINI',type:'gemini',url:'https://generativelanguage.googleapis.com/v1beta/models/'},
@@ -7,16 +11,31 @@ const CATALOG=[
 ];
 export function activeProviders(env){
   if(env.AI_ENABLED!=='true'||!Number.isSafeInteger(Number(env.MAX_AI_CALLS_PER_DAY))||Number(env.MAX_AI_CALLS_PER_DAY)<1||Number(env.MAX_AI_CALLS_PER_DAY)>100000)return [];
-  return CATALOG.filter(p=>env[p.prefix+'_REVIEWED']==='true'&&env[p.prefix+'_API_KEY']&&/^[a-zA-Z0-9._-]{1,100}$/.test(env[p.prefix+'_MODEL']||''));
+  return CATALOG.filter(p=>(env.AI_ACCESS_MODE!=='free-only'||p.billing==='free')&&env[p.prefix+'_REVIEWED']==='true'&&env[p.prefix+'_API_KEY']&&/^[a-zA-Z0-9._-]{1,100}$/.test(p.model||env[p.prefix+'_MODEL']||''));
 }
-export function publicProviders(env){return activeProviders(env).map(({id,name,origin,prefix})=>({id,name,origin,model:env[prefix+'_MODEL']}));}
+export function resolveProviderModel(provider,env){
+  if(env.AI_ACCESS_MODE==='free-only'&&provider.billing!=='free')fail(403,'Integrações pagas estão bloqueadas.');
+  if(provider.prefix==='ZAI'){
+    const registered=CATALOG.find(p=>p.id===provider.id&&p.prefix==='ZAI');
+    if(!registered||provider.model!==registered.model||provider.url!==registered.url||!FREE_ZAI_MODELS.includes(provider.model))fail(403,'Modelo fora da lista gratuita autorizada.');
+    return registered.model;
+  }
+  return env[provider.prefix+'_MODEL'];
+}
+export async function validateProviderForRequest(provider,env,fetcher=fetch){
+  const model=resolveProviderModel(provider,env);
+  if(provider.prefix==='ZAI')await assertFreeZaiPrice(model,fetcher);
+}
+export function publicProviders(env){return activeProviders(env).map(p=>({id:p.id,name:p.name,origin:p.origin,model:resolveProviderModel(p,env),billing:p.billing||'paid',inputModes:['text']}));}
 export async function invokeProvider(provider,env,messages,upstream=fetch){
-  const key=env[provider.prefix+'_API_KEY'],model=env[provider.prefix+'_MODEL'];
+  const key=env[provider.prefix+'_API_KEY'],model=resolveProviderModel(provider,env);
+  await validateProviderForRequest(provider,env,upstream);
   const maxTokens=Math.min(1024,Math.max(64,Number(env.MAX_OUTPUT_TOKENS)||512));
   let url=provider.url,headers={'Content-Type':'application/json'},body;
   if(provider.type==='compatible'){
     headers.Authorization=`Bearer ${key}`;body={model,messages,max_tokens:maxTokens,stream:false};
     if(provider.id==='sabia')body.reasoning_effort='low';
+    if(provider.prefix==='ZAI')body.thinking={type:'disabled'};
   }else if(provider.type==='anthropic'){
     headers['x-api-key']=key;headers['anthropic-version']='2023-06-01';
     body={model,max_tokens:maxTokens,system:messages.filter(m=>m.role==='system').map(m=>m.content).join('\n\n'),messages:messages.filter(m=>m.role!=='system')};
@@ -39,7 +58,7 @@ export function chooseProvider(env,selected,allowed,task){
   const providers=activeProviders(env).filter(p=>allowed.includes(p.id));
   if(!providers.length)fail(503,'Nenhuma IA autorizada está disponível para esta solicitação.');
   if(selected!=='auto'){const p=providers.find(p=>p.id===selected);if(!p)fail(400,'Modelo não autorizado ou indisponível.');return {provider:p,reason:'Modelo escolhido por você.'};}
-  const order=/portugu[eê]s|brasil|qsms|legisla/i.test(task)?['sabia','gemini','deepseek','claude']:/c[oó]digo|programa/i.test(task)?['deepseek','claude','gemini','sabia']:['gemini','sabia','deepseek','claude'];
+  const order=/portugu[eê]s|brasil|qsms|legisla/i.test(task)?['sabia','zai-glm-47','zai-glm-45','gemini','deepseek','claude','zai-glm-vision']:/c[oó]digo|programa/i.test(task)?['zai-glm-47','deepseek','claude','zai-glm-45','gemini','sabia','zai-glm-vision']:['zai-glm-47','zai-glm-45','gemini','sabia','deepseek','claude','zai-glm-vision'];
   const provider=order.map(id=>providers.find(p=>p.id===id)).find(Boolean);
   return {provider,reason:'Seleção por regras de tipo de tarefa e provedores que você autorizou. Não há consulta prévia aos outros modelos.'};
 }

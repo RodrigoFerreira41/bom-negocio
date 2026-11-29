@@ -34,6 +34,9 @@ export function removeRecord(state,kind,id) {
   if(kind==='conversations' && state.activeConversation===id) state.activeConversation=null;
 }
 export const MODELS = [
+  {id:'zai-glm-47',name:'GLM-4.7-Flash',company:'Z.AI / Zhipu',origin:'China',category:'Texto',description:'API gratuita para texto e programação, sujeita aos limites do fornecedor. Integração preparada; requer chave oficial.',url:'https://docs.z.ai/guides/overview/pricing',integrationReady:true},
+  {id:'zai-glm-45',name:'GLM-4.5-Flash',company:'Z.AI / Zhipu',origin:'China',category:'Texto',description:'API gratuita para conversação e produção de textos. Integração preparada; requer chave oficial.',url:'https://docs.z.ai/guides/overview/pricing',integrationReady:true},
+  {id:'zai-glm-vision',name:'GLM-4.6V-Flash',company:'Z.AI / Zhipu',origin:'China',category:'Texto',description:'Modelo multimodal com API gratuita. Nesta versão, a integração permite somente conversas por texto; envio de imagens ainda indisponível.',url:'https://docs.z.ai/guides/overview/pricing',integrationReady:true},
   {id:'sabia',name:'Sabiá',company:'Maritaca AI',origin:'Brasil',category:'Texto',description:'Família de modelos brasileira, com foco em português.',url:'https://www.maritaca.ai/'},
   {id:'gemini',name:'Gemini',company:'Google',origin:'Estados Unidos',category:'Multimodal',description:'Ferramentas para texto, análise e tarefas multimodais.',url:'https://gemini.google.com/'},
   {id:'claude',name:'Claude',company:'Anthropic',origin:'Estados Unidos',category:'Texto',description:'Texto, análise de documentos e programação.',url:'https://claude.ai/'},

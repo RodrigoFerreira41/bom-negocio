@@ -2,6 +2,7 @@
 import {appendFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
 const ORIGINS=['https://bomnegocioia.com.br','https://www.bomnegocioia.com.br'];
+const FREE_MODELS={'zai-glm-47':'glm-4.7-flash','zai-glm-45':'glm-4.5-flash','zai-glm-vision':'glm-4.6v-flash'};
 export async function checkPublicSite(origin,fetcher=fetch){
   if(!ORIGINS.includes(origin))throw new Error('Origem não autorizada.');
   let response;
@@ -11,11 +12,11 @@ export async function checkPublicSite(origin,fetcher=fetch){
   if(response.url&&!ORIGINS.includes(new URL(response.url).origin))throw new Error('Redirecionamento para outro domínio.');
   let data;try{data=await response.json();}catch{throw new Error(origin+': resposta de status inválida.');}
   if(data.version!=='0.3.0'||data.authEnabled!==true)throw new Error(origin+': aguardando implantação com banco e autenticação.');
-  if(data.paymentsEnabled!==false||data.registrationEnabled!==false||!Array.isArray(data.providers)||data.providers.length!==0)throw new Error(origin+': a situação dos recursos difere da ativação restrita prevista.');
+  if(data.paymentsEnabled!==false||data.registrationEnabled!==false||!Array.isArray(data.providers)||data.providers.some(p=>p.billing!=='free'||!Object.hasOwn(FREE_MODELS,p.id)||FREE_MODELS[p.id]!==p.model))throw new Error(origin+': a situação dos recursos difere da ativação restrita prevista.');
   const privateResponse=await fetcher(origin+'/api/state',{headers:{Accept:'application/json'},redirect:'follow',signal:AbortSignal.timeout(10000)});
   await privateResponse.body?.cancel();
   if(privateResponse.status!==401)throw new Error(origin+': a proteção do espaço da conta não foi confirmada (HTTP '+privateResponse.status+').');
-  return {origin,version:data.version,authEnabled:true,privateDataProtected:true,registrationEnabled:false,providers:0,paymentsEnabled:false};
+  return {origin,version:data.version,authEnabled:true,privateDataProtected:true,registrationEnabled:false,providers:data.providers.length,paymentsEnabled:false};
 }
 async function main(){
   let first;
@@ -27,7 +28,7 @@ async function main(){
   const lines=['## Site e infraestrutura verificados','',
     ...[first,second].map(result=>'- '+result.origin+': HTTPS, versão '+result.version+', autenticação disponível e dados privados protegidos.'),
     '- Cadastro público: desligado.',
-    '- Provedores de IA ativos: 0.',
+    '- Modelos de IA gratuitos ativos: '+first.providers+'.',
     '- Pagamentos: desligados.',
     '',
     'A verificação não cria conta nem testa uma sessão autenticada de usuário.'

@@ -1,0 +1,37 @@
+name: Ativar GLM gratuitos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/cloudflare-zai.yml
+      - scripts/cloudflare-zai.mjs
+      - tests/cloudflare-zai.test.js
+permissions:
+  contents: read
+concurrency:
+  group: bom-negocio-free-zai-activation
+  cancel-in-progress: false
+jobs:
+  activate:
+    name: Validar e ativar modelos gratuitos
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Validar código e bloqueio de cobrança
+        run: |
+          npm run check
+          npm test
+      - name: Testar APIs gratuitas e ativar chat
+        run: node scripts/cloudflare-zai.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          BOM_NEGOCIO_ADMIN_PASSWORD: ${{ secrets.BOM_NEGOCIO_ADMIN_PASSWORD }}

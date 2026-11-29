@@ -17,6 +17,11 @@
     }
   ],
   "vars": {
-    "ADMIN_USER_ID": "2a327df9-c5a8-46b4-8bea-b840d09dc248"
+    "ADMIN_USER_ID": "2a327df9-c5a8-46b4-8bea-b840d09dc248",
+    "AI_ACCESS_MODE": "free-only",
+    "AI_ENABLED": "true",
+    "ZAI_REVIEWED": "true",
+    "MAX_AI_CALLS_PER_DAY": "20",
+    "MAX_OUTPUT_TOKENS": "512"
   }
 }

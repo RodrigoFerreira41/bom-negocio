@@ -1,7 +1,7 @@
 import {ownerSetupStatus,createPrivateOwner} from './owner-setup.js';
 import {blankState,normalizeState} from '../public/core.js';
 import {ApiError,fail,readJSON,username,validatePassword,passwordHash,same,sha256,token,now,businessDay,sessionCookie,secureHeaders} from './security.js';
-import {publicProviders,chooseProvider,invokeProvider} from './providers.js';
+import {publicProviders,chooseProvider,invokeProvider,resolveProviderModel,validateProviderForRequest} from './providers.js';
 
 const TERMS_VERSION='2026-11-29-preview';
 const authReady=env=>Boolean(env.DB && typeof env.AUTH_PEPPER==='string' && env.AUTH_PEPPER.length>=32);
@@ -118,8 +118,9 @@ export async function api(request,env,ctx={},upstream=fetch){
     const previous=await statement(env,'SELECT user_id,request_hash,status,result_json FROM ai_requests WHERE id=?',body.requestId).first();
     if(previous){if(previous.user_id!==user.id||previous.request_hash!==hash)fail(409,'Identificador já utilizado para outra solicitação.');if(previous.result_json)return reply({...JSON.parse(previous.result_json),replayed:true});fail(409,'Solicitação já registrada. Consulte o histórico antes de tentar novamente.');}
     const {provider,reason}=chooseProvider(env,body.model,body.allowedProviders,messages.at(-1).content);
-    const day=businessDay(),model=env[provider.prefix+'_MODEL'];
+    const day=businessDay(),model=resolveProviderModel(provider,env);
     await rate(env,'chat:'+user.id,10,60);
+    await validateProviderForRequest(provider,env,upstream);
     const reserved=await statement(env,'INSERT INTO ai_requests(id,user_id,request_hash,provider,model,created_at,day) SELECT ?,?,?,?,?,?,? WHERE (SELECT credits FROM users WHERE id=?) >= 1 AND (SELECT COUNT(*) FROM ai_requests WHERE day=?) < ? RETURNING id',body.requestId,user.id,hash,provider.id,model,now(),day,user.id,day,Number(env.MAX_AI_CALLS_PER_DAY)).first();
     if(!reserved)fail(402,'Créditos insuficientes ou limite diário global atingido. Nenhuma chamada foi enviada.');
     try{
