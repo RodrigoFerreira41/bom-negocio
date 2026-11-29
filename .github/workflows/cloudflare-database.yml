@@ -1,0 +1,35 @@
+name: Preparar banco de contas
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/cloudflare-database.yml
+      - scripts/cloudflare-database.mjs
+      - tests/cloudflare-database.test.js
+permissions:
+  contents: read
+concurrency:
+  group: bom-negocio-cloudflare-database
+  cancel-in-progress: false
+jobs:
+  prepare:
+    name: Preparar D1 e autenticação
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Validar código e automação
+        run: |
+          npm run check
+          npm test
+      - name: Preparar banco dedicado e autenticação
+        run: node scripts/cloudflare-database.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
