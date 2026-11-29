@@ -15,5 +15,8 @@
       "database_id": "6db37485-7144-4e5a-98a0-b99b4b659b5b",
       "migrations_dir": "migrations"
     }
-  ]
+  ],
+  "vars": {
+    "ADMIN_USER_ID": "2a327df9-c5a8-46b4-8bea-b840d09dc248"
+  }
 }
