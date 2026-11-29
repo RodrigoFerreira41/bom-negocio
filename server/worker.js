@@ -1,3 +1,4 @@
+import {ownerSetupStatus,createPrivateOwner} from './owner-setup.js';
 import {blankState,normalizeState} from '../public/core.js';
 import {ApiError,fail,readJSON,username,validatePassword,passwordHash,same,sha256,token,now,businessDay,sessionCookie,secureHeaders} from './security.js';
 import {publicProviders,chooseProvider,invokeProvider} from './providers.js';
@@ -31,6 +32,11 @@ export async function api(request,env,ctx={},upstream=fetch){
   }
   if(path==='/api/status'&&method==='GET')return reply({version:'0.3.0',authEnabled:authReady(env),registrationEnabled:registrationReady(env),providers:authReady(env)?publicProviders(env):[],paymentsEnabled:false,termsVersion:TERMS_VERSION,operator:env.OPERATOR_NAME&&env.OPERATOR_CONTACT?{name:env.OPERATOR_NAME,contact:env.OPERATOR_CONTACT}:null});
   if(!authReady(env))fail(503,'Contas indisponíveis: banco de dados e configuração segura ainda não foram ativados.');
+  if(path==='/api/setup/status'&&method==='GET')return reply(await ownerSetupStatus(env));
+  if(path==='/api/setup/owner'&&method==='POST'){
+    await rate(env,'owner-setup:'+request.headers.get('cf-connecting-ip'),5);
+    return reply(await createPrivateOwner(request,env),201);
+  }
   if(path.startsWith('/api/auth/')&&method==='POST'){
     await rate(env,'ip:'+request.headers.get('cf-connecting-ip'),15);
     const body=await readJSON(request,4096);
@@ -121,6 +127,15 @@ export async function api(request,env,ctx={},upstream=fetch){
       await statement(env,"UPDATE ai_requests SET status='complete',result_json=?,input_tokens=?,output_tokens=? WHERE id=?",JSON.stringify(result),result.inputTokens,result.outputTokens,body.requestId).run();
       return reply(result);
     }catch(error){await statement(env,"UPDATE ai_requests SET status='failed' WHERE id=?",body.requestId).run();if(error instanceof ApiError)throw error;fail(502,'Falha ou tempo limite no fornecedor. Não houve nova tentativa automática.');}
+  }
+  if(path==='/api/account/recovery'&&method==='POST'){
+    await rate(env,'new-recovery:'+user.id,5);
+    const body=await readJSON(request,4096),record=await statement(env,'SELECT * FROM users WHERE id=?',user.id).first();
+    if(!record||!same(await passwordHash(validatePassword(body.password),record.salt,env.AUTH_PEPPER),record.password_hash))fail(401,'Senha inválida.');
+    const recoveryCode=token();
+    const changed=await statement(env,'UPDATE users SET recovery_hash=? WHERE id=? AND password_hash=?',await recoveryHash(env,recoveryCode),user.id,record.password_hash).run();
+    if(!changed.meta.changes)fail(409,'A conta mudou durante a operação. Entre novamente.');
+    return reply({recoveryCode});
   }
   if(path==='/api/account'&&method==='DELETE'){
     const body=await readJSON(request,4096),record=await statement(env,'SELECT * FROM users WHERE id=?',user.id).first();
