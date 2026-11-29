@@ -1,0 +1,18 @@
+/* Bom Negócio IA · Ponto de Virada · tokens oficiais */
+@font-face{font-family:Manrope;src:url('/fonts/manrope.woff') format('woff');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Bricolage Grotesque';src:url('/fonts/bricolagegrotesque.woff') format('woff');font-weight:200 800;font-display:swap}
+:root{
+ --paper:#f4f1e9;--ink:#172c29;--white:#fff;--cobalt:#3454d1;--lime:#d9eb78;--mineral:#68736e;--mist:#dde2db;
+ --bg:var(--paper);--surface:var(--white);--surface-subtle:#eeeee7;--text:var(--ink);--text-secondary:#57635d;--line:var(--mist);--line-strong:#929e95;--action:var(--cobalt);--action-hover:#2944af;--on-action:#fff;--selection:#e9edfc;--focus:#3454d1;
+ --success:#22633e;--success-bg:#e8f2e7;--warning:#795219;--warning-bg:#fff3dc;--error:#ac3028;--error-bg:#fbecea;--info:#29489f;--info-bg:#edf0fc;--overlay:#10252280;
+ --font-body:Manrope,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;--font-display:'Bricolage Grotesque',Manrope,sans-serif;--font-mono:ui-monospace,SFMono-Regular,Consolas,monospace;
+ --text-xs:.75rem;--text-sm:.875rem;--text-md:1rem;--text-lg:1.125rem;--text-xl:1.5rem;--text-2xl:2rem;--text-3xl:3rem;--text-hero:clamp(2.75rem,5.1vw,4.75rem);
+ --leading-tight:1.04;--leading-title:1.2;--leading-body:1.65;--weight-regular:400;--weight-medium:500;--weight-semibold:600;--weight-bold:700;--tracking-title:-.045em;--tracking-label:.08em;
+ --space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-5:20px;--space-6:24px;--space-8:32px;--space-10:40px;--space-12:48px;--space-16:64px;--space-24:96px;
+ --radius-sm:6px;--radius-control:8px;--radius-panel:12px;--radius-lg:20px;--radius-pill:999px;--border-width:1px;--icon-stroke:1.7;--focus-width:3px;--focus-offset:3px;
+ --shadow-sm:0 2px 6px #172c2905;--shadow-panel:0 18px 44px #172c290a;--shadow-dialog:0 24px 80px #10252230;
+ --duration-fast:150ms;--duration-normal:200ms;--ease:cubic-bezier(.2,.7,.2,1);--sidebar-width:248px;--content-width:1200px;--reading-width:760px;--control-height:44px;--z-nav:20;--z-toast:80;
+ color-scheme:light;--blue:var(--action);--green:var(--success);--muted:var(--text-secondary)
+}
+:root[data-theme=dark]{--bg:#142521;--surface:#1c302a;--surface-subtle:#233a32;--text:#f4f1e9;--text-secondary:#bcc9c1;--line:#385047;--line-strong:#7e9589;--action:#aebeff;--action-hover:#c5cfff;--on-action:#172449;--selection:#2c3c64;--focus:#b7c5ff;--success:#b2dfb8;--success-bg:#203e2a;--warning:#f0cf8c;--warning-bg:#3c321e;--error:#ffbcb4;--error-bg:#462b28;--info:#c2ceff;--info-bg:#263852;--overlay:#07110dcc;color-scheme:dark}
+@media(prefers-reduced-motion:reduce){:root{--duration-fast:0ms;--duration-normal:0ms}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
