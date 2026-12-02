@@ -1,0 +1,33 @@
+GRADE CONSOLIDADA — AUDITOR INTERNO INTEGRADO SGI 2026
+Versão 1.1 — Desenvolvimento
+48h de aprendizagem propostas, sujeitas a piloto. Não são 48h de vídeo.
+
+Módulo 1: Fundamentos e integração
+Carga proposta: 4h. Competência: Mapear processos e distinguir requisito, evidência e conclusão.
+Entrega do aluno: Mapa de processo e exercício de evidências.
+
+Módulo 2: ISO 9001:2026 — Qualidade
+Carga proposta: 8h. Competência: Investigar requisitos de clientes, controles de operação e resultados.
+Entrega do aluno: Trilha de uma ordem e critérios de aceitação.
+
+Módulo 3: ISO 14001:2026 — Meio ambiente
+Carga proposta: 8h. Competência: Relacionar aspectos, impactos, obrigações e controles.
+Entrega do aluno: Matriz atividade/aspecto/impacto e trilha de verificação.
+
+Módulo 4: ISO 45001:2018 e emenda 2024 — SST
+Carga proposta: 8h. Competência: Investigar perigos, controles e participação dos trabalhadores.
+Entrega do aluno: Roteiro de entrevista e avaliação de controles.
+
+Módulo 5: ISO 19011 — Planejamento e execução
+Carga proposta: 8h. Competência: Definir programa, plano, amostra e entrevistas.
+Entrega do aluno: Plano e registros de execução de auditoria.
+
+Módulo 6: Constatações, causas e relatório
+Carga proposta: 4h. Competência: Redigir conclusões e avaliar tratamento e eficácia.
+Entrega do aluno: Constatação, relatório e plano de verificação de eficácia.
+
+Módulo 7: Auditoria simulada e avaliação
+Carga proposta: 8h. Competência: Defender conclusões de uma auditoria integrada fictícia.
+Entrega do aluno: Dossiê, prova teórica e relatório defendido.
+
+Aprovação planejada: 100% das aulas e atividades obrigatórias e pelo menos 70% separadamente na teoria e prática. Emissão depende de registros efetivos no servidor. Revisão da ISO 45001: Conteúdo complementar provisório, sem substituir edição publicada.
