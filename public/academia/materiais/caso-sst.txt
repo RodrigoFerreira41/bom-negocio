@@ -1,0 +1,24 @@
+CASO E CRITÉRIOS INTERNOS
+DOCUMENTO PS-03
+CASO DIDÁTICO FICTÍCIO - SST
+Atlântica Serviços Integrados. Não representa cliente ou acidente real.
+
+, revisão 3, vigente desde 01/08/2026
+Antes de intervenção em equipamento com fontes de energia, a equipe deve identificar as fontes, aplicar o procedimento de isolamento definido para a tarefa, confirmar a condição segura e registrar a verificação na permissão de trabalho. A atividade não deve começar sem autorização registrada.
+
+PT-017, 18/11/2026
+Bomba EB-17. Serviço iniciado às 08h10. Campo de identificação de fontes preenchido. Campo de verificação da condição segura vazio. Campo de autorização vazio. A permissão está arquivada como concluída. Não houve observação direta da intervenção. Não se pode afirmar, apenas pelos campos vazios, que não houve isolamento físico.
+
+RELATO T-01, mecânico João, entrevista simulada
+“A equipe costuma usar o procedimento. Na EB-17 comecei depois de o encarregado dizer que estava liberada. Não sei quem guardou o registro da verificação.”
+
+RELATO T-02, encarregada Marina
+“Não encontrei o registro da verificação da EB-17. Às vezes a equipe registra em folha separada. Vou procurar.” O dossiê não contém essa folha. O aluno deve indicar o que precisa solicitar e limitar sua conclusão aos fatos disponíveis.
+
+MATRIZ MC-01
+Para executar manutenção de bombas, a empresa exige integração, avaliação prática e autorização do gestor. Trabalhadora Ana: Integração registrada, avaliação prática de 03/10 aprovada, autorização vigente. Trabalhador Bruno: Integração registrada, avaliação prática não consta no extrato. Bruno atua como ajudante sob supervisão, a matriz não informa os requisitos específicos para ajudantes. Não concluir automaticamente desvio.
+
+
+ATIVIDADE
+Reconstrua as verificações demonstradas e as informações ausentes. Não presuma ausência física de isolamento por campo vazio.
+Entregue perguntas, fatos, critérios, conclusão e limitações.

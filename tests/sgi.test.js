@@ -22,10 +22,10 @@ test('SGI demo uses local resources compatible with the existing CSP and has no 
   const root=new URL('../public/',import.meta.url);
   for(const path of ['academia/index.html','academia/fundamentos.html']){
     const html=readFileSync(new URL(path,root),'utf8');
-    assert.match(html,/name="viewport"/);assert.doesNotMatch(html,/<(?:script|style|form)\b|\son\w+\s*=|\sstyle\s*=/i);
+    assert.match(html,/name="viewport"/);assert.doesNotMatch(html,/<style\b|<script(?![^>]*\bsrc=)[^>]*>|\son\w+\s*=|\sstyle\s*=/i);
     for(const match of html.matchAll(/(?:href|src)="(\/[^"#]*)"/g))assert(existsSync(new URL(match[1].slice(1),root)),match[1]);
     const response=await worker.fetch(new Request('https://bomnegocioia.com.br/'+path),{ASSETS:{fetch:async()=>new Response(html,{headers:{'Content-Type':'text/html'}})}},{});
     assert.equal(response.status,200);assert.match(response.headers.get('content-security-policy'),/script-src 'self'/);
   }
-  const home=readFileSync(new URL('academia/index.html',root),'utf8');assert.match(home,/ainda não estão disponíveis/);
+  const app=readFileSync(new URL('academia/academy.js',root),'utf8');assert.match(app,/ainda não estão disponíveis/);
 });

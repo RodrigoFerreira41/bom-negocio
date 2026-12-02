@@ -22,6 +22,8 @@
     "AI_ENABLED": "true",
     "ZAI_REVIEWED": "true",
     "MAX_AI_CALLS_PER_DAY": "20",
-    "MAX_OUTPUT_TOKENS": "512"
+    "MAX_OUTPUT_TOKENS": "512",
+    "ACADEMY_PILOT_ENABLED": "true",
+    "ACADEMY_PUBLIC_ORIGIN": "https://bomnegocioia.com.br"
   }
 }

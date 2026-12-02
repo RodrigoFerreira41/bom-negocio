@@ -1,0 +1,54 @@
+DOSSIÊ DO ALUNO — EMPRESA INTEIRAMENTE FICTÍCIA
+Atlântica Serviços Integrados — oficina de manutenção e apoio offshore.
+42 trabalhadores, uma oficina e almoxarifado. Escopo do exercício: Recebimento, manutenção, teste e liberação de bombas, armazenamento de materiais e preparação de serviços externos. Período amostrado: Novembro de 2026.
+Todos os nomes, registros, produtos e números abaixo são fictícios. Os critérios são internos ao exercício. Nenhum incidente real é representado.
+
+DOCUMENTO PQ-01, revisão 2, vigente desde 01/10/2026
+Antes da liberação de uma bomba, a equipe deve registrar a medição final, comparar com o limite do pedido e obter aprovação do inspetor. Resultado fora do limite exige bloqueio até retrabalho aprovado ou concessão documentada do cliente.
+
+PEDIDO PC-104
+Bomba B-104. Limite de vibração para aceitação contratual no teste especificado: Até 4,5 mm/s. Este valor pertence somente ao caso, não é recomendação técnica universal.
+
+OS-104, 12/11/2026
+Medição final registrada: 6,2 mm/s. Campo de retrabalho vazio. Campo de concessão vazio. Assinatura de liberação: Supervisor Carlos. Registro LOG-104: Bomba entregue ao cliente em 13/11. Não foram fornecidas outras evidências de autorização.
+
+OS-105, 14/11/2026
+Pedido estabelece até 4,5 mm/s nas condições de teste acordadas. Registro: 3,1 mm/s. Aprovação do inspetor e entrega identificadas. Não concluir conformidade de todas as ordens a partir deste único exemplo.
+
+DOCUMENTO PA-02, revisão 1, vigente desde 01/09/2026
+Recipientes de óleo usado devem permanecer identificados e dentro da área de contenção designada. Responsável do turno verifica o armazenamento ao final de cada jornada e registra desvios encontrados.
+
+OBS-02, visita simulada em 18/11/2026, 10h
+Dois recipientes identificados como óleo usado, aproximadamente 100 litros cada, estavam fora da área de contenção designada, junto ao portão lateral. Piso visualmente seco. Não há evidência fornecida de vazamento ou contaminação. Foto fictícia não incluída, a observação escrita constitui evidência do exercício.
+
+REG-PA, 17/11/2026
+Checklist de encerramento do turno: “Sem desvios”. Registro assinado. Não informa movimentações posteriores.
+
+DOCUMENTO PS-03, revisão 3, vigente desde 01/08/2026
+Antes de intervenção em equipamento com fontes de energia, a equipe deve identificar as fontes, aplicar o procedimento de isolamento definido para a tarefa, confirmar a condição segura e registrar a verificação na permissão de trabalho. A atividade não deve começar sem autorização registrada.
+
+PT-017, 18/11/2026
+Bomba EB-17. Serviço iniciado às 08h10. Campo de identificação de fontes preenchido. Campo de verificação da condição segura vazio. Campo de autorização vazio. A permissão está arquivada como concluída. Não houve observação direta da intervenção. Não se pode afirmar, apenas pelos campos vazios, que não houve isolamento físico.
+
+RELATO T-01, mecânico João, entrevista simulada
+“A equipe costuma usar o procedimento. Na EB-17 comecei depois de o encarregado dizer que estava liberada. Não sei quem guardou o registro da verificação.”
+
+RELATO T-02, encarregada Marina
+“Não encontrei o registro da verificação da EB-17. Às vezes a equipe registra em folha separada. Vou procurar.” O dossiê não contém essa folha. O aluno deve indicar o que precisa solicitar e limitar sua conclusão aos fatos disponíveis.
+
+MATRIZ MC-01
+Para executar manutenção de bombas, a empresa exige integração, avaliação prática e autorização do gestor. Trabalhadora Ana: Integração registrada, avaliação prática de 03/10 aprovada, autorização vigente. Trabalhador Bruno: Integração registrada, avaliação prática não consta no extrato. Bruno atua como ajudante sob supervisão, a matriz não informa os requisitos específicos para ajudantes. Não concluir automaticamente desvio.
+
+INDICADORES ID-01
+Setembro: 20 ordens, 2 retrabalhos. Outubro: 30 ordens, 3 retrabalhos. Novembro: 40 ordens, 4 retrabalhos. Mesma definição de retrabalho nos três meses. A gerência declara: “Reduzimos a taxa de retrabalho”. Os dados fornecidos não sustentam redução: A taxa é 10% em todos os meses.
+
+CENÁRIO AMBIENTAL ADICIONAL
+A empresa afirma que transportador e destinador são autorizados, mas licenças e comprovantes não estão no dossiê. Não há obrigação legal específica reproduzida. Solicitar evidências e confirmar aplicabilidade antes de concluir descumprimento legal.
+
+ENTREGAS
+1. Plano com escopo, critérios e amostra.
+2. Cinco perguntas de entrevista sem indução.
+3. Três registros de evidências identificadas.
+4. Duas constatações completas e uma questão para aprofundamento.
+5. Relatório com conclusão limitada ao escopo.
+6. Proposta de acompanhamento de uma ação, sem inventar causa não investigada.

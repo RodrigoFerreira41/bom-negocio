@@ -1,3 +1,4 @@
+import {academyAPI} from './academy.js';
 import {ownerSetupStatus,createPrivateOwner} from './owner-setup.js';
 import {blankState,normalizeState} from '../public/core.js';
 import {ApiError,fail,readJSON,username,validatePassword,passwordHash,same,sha256,token,now,businessDay,sessionCookie,secureHeaders} from './security.js';
@@ -30,6 +31,7 @@ export async function api(request,env,ctx={},upstream=fetch){
     if(request.headers.get('origin')!==url.origin)fail(403,'Origem não autorizada.');
     const site=request.headers.get('sec-fetch-site');if(site&&site!=='same-origin'&&site!=='none')fail(403,'Solicitação externa bloqueada.');
   }
+  if(path.startsWith('/api/academy/'))return academyAPI(request,env,authReady(env)?await sessionUser(request,env):null,rate);
   if(path==='/api/status'&&method==='GET')return reply({version:'0.3.0',authEnabled:authReady(env),registrationEnabled:registrationReady(env),providers:authReady(env)?publicProviders(env):[],paymentsEnabled:false,termsVersion:TERMS_VERSION,operator:env.OPERATOR_NAME&&env.OPERATOR_CONTACT?{name:env.OPERATOR_NAME,contact:env.OPERATOR_CONTACT}:null});
   if(!authReady(env))fail(503,'Contas indisponíveis: banco de dados e configuração segura ainda não foram ativados.');
   if(path==='/api/setup/status'&&method==='GET')return reply(await ownerSetupStatus(env));

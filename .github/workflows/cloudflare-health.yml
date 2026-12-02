@@ -26,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
+      - name: Instalar dependências fixadas
+        run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Testar verificação pública
         run: node --test tests/cloudflare-health.test.js
       - name: Aguardar implantação e verificar site

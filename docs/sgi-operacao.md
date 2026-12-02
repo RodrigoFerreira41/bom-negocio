@@ -26,3 +26,8 @@ O servidor usa Worker Cloudflare, assets públicos e binding D1. Há autenticaç
 5. Somente depois, integrar checkout sandbox e certificado verificável.
 
 Atualizar cada controle da matriz com evidência, responsável, prazo, revisor e data de validação. Nenhum requisito deve ser considerado atendido apenas pela presença deste documento.
+
+
+## Continuidade - criação dos sete módulos
+
+A implementação atual está descrita em [docs/academy/operacao.md](academy/operacao.md). A primeira etapa acima é mantida como histórico. A trilha foi reconciliada para sete módulos, 42 aulas e 40h propostas conforme o Prompt Mestre v1.10.

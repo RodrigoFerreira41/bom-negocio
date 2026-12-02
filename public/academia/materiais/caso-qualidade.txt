@@ -1,0 +1,21 @@
+CASO E CRITÉRIOS INTERNOS
+DOCUMENTO PQ-01
+CASO DIDÁTICO FICTÍCIO - QUALIDADE
+Atlântica Serviços Integrados. Não representa cliente ou acidente real.
+
+, revisão 2, vigente desde 01/10/2026
+Antes da liberação de uma bomba, a equipe deve registrar a medição final, comparar com o limite do pedido e obter aprovação do inspetor. Resultado fora do limite exige bloqueio até retrabalho aprovado ou concessão documentada do cliente.
+
+PEDIDO PC-104
+Bomba B-104. Limite de vibração para aceitação contratual no teste especificado: Até 4,5 mm/s. Este valor pertence somente ao caso, não é recomendação técnica universal.
+
+OS-104, 12/11/2026
+Medição final registrada: 6,2 mm/s. Campo de retrabalho vazio. Campo de concessão vazio. Assinatura de liberação: Supervisor Carlos. Registro LOG-104: Bomba entregue ao cliente em 13/11. Não foram fornecidas outras evidências de autorização.
+
+OS-105, 14/11/2026
+Pedido estabelece até 4,5 mm/s nas condições de teste acordadas. Registro: 3,1 mm/s. Aprovação do inspetor e entrega identificadas. Não concluir conformidade de todas as ordens a partir deste único exemplo.
+
+
+ATIVIDADE
+Compare pedido, medição, liberação e entrega. Solicite evidências adicionais e delimite a conclusão.
+Entregue perguntas, fatos, critérios, conclusão e limitações.

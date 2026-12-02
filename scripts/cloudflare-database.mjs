@@ -1,3 +1,4 @@
+import {ACADEMY_TABLES} from './academy/migrate.mjs';
 // Provisionamento exclusivo do banco bom-negocio-ia. Nenhuma chave é impressa.
 import {readFile,appendFile} from 'node:fs/promises';
 import {randomBytes,createHash} from 'node:crypto';
@@ -53,7 +54,7 @@ export async function prepareDatabase(apiToken,schema,fetcher=fetch,generateSecr
   const hash=createHash('sha256').update(schema).digest('hex');
   const tables=(await query("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' AND name NOT LIKE '_cf_%' AND name NOT LIKE 'd1_%';"))[0].results.map(row=>row.name);
   if(tables.length){
-    if(!tables.includes('_bnia_schema')||tables.some(name=>!Object.hasOwn(EXPECTED,name)&&name!=='_bnia_schema'))throw new Error('Banco existente sem identificação compatível. Dados preservados; revisão necessária.');
+    if(!tables.includes('_bnia_schema')||tables.some(name=>!Object.hasOwn(EXPECTED,name)&&name!=='_bnia_schema'&&!ACADEMY_TABLES.includes(name)))throw new Error('Banco existente sem identificação compatível. Dados preservados; revisão necessária.');
     const marker=(await query("SELECT schema_hash FROM _bnia_schema WHERE version='0001_accounts';"))[0].results[0];
     if(marker?.schema_hash!==hash)throw new Error('A migração existente difere da versão atual. Nenhum dado foi alterado.');
   }else{

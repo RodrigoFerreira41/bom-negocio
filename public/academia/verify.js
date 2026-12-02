@@ -1,0 +1,4 @@
+const form=document.querySelector('#verify-form'),result=document.querySelector('#result');
+form.elements.code.value=new URL(location.href).searchParams.get('codigo')||'';
+async function verify(){result.textContent='Consultando…';try{const code=form.elements.code.value;if(!/^[a-f0-9]{64}$/.test(code))throw new Error('Informe um código válido.');const response=await fetch('/api/academy/verify/'+code,{credentials:'omit',cache:'no-store'});const data=await response.json();if(!response.ok)throw new Error(data.error||'Não foi possível verificar.');result.textContent=(data.valid?'Certificado válido. ':'Certificado revogado. ')+data.course+' · '+data.edition+' · Emissor: '+data.issuer+' · Emissão: '+new Date(data.issuedAt*1000).toLocaleDateString('pt-BR');}catch(error){result.textContent=error.message;}}
+form.addEventListener('submit',event=>{event.preventDefault();verify();});if(form.elements.code.value)verify();
