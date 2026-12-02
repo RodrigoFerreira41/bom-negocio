@@ -1,3 +1,4 @@
+import {mountTrainingBanner} from './training-banner.js';
 import {course} from './course-data.js';
 import {escapeHTML as esc} from '../core.js';
 const price=(course.priceCents/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
@@ -16,6 +17,7 @@ export function renderLanding(main){
   <section class="sales-section sales-container"><div class="sales-offer"><div><p class="sales-kicker">Auditor Interno Integrado SGI</p><h2>Um investimento<br>na sua prática profissional.</h2><p>Qualidade, meio ambiente e SST em uma formação com diretrizes de auditoria ISO 19011.</p><ul><li>Sete módulos de estudo</li><li>Avaliação teórica e laboratório prático previstos</li><li>Certificado incluído após aprovação na formação comercial</li></ul></div><aside class="sales-price-card"><span class="sales-price-label">Preço fixo do curso</span><p class="sales-price">${price}</p><p>Certificado incluído após aprovação.<br>Sem taxa adicional de emissão.</p><a class="button sales-primary" href="#aula/m1-a01">Experimentar uma aula</a><a class="sales-text-link" href="#compras">Consultar condições e planos</a><p class="sales-small">Compra ainda indisponível. A liberação depende da conclusão e validação da formação. Carga proposta: 40h de aprendizagem, sujeita a piloto.</p></aside></div></section>
   <section class="sales-section sales-container sales-faq"><div class="sales-section-head"><p class="sales-kicker">Decida com clareza</p><h2>Perguntas frequentes.</h2></div>${questions.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>
   <section class="sales-final"><div class="sales-container"><div><p class="sales-kicker">Sua próxima etapa</p><h2>Conheça o método.<br>Comece por uma aula.</h2></div><div><a class="button sales-primary" href="#aula/m1-a01">Explorar a demonstração</a><a class="sales-text-link" href="#cronograma">Ver os 45 cursos QSMS gratuitos</a></div></div></section></div>`;
+  mountTrainingBanner(main);
   main.querySelectorAll('input[name="audit-demo"]').forEach(input=>input.addEventListener('change',()=>{
     main.querySelector('#audit-feedback').textContent=input.value==='investigate'?'Boa abordagem. A lista demonstra presença, mas a conclusão sobre competência exige conhecer o critério aplicável e buscar evidências coerentes com a atividade.':'Amplie a investigação. A lista, isoladamente, não permite concluir conformidade ou não conformidade sobre competência. Confira o critério e a aplicação antes de registrar a constatação.';
   }));
