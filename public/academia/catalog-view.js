@@ -1,3 +1,4 @@
+import {courseImage} from './course-images.js';
 import {academyPolicy,scheduledCourses,scheduledDateLabel} from './catalog-data.js';
 import {course} from './course-data.js';
 import {escapeHTML as esc} from '../core.js';
@@ -9,7 +10,7 @@ export function renderSchedule(main){
   const filter=()=>{
     const query=find('schedule-search').value.toLocaleLowerCase('pt-BR').trim(),month=find('schedule-month').value;
     const items=scheduledCourses.filter(c=>(month==='all'||c.scheduledDate.startsWith(month))&&(c.title+' '+c.id).toLocaleLowerCase('pt-BR').includes(query));
-    find('schedule-rows').innerHTML=items.map(c=>`<tr><td><time datetime="${esc(c.scheduledAt)}">${scheduledDateLabel(c.scheduledDate)}</time></td><td><strong>${esc(c.title)}</strong><br><span class="muted">${esc(c.id.toUpperCase())}</span></td><td>Gratuito<br><span class="muted">Certificado opcional: ${money(c.certificatePriceCents)}</span></td><td><span class="badge">${esc(academyPolicy.scheduledStatus)}</span></td></tr>`).join('');
+    find('schedule-rows').innerHTML=items.map(c=>`<tr><td><time datetime="${esc(c.scheduledAt)}">${scheduledDateLabel(c.scheduledDate)}</time></td><td><img class="course-thumb" src="/academia/imagens/${courseImage(c.id)}" alt="Cena offshore ilustrativa para ${esc(c.title)}" loading="lazy"><strong>${esc(c.title)}</strong><br><span class="muted">${esc(c.id.toUpperCase())}</span></td><td>Gratuito<br><span class="muted">Certificado opcional: ${money(c.certificatePriceCents)}</span></td><td><span class="badge">${esc(academyPolicy.scheduledStatus)}</span></td></tr>`).join('');
     find('schedule-count').textContent=items.length+' de '+scheduledCourses.length+' cursos';
     find('schedule-empty').hidden=items.length!==0;
   };

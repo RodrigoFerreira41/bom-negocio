@@ -111,7 +111,7 @@ export const course = {
     {
       "id": "m2",
       "number": 2,
-      "title": "Qualidade: interpretação aplicada",
+      "title": "Qualidade: Interpretação aplicada",
       "hoursProposed": 6,
       "objective": "Investigar requisitos de clientes, operação, medição e liberação.",
       "lessons": [
@@ -120,7 +120,7 @@ export const course = {
           "title": "Compromisso e liderança",
           "text": "A política e os objetivos precisam orientar decisões. Investigue como prioridades chegam à operação, quem decide quando qualidade e prazo entram em conflito e quais recursos sustentam o processo. A assinatura da política é uma evidência possível, mas não demonstra sozinha a atuação da liderança. Cultura e responsabilização devem ser discutidas com exemplos observáveis, sem inventar obrigações documentais.",
           "example": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-          "question": "Como você verificaria compromisso e liderança no cenário OS-104: decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria compromisso e liderança no cenário OS-104: Decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "A política e os objetivos precisam orientar decisões. Investigue como prioridades chegam à operação, quem decide quando qualidade e prazo entram em conflito e quais recursos sustentam o processo. A assinatura da política é uma evidência possível, mas não demonstra sozinha a atuação da liderança. Cultura e responsabilização devem ser discutidas com exemplos observáveis, sem inventar obrigações documentais.",
           "required": true
@@ -130,7 +130,7 @@ export const course = {
           "title": "Requisitos do cliente",
           "text": "Comece por uma solicitação real: Qual resultado foi combinado, quais critérios de aceitação foram definidos e como mudanças são analisadas? Compare proposta, pedido, contrato e instrução de trabalho. Em manutenção, “equipamento funcionando” pode ser insuficiente se o contrato também especificar teste, tolerância ou relatório de entrega.",
           "example": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-          "question": "Como você verificaria requisitos do cliente no cenário OS-104: decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria requisitos do cliente no cenário OS-104: Decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Comece por uma solicitação real: Qual resultado foi combinado, quais critérios de aceitação foram definidos e como mudanças são analisadas? Compare proposta, pedido, contrato e instrução de trabalho. Em manutenção, “equipamento funcionando” pode ser insuficiente se o contrato também especificar teste, tolerância ou relatório de entrega.",
           "required": true
@@ -140,7 +140,7 @@ export const course = {
           "title": "Planejamento e operação",
           "text": "Acompanhe uma ordem de serviço do início ao fim. Verifique recursos, competência, instruções pertinentes, controles de processo e aceitação. Quando projeto e desenvolvimento fizerem parte das atividades e forem aplicáveis, investigue entradas, análises, verificação, validação e mudanças. Não declare sua ausência como desvio sem examinar escopo e aplicabilidade.",
           "example": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-          "question": "Como você verificaria planejamento e operação no cenário OS-104: decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria planejamento e operação no cenário OS-104: Decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Acompanhe uma ordem de serviço do início ao fim. Verifique recursos, competência, instruções pertinentes, controles de processo e aceitação. Quando projeto e desenvolvimento fizerem parte das atividades e forem aplicáveis, investigue entradas, análises, verificação, validação e mudanças. Não declare sua ausência como desvio sem examinar escopo e aplicabilidade.",
           "required": true
@@ -150,7 +150,7 @@ export const course = {
           "title": "Fornecedores e medição",
           "text": "Investigue como fornecedores são selecionados e acompanhados segundo sua influência sobre os resultados. Um serviço terceirizado continua exigindo controles apropriados. Para instrumentos, examine a adequação ao uso, situação de verificação ou calibração quando aplicável e tratamento de resultados possivelmente comprometidos. Não imponha periodicidade universal ou certificado externo sem critério que o sustente.",
           "example": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-          "question": "Como você verificaria fornecedores e medição no cenário OS-104: decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria fornecedores e medição no cenário OS-104: Decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Investigue como fornecedores são selecionados e acompanhados segundo sua influência sobre os resultados. Um serviço terceirizado continua exigindo controles apropriados. Para instrumentos, examine a adequação ao uso, situação de verificação ou calibração quando aplicável e tratamento de resultados possivelmente comprometidos. Não imponha periodicidade universal ou certificado externo sem critério que o sustente.",
           "required": true
@@ -160,7 +160,7 @@ export const course = {
           "title": "Liberação e saída não conforme",
           "text": "Localize a evidência de aceitação antes da entrega. Se uma peça não satisfaz a especificação, verifique identificação, segregação ou outro controle adequado, decisão autorizada e comunicação pertinente. Uma concessão precisa ser examinada quanto à autoridade e ao requisito afetado. Ausência de reclamação não prova conformidade.",
           "example": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-          "question": "Como você verificaria liberação e saída não conforme no cenário OS-104: decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria liberação e saída não conforme no cenário OS-104: Decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Localize a evidência de aceitação antes da entrega. Se uma peça não satisfaz a especificação, verifique identificação, segregação ou outro controle adequado, decisão autorizada e comunicação pertinente. Uma concessão precisa ser examinada quanto à autoridade e ao requisito afetado. Ausência de reclamação não prova conformidade.",
           "required": true
@@ -170,14 +170,14 @@ export const course = {
           "title": "Desempenho e melhoria",
           "text": "Cruze retrabalho, reclamações, atrasos e resultados de auditorias. Pergunte como os dados mudaram uma decisão. Ação corretiva deve considerar causas e possibilidade de recorrência. Corrigir uma peça e investigar por que ela foi liberada são atividades diferentes. A eficácia precisa ser avaliada com critério e tempo compatíveis com a ação.",
           "example": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-          "question": "Como você verificaria desempenho e melhoria no cenário OS-104: decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria desempenho e melhoria no cenário OS-104: Decisão de liberação? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Cruze retrabalho, reclamações, atrasos e resultados de auditorias. Pergunte como os dados mudaram uma decisão. Ação corretiva deve considerar causas e possibilidade de recorrência. Corrigir uma peça e investigar por que ela foi liberada são atividades diferentes. A eficácia precisa ser avaliada com critério e tempo compatíveis com a ação.",
           "required": true
         }
       ],
       "activity": {
-        "title": "OS-104: decisão de liberação",
+        "title": "OS-104: Decisão de liberação",
         "instructions": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
         "fields": [
           "Pedido",
@@ -202,7 +202,7 @@ export const course = {
     {
       "id": "m3",
       "number": 3,
-      "title": "Meio ambiente: interpretação aplicada",
+      "title": "Meio ambiente: Interpretação aplicada",
       "hoursProposed": 6,
       "objective": "Relacionar aspectos, impactos, obrigações e controles.",
       "lessons": [
@@ -211,7 +211,7 @@ export const course = {
           "title": "Aspectos e impactos",
           "text": "Aspecto é uma interação da atividade com o ambiente, impacto é a alteração decorrente. Em troca de óleo, exemplos são geração de resíduo e possibilidade de vazamento, associados a efeitos potenciais no solo ou água. Descreva atividade, condição e consequência para evitar listas vagas. Examine operação normal, situações não rotineiras e emergências pertinentes.",
           "example": "O procedimento fictício PA-02 exige contenção. Dois recipientes identificados estão fora da área designada. O piso seco não demonstra que o controle esteja atendido, e a posição dos recipientes não prova que ocorreu contaminação.",
-          "question": "Como você verificaria aspectos e impactos no cenário OBS-02: armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria aspectos e impactos no cenário OBS-02: Armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Aspecto é uma interação da atividade com o ambiente, impacto é a alteração decorrente. Em troca de óleo, exemplos são geração de resíduo e possibilidade de vazamento, associados a efeitos potenciais no solo ou água. Descreva atividade, condição e consequência para evitar listas vagas. Examine operação normal, situações não rotineiras e emergências pertinentes.",
           "required": true
@@ -221,7 +221,7 @@ export const course = {
           "title": "Significância e ciclo de vida",
           "text": "A organização precisa de uma análise coerente com suas atividades. Critérios podem considerar magnitude, frequência, requisitos e preocupações pertinentes. Avalie decisões de aquisição, uso, transporte e destinação na extensão de controle e influência da organização. Uma perspectiva de ciclo de vida não deve ser confundida automaticamente com exigir um estudo completo de avaliação de ciclo de vida para toda atividade.",
           "example": "O procedimento fictício PA-02 exige contenção. Dois recipientes identificados estão fora da área designada. O piso seco não demonstra que o controle esteja atendido, e a posição dos recipientes não prova que ocorreu contaminação.",
-          "question": "Como você verificaria significância e ciclo de vida no cenário OBS-02: armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria significância e ciclo de vida no cenário OBS-02: Armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "A organização precisa de uma análise coerente com suas atividades. Critérios podem considerar magnitude, frequência, requisitos e preocupações pertinentes. Avalie decisões de aquisição, uso, transporte e destinação na extensão de controle e influência da organização. Uma perspectiva de ciclo de vida não deve ser confundida automaticamente com exigir um estudo completo de avaliação de ciclo de vida para toda atividade.",
           "required": true
@@ -231,7 +231,7 @@ export const course = {
           "title": "Obrigações aplicáveis",
           "text": "Diferencie identificar obrigações, incorporá-las ao trabalho e avaliar seu atendimento. Uma lista de legislação sem análise de aplicabilidade não demonstra que cada obrigação foi atendida. Verifique condicionantes, licenças e evidências pertinentes ao caso. Não invente legislação, validade de documento ou obrigação de transporte de resíduo sem confirmar a jurisdição e a atividade.",
           "example": "O procedimento fictício PA-02 exige contenção. Dois recipientes identificados estão fora da área designada. O piso seco não demonstra que o controle esteja atendido, e a posição dos recipientes não prova que ocorreu contaminação.",
-          "question": "Como você verificaria obrigações aplicáveis no cenário OBS-02: armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria obrigações aplicáveis no cenário OBS-02: Armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Diferencie identificar obrigações, incorporá-las ao trabalho e avaliar seu atendimento. Uma lista de legislação sem análise de aplicabilidade não demonstra que cada obrigação foi atendida. Verifique condicionantes, licenças e evidências pertinentes ao caso. Não invente legislação, validade de documento ou obrigação de transporte de resíduo sem confirmar a jurisdição e a atividade.",
           "required": true
@@ -241,7 +241,7 @@ export const course = {
           "title": "Controle operacional",
           "text": "Observe armazenamento, identificação, contenção, compatibilidade de materiais e gestão de resíduos conforme os critérios aplicáveis. Cruze o procedimento com o que está no local. Um recipiente rotulado pode estar em local inadequado, e um local organizado pode esconder ausência de rastreabilidade de destinação. Amostre os registros de saída e os responsáveis pelos controles.",
           "example": "O procedimento fictício PA-02 exige contenção. Dois recipientes identificados estão fora da área designada. O piso seco não demonstra que o controle esteja atendido, e a posição dos recipientes não prova que ocorreu contaminação.",
-          "question": "Como você verificaria controle operacional no cenário OBS-02: armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria controle operacional no cenário OBS-02: Armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Observe armazenamento, identificação, contenção, compatibilidade de materiais e gestão de resíduos conforme os critérios aplicáveis. Cruze o procedimento com o que está no local. Um recipiente rotulado pode estar em local inadequado, e um local organizado pode esconder ausência de rastreabilidade de destinação. Amostre os registros de saída e os responsáveis pelos controles.",
           "required": true
@@ -251,7 +251,7 @@ export const course = {
           "title": "Emergências e mudanças",
           "text": "Investigue cenários plausíveis, recursos, responsabilidades e exercícios. O importante é verificar prontidão e aprendizagem. Mudanças de produto, local, volume ou processo podem modificar aspectos e controles. Considere condições ambientais relevantes ao contexto, sem tratar qualquer fenômeno como significativo sem avaliação.",
           "example": "O procedimento fictício PA-02 exige contenção. Dois recipientes identificados estão fora da área designada. O piso seco não demonstra que o controle esteja atendido, e a posição dos recipientes não prova que ocorreu contaminação.",
-          "question": "Como você verificaria emergências e mudanças no cenário OBS-02: armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria emergências e mudanças no cenário OBS-02: Armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Investigue cenários plausíveis, recursos, responsabilidades e exercícios. O importante é verificar prontidão e aprendizagem. Mudanças de produto, local, volume ou processo podem modificar aspectos e controles. Considere condições ambientais relevantes ao contexto, sem tratar qualquer fenômeno como significativo sem avaliação.",
           "required": true
@@ -261,14 +261,14 @@ export const course = {
           "title": "Desempenho ambiental",
           "text": "Avalie indicadores com unidade, período, fonte e denominador coerentes. Redução no consumo absoluto durante queda de produção não demonstra por si só ganho de eficiência. Examine também objetivos, avaliação do atendimento às obrigações e decisões decorrentes. Relacione ações ambientais aos resultados esperados, evitando concluir sucesso apenas por campanhas realizadas.",
           "example": "O procedimento fictício PA-02 exige contenção. Dois recipientes identificados estão fora da área designada. O piso seco não demonstra que o controle esteja atendido, e a posição dos recipientes não prova que ocorreu contaminação.",
-          "question": "Como você verificaria desempenho ambiental no cenário OBS-02: armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria desempenho ambiental no cenário OBS-02: Armazenamento de óleo usado? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Avalie indicadores com unidade, período, fonte e denominador coerentes. Redução no consumo absoluto durante queda de produção não demonstra por si só ganho de eficiência. Examine também objetivos, avaliação do atendimento às obrigações e decisões decorrentes. Relacione ações ambientais aos resultados esperados, evitando concluir sucesso apenas por campanhas realizadas.",
           "required": true
         }
       ],
       "activity": {
-        "title": "OBS-02: armazenamento de óleo usado",
+        "title": "OBS-02: Armazenamento de óleo usado",
         "instructions": "Descreva atividade, aspecto, impacto potencial, controle, observação e pergunta complementar.",
         "fields": [
           "Atividade",
@@ -304,7 +304,7 @@ export const course = {
           "title": "Pessoas e participação",
           "text": "Converse com trabalhadores de diferentes funções e turnos. Investigue como são consultados sobre decisões e como participam dos processos pertinentes. Uma ata de reunião é um ponto de partida, não prova de participação efetiva. Avalie barreiras como linguagem, medo de retaliação e horários. Preserve confidencialidade e não exponha relatos individuais indevidamente.",
           "example": "A PT-017 não demonstra a verificação da condição segura nem a autorização exigidas pelo PS-03. As entrevistas mencionam possível registro separado. Investigue esse registro antes de concluir sobre a execução física do isolamento.",
-          "question": "Como você verificaria pessoas e participação no cenário EB-17: verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria pessoas e participação no cenário EB-17: Verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Converse com trabalhadores de diferentes funções e turnos. Investigue como são consultados sobre decisões e como participam dos processos pertinentes. Uma ata de reunião é um ponto de partida, não prova de participação efetiva. Avalie barreiras como linguagem, medo de retaliação e horários. Preserve confidencialidade e não exponha relatos individuais indevidamente.",
           "required": true
@@ -314,7 +314,7 @@ export const course = {
           "title": "Perigos e riscos",
           "text": "Identifique fontes e situações com potencial de dano, pessoas expostas, exposição e controles existentes. Em manutenção de bomba, energias perigosas, movimentação de cargas, ruído e contato com produtos podem ser pertinentes. Uma avaliação genérica pode deixar de representar a tarefa real. O auditor não substitui o responsável técnico no dimensionamento de controles.",
           "example": "A PT-017 não demonstra a verificação da condição segura nem a autorização exigidas pelo PS-03. As entrevistas mencionam possível registro separado. Investigue esse registro antes de concluir sobre a execução física do isolamento.",
-          "question": "Como você verificaria perigos e riscos no cenário EB-17: verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria perigos e riscos no cenário EB-17: Verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Identifique fontes e situações com potencial de dano, pessoas expostas, exposição e controles existentes. Em manutenção de bomba, energias perigosas, movimentação de cargas, ruído e contato com produtos podem ser pertinentes. Uma avaliação genérica pode deixar de representar a tarefa real. O auditor não substitui o responsável técnico no dimensionamento de controles.",
           "required": true
@@ -324,7 +324,7 @@ export const course = {
           "title": "Hierarquia de controles",
           "text": "Analise alternativas de eliminação, substituição e controles de engenharia antes de depender somente de medidas administrativas e EPI. Verifique se as escolhas consideram o trabalho real e são mantidas. Um treinamento não corrige automaticamente um projeto inadequado, e o uso de EPI não torna dispensável examinar medidas de prevenção de nível superior.",
           "example": "A PT-017 não demonstra a verificação da condição segura nem a autorização exigidas pelo PS-03. As entrevistas mencionam possível registro separado. Investigue esse registro antes de concluir sobre a execução física do isolamento.",
-          "question": "Como você verificaria hierarquia de controles no cenário EB-17: verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria hierarquia de controles no cenário EB-17: Verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Analise alternativas de eliminação, substituição e controles de engenharia antes de depender somente de medidas administrativas e EPI. Verifique se as escolhas consideram o trabalho real e são mantidas. Um treinamento não corrige automaticamente um projeto inadequado, e o uso de EPI não torna dispensável examinar medidas de prevenção de nível superior.",
           "required": true
@@ -334,7 +334,7 @@ export const course = {
           "title": "Mudanças, terceiros e aquisições",
           "text": "Novos equipamentos, materiais, equipes e condições podem alterar riscos. Investigue como mudanças são avaliadas antes da execução. Para terceiros, verifique interfaces, responsabilidades e coordenação dos controles. Certificados de integração não demonstram por si só competência para toda atividade. Cruze autorização, demonstração de habilidade e critérios específicos da tarefa.",
           "example": "A PT-017 não demonstra a verificação da condição segura nem a autorização exigidas pelo PS-03. As entrevistas mencionam possível registro separado. Investigue esse registro antes de concluir sobre a execução física do isolamento.",
-          "question": "Como você verificaria mudanças, terceiros e aquisições no cenário EB-17: verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria mudanças, terceiros e aquisições no cenário EB-17: Verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Novos equipamentos, materiais, equipes e condições podem alterar riscos. Investigue como mudanças são avaliadas antes da execução. Para terceiros, verifique interfaces, responsabilidades e coordenação dos controles. Certificados de integração não demonstram por si só competência para toda atividade. Cruze autorização, demonstração de habilidade e critérios específicos da tarefa.",
           "required": true
@@ -344,7 +344,7 @@ export const course = {
           "title": "Incidentes e emergências",
           "text": "Em um incidente, diferencie resposta imediata, investigação e ação corretiva. Examine fatos, participação pertinente, controles e aprendizagem. Evite encerrar a análise em “falta de atenção”. Para emergências, verifique cenários, resposta, comunicação e exercícios compatíveis com os riscos. Uma auditoria não deve solicitar que uma situação insegura seja reproduzida para demonstrar o desvio.",
           "example": "A PT-017 não demonstra a verificação da condição segura nem a autorização exigidas pelo PS-03. As entrevistas mencionam possível registro separado. Investigue esse registro antes de concluir sobre a execução física do isolamento.",
-          "question": "Como você verificaria incidentes e emergências no cenário EB-17: verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria incidentes e emergências no cenário EB-17: Verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "Em um incidente, diferencie resposta imediata, investigação e ação corretiva. Examine fatos, participação pertinente, controles e aprendizagem. Evite encerrar a análise em “falta de atenção”. Para emergências, verifique cenários, resposta, comunicação e exercícios compatíveis com os riscos. Uma auditoria não deve solicitar que uma situação insegura seja reproduzida para demonstrar o desvio.",
           "required": true
@@ -354,14 +354,14 @@ export const course = {
           "title": "Saúde, desempenho e confidencialidade",
           "text": "A avaliação deve considerar riscos e resultados pertinentes, inclusive condições organizacionais do trabalho quando aplicáveis. Indicadores de acidentes devem ser analisados com outros dados preventivos. Ao examinar monitoramento de saúde, respeite acesso e confidencialidade. Não solicite prontuários individuais indiscriminadamente quando evidências agregadas ou de aptidão forem suficientes ao objetivo.",
           "example": "A PT-017 não demonstra a verificação da condição segura nem a autorização exigidas pelo PS-03. As entrevistas mencionam possível registro separado. Investigue esse registro antes de concluir sobre a execução física do isolamento.",
-          "question": "Como você verificaria saúde, desempenho e confidencialidade no cenário EB-17: verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
+          "question": "Como você verificaria saúde, desempenho e confidencialidade no cenário EB-17: Verificação antes da tarefa? Indique o critério, a fonte de evidência e uma limitação da conclusão.",
           "video": null,
           "transcript": "A avaliação deve considerar riscos e resultados pertinentes, inclusive condições organizacionais do trabalho quando aplicáveis. Indicadores de acidentes devem ser analisados com outros dados preventivos. Ao examinar monitoramento de saúde, respeite acesso e confidencialidade. Não solicite prontuários individuais indiscriminadamente quando evidências agregadas ou de aptidão forem suficientes ao objetivo.",
           "required": true
         }
       ],
       "activity": {
-        "title": "EB-17: verificação antes da tarefa",
+        "title": "EB-17: Verificação antes da tarefa",
         "instructions": "Escreva cinco perguntas abertas e indique uma condição para interromper a auditoria com segurança.",
         "fields": [
           "Fonte de perigo",
@@ -386,7 +386,7 @@ export const course = {
     {
       "id": "m5",
       "number": 5,
-      "title": "Técnicas de auditoria: planejamento e execução",
+      "title": "Técnicas de auditoria: Planejamento e execução",
       "hoursProposed": 8,
       "objective": "Preparar programa, plano, amostragem e entrevistas.",
       "lessons": [
