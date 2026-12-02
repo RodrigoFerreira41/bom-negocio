@@ -65,3 +65,7 @@ Não alterar `ACADEMY_RELEASE_APPROVED`, `ACADEMY_HOURS_VALIDATED`, `ACADEMY_ISS
 - ISO 19011 integra a apresentação da formação. A revisão ilustrada e interativa da apostila e os casos completos permanecem em produção; o PDF V2 não foi substituído nesta configuração.
 - O catálogo planejado não altera a arquitetura de aprendizagem de curso único. Antes de abrir cursos temáticos, implementar seleção e isolamento por curso/edição nas rotas privadas e validar materiais completos.
 - Cadastro, pagamentos, MFA, banco, credenciais e critérios de emissão existentes são preservados. A API rejeita pedido de matrícula piloto que indique outro curso ou edição.
+
+## Definição comercial v1.13 — 02/12/2026
+
+O proprietário definiu Auditor Interno SGI por R$ 997,00, com certificado incluído após aprovação. A mensalidade de fidelidade é R$ 99,00, com acesso Bronze de 1 mês, Prata de 6 meses e Ouro de 12 meses. Os prazos de acesso não autorizam cobrança antecipada de seis/doze mensalidades, renovação automática nem desconto presumido. Benefícios, abrangência do pacote e certificados cobertos ainda devem ser especificados antes da contratação. Os demais cursos mantêm conteúdo gratuito e certificado opcional de R$ 30,00 por curso. Checkout e emissão comercial continuam bloqueados até conclusão da integração e validações existentes. Esta definição substitui o preço pendente e a referência de R$ 697 anteriores.

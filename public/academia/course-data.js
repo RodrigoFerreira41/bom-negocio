@@ -10,9 +10,9 @@ export const course = {
   "hoursValidated": false,
   "minimumGrade": 70,
   "commercialModel": "paid_included",
-  "priceCents": null,
+  "priceCents": 99700,
   "certificatePriceCents": 0,
-  "priceStatus": "pending",
+  "priceStatus": "defined",
   "certificateIncluded": true,
   "requirements": [
     "Todas as aulas e atividades obrigatórias",

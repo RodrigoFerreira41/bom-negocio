@@ -36,10 +36,13 @@ test('planned catalog preserves all 45 consecutive dates and distinct commercial
   });
   assert.equal(catalog.policy.timezone,'America/Sao_Paulo');assert.equal(catalog.paymentsEnabled,false);
   const audit=catalog.courses.find(c=>c.id==='sgi-integrado');
-  assert.equal(audit.commercialModel,'paid_included');assert.equal(audit.priceCents,null);assert.equal(audit.certificatePriceCents,0);
+  assert.equal(audit.commercialModel,'paid_included');assert.equal(audit.priceCents,99700);assert.equal(audit.certificatePriceCents,0);
   assert.deepEqual(academyPolicy.plans.map(p=>p.name),['Bronze','Prata','Ouro']);
-  assert(academyPolicy.plans.every(p=>p.priceCents===null&&p.purchaseEnabled===false));
+  assert(academyPolicy.plans.every(p=>p.monthlyPriceCents===9900&&p.purchaseEnabled===false));
   assert.equal(academyPolicy.bundle.purchaseEnabled,false);
+  assert.deepEqual(academyPolicy.plans.map(p=>p.accessMonths),[1,6,12]);
+  assert.equal(academyPolicy.loyaltyMonthlyPriceCents,9900);
+  assert(academyPolicy.plans.every(p=>p.automaticRenewal===null&&p.upfrontPayment===null));
 });
 test('planned course or wrong edition cannot silently create an SGI pilot enrollment',async()=>{
   const e=env(),p=await register(e,'aluno-calendario');

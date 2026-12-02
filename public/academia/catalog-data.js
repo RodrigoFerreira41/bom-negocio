@@ -1,6 +1,6 @@
 // Política comercial e planejamento. Datas previstas não liberam cursos automaticamente.
 export const academyPolicy = {
-  version: '1.12',
+  version: '1.13',
   timezone: 'America/Sao_Paulo',
   publicationTime: '08:00',
   currency: 'BRL',
@@ -8,10 +8,17 @@ export const academyPolicy = {
   optionalCertificatePriceCents: 3000,
   scheduledStatus: 'Programado · Em produção',
   plannedAccess: 'Conteúdo e avaliações gratuitos após publicação. Certificado opcional por R$ 30,00 após aprovação e pagamento confirmado.',
-  auditAccess: 'Auditor Interno SGI terá preço fixo a definir, com certificado incluído após aprovação. As leituras atuais são demonstração e piloto.',
-  plans: ['Bronze', 'Prata', 'Ouro'].map(name => ({
-    id: name.toLowerCase(), name, status: 'draft', priceCents: null,
-    benefits: null, certificateAllowance: null, purchaseEnabled: false
+  auditAccess: 'Auditor Interno SGI: R$ 997,00, com certificado incluído após aprovação. As leituras atuais são demonstração e piloto.',
+  loyaltyMonthlyPriceCents: 9900,
+  billingInterval: 'month',
+  plans: [
+    {id: 'bronze', name: 'Bronze', accessMonths: 1},
+    {id: 'prata', name: 'Prata', accessMonths: 6},
+    {id: 'ouro', name: 'Ouro', accessMonths: 12}
+  ].map(plan => ({
+    ...plan, status: 'draft', monthlyPriceCents: 9900, billingInterval: 'month',
+    benefits: null, certificateAllowance: null, purchaseEnabled: false,
+    automaticRenewal: null, upfrontPayment: null
   })),
   bundle: {status: 'draft', priceCents: null, coverage: null, purchaseEnabled: false}
 };
