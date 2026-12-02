@@ -51,3 +51,12 @@ Migração aditiva `0003_academy_payments.sql` ainda não aplicada em produção
 85 testes locais passaram, incluindo seis novos testes financeiros com dados sintéticos. Verificação de sintaxe aprovada. Nenhum teste de liquidação real foi realizado. Três arquivos MP4 preliminares renderizados em 1920 × 1080, 24 fps, com áudio AAC e legendas derivadas dos timestamps reais. Decodificação integral sem erros. Durações aproximadas: 3min22s, 1min44s e 1min35s. Quadros representativos conferidos visualmente, sem audição integral ou validação normativa alegada.
 
 A tentativa de agendar conferência em 07/12 foi recusada pelo limite do plano, cinco tarefas ativas. Nenhuma nova automação foi criada e as cinco existentes foram preservadas. A data neste documento não significa tarefa agendada ou garantia de abertura da venda.
+
+
+## Continuidade autorizada — 02/12/2026
+
+Proprietário reafirmou a programação de inauguração em 07/12 com os vídeos. Confirmado manifesto atual: 42 aulas, três vídeos preliminares preservados e 39 sem narração. Roteiro de retomada: m1-a04, Integração sem perda de especificidade.
+
+Conta Clipchamp autenticada e painel inicial acessível. Ao abrir Conversão de texto em fala, o editor mostrou: “O Clipchamp parou de responder. Tente atualizar ou voltar e reabrir o seu projeto.” Uma atualização foi tentada, sem recuperação do editor. Nenhuma nova narração ou videoaula foi gerada; não contabilizar projeto vazio como entrega. A falha não comprova bloqueio de automação nem indisponibilidade geral do serviço.
+
+Atualizada a tarefa existente Publicar cursos QSMS, mantendo sua execução diária às 08:00 America/Sao_Paulo e o cronograma temático, para avançar também as videoaulas até 07/12 e conferir a liberação nessa data. Não foi criada tarefa duplicada. A execução futura depende dos acessos e recursos disponíveis, sem garantia de sessão persistente ou conclusão. Mantidos revisão técnica, materiais, avaliações, hospedagem privada e validação financeira como pendências reais. Preço vigente do Auditor: R$ 499,00, certificado incluído após aprovação.
