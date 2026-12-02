@@ -36,7 +36,7 @@ test('planned catalog preserves all 45 consecutive dates and distinct commercial
   });
   assert.equal(catalog.policy.timezone,'America/Sao_Paulo');assert.equal(catalog.paymentsEnabled,false);
   const audit=catalog.courses.find(c=>c.id==='sgi-integrado');
-  assert.equal(audit.commercialModel,'paid_included');assert.equal(audit.priceCents,99700);assert.equal(audit.certificatePriceCents,0);
+  assert.equal(audit.commercialModel,'paid_included');assert.equal(audit.priceCents,49900);assert.equal(audit.certificatePriceCents,0);
   assert.deepEqual(academyPolicy.plans.map(p=>p.name),['Bronze','Prata','Ouro']);
   assert(academyPolicy.plans.every(p=>p.monthlyPriceCents===9900&&p.purchaseEnabled===false));
   assert.equal(academyPolicy.bundle.purchaseEnabled,false);

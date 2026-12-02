@@ -8,7 +8,7 @@ export const academyPolicy = {
   optionalCertificatePriceCents: 3000,
   scheduledStatus: 'Programado · Em produção',
   plannedAccess: 'Conteúdo e avaliações gratuitos após publicação. Certificado opcional por R$ 30,00 após aprovação e pagamento confirmado.',
-  auditAccess: 'Auditor Interno SGI: R$ 997,00, com certificado incluído após aprovação. As leituras atuais são demonstração e piloto.',
+  auditAccess: 'Auditor Interno SGI: R$ 499,00, com certificado incluído após aprovação. As leituras atuais são demonstração e piloto.',
   loyaltyMonthlyPriceCents: 9900,
   billingInterval: 'month',
   plans: [
