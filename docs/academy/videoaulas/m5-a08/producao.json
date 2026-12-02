@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a08",
+  "title": "Trilhas e triangulação",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 218,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Uma ordem remete a um pedido, a um teste e à autorização de entrega. A entrevista indica mudança de responsável no meio do serviço.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Selecione uma entrega e percorra contrato, planejamento, aquisição, execução, inspeção e liberação. Compare documentos, observações e entrevistas. Registre identificação, data, local e relação com o critério. Evidência digital exige atenção a versão, integridade e contexto. Não copie dados pessoais ou segredos comerciais desnecessários.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A triangulação relaciona fontes sobre o mesmo fato. Identifique número da ordem, revisão do pedido, resultado do teste e autorização. A mudança de responsável pede esclarecimento da interface. Quantidade de documentos não substitui a coerência entre eles.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Monte uma trilha que confronte os três registros e a entrevista, indicando como identificar cada fonte.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m1-a02",
+  "title": "Processos e PDCA",
+  "module": "Fundamentos, estrutura harmonizada e integração",
+  "objective": "Mapear processos, interfaces e controles integrados.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 230,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A oficina registra atrasos, altera o abastecimento de peças e compara os prazos do mês seguinte. A sequência permite estudar planejamento, execução, verificação e ajuste.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Escolha um processo, identifique entradas, atividades, responsáveis, recursos e saídas. Defina quem recebe a saída e como sua aceitação é verificada. No planejamento, estabeleça resultados e controles, na execução, aplique-os, na verificação, compare resultados e critérios, na melhoria, trate causas e reavalie decisões. O mapa deve representar o trabalho real, inclusive interfaces com compras e terceiros.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "No planejamento, declare o resultado esperado e como será medido. Na execução, observe os controles aplicados. A comparação entre resultado e critério orienta o ajuste. Um mapa sem responsáveis não explica como as interfaces funcionam.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Desenhe o fluxo de uma ordem de manutenção e proponha uma medida para verificar seu resultado.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

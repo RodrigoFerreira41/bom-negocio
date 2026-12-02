@@ -1,0 +1,38 @@
+{
+  "lessonId": "m2-a06",
+  "title": "Desempenho e melhoria",
+  "module": "Qualidade: Interpretação aplicada",
+  "objective": "Investigar requisitos de clientes, operação, medição e liberação.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 225,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Após revisar a liberação, a oficina acompanha reincidências por tipo de serviço e volume de ordens. Apenas contar ações concluídas não mostra o resultado.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Cruze retrabalho, reclamações, atrasos e resultados de auditorias. Pergunte como os dados mudaram uma decisão. Ação corretiva deve considerar causas e possibilidade de recorrência. Corrigir uma peça e investigar por que ela foi liberada são atividades diferentes. A eficácia precisa ser avaliada com critério e tempo compatíveis com a ação.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "O indicador precisa mostrar o resultado que se deseja melhorar. Uma taxa de reincidência requer definir ocorrência, período e denominador. Compare serviços semelhantes e investigue se a alteração no volume ou na complexidade explica parte da diferença.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Escolha um indicador de resultado e explique como evitar uma comparação enganosa entre meses.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+1
+00:00:00,256 --> 00:00:02,773
+O procedimento existe. A equipe foi treinada.
+
+2
+00:00:03,456 --> 00:00:07,467
+Mesmo assim, ninguém sabe explicar quem autoriza a liberação de uma bomba
+
+3
+00:00:07,509 --> 00:00:11,255
+depois da manutenção. O que essa situação permite concluir sobre o sistema
+
+4
+00:00:11,383 --> 00:00:15,521
+de gestão? Vamos trabalhar com uma oficina inteiramente fictícia.
+
+5
+00:00:15,946 --> 00:00:19,956
+O serviço começa com o pedido do cliente, passa pelo planejamento, pela
+
+6
+00:00:19,999 --> 00:00:22,943
+manutenção e pela inspeção, e termina na entrega.
+
+7
+00:00:23,575 --> 00:00:27,842
+O objetivo desta aula é acompanhar esse processo e distinguir uma regra
+
+8
+00:00:27,884 --> 00:00:29,591
+escrita de um controle que funciona.
+
+9
+00:00:30,174 --> 00:00:35,081
+Um sistema de gestão organiza responsabilidades, decisões, recursos e
+
+10
+00:00:35,124 --> 00:00:36,959
+controles para alcançar resultados.
+
+11
+00:00:37,513 --> 00:00:39,775
+Ele não se resume à coleção de procedimentos.
+
+12
+00:00:40,358 --> 00:00:44,027
+Para entender seu funcionamento, precisamos observar como o trabalho
+
+13
+00:00:44,070 --> 00:00:47,270
+atravessa as etapas e como cada decisão é sustentada.
+
+14
+00:00:47,910 --> 00:00:50,982
+Na nossa oficina, o pedido define o resultado esperado.
+
+15
+00:00:51,477 --> 00:00:54,976
+O planejamento identifica os recursos e as condições necessárias.
+
+16
+00:00:55,317 --> 00:00:57,835
+A execução produz registros do serviço.
+
+17
+00:00:58,389 --> 00:01:01,589
+A inspeção compara o resultado com o critério de aceitação.
+
+18
+00:01:02,079 --> 00:01:05,151
+A liberação identifica quem decidiu e com que fundamento.
+
+19
+00:01:05,748 --> 00:01:07,199
+Agora vamos mudar uma condição.
+
+20
+00:01:07,660 --> 00:01:11,287
+Imagine que o procedimento determine uma inspeção final, mas as duas
+
+21
+00:01:11,330 --> 00:01:14,359
+últimas ordens não identifiquem quem autorizou a entrega.
+
+22
+00:01:14,743 --> 00:01:17,474
+Um supervisor afirma que sempre acompanha o teste.
+
+23
+00:01:18,014 --> 00:01:21,086
+O trabalhador informa que a assinatura fica em outro documento.
+
+24
+00:01:21,640 --> 00:01:24,968
+Esses relatos não são a mesma coisa que evidência de autorização.
+
+25
+00:01:25,511 --> 00:01:29,351
+Também não demonstram, sozinhos, que o teste deixou de acontecer.
+
+26
+00:01:29,851 --> 00:01:33,691
+A trilha do auditor deve procurar o documento mencionado, verificar sua
+
+27
+00:01:33,733 --> 00:01:37,744
+ligação com as ordens e esclarecer quem possuía autoridade para decidir.
+
+28
+00:01:38,171 --> 00:01:40,517
+Organize o raciocínio em três partes.
+
+29
+00:01:41,009 --> 00:01:44,849
+Primeiro, o critério, isto é, o que o procedimento interno exige.
+
+30
+00:01:45,361 --> 00:01:49,926
+Depois, os fatos verificáveis, como os campos das ordens e os registros
+
+31
+00:01:49,969 --> 00:01:53,787
+relacionados. Por fim, a conclusão possível dentro da amostra.
+
+32
+00:01:54,427 --> 00:01:58,267
+Se ainda falta uma fonte relevante, registre a dúvida e continue a
+
+33
+00:01:58,310 --> 00:02:00,913
+investigação. A integração amplia esse olhar.
+
+34
+00:02:01,488 --> 00:02:05,626
+Uma manutenção pode precisar atender à especificação do cliente, controlar
+
+35
+00:02:05,797 --> 00:02:09,168
+o óleo usado e prevenir exposição a energias perigosas.
+
+36
+00:02:09,751 --> 00:02:14,487
+Qualidade, meio ambiente e segurança se conectam no mesmo processo, mas
+
+37
+00:02:14,530 --> 00:02:16,450
+cada disciplina mantém seus critérios.
+
+38
+00:02:16,919 --> 00:02:20,674
+Um formulário único não prova que todos esses controles funcionam.
+
+39
+00:02:21,246 --> 00:02:26,111
+No mapa da oficina, associe a cada etapa uma responsabilidade, uma decisão
+
+40
+00:02:26,196 --> 00:02:29,481
+e uma evidência. No recebimento, o pedido aceito.
+
+41
+00:02:29,993 --> 00:02:32,511
+Na manutenção, os registros da execução.
+
+42
+00:02:32,958 --> 00:02:35,689
+Na inspeção, o resultado comparado ao critério.
+
+43
+00:02:36,073 --> 00:02:37,993
+Na liberação, a decisão autorizada.
+
+44
+00:02:38,625 --> 00:02:42,167
+Para os controles ambientais e de segurança, identifique as fontes
+
+45
+00:02:42,209 --> 00:02:46,135
+pertinentes ao caso, sem inventar informações que não foram fornecidas.
+
+46
+00:02:46,903 --> 00:02:48,353
+Faça uma pausa e responda.
+
+47
+00:02:48,979 --> 00:02:52,648
+Quais duas evidências você pediria para verificar se a responsabilidade de
+
+48
+00:02:52,691 --> 00:02:54,867
+liberação é conhecida e exercida?
+
+49
+00:02:55,421 --> 00:02:58,067
+Explique o que cada uma ajudaria a esclarecer.
+
+50
+00:02:58,608 --> 00:03:02,576
+Ao revisar sua resposta, procure uma ligação clara entre processo,
+
+51
+00:03:02,875 --> 00:03:07,526
+responsabilidade e resultado. A existência do documento é um ponto de
+
+52
+00:03:07,568 --> 00:03:12,240
+partida. A conclusão sobre o funcionamento do sistema exige evidências
+
+53
+00:03:12,325 --> 00:03:15,952
+relacionadas ao trabalho. Este exemplo é didático e fictício.
+
+54
+00:03:16,494 --> 00:03:20,334
+Ele não reproduz cláusulas normativas nem substitui a consulta às
+
+55
+00:03:20,377 --> 00:03:21,315
+referências oficiais.

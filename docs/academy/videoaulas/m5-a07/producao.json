@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a07",
+  "title": "Entrevista útil",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 218,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O supervisor diz que todas as liberações são conferidas. A pergunta “Mostre uma ordem recente e explique a decisão” permite explorar a afirmação.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Comece com pergunta aberta: “Como vocês liberam esta ordem?”. Depois explore: “Mostre o último exemplo”, “O que acontece se o resultado falha?”, “Quem decide?”. Evite perguntas que contenham a resposta ou acusem a pessoa. Escute, confirme entendimento e busque evidências. Uma divergência entre entrevistas exige investigação adicional.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A pergunta aberta deixa o interlocutor descrever o trabalho. O pedido de um exemplo permite confrontar a descrição com um caso verificável. Se surgir divergência, explore como a decisão foi tomada, sem acusar nem introduzir a resposta desejada.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Escreva uma pergunta aberta e duas perguntas de aprofundamento, sem sugerir a resposta.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

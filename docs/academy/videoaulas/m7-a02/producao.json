@@ -1,0 +1,38 @@
+{
+  "lessonId": "m7-a02",
+  "title": "Execução simulada",
+  "module": "Laboratório integrado e avaliação",
+  "objective": "Defender conclusões rastreáveis de uma auditoria simulada.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 217,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Durante a simulação, uma personagem desconhece a resposta. O participante registra “Não informado” em vez de completar o caso com suposição.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Produza um plano e distribua o tempo entre entrevistas, revisão de documentos e consolidação. Para estudo individual, escreva perguntas, responda apenas com informações do dossiê e marque “não informado” quando necessário. Para turma, o instrutor representa os personagens usando somente o roteiro disponibilizado.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Faça perguntas coerentes com o plano e com as lacunas identificadas. No estudo individual, responda somente com o dossiê. Em grupo, o papel da personagem não autoriza acrescentar fatos. Registre as questões que exigiriam investigação complementar em uma situação real.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Prepare uma sequência de entrevista e indique como tratar respostas que o dossiê não fornece.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

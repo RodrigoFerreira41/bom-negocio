@@ -1,0 +1,38 @@
+{
+  "lessonId": "m6-a04",
+  "title": "Plano de ação",
+  "module": "Constatações, causas e relatório",
+  "objective": "Fundamentar desvios, comunicar limites e verificar eficácia.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 226,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A ação prevê retirar versões antigas, comunicar a mudança e verificar outras pastas. Ainda faltam responsável, prazo e evidência de execução.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Defina ação, responsável, prazo, recurso e evidência de conclusão. Trate extensão do problema: Outras ordens, turnos e equipamentos podem ser afetados. Analise possíveis efeitos da mudança antes de implementar. A responsabilidade por escolher e executar ações pertence à gestão, o auditor avalia a adequação e os resultados conforme seu papel.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Uma ação executável identifica responsável, prazo, recurso e evidência de conclusão. A extensão do problema pode envolver outras pastas, turnos ou ordens. Avalie os efeitos da mudança e defina como o resultado será acompanhado, sem transferir ao auditor a gestão do processo.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Complete um plano de ação fictício e indique como verificar a extensão do problema.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m4-a06",
+  "title": "Saúde, desempenho e confidencialidade",
+  "module": "Saúde e segurança do trabalho",
+  "objective": "Investigar perigos, participação e eficácia dos controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 221,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O painel informa dias sem acidentes, mas não acompanha ações sobre exposições ocupacionais. Os dados individuais de saúde têm acesso restrito.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "A avaliação deve considerar riscos e resultados pertinentes, inclusive condições organizacionais do trabalho quando aplicáveis. Indicadores de acidentes devem ser analisados com outros dados preventivos. Ao examinar monitoramento de saúde, respeite acesso e confidencialidade. Não solicite prontuários individuais indiscriminadamente quando evidências agregadas ou de aptidão forem suficientes ao objetivo.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Combine indicadores de resultado com evidências preventivas pertinentes. Dias sem acidentes não mostram todas as exposições. Informações agregadas de acompanhamento e ações podem atender ao objetivo sem acesso indiscriminado a prontuários. O limite de acesso também integra o planejamento.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Proponha duas fontes agregadas para avaliar a prevenção sem solicitar prontuários indiscriminadamente.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

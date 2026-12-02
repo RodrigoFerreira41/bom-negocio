@@ -1,0 +1,13 @@
+Caso fictício: O procedimento fictício exige identificação do responsável pela liberação. Duas ordens da amostra não contêm esse campo preenchido.
+
+Nesta aula, vamos estudar constatação bem escrita. Preparar programa, plano, amostragem e entrevistas.
+
+Uma não conformidade deve ligar requisito aplicável, evidência e lacuna demonstrada. Evite generalizações: “Ninguém controla instrumentos” é mais amplo que “O registro do instrumento X não demonstra a verificação prevista no procedimento Y para o uso Z”. Se falta critério ou evidência, registre uma questão em aberto e busque confirmação, em vez de fabricar conclusão.
+
+A constatação precisa permitir que outro leitor localize o critério e os fatos. Campos ausentes em duas ordens não provam que ninguém controla a liberação. Mantenha a redação proporcional ao que foi examinado e registre dúvidas que continuam abertas.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Redija requisito, evidência e lacuna, evitando afirmar que nenhuma liberação foi autorizada.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

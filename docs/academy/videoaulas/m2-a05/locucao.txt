@@ -1,0 +1,13 @@
+Caso fictício: O resultado fictício da OS-104 é 6,2 mm/s para limite contratual de 4,5 mm/s. Existe entrega registrada, mas nenhuma decisão sobre a divergência foi localizada.
+
+Nesta aula, vamos estudar liberação e saída não conforme. Investigar requisitos de clientes, operação, medição e liberação.
+
+Localize a evidência de aceitação antes da entrega. Se uma peça não satisfaz a especificação, verifique identificação, segregação ou outro controle adequado, decisão autorizada e comunicação pertinente. Uma concessão precisa ser examinada quanto à autoridade e ao requisito afetado. Ausência de reclamação não prova conformidade.
+
+Os dois valores estão fora da mesma condição de aceitação fictícia. Antes de concluir sobre a decisão de entrega, procure concessão, retrabalho ou mudança legitimamente autorizada. Se nada disso for demonstrado, limite a constatação ao critério e à amostra examinada.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Redija uma solicitação de evidência para esclarecer a decisão de entrega e sua autorização.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

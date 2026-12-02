@@ -1,0 +1,107 @@
+1
+00:00:00,299 --> 00:00:05,077
+Caso fictício: A oficina registra atrasos, altera o abastecimento de peças
+
+2
+00:00:05,163 --> 00:00:06,997
+e compara os prazos do mês seguinte.
+
+3
+00:00:07,765 --> 00:00:12,757
+A sequência permite estudar planejamento, execução, verificação e ajuste.
+
+4
+00:00:13,165 --> 00:00:16,237
+Nesta aula, vamos estudar processos e pdca.
+
+5
+00:00:16,621 --> 00:00:20,120
+Mapear processos, interfaces e controles integrados.
+
+6
+00:00:20,760 --> 00:00:25,154
+Escolha um processo, identifique entradas, atividades, responsáveis,
+
+7
+00:00:25,496 --> 00:00:30,329
+recursos e saídas. Defina quem recebe a saída e como sua aceitação é
+
+8
+00:00:30,371 --> 00:00:35,018
+verificada. No planejamento, estabeleça resultados e controles, na
+
+9
+00:00:35,060 --> 00:00:39,882
+execução, aplique os na verificação, compare resultados e critérios,
+
+10
+00:00:40,266 --> 00:00:43,594
+na melhoria, trate causas e reavalie decisões.
+
+11
+00:00:44,160 --> 00:00:48,597
+O mapa deve representar o trabalho real, inclusive interfaces com compras
+
+12
+00:00:48,639 --> 00:00:53,333
+e terceiros. No planejamento, declare o resultado esperado e como será
+
+13
+00:00:53,376 --> 00:00:56,853
+medido. Na execução, observe os controles aplicados.
+
+14
+00:00:57,365 --> 00:01:00,479
+A comparação entre resultado e critério orienta o ajuste.
+
+15
+00:01:00,821 --> 00:01:04,533
+Um mapa sem responsáveis não explica como as interfaces funcionam.
+
+16
+00:01:05,017 --> 00:01:06,340
+Volte ao caso apresentado.
+
+17
+00:01:06,852 --> 00:01:11,204
+Separe o que foi informado, o critério citado e o que ainda precisa ser
+
+18
+00:01:11,247 --> 00:01:15,385
+verificado. Registre a identificação da fonte antes de formular a
+
+19
+00:01:15,385 --> 00:01:19,116
+conclusão. A explicação deve continuar válida quando outro auditor
+
+20
+00:01:19,329 --> 00:01:20,822
+consultar os mesmos fatos.
+
+21
+00:01:21,505 --> 00:01:25,217
+Desenhe o fluxo de uma ordem de manutenção e proponha uma medida para
+
+22
+00:01:25,260 --> 00:01:29,038
+verificar seu resultado. Pause o vídeo e registre sua resposta.
+
+23
+00:01:29,465 --> 00:01:33,433
+Depois, verifique se ela indica uma fonte de evidência, uma decisão de
+
+24
+00:01:33,518 --> 00:01:35,267
+investigação e uma limitação.
+
+25
+00:01:35,609 --> 00:01:37,657
+Este exemplo é didático e fictício.
+
+26
+00:01:38,110 --> 00:01:41,822
+A leitura das referências oficiais e a revisão técnica por requisito
+
+27
+00:01:41,907 --> 00:01:43,230
+continuam necessárias.

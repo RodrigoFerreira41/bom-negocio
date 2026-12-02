@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a06",
+  "title": "Abertura",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 202,
+  "estimatedMinutesAt140Wpm": 1.4,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Na abertura, a oficina informa indisponibilidade de um entrevistado e restrição a fotografias. A agenda precisa ser ajustada e os limites esclarecidos.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Confirme escopo, objetivos, critérios, agenda, comunicação, confidencialidade e regras locais. Explique que a auditoria usa amostras e que a equipe buscará evidências verificáveis. Confirme como situações relevantes serão comunicadas durante o trabalho e quem representa cada processo.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A abertura estabelece entendimento comum sobre objetivos, critérios, limites e comunicação. Ajuste a agenda sem ocultar indisponibilidades que afetem a cobertura. Confirme regras de segurança e proteção de informações antes de coletar evidências.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Quais pontos você confirmaria com os responsáveis antes de começar a coleta de evidências?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m2-a02",
+  "title": "Requisitos do cliente",
+  "module": "Qualidade: Interpretação aplicada",
+  "objective": "Investigar requisitos de clientes, operação, medição e liberação.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 217,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O pedido da OS-104 fixa vibração máxima fictícia de 4,5 mm/s. A proposta comercial menciona somente teste funcional. A diferença exige análise antes da aceitação.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Comece por uma solicitação real: Qual resultado foi combinado, quais critérios de aceitação foram definidos e como mudanças são analisadas? Compare proposta, pedido, contrato e instrução de trabalho. Em manutenção, “equipamento funcionando” pode ser insuficiente se o contrato também especificar teste, tolerância ou relatório de entrega.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Não escolha o documento mais conveniente. Reconstitua a análise e a aceitação do pedido, inclusive eventuais mudanças autorizadas. A divergência entre proposta e pedido precisa ser esclarecida para definir o critério que efetivamente foi acordado.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Quais documentos você compararia para identificar o critério de aceitação acordado?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Caso fictício: A análise da tarefa descreve operação normal, mas não aborda a energia residual mencionada pela equipe de manutenção.
+
+Nesta aula, vamos estudar perigos e riscos. Investigar perigos, participação e eficácia dos controles.
+
+Identifique fontes e situações com potencial de dano, pessoas expostas, exposição e controles existentes. Em manutenção de bomba, energias perigosas, movimentação de cargas, ruído e contato com produtos podem ser pertinentes. Uma avaliação genérica pode deixar de representar a tarefa real. O auditor não substitui o responsável técnico no dimensionamento de controles.
+
+Comece pela tarefa e suas condições. Pergunte o que muda durante a manutenção, quem pode estar exposto e como a energia residual foi considerada. O auditor avalia a sistemática e suas evidências, sem comandar uma intervenção ou substituir o responsável técnico.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Formule perguntas para verificar se a avaliação representa a tarefa e as pessoas expostas, sem prescrever a execução.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

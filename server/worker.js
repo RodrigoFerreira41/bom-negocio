@@ -1,3 +1,4 @@
+import {paymentWebhook} from './academy/mercadopago.js';
 import {academyAPI} from './academy.js';
 import {ownerSetupStatus,createPrivateOwner} from './owner-setup.js';
 import {blankState,normalizeState} from '../public/core.js';
@@ -27,6 +28,7 @@ async function cleanup(env){await env.DB.batch([statement(env,'DELETE FROM sessi
 
 export async function api(request,env,ctx={},upstream=fetch){
   const url=new URL(request.url),path=url.pathname,method=request.method;
+  if(path==='/api/academy/payments/mercadopago/webhook'&&method==='POST')return paymentWebhook(request,env,upstream);
   if(method!=='GET'&&method!=='HEAD'){
     if(request.headers.get('origin')!==url.origin)fail(403,'Origem não autorizada.');
     const site=request.headers.get('sec-fetch-site');if(site&&site!=='same-origin'&&site!=='none')fail(403,'Solicitação externa bloqueada.');

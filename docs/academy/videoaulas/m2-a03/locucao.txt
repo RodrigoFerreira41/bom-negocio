@@ -1,0 +1,13 @@
+Caso fictício: A ordem prevê teste, mas não identifica o equipamento de medição nem quem executará a atividade. A preparação operacional precisa ser investigada.
+
+Nesta aula, vamos estudar planejamento e operação. Investigar requisitos de clientes, operação, medição e liberação.
+
+Acompanhe uma ordem de serviço do início ao fim. Verifique recursos, competência, instruções pertinentes, controles de processo e aceitação. Quando projeto e desenvolvimento fizerem parte das atividades e forem aplicáveis, investigue entradas, análises, verificação, validação e mudanças. Não declare sua ausência como desvio sem examinar escopo e aplicabilidade.
+
+Uma trilha útil acompanha a mesma ordem. Identifique quem planejou, que instrução foi utilizada, como o resultado foi verificado e quem autorizou a entrega. A falta de identificação do instrumento pede investigação sobre a rastreabilidade do teste.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Monte uma trilha entre planejamento, execução e liberação da OS-104, indicando o que ainda falta saber.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

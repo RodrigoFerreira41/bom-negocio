@@ -1,0 +1,13 @@
+Caso fictício: Uma peça importada deixou de chegar no prazo. A equipe precisa reavaliar a programação e o compromisso assumido com o cliente.
+
+Nesta aula, vamos estudar contexto e partes interessadas. Mapear processos, interfaces e controles integrados.
+
+Analise condições internas e externas que podem afetar resultados. Para uma prestadora offshore, logística, competências, corrosão, disponibilidade de peças e exigências contratuais são exemplos a avaliar, não uma lista obrigatória universal. Identifique partes interessadas e quais necessidades se tornam requisitos aplicáveis. Não transforme toda expectativa em obrigação sem examinar sua pertinência.
+
+Atraso de transporte é uma condição do contexto. O prazo aceito no pedido pode ser um requisito. A análise precisa mostrar como a condição afeta a capacidade de atender ao compromisso e quais decisões foram tomadas.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Quais informações distinguem um risco logístico de um requisito contratual aplicável?
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

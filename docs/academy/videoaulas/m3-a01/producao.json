@@ -1,0 +1,38 @@
+{
+  "lessonId": "m3-a01",
+  "title": "Aspectos e impactos",
+  "module": "Meio ambiente: Interpretação aplicada",
+  "objective": "Relacionar aspectos, impactos, obrigações e controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 226,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Na troca de óleo, a geração de resíduo é um aspecto. Uma possível alteração da qualidade da água é um impacto, cuja ocorrência depende das condições do caso.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Aspecto é uma interação da atividade com o ambiente, impacto é a alteração decorrente. Em troca de óleo, exemplos são geração de resíduo e possibilidade de vazamento, associados a efeitos potenciais no solo ou água. Descreva atividade, condição e consequência para evitar listas vagas. Examine operação normal, situações não rotineiras e emergências pertinentes.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Descreva a atividade antes de listar impactos. Geração de resíduo e possibilidade de vazamento são interações diferentes, com condições e controles próprios. A existência do perigo de contaminação não demonstra que um dano aconteceu.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Relacione atividade, aspecto, impacto potencial e evidência necessária, sem afirmar que houve contaminação.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

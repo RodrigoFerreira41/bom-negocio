@@ -1,0 +1,13 @@
+Caso fictício: O calendário anual lista três visitas. O plano da visita de março detalha entrevistas, critérios e horários para a oficina.
+
+Nesta aula, vamos estudar programa versus plano. Preparar programa, plano, amostragem e entrevistas.
+
+O programa organiza um conjunto de auditorias ao longo de um período, com objetivos, prioridades, recursos e acompanhamento. O plano organiza uma auditoria específica, com escopo, critérios, atividades, horários e equipe. Não confunda calendário com programa completo ou agenda com comprovação de execução.
+
+O programa precisa orientar prioridades, recursos e acompanhamento do conjunto de auditorias. O plano detalha uma auditoria específica. Investigue como mudanças e resultados anteriores influenciaram a programação, em vez de considerar as datas como prova suficiente de gestão.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+O que ainda precisa ser examinado para entender o programa de auditorias além desse calendário?
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m6-a02",
+  "title": "Correção e ação corretiva",
+  "module": "Constatações, causas e relatório",
+  "objective": "Fundamentar desvios, comunicar limites e verificar eficácia.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 224,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A oficina bloqueia a entrega da peça fora de especificação e inicia análise sobre a decisão que permitiu seu avanço no fluxo.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Correção trata o problema observado, ação corretiva atua sobre causas para evitar recorrência. Retirar um instrumento de uso pode ser correção. Rever o controle de disponibilidade e liberação, conforme causa demonstrada, pode ser ação corretiva. Não prescreva “treinar todos” sem investigar por que o controle falhou.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "O bloqueio da entrega atua sobre a situação detectada. Investigar como ela avançou no fluxo permite desenvolver ação sobre a causa. Uma ação pode ser adequada para conter o problema e ainda não resolver sua recorrência. Mantenha essas finalidades separadas.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Separe a correção imediata da ação sobre causa e indique o que ainda depende de investigação.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

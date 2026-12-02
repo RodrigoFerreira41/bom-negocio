@@ -1,0 +1,38 @@
+{
+  "lessonId": "m4-a04",
+  "title": "Mudanças, terceiros e aquisições",
+  "module": "Saúde e segurança do trabalho",
+  "objective": "Investigar perigos, participação e eficácia dos controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 217,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Uma equipe terceirizada recebeu integração geral. A autorização para uma tarefa específica exige critérios adicionais ainda não apresentados.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Novos equipamentos, materiais, equipes e condições podem alterar riscos. Investigue como mudanças são avaliadas antes da execução. Para terceiros, verifique interfaces, responsabilidades e coordenação dos controles. Certificados de integração não demonstram por si só competência para toda atividade. Cruze autorização, demonstração de habilidade e critérios específicos da tarefa.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Integração geral, competência específica e autorização são coisas relacionadas, porém distintas. Verifique o critério da tarefa, a avaliação prática quando pertinente e a coordenação entre contratante e contratada. Não conclua competência universal a partir de um certificado genérico.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Que interfaces, competências e responsabilidades você verificaria antes de concluir sobre a autorização?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m4-a01",
+  "title": "Pessoas e participação",
+  "module": "Saúde e segurança do trabalho",
+  "objective": "Investigar perigos, participação e eficácia dos controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 217,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A reunião ocorreu somente no turno diurno. Trabalhadores do turno noturno relatam que não receberam retorno sobre suas sugestões.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Converse com trabalhadores de diferentes funções e turnos. Investigue como são consultados sobre decisões e como participam dos processos pertinentes. Uma ata de reunião é um ponto de partida, não prova de participação efetiva. Avalie barreiras como linguagem, medo de retaliação e horários. Preserve confidencialidade e não exponha relatos individuais indevidamente.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Presença em reunião não é sinônimo de influência nas decisões. Busque exemplos de sugestões recebidas, encaminhadas e respondidas. Amostre turnos distintos e preserve confidencialidade. A investigação não deve tornar um relato individual identificável sem necessidade.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Como você verificaria canais de participação e retorno preservando a identidade dos participantes?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

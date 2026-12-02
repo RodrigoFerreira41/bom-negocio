@@ -1,0 +1,38 @@
+{
+  "lessonId": "m2-a03",
+  "title": "Planejamento e operação",
+  "module": "Qualidade: Interpretação aplicada",
+  "objective": "Investigar requisitos de clientes, operação, medição e liberação.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 223,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A ordem prevê teste, mas não identifica o equipamento de medição nem quem executará a atividade. A preparação operacional precisa ser investigada.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Acompanhe uma ordem de serviço do início ao fim. Verifique recursos, competência, instruções pertinentes, controles de processo e aceitação. Quando projeto e desenvolvimento fizerem parte das atividades e forem aplicáveis, investigue entradas, análises, verificação, validação e mudanças. Não declare sua ausência como desvio sem examinar escopo e aplicabilidade.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Uma trilha útil acompanha a mesma ordem. Identifique quem planejou, que instrução foi utilizada, como o resultado foi verificado e quem autorizou a entrega. A falta de identificação do instrumento pede investigação sobre a rastreabilidade do teste.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Monte uma trilha entre planejamento, execução e liberação da OS-104, indicando o que ainda falta saber.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

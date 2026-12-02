@@ -1,0 +1,387 @@
+{
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "duration": 202.02340136054423,
+  "speed": 1,
+  "style": "Swiss precision com petróleo, verde e ouro da Academia",
+  "beats": [
+    [
+      0,
+      "photo",
+      "Quem autoriza a liberação?",
+      []
+    ],
+    [
+      23.575,
+      "flow",
+      "Do pedido à entrega",
+      [
+        "Pedido",
+        "Planejamento",
+        "Manutenção",
+        "Inspeção",
+        "Liberação"
+      ]
+    ],
+    [
+      30.174,
+      "triple",
+      "O sistema organiza o trabalho",
+      [
+        "Responsabilidade",
+        "Decisão",
+        "Resultado"
+      ]
+    ],
+    [
+      47.91,
+      "flow",
+      "Uma decisão sustentada em cada etapa",
+      [
+        "Pedido",
+        "Planejamento",
+        "Manutenção",
+        "Inspeção",
+        "Liberação"
+      ]
+    ],
+    [
+      65.748,
+      "records",
+      "Duas ordens, uma lacuna a investigar",
+      [
+        "Inspeção prevista",
+        "Autorização não identificada",
+        "Outro registro citado"
+      ]
+    ],
+    [
+      98.171,
+      "triple",
+      "O que sustenta a conclusão?",
+      [
+        "Critério",
+        "Fatos verificáveis",
+        "Limite da amostra"
+      ]
+    ],
+    [
+      119.291,
+      "triple",
+      "Mesmo processo, critérios próprios",
+      [
+        "Qualidade",
+        "Meio ambiente",
+        "SST"
+      ]
+    ],
+    [
+      141.246,
+      "flow",
+      "Relacione processo e evidência",
+      [
+        "Pedido aceito",
+        "Execução registrada",
+        "Resultado do teste",
+        "Decisão autorizada"
+      ]
+    ],
+    [
+      166.903,
+      "question",
+      "Quais duas evidências você pediria?",
+      [
+        "O que cada fonte esclarece?"
+      ]
+    ],
+    [
+      193.947,
+      "limit",
+      "Exemplo fictício",
+      [
+        "Consulta normativa e revisão técnica pendentes"
+      ]
+    ]
+  ],
+  "captions": [
+    {
+      "start": 0.256,
+      "end": 2.773,
+      "text": "O procedimento existe. A equipe foi treinada."
+    },
+    {
+      "start": 3.456,
+      "end": 7.4667,
+      "text": "Mesmo assim, ninguém sabe explicar quem autoriza a liberação de uma bomba"
+    },
+    {
+      "start": 7.509,
+      "end": 11.2549,
+      "text": "depois da manutenção. O que essa situação permite concluir sobre o sistema"
+    },
+    {
+      "start": 11.383,
+      "end": 15.521,
+      "text": "de gestão? Vamos trabalhar com uma oficina inteiramente fictícia."
+    },
+    {
+      "start": 15.946,
+      "end": 19.956,
+      "text": "O serviço começa com o pedido do cliente, passa pelo planejamento, pela"
+    },
+    {
+      "start": 19.999,
+      "end": 22.943,
+      "text": "manutenção e pela inspeção, e termina na entrega."
+    },
+    {
+      "start": 23.575,
+      "end": 27.8416,
+      "text": "O objetivo desta aula é acompanhar esse processo e distinguir uma regra"
+    },
+    {
+      "start": 27.884,
+      "end": 29.591,
+      "text": "escrita de um controle que funciona."
+    },
+    {
+      "start": 30.174,
+      "end": 35.081,
+      "text": "Um sistema de gestão organiza responsabilidades, decisões, recursos e"
+    },
+    {
+      "start": 35.124,
+      "end": 36.959,
+      "text": "controles para alcançar resultados."
+    },
+    {
+      "start": 37.513,
+      "end": 39.775,
+      "text": "Ele não se resume à coleção de procedimentos."
+    },
+    {
+      "start": 40.358,
+      "end": 44.027,
+      "text": "Para entender seu funcionamento, precisamos observar como o trabalho"
+    },
+    {
+      "start": 44.07,
+      "end": 47.27,
+      "text": "atravessa as etapas e como cada decisão é sustentada."
+    },
+    {
+      "start": 47.91,
+      "end": 50.982,
+      "text": "Na nossa oficina, o pedido define o resultado esperado."
+    },
+    {
+      "start": 51.477,
+      "end": 54.976,
+      "text": "O planejamento identifica os recursos e as condições necessárias."
+    },
+    {
+      "start": 55.317,
+      "end": 57.835,
+      "text": "A execução produz registros do serviço."
+    },
+    {
+      "start": 58.389,
+      "end": 61.589,
+      "text": "A inspeção compara o resultado com o critério de aceitação."
+    },
+    {
+      "start": 62.079,
+      "end": 65.151,
+      "text": "A liberação identifica quem decidiu e com que fundamento."
+    },
+    {
+      "start": 65.748,
+      "end": 67.199,
+      "text": "Agora vamos mudar uma condição."
+    },
+    {
+      "start": 67.66,
+      "end": 71.2869,
+      "text": "Imagine que o procedimento determine uma inspeção final, mas as duas"
+    },
+    {
+      "start": 71.33,
+      "end": 74.359,
+      "text": "últimas ordens não identifiquem quem autorizou a entrega."
+    },
+    {
+      "start": 74.743,
+      "end": 77.474,
+      "text": "Um supervisor afirma que sempre acompanha o teste."
+    },
+    {
+      "start": 78.014,
+      "end": 81.086,
+      "text": "O trabalhador informa que a assinatura fica em outro documento."
+    },
+    {
+      "start": 81.64,
+      "end": 84.968,
+      "text": "Esses relatos não são a mesma coisa que evidência de autorização."
+    },
+    {
+      "start": 85.511,
+      "end": 89.351,
+      "text": "Também não demonstram, sozinhos, que o teste deixou de acontecer."
+    },
+    {
+      "start": 89.851,
+      "end": 93.6906,
+      "text": "A trilha do auditor deve procurar o documento mencionado, verificar sua"
+    },
+    {
+      "start": 93.733,
+      "end": 97.744,
+      "text": "ligação com as ordens e esclarecer quem possuía autoridade para decidir."
+    },
+    {
+      "start": 98.171,
+      "end": 100.517,
+      "text": "Organize o raciocínio em três partes."
+    },
+    {
+      "start": 101.009,
+      "end": 104.849,
+      "text": "Primeiro, o critério, isto é, o que o procedimento interno exige."
+    },
+    {
+      "start": 105.361,
+      "end": 109.9265,
+      "text": "Depois, os fatos verificáveis, como os campos das ordens e os registros"
+    },
+    {
+      "start": 109.969,
+      "end": 113.787,
+      "text": "relacionados. Por fim, a conclusão possível dentro da amostra."
+    },
+    {
+      "start": 114.427,
+      "end": 118.267,
+      "text": "Se ainda falta uma fonte relevante, registre a dúvida e continue a"
+    },
+    {
+      "start": 118.31,
+      "end": 120.913,
+      "text": "investigação. A integração amplia esse olhar."
+    },
+    {
+      "start": 121.488,
+      "end": 125.626,
+      "text": "Uma manutenção pode precisar atender à especificação do cliente, controlar"
+    },
+    {
+      "start": 125.797,
+      "end": 129.168,
+      "text": "o óleo usado e prevenir exposição a energias perigosas."
+    },
+    {
+      "start": 129.751,
+      "end": 134.487,
+      "text": "Qualidade, meio ambiente e segurança se conectam no mesmo processo, mas"
+    },
+    {
+      "start": 134.53,
+      "end": 136.45,
+      "text": "cada disciplina mantém seus critérios."
+    },
+    {
+      "start": 136.919,
+      "end": 140.674,
+      "text": "Um formulário único não prova que todos esses controles funcionam."
+    },
+    {
+      "start": 141.246,
+      "end": 146.111,
+      "text": "No mapa da oficina, associe a cada etapa uma responsabilidade, uma decisão"
+    },
+    {
+      "start": 146.196,
+      "end": 149.481,
+      "text": "e uma evidência. No recebimento, o pedido aceito."
+    },
+    {
+      "start": 149.993,
+      "end": 152.511,
+      "text": "Na manutenção, os registros da execução."
+    },
+    {
+      "start": 152.958,
+      "end": 155.689,
+      "text": "Na inspeção, o resultado comparado ao critério."
+    },
+    {
+      "start": 156.073,
+      "end": 157.993,
+      "text": "Na liberação, a decisão autorizada."
+    },
+    {
+      "start": 158.625,
+      "end": 162.1666,
+      "text": "Para os controles ambientais e de segurança, identifique as fontes"
+    },
+    {
+      "start": 162.209,
+      "end": 166.135,
+      "text": "pertinentes ao caso, sem inventar informações que não foram fornecidas."
+    },
+    {
+      "start": 166.903,
+      "end": 168.353,
+      "text": "Faça uma pausa e responda."
+    },
+    {
+      "start": 168.979,
+      "end": 172.6479,
+      "text": "Quais duas evidências você pediria para verificar se a responsabilidade de"
+    },
+    {
+      "start": 172.691,
+      "end": 174.867,
+      "text": "liberação é conhecida e exercida?"
+    },
+    {
+      "start": 175.421,
+      "end": 178.067,
+      "text": "Explique o que cada uma ajudaria a esclarecer."
+    },
+    {
+      "start": 178.608,
+      "end": 182.576,
+      "text": "Ao revisar sua resposta, procure uma ligação clara entre processo,"
+    },
+    {
+      "start": 182.875,
+      "end": 187.5257,
+      "text": "responsabilidade e resultado. A existência do documento é um ponto de"
+    },
+    {
+      "start": 187.568,
+      "end": 192.24,
+      "text": "partida. A conclusão sobre o funcionamento do sistema exige evidências"
+    },
+    {
+      "start": 192.325,
+      "end": 195.952,
+      "text": "relacionadas ao trabalho. Este exemplo é didático e fictício."
+    },
+    {
+      "start": 196.494,
+      "end": 200.334,
+      "text": "Ele não reproduz cláusulas normativas nem substitui a consulta às"
+    },
+    {
+      "start": 200.377,
+      "end": 201.315,
+      "text": "referências oficiais."
+    }
+  ],
+  "listening_review": "not_performed",
+  "technical_review": "pending",
+  "audio_voice_id": "e808da2329754929803c8bd98dc36857"
+}

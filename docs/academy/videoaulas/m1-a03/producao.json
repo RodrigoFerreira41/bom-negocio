@@ -1,0 +1,38 @@
+{
+  "lessonId": "m1-a03",
+  "title": "Contexto e partes interessadas",
+  "module": "Fundamentos, estrutura harmonizada e integração",
+  "objective": "Mapear processos, interfaces e controles integrados.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 218,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Uma peça importada deixou de chegar no prazo. A equipe precisa reavaliar a programação e o compromisso assumido com o cliente.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Analise condições internas e externas que podem afetar resultados. Para uma prestadora offshore, logística, competências, corrosão, disponibilidade de peças e exigências contratuais são exemplos a avaliar, não uma lista obrigatória universal. Identifique partes interessadas e quais necessidades se tornam requisitos aplicáveis. Não transforme toda expectativa em obrigação sem examinar sua pertinência.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Atraso de transporte é uma condição do contexto. O prazo aceito no pedido pode ser um requisito. A análise precisa mostrar como a condição afeta a capacidade de atender ao compromisso e quais decisões foram tomadas.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Quais informações distinguem um risco logístico de um requisito contratual aplicável?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

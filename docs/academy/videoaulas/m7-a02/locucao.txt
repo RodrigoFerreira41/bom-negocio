@@ -1,0 +1,13 @@
+Caso fictício: Durante a simulação, uma personagem desconhece a resposta. O participante registra “Não informado” em vez de completar o caso com suposição.
+
+Nesta aula, vamos estudar execução simulada. Defender conclusões rastreáveis de uma auditoria simulada.
+
+Produza um plano e distribua o tempo entre entrevistas, revisão de documentos e consolidação. Para estudo individual, escreva perguntas, responda apenas com informações do dossiê e marque “não informado” quando necessário. Para turma, o instrutor representa os personagens usando somente o roteiro disponibilizado.
+
+Faça perguntas coerentes com o plano e com as lacunas identificadas. No estudo individual, responda somente com o dossiê. Em grupo, o papel da personagem não autoriza acrescentar fatos. Registre as questões que exigiriam investigação complementar em uma situação real.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Prepare uma sequência de entrevista e indique como tratar respostas que o dossiê não fornece.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

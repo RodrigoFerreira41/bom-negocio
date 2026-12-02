@@ -1,0 +1,38 @@
+{
+  "lessonId": "m6-a05",
+  "title": "Eficácia",
+  "module": "Constatações, causas e relatório",
+  "objective": "Fundamentar desvios, comunicar limites e verificar eficácia.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 225,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A versão antiga foi retirada, porém novas ordens continuam incompletas. A execução da ação não eliminou o problema observado.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Escolha antecipadamente o resultado que demonstrará funcionamento do controle. Exemplo didático: Após a mudança, examinar todas as liberações do próximo lote e uma nova amostra após 30 dias, ajustando o período ao risco e à frequência real. Ação executada não equivale automaticamente a ação eficaz. Se o problema reaparece, reabrir a análise e registrar a decisão.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "O reaparecimento da condição exige reavaliar a explicação e a ação. Diferencie retirada do arquivo antigo, adoção do formulário vigente e preenchimento adequado. Cada resultado precisa de evidência. Concluir uma tarefa administrativa não é o mesmo que demonstrar eficácia.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Que decisão de acompanhamento você registraria e quais dados usaria para reabrir a análise?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

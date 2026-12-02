@@ -1,0 +1,13 @@
+Caso fictício: Diante de um teste fora do limite, a gerência adia a entrega e disponibiliza recursos para análise. Essa decisão é uma evidência possível de compromisso.
+
+Nesta aula, vamos estudar compromisso e liderança. Investigar requisitos de clientes, operação, medição e liberação.
+
+A política e os objetivos precisam orientar decisões. Investigue como prioridades chegam à operação, quem decide quando qualidade e prazo entram em conflito e quais recursos sustentam o processo. A assinatura da política é uma evidência possível, mas não demonstra sozinha a atuação da liderança. Cultura e responsabilização devem ser discutidas com exemplos observáveis, sem inventar obrigações documentais.
+
+Examine a decisão concreta e os recursos disponibilizados. Uma política assinada não mostra, por si só, como a gerência resolve o conflito entre prazo e qualidade. Pergunte também como a equipe recebeu e executou a orientação.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Que registros e entrevistas ajudariam a compreender a decisão da liderança nesse episódio?
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

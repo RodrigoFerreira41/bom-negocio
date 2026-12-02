@@ -1,0 +1,208 @@
+{
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "duration": 95.19834467120181,
+  "speed": 1,
+  "style": "Swiss precision com petróleo, verde e ouro da Academia",
+  "beats": [
+    [
+      0,
+      "photo",
+      "Uma peça atrasou. O que muda?",
+      []
+    ],
+    [
+      16.887,
+      "triple",
+      "Condições que afetam o resultado",
+      [
+        "Logística",
+        "Disponibilidade de peças",
+        "Compromissos assumidos"
+      ]
+    ],
+    [
+      32.881,
+      "triple",
+      "Verifique a aplicabilidade",
+      [
+        "Parte interessada",
+        "Necessidade pertinente",
+        "Requisito aplicável"
+      ]
+    ],
+    [
+      42.851,
+      "flow",
+      "Da condição à decisão",
+      [
+        "Atraso logístico",
+        "Efeito na capacidade",
+        "Prazo a verificar",
+        "Decisão registrada"
+      ]
+    ],
+    [
+      56.457,
+      "triple",
+      "Não complete a lacuna com suposição",
+      [
+        "Fato informado",
+        "Critério a confirmar",
+        "Limite da conclusão"
+      ]
+    ],
+    [
+      72.937,
+      "question",
+      "Risco logístico ou requisito contratual?",
+      [
+        "Quais fontes permitem distinguir?"
+      ]
+    ],
+    [
+      86.867,
+      "limit",
+      "Exemplo fictício",
+      [
+        "Consulta normativa e revisão técnica pendentes"
+      ]
+    ]
+  ],
+  "captions": [
+    {
+      "start": 0.299,
+      "end": 3.755,
+      "text": "Caso fictício: Uma peça importada deixou de chegar no prazo."
+    },
+    {
+      "start": 4.096,
+      "end": 8.064,
+      "text": "A equipe precisa reavaliar a programação e o compromisso assumido com o"
+    },
+    {
+      "start": 8.107,
+      "end": 12.578,
+      "text": "cliente. Nesta aula, vamos estudar contexto e partes interessadas."
+    },
+    {
+      "start": 13.047,
+      "end": 16.546,
+      "text": "Mapear processos, interfaces e controles integrados."
+    },
+    {
+      "start": 16.887,
+      "end": 20.855,
+      "text": "Analise condições internas e externas que podem afetar resultados."
+    },
+    {
+      "start": 21.425,
+      "end": 25.564,
+      "text": "Para uma prestadora offshore, logística, competências, corrosão,"
+    },
+    {
+      "start": 25.905,
+      "end": 30.086,
+      "text": "disponibilidade de peças e exigências contratuais são exemplos a avaliar,"
+    },
+    {
+      "start": 30.513,
+      "end": 32.347,
+      "text": "não uma lista obrigatória universal."
+    },
+    {
+      "start": 32.881,
+      "end": 37.0198,
+      "text": "Identifique partes interessadas e quais necessidades se tornam requisitos"
+    },
+    {
+      "start": 37.062,
+      "end": 41.7558,
+      "text": "aplicáveis. Não transforme toda expectativa em obrigação sem examinar sua"
+    },
+    {
+      "start": 41.798,
+      "end": 45.667,
+      "text": "pertinência. Atraso de transporte é uma condição do contexto."
+    },
+    {
+      "start": 46.222,
+      "end": 48.526,
+      "text": "O prazo aceito no pedido pode ser um requisito."
+    },
+    {
+      "start": 49.033,
+      "end": 53.342,
+      "text": "A análise precisa mostrar como a condição afeta a capacidade de atender ao"
+    },
+    {
+      "start": 53.385,
+      "end": 55.945,
+      "text": "compromisso e quais decisões foram tomadas."
+    },
+    {
+      "start": 56.457,
+      "end": 57.652,
+      "text": "Volte ao caso apresentado."
+    },
+    {
+      "start": 58.194,
+      "end": 62.5039,
+      "text": "Separe o que foi informado, o critério citado e o que ainda precisa ser"
+    },
+    {
+      "start": 62.547,
+      "end": 66.77,
+      "text": "verificado. Registre a identificação da fonte antes de formular a"
+    },
+    {
+      "start": 66.813,
+      "end": 70.675,
+      "text": "conclusão. A explicação deve continuar válida quando outro auditor"
+    },
+    {
+      "start": 70.931,
+      "end": 72.467,
+      "text": "consultar os mesmos fatos."
+    },
+    {
+      "start": 72.937,
+      "end": 76.862,
+      "text": "Quais informações distinguem um risco logístico de um requisito contratual"
+    },
+    {
+      "start": 76.99,
+      "end": 80.211,
+      "text": "aplicável? Pause o vídeo e registre sua resposta."
+    },
+    {
+      "start": 80.637,
+      "end": 84.6479,
+      "text": "Depois, verifique se ela indica uma fonte de evidência, uma decisão de"
+    },
+    {
+      "start": 84.691,
+      "end": 86.44,
+      "text": "investigação e uma limitação."
+    },
+    {
+      "start": 86.867,
+      "end": 88.787,
+      "text": "Este exemplo é didático e fictício."
+    },
+    {
+      "start": 89.197,
+      "end": 93.0369,
+      "text": "A leitura das referências oficiais e a revisão técnica por requisito"
+    },
+    {
+      "start": 93.208,
+      "end": 94.616,
+      "text": "continuam necessárias."
+    }
+  ],
+  "listening_review": "not_performed",
+  "technical_review": "pending",
+  "audio_voice_id": "e808da2329754929803c8bd98dc36857"
+}

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m1-a05",
+  "title": "Risco, resultado e evidência",
+  "module": "Fundamentos, estrutura harmonizada e integração",
+  "objective": "Mapear processos, interfaces e controles integrados.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 222,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O supervisor afirma que não há retrabalho. As ordens devolvidas pelo cliente registram reapertos após a entrega. As fontes precisam ser confrontadas.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Risco é analisado em relação a objetivos e contexto. Matrizes são ferramentas possíveis, não substitutos do julgamento. Distinga evidência de opinião: Uma ordem de serviço identificada e um registro de inspeção são verificáveis, “sempre fazemos assim” exige confirmação. Documento sem execução e prática sem rastreabilidade podem produzir conclusões diferentes, conforme o critério aplicável.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Uma afirmação do supervisor orienta a entrevista, mas a divergência com as ordens exige aprofundamento. Compare período, definição de retrabalho e identificação dos serviços. Dois registros com nomes diferentes podem descrever a mesma ocorrência.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Que evidência você pediria para esclarecer a divergência, sem concluir antecipadamente que houve falha?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

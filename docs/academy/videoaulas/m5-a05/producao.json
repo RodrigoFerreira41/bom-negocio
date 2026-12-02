@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a05",
+  "title": "Remota e híbrida",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 210,
+  "estimatedMinutesAt140Wpm": 1.5,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A câmera mostra o recipiente, mas a conexão impede ler sua identificação. A entrevista não resolve essa lacuna visual.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Combine métodos com o objetivo e os riscos. Verifique acesso, identidade dos participantes, qualidade de áudio e vídeo, permissões para compartilhamento e proteção de informações. Uma transmissão instável ou evidência insuficiente pode exigir atividade complementar presencial. Não grave entrevistas sem autorização pertinente.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Uma imagem ilegível limita a evidência observável. Identifique o que não pôde ser confirmado, examine outra fonte autorizada e decida sobre atividade complementar. Não peça acesso irrestrito a documentos nem trate uma conexão ruim como desvio do sistema auditado.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Como registrar a limitação e escolher uma atividade complementar adequada ao objetivo?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

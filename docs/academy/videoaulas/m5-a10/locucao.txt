@@ -1,0 +1,13 @@
+Caso fictício: Os recipientes atendem ao procedimento interno da amostra. Uma identificação visual mais simples poderia facilitar consultas, mas não há requisito descumprido demonstrado.
+
+Nesta aula, vamos estudar conformidade e oportunidades. Preparar programa, plano, amostragem e entrevistas.
+
+Conformidade também deve ser sustentada por evidências. Uma oportunidade de melhoria não deve esconder um requisito descumprido nem impor a preferência pessoal do auditor. Se o cliente usa categorias como maior e menor, aplique os critérios acordados, sem apresentá-los como classificação universal obrigatória para toda auditoria interna.
+
+A conformidade observada merece registro rastreável. Uma oportunidade de melhoria expressa possibilidade útil dentro do objetivo, sem esconder descumprimento demonstrado nem impor gosto pessoal. Se há requisito não atendido, a classificação precisa refletir essa situação.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Diferencie o registro de conformidade de uma eventual oportunidade de melhoria nesse cenário.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

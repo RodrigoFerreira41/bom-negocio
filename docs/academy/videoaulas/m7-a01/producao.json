@@ -1,0 +1,38 @@
+{
+  "lessonId": "m7-a01",
+  "title": "Preparação do laboratório",
+  "module": "Laboratório integrado e avaliação",
+  "objective": "Defender conclusões rastreáveis de uma auditoria simulada.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 217,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O dossiê da Atlântica reúne fatos, relatos e lacunas. Uma ausência de informação deve gerar pedido de evidência antes de virar constatação.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Leia o dossiê fictício sem consultar o gabarito. Defina critérios a partir dos procedimentos fornecidos. Se possuir acesso legítimo às normas, acrescente somente referências conferidas. Organize uma lista de fatos, dúvidas e pedidos de evidência. Nem toda pista do caso representa uma não conformidade.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Organize fatos, dúvidas e pedidos de evidência em grupos separados. Marque fontes e limites. Uma informação não fornecida no dossiê permanece desconhecida, mesmo que exista uma explicação provável. O exercício avalia rastreabilidade do raciocínio, não criatividade para inventar registros.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Organize três colunas de preparação com fatos verificáveis, dúvidas e documentos a solicitar.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m2-a01",
+  "title": "Compromisso e liderança",
+  "module": "Qualidade: Interpretação aplicada",
+  "objective": "Investigar requisitos de clientes, operação, medição e liberação.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 232,
+  "estimatedMinutesAt140Wpm": 1.7,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Diante de um teste fora do limite, a gerência adia a entrega e disponibiliza recursos para análise. Essa decisão é uma evidência possível de compromisso.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "A política e os objetivos precisam orientar decisões. Investigue como prioridades chegam à operação, quem decide quando qualidade e prazo entram em conflito e quais recursos sustentam o processo. A assinatura da política é uma evidência possível, mas não demonstra sozinha a atuação da liderança. Cultura e responsabilização devem ser discutidas com exemplos observáveis, sem inventar obrigações documentais.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Examine a decisão concreta e os recursos disponibilizados. Uma política assinada não mostra, por si só, como a gerência resolve o conflito entre prazo e qualidade. Pergunte também como a equipe recebeu e executou a orientação.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Que registros e entrevistas ajudariam a compreender a decisão da liderança nesse episódio?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

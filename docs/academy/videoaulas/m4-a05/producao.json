@@ -1,0 +1,38 @@
+{
+  "lessonId": "m4-a05",
+  "title": "Incidentes e emergências",
+  "module": "Saúde e segurança do trabalho",
+  "objective": "Investigar perigos, participação e eficácia dos controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 224,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Após um evento sem lesão, o relatório atribui a causa à desatenção. Não há sequência dos fatos nem análise das barreiras.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Em um incidente, diferencie resposta imediata, investigação e ação corretiva. Examine fatos, participação pertinente, controles e aprendizagem. Evite encerrar a análise em “falta de atenção”. Para emergências, verifique cenários, resposta, comunicação e exercícios compatíveis com os riscos. Uma auditoria não deve solicitar que uma situação insegura seja reproduzida para demonstrar o desvio.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Reconstrua a sequência com registros e relatos identificados. Investigue condições, interfaces e barreiras que deveriam prevenir ou limitar o evento. Uma explicação centrada na pessoa pode ocultar falhas organizacionais, mas nenhuma hipótese se torna causa apenas por parecer plausível.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Quais dados adicionais ajudariam a investigar o evento sem culpar antecipadamente o trabalhador?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

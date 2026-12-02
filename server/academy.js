@@ -1,3 +1,4 @@
+import {paymentReadiness,createCheckout,hasPaymentRight} from './academy/mercadopago.js';
 import {course} from '../public/academia/course-data.js';
 import {academyPolicy,scheduledCourses} from '../public/academia/catalog-data.js';
 import {ApiError,fail,readJSON,token,sha256,now,passwordHash,same,validatePassword,secureHeaders} from './security.js';
@@ -24,7 +25,7 @@ async function requireAdmin(request,env,user){
   if(!row)fail(403,'Autorização administrativa expirada. Confirme senha e MFA.');
   return role;
 }
-async function enrollment(env,user){const row=await stmt(env,'SELECT * FROM academy_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,courseId,edition).first();if(!row||row.status!=='active')fail(403,'Matrícula ativa necessária para esta edição.');return row;}
+async function enrollment(env,user){const row=await stmt(env,'SELECT * FROM academy_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,courseId,edition).first();if(!row||row.status!=='active')fail(403,'Matrícula ativa necessária para esta edição.');if(row.origin==='mercadopago'&&!await hasPaymentRight(env,user.id,courseId,edition)&&!row.certificate_right)fail(403,'Direito financeiro em conciliação.');return row;}
 async function learningState(env,user){
   const {results:progress}=await stmt(env,'SELECT lesson_id,completed,note,revision,updated_at FROM academy_progress WHERE user_id=? AND course_id=? AND edition=?',user.id,courseId,edition).all();
   const {results:activities}=await stmt(env,'SELECT module_id,response,revision,updated_at FROM academy_activities WHERE user_id=? AND course_id=? AND edition=?',user.id,courseId,edition).all();
@@ -37,7 +38,7 @@ async function eligibility(env,user){
   const completed=requiredLessons.filter(l=>state.progress.some(p=>p.lesson_id===l.id&&p.completed===1)).length;
   const delivered=course.modules.filter(m=>state.activities.some(a=>a.module_id===m.id&&a.response.length>=m.activity.minimumCharacters)).length;
   const reasons=[];if(completed!==requiredLessons.length)reasons.push('Aulas obrigatórias pendentes.');if(delivered!==course.modules.length)reasons.push('Atividades obrigatórias pendentes.');if(theory?.grade==null||theory.grade<70)reasons.push('Aprovação teórica pendente.');if(practice?.grade==null||practice.grade<70||practice.critical_failure)reasons.push('Aprovação prática pendente.');
-  const academic=reasons.length===0;if(!e.certificate_right)reasons.push('Direito comercial de emissão ainda não confirmado.');
+  const academic=reasons.length===0;if(!e.certificate_right&&!await hasPaymentRight(env,user.id,courseId,edition))reasons.push('Direito comercial de emissão ainda não confirmado.');
   if(env.ACADEMY_RELEASE_APPROVED!=='true'||env.ACADEMY_HOURS_VALIDATED!=='40')reasons.push('Validação técnica, pedagógica e da carga horária pendente.');
   if(!env.ACADEMY_ISSUER_NAME||!env.ACADEMY_SIGNATORY_NAME)reasons.push('Identificação do emissor e responsável pendente.');
   return {completed,totalLessons:requiredLessons.length,activities:delivered,totalActivities:course.modules.length,theoryGrade:theory?.grade??null,practiceGrade:practice?.grade??null,academicEligible:academic,certificateEligible:reasons.length===0,reasons};
@@ -90,6 +91,8 @@ export async function academyAPI(request,env,user,rate){
       const mutation=b.role==='student'?stmt(env,'DELETE FROM academy_roles WHERE user_id=?',b.userId):stmt(env,'INSERT INTO academy_roles(user_id,role) VALUES(?,?) ON CONFLICT(user_id) DO UPDATE SET role=excluded.role',b.userId,b.role);
       await env.DB.batch([mutation,stmt(env,'DELETE FROM academy_admin_sessions WHERE user_id=?',b.userId),audit(env,user,'role_updated',b.userId)]);return json({ok:true});
     }
+    if(path==='/admin/payments/readiness'&&method==='GET')return json(await paymentReadiness(env));
+    if(path==='/admin/payments/test-checkout'&&method==='POST')return json(await createCheckout(request,env,user,fetch,true));
     if(path==='/admin/overview'&&method==='GET'){
       const query=async(sql,allowed)=> allowed?(await stmt(env,sql).all()).results:[];
       return json({role,enrollments:await query('SELECT e.*,u.username FROM academy_enrollments e JOIN users u ON u.id=e.user_id ORDER BY e.created_at DESC LIMIT 500',role==='admin'),practices:await query('SELECT p.*,u.username FROM academy_practices p JOIN users u ON u.id=p.user_id ORDER BY p.created_at DESC,p.id DESC LIMIT 100',role!=='support'),tickets:await query('SELECT t.*,u.username FROM academy_tickets t JOIN users u ON u.id=t.user_id ORDER BY t.created_at DESC LIMIT 100',role!=='instructor'),offers:await query('SELECT * FROM academy_commerce ORDER BY updated_at DESC LIMIT 100',role==='admin'),banks:await query('SELECT id,course_id,edition,created_at FROM academy_banks ORDER BY created_at DESC LIMIT 20',role!=='support'),audit:await query('SELECT * FROM academy_audit ORDER BY created_at DESC LIMIT 100',role==='admin')});
@@ -125,6 +128,10 @@ export async function academyAPI(request,env,user,rate){
     if(path==='/admin/privacy-export'&&method==='POST'){
       const b=await readJSON(request,4096);text(b.userId,1,100);const tables=['academy_enrollments','academy_progress','academy_activities','academy_tickets','academy_orders'];const result={};
       for(const table of tables)result[table]=(await stmt(env,`SELECT * FROM ${table} WHERE user_id=?`,b.userId).all()).results;
+      if((await paymentReadiness(env)).schema){
+        result.paymentIntents=(await stmt(env,'SELECT id,course_id,edition,total_cents,currency,live_mode,status,created_at FROM academy_payment_intents WHERE user_id=?',b.userId).all()).results;
+        result.paymentRights=(await stmt(env,'SELECT course_id,edition,payment_id,active FROM academy_entitlements WHERE user_id=?',b.userId).all()).results;
+      }
       result.account=await stmt(env,'SELECT id,username,created_at,terms_version FROM users WHERE id=?',b.userId).first();
       result.certificates=(await stmt(env,'SELECT id,course_id,edition,snapshot_json,issued_at,revoked_at FROM academy_certificates WHERE user_id=?',b.userId).all()).results;
       result.exams=(await stmt(env,'SELECT id,course_id,edition,created_at,submitted_at,grade FROM academy_exams WHERE user_id=?',b.userId).all()).results;
@@ -146,11 +153,15 @@ export async function academyAPI(request,env,user,rate){
     await rate(env,'academy-ticket:'+user.id,5,3600);const b=await readJSON(request,10000),categories=['access','learning','grade_review','privacy','cancellation','complaint'];if(!categories.includes(b.category))fail(400,'Categoria inválida.');const id=crypto.randomUUID();
     await stmt(env,'INSERT INTO academy_tickets(id,user_id,category,subject,message,created_at,updated_at) VALUES(?,?,?,?,?,?,?)',id,user.id,b.category,text(b.subject,5,120),text(b.message,20,6000),now(),now()).run();return json({id,status:'open'},201);
   }
-  if(path==='/orders'&&method==='GET')return json({orders:(await stmt(env,'SELECT * FROM academy_orders WHERE user_id=? ORDER BY created_at DESC LIMIT 100',user.id).all()).results,paymentsEnabled:false});
+  if(path==='/orders'&&method==='GET'){
+    const orders=(await stmt(env,'SELECT * FROM academy_orders WHERE user_id=? ORDER BY created_at DESC LIMIT 100',user.id).all()).results;
+    const payment=await paymentReadiness(env);if(payment.schema){const more=(await stmt(env,'SELECT id,total_cents,status,created_at,live_mode FROM academy_payment_intents WHERE user_id=? ORDER BY created_at DESC LIMIT 100',user.id).all()).results;orders.push(...more.map(o=>({...o,status:(o.live_mode?'':'Teste · ')+o.status})));}
+    return json({orders,paymentsEnabled:payment.ready});
+  }
   if(path==='/quote'&&method==='POST'){
     const b=await readJSON(request,4096),row=await stmt(env,"SELECT data_json FROM academy_commerce WHERE id=? AND kind='offer'",b.offerId).first();if(!row)fail(404,'Oferta não localizada.');return json(quote(JSON.parse(row.data_json),null,now()));
   }
-  if(path==='/checkout'&&method==='POST')fail(503,'Checkout não conectado. Nenhuma cobrança foi criada.');
+  if(path==='/checkout'&&method==='POST'){await rate(env,'academy-checkout:'+user.id,3);return json(await createCheckout(request,env,user));}
   if(path==='/certificates'&&method==='GET')return json({certificates:(await stmt(env,'SELECT id,course_id,edition,issued_at,revoked_at FROM academy_certificates WHERE user_id=? ORDER BY issued_at DESC',user.id).all()).results});
   if(path.startsWith('/certificates/')&&method==='GET'){
     const id=path.slice('/certificates/'.length).replace(/\.pdf$/,'');const row=await stmt(env,'SELECT * FROM academy_certificates WHERE id=? AND user_id=?',id,user.id).first();if(!row||row.revoked_at)fail(404,'Certificado não disponível.');

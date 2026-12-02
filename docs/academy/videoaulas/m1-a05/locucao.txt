@@ -1,0 +1,13 @@
+Caso fictício: O supervisor afirma que não há retrabalho. As ordens devolvidas pelo cliente registram reapertos após a entrega. As fontes precisam ser confrontadas.
+
+Nesta aula, vamos estudar risco, resultado e evidência. Mapear processos, interfaces e controles integrados.
+
+Risco é analisado em relação a objetivos e contexto. Matrizes são ferramentas possíveis, não substitutos do julgamento. Distinga evidência de opinião: Uma ordem de serviço identificada e um registro de inspeção são verificáveis, “sempre fazemos assim” exige confirmação. Documento sem execução e prática sem rastreabilidade podem produzir conclusões diferentes, conforme o critério aplicável.
+
+Uma afirmação do supervisor orienta a entrevista, mas a divergência com as ordens exige aprofundamento. Compare período, definição de retrabalho e identificação dos serviços. Dois registros com nomes diferentes podem descrever a mesma ocorrência.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Que evidência você pediria para esclarecer a divergência, sem concluir antecipadamente que houve falha?
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

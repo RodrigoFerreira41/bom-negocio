@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a09",
+  "title": "Constatação bem escrita",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 222,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O procedimento fictício exige identificação do responsável pela liberação. Duas ordens da amostra não contêm esse campo preenchido.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Uma não conformidade deve ligar requisito aplicável, evidência e lacuna demonstrada. Evite generalizações: “Ninguém controla instrumentos” é mais amplo que “O registro do instrumento X não demonstra a verificação prevista no procedimento Y para o uso Z”. Se falta critério ou evidência, registre uma questão em aberto e busque confirmação, em vez de fabricar conclusão.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A constatação precisa permitir que outro leitor localize o critério e os fatos. Campos ausentes em duas ordens não provam que ninguém controla a liberação. Mantenha a redação proporcional ao que foi examinado e registre dúvidas que continuam abertas.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Redija requisito, evidência e lacuna, evitando afirmar que nenhuma liberação foi autorizada.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

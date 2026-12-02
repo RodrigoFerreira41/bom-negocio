@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a02",
+  "title": "Escopo e critérios",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 215,
+  "estimatedMinutesAt140Wpm": 1.5,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A auditoria abrange recebimento e liberação na oficina durante novembro. O armazenamento no fornecedor não faz parte do escopo acordado.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Defina processos, unidades, limites e período amostrado. Critérios podem incluir requisitos das normas, documentos internos e obrigações aplicáveis explicitamente selecionadas. Não amplie conclusões para áreas não auditadas. A redação do escopo deve ser compreensível para a organização e para quem lerá o relatório.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Uma conclusão deve indicar processos, unidade, período e amostra. Uma pista sobre o fornecedor pode justificar comunicação ou atividade futura, mas não amplia automaticamente o escopo executado. Registre a limitação e a decisão acordada para tratar a informação.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Redija uma conclusão que respeite esses limites e indique como tratar uma pista fora do escopo.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

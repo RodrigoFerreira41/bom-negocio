@@ -1,0 +1,38 @@
+{
+  "lessonId": "m7-a03",
+  "title": "Entregas e defesa",
+  "module": "Laboratório integrado e avaliação",
+  "objective": "Defender conclusões rastreáveis de uma auditoria simulada.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 220,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O relatório cita duas constatações, mas uma delas não identifica o critério. A defesa precisa explicar a relação entre fato e conclusão.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Entregue plano, amostra, pelo menos três registros de evidência, duas constatações fundamentadas e uma questão que exige aprofundamento. Produza relatório com limitações. Escolha uma constatação e explique por que sua conclusão é sustentada pelos fatos e pelo critério, distinguindo-a de sua opinião pessoal.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A defesa mostra por que a evidência sustenta a conclusão escolhida. Identifique o critério aplicável e o limite da amostra. Se um desses elementos estiver ausente, revise antes de argumentar. A quantidade de constatações não compensa uma ligação fraca entre fato e requisito.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Escolha uma constatação do exercício e apresente seu critério, evidência, lacuna e limite.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

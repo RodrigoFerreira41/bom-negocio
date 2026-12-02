@@ -1,0 +1,38 @@
+{
+  "lessonId": "m7-a04",
+  "title": "Revisão do exercício",
+  "module": "Laboratório integrado e avaliação",
+  "objective": "Defender conclusões rastreáveis de uma auditoria simulada.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 228,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Após receber os comentários do exercício, o participante restringe uma conclusão que antes abrangia toda a empresa. A amostra cobria apenas uma oficina.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Compare com o gabarito depois de entregar. Verifique se exagerou a extensão do desvio, classificou ausência de informação como não conformidade ou atribuiu cláusula sem consulta. Revise uma constatação e explique o que mudou. A avaliação privilegia a qualidade do raciocínio e a rastreabilidade, não a quantidade de desvios encontrados.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A revisão do exercício deve explicar o que mudou no raciocínio. Restringir uma conclusão à oficina examinada pode torná-la mais precisa. Preserve os fatos válidos, elimine generalizações e registre o que dependeria de outra amostra ou de nova atividade de auditoria.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Reescreva uma conclusão do seu relatório e justifique a mudança com base nas evidências disponíveis.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Caso fictício: Após receber os comentários do exercício, o participante restringe uma conclusão que antes abrangia toda a empresa. A amostra cobria apenas uma oficina.
+
+Nesta aula, vamos estudar revisão do exercício. Defender conclusões rastreáveis de uma auditoria simulada.
+
+Compare com o gabarito depois de entregar. Verifique se exagerou a extensão do desvio, classificou ausência de informação como não conformidade ou atribuiu cláusula sem consulta. Revise uma constatação e explique o que mudou. A avaliação privilegia a qualidade do raciocínio e a rastreabilidade, não a quantidade de desvios encontrados.
+
+A revisão do exercício deve explicar o que mudou no raciocínio. Restringir uma conclusão à oficina examinada pode torná-la mais precisa. Preserve os fatos válidos, elimine generalizações e registre o que dependeria de outra amostra ou de nova atividade de auditoria.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Reescreva uma conclusão do seu relatório e justifique a mudança com base nas evidências disponíveis.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

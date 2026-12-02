@@ -1,0 +1,38 @@
+{
+  "lessonId": "m1-a01",
+  "title": "Um sistema que funciona",
+  "module": "Fundamentos, estrutura harmonizada e integração",
+  "objective": "Mapear processos, interfaces e controles integrados.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 485,
+  "estimatedMinutesAt140Wpm": 3.5,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Um procedimento prevê inspeção, mas a equipe não sabe quem decide a liberação. O documento existe, porém a responsabilidade precisa ser esclarecida.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Um sistema de gestão organiza decisões, responsabilidades, recursos e controles para entregar resultados. Um procedimento isolado não demonstra que o sistema funciona. O auditor acompanha como a organização transforma compromissos em práticas e como verifica seus resultados. A integração permite compartilhar planejamento, gestão documental e análise de desempenho, mantendo controles próprios para qualidade, ambiente e SST.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Observe o caminho da decisão, e não apenas a presença de uma assinatura. A mesma ordem pode conter evidência suficiente para uma etapa e insuficiente para outra.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Indique duas evidências para verificar se a responsabilidade de liberação é conhecida e exercida.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "duration": 103.81294784580498,
+  "speed": 1,
+  "style": "Swiss precision com petróleo, verde e ouro da Academia",
+  "beats": [
+    [
+      0,
+      "photo",
+      "Como avaliar o prazo da oficina?",
+      []
+    ],
+    [
+      20.76,
+      "flow",
+      "Represente o processo",
+      [
+        "Entrada",
+        "Atividade",
+        "Responsável",
+        "Saída"
+      ]
+    ],
+    [
+      31.519,
+      "cycle",
+      "PDCA na oficina",
+      [
+        "Planejar",
+        "Executar",
+        "Verificar",
+        "Ajustar"
+      ]
+    ],
+    [
+      49.749,
+      "cycle",
+      "A comparação orienta o ajuste",
+      [
+        "Resultado esperado",
+        "Controle aplicado",
+        "Resultado observado",
+        "Mudança avaliada"
+      ]
+    ],
+    [
+      65.017,
+      "triple",
+      "Acompanhe a mesma situação",
+      [
+        "Atrasos observados",
+        "Abastecimento alterado",
+        "Prazos comparados"
+      ]
+    ],
+    [
+      81.505,
+      "question",
+      "Desenhe uma ordem de manutenção",
+      [
+        "Como você mediria o resultado?"
+      ]
+    ],
+    [
+      95.609,
+      "limit",
+      "Exemplo fictício",
+      [
+        "Consulta normativa e revisão técnica pendentes"
+      ]
+    ]
+  ],
+  "captions": [
+    {
+      "start": 0.299,
+      "end": 5.077,
+      "text": "Caso fictício: A oficina registra atrasos, altera o abastecimento de peças"
+    },
+    {
+      "start": 5.163,
+      "end": 6.997,
+      "text": "e compara os prazos do mês seguinte."
+    },
+    {
+      "start": 7.765,
+      "end": 12.757,
+      "text": "A sequência permite estudar planejamento, execução, verificação e ajuste."
+    },
+    {
+      "start": 13.165,
+      "end": 16.237,
+      "text": "Nesta aula, vamos estudar processos e pdca."
+    },
+    {
+      "start": 16.621,
+      "end": 20.12,
+      "text": "Mapear processos, interfaces e controles integrados."
+    },
+    {
+      "start": 20.76,
+      "end": 25.154,
+      "text": "Escolha um processo, identifique entradas, atividades, responsáveis,"
+    },
+    {
+      "start": 25.496,
+      "end": 30.3288,
+      "text": "recursos e saídas. Defina quem recebe a saída e como sua aceitação é"
+    },
+    {
+      "start": 30.371,
+      "end": 35.0176,
+      "text": "verificada. No planejamento, estabeleça resultados e controles, na"
+    },
+    {
+      "start": 35.06,
+      "end": 39.882,
+      "text": "execução, aplique os na verificação, compare resultados e critérios,"
+    },
+    {
+      "start": 40.266,
+      "end": 43.594,
+      "text": "na melhoria, trate causas e reavalie decisões."
+    },
+    {
+      "start": 44.16,
+      "end": 48.5968,
+      "text": "O mapa deve representar o trabalho real, inclusive interfaces com compras"
+    },
+    {
+      "start": 48.639,
+      "end": 53.3328,
+      "text": "e terceiros. No planejamento, declare o resultado esperado e como será"
+    },
+    {
+      "start": 53.376,
+      "end": 56.853,
+      "text": "medido. Na execução, observe os controles aplicados."
+    },
+    {
+      "start": 57.365,
+      "end": 60.479,
+      "text": "A comparação entre resultado e critério orienta o ajuste."
+    },
+    {
+      "start": 60.821,
+      "end": 64.533,
+      "text": "Um mapa sem responsáveis não explica como as interfaces funcionam."
+    },
+    {
+      "start": 65.017,
+      "end": 66.34,
+      "text": "Volte ao caso apresentado."
+    },
+    {
+      "start": 66.852,
+      "end": 71.204,
+      "text": "Separe o que foi informado, o critério citado e o que ainda precisa ser"
+    },
+    {
+      "start": 71.247,
+      "end": 75.385,
+      "text": "verificado. Registre a identificação da fonte antes de formular a"
+    },
+    {
+      "start": 75.385,
+      "end": 79.1156,
+      "text": "conclusão. A explicação deve continuar válida quando outro auditor"
+    },
+    {
+      "start": 79.329,
+      "end": 80.822,
+      "text": "consultar os mesmos fatos."
+    },
+    {
+      "start": 81.505,
+      "end": 85.2169,
+      "text": "Desenhe o fluxo de uma ordem de manutenção e proponha uma medida para"
+    },
+    {
+      "start": 85.26,
+      "end": 89.038,
+      "text": "verificar seu resultado. Pause o vídeo e registre sua resposta."
+    },
+    {
+      "start": 89.465,
+      "end": 93.4326,
+      "text": "Depois, verifique se ela indica uma fonte de evidência, uma decisão de"
+    },
+    {
+      "start": 93.518,
+      "end": 95.267,
+      "text": "investigação e uma limitação."
+    },
+    {
+      "start": 95.609,
+      "end": 97.657,
+      "text": "Este exemplo é didático e fictício."
+    },
+    {
+      "start": 98.11,
+      "end": 101.8216,
+      "text": "A leitura das referências oficiais e a revisão técnica por requisito"
+    },
+    {
+      "start": 101.907,
+      "end": 103.23,
+      "text": "continuam necessárias."
+    }
+  ],
+  "listening_review": "not_performed",
+  "technical_review": "pending",
+  "audio_voice_id": "e808da2329754929803c8bd98dc36857"
+}

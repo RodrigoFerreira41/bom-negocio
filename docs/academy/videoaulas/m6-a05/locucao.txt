@@ -1,0 +1,13 @@
+Caso fictício: A versão antiga foi retirada, porém novas ordens continuam incompletas. A execução da ação não eliminou o problema observado.
+
+Nesta aula, vamos estudar eficácia. Fundamentar desvios, comunicar limites e verificar eficácia.
+
+Escolha antecipadamente o resultado que demonstrará funcionamento do controle. Exemplo didático: Após a mudança, examinar todas as liberações do próximo lote e uma nova amostra após 30 dias, ajustando o período ao risco e à frequência real. Ação executada não equivale automaticamente a ação eficaz. Se o problema reaparece, reabrir a análise e registrar a decisão.
+
+O reaparecimento da condição exige reavaliar a explicação e a ação. Diferencie retirada do arquivo antigo, adoção do formulário vigente e preenchimento adequado. Cada resultado precisa de evidência. Concluir uma tarefa administrativa não é o mesmo que demonstrar eficácia.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Que decisão de acompanhamento você registraria e quais dados usaria para reabrir a análise?
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

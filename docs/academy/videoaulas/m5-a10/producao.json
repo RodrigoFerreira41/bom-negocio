@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a10",
+  "title": "Conformidade e oportunidades",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 215,
+  "estimatedMinutesAt140Wpm": 1.5,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: Os recipientes atendem ao procedimento interno da amostra. Uma identificação visual mais simples poderia facilitar consultas, mas não há requisito descumprido demonstrado.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Conformidade também deve ser sustentada por evidências. Uma oportunidade de melhoria não deve esconder um requisito descumprido nem impor a preferência pessoal do auditor. Se o cliente usa categorias como maior e menor, aplique os critérios acordados, sem apresentá-los como classificação universal obrigatória para toda auditoria interna.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A conformidade observada merece registro rastreável. Uma oportunidade de melhoria expressa possibilidade útil dentro do objetivo, sem esconder descumprimento demonstrado nem impor gosto pessoal. Se há requisito não atendido, a classificação precisa refletir essa situação.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Diferencie o registro de conformidade de uma eventual oportunidade de melhoria nesse cenário.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "full_decode": "passed",
+  "duration": 103.833333,
+  "expected_duration": 103.81294784580498,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "audio_review": "not_performed",
+  "technical_review": "pending",
+  "file": "m1-a02-video-preliminar-v2.mp4",
+  "bytes": 3271257
+}

@@ -1,0 +1,103 @@
+1
+00:00:00,299 --> 00:00:03,755
+Caso fictício: Uma peça importada deixou de chegar no prazo.
+
+2
+00:00:04,096 --> 00:00:08,064
+A equipe precisa reavaliar a programação e o compromisso assumido com o
+
+3
+00:00:08,107 --> 00:00:12,578
+cliente. Nesta aula, vamos estudar contexto e partes interessadas.
+
+4
+00:00:13,047 --> 00:00:16,546
+Mapear processos, interfaces e controles integrados.
+
+5
+00:00:16,887 --> 00:00:20,855
+Analise condições internas e externas que podem afetar resultados.
+
+6
+00:00:21,425 --> 00:00:25,564
+Para uma prestadora offshore, logística, competências, corrosão,
+
+7
+00:00:25,905 --> 00:00:30,086
+disponibilidade de peças e exigências contratuais são exemplos a avaliar,
+
+8
+00:00:30,513 --> 00:00:32,347
+não uma lista obrigatória universal.
+
+9
+00:00:32,881 --> 00:00:37,020
+Identifique partes interessadas e quais necessidades se tornam requisitos
+
+10
+00:00:37,062 --> 00:00:41,756
+aplicáveis. Não transforme toda expectativa em obrigação sem examinar sua
+
+11
+00:00:41,798 --> 00:00:45,667
+pertinência. Atraso de transporte é uma condição do contexto.
+
+12
+00:00:46,222 --> 00:00:48,526
+O prazo aceito no pedido pode ser um requisito.
+
+13
+00:00:49,033 --> 00:00:53,342
+A análise precisa mostrar como a condição afeta a capacidade de atender ao
+
+14
+00:00:53,385 --> 00:00:55,945
+compromisso e quais decisões foram tomadas.
+
+15
+00:00:56,457 --> 00:00:57,652
+Volte ao caso apresentado.
+
+16
+00:00:58,194 --> 00:01:02,504
+Separe o que foi informado, o critério citado e o que ainda precisa ser
+
+17
+00:01:02,547 --> 00:01:06,770
+verificado. Registre a identificação da fonte antes de formular a
+
+18
+00:01:06,813 --> 00:01:10,675
+conclusão. A explicação deve continuar válida quando outro auditor
+
+19
+00:01:10,931 --> 00:01:12,467
+consultar os mesmos fatos.
+
+20
+00:01:12,937 --> 00:01:16,862
+Quais informações distinguem um risco logístico de um requisito contratual
+
+21
+00:01:16,990 --> 00:01:20,211
+aplicável? Pause o vídeo e registre sua resposta.
+
+22
+00:01:20,637 --> 00:01:24,648
+Depois, verifique se ela indica uma fonte de evidência, uma decisão de
+
+23
+00:01:24,691 --> 00:01:26,440
+investigação e uma limitação.
+
+24
+00:01:26,867 --> 00:01:28,787
+Este exemplo é didático e fictício.
+
+25
+00:01:29,197 --> 00:01:33,037
+A leitura das referências oficiais e a revisão técnica por requisito
+
+26
+00:01:33,208 --> 00:01:34,616
+continuam necessárias.

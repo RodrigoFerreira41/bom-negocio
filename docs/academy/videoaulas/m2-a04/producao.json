@@ -1,0 +1,38 @@
+{
+  "lessonId": "m2-a04",
+  "title": "Fornecedores e medição",
+  "module": "Qualidade: Interpretação aplicada",
+  "objective": "Investigar requisitos de clientes, operação, medição e liberação.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 229,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O instrumento utilizado no teste foi emprestado por um fornecedor. Sua identificação está legível, mas a adequação ao ensaio ainda não foi demonstrada.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Investigue como fornecedores são selecionados e acompanhados segundo sua influência sobre os resultados. Um serviço terceirizado continua exigindo controles apropriados. Para instrumentos, examine a adequação ao uso, situação de verificação ou calibração quando aplicável e tratamento de resultados possivelmente comprometidos. Não imponha periodicidade universal ou certificado externo sem critério que o sustente.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Identificar o instrumento permite relacioná-lo à sua condição e ao uso pretendido. A adequação depende também da faixa, da resolução e do critério do ensaio. Investigue como a oficina avaliou o serviço terceirizado e eventuais resultados comprometidos.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Quais informações permitem avaliar o instrumento e o controle do serviço externo, sem impor uma periodicidade arbitrária?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

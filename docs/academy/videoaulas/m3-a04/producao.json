@@ -1,0 +1,38 @@
+{
+  "lessonId": "m3-a04",
+  "title": "Controle operacional",
+  "module": "Meio ambiente: Interpretação aplicada",
+  "objective": "Relacionar aspectos, impactos, obrigações e controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 219,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O PA-02 fictício exige área de contenção. Dois recipientes estão fora da área indicada, embora identificados e sem vazamento observado.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Observe armazenamento, identificação, contenção, compatibilidade de materiais e gestão de resíduos conforme os critérios aplicáveis. Cruze o procedimento com o que está no local. Um recipiente rotulado pode estar em local inadequado, e um local organizado pode esconder ausência de rastreabilidade de destinação. Amostre os registros de saída e os responsáveis pelos controles.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "O critério do caso é o procedimento interno, não uma cláusula presumida. Os recipientes fora da área indicada demonstram uma condição observada. Piso seco e ausência de vazamento não eliminam o critério, nem autorizam afirmar dano ambiental.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Escreva uma constatação limitada ao critério interno e ao que foi observado.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

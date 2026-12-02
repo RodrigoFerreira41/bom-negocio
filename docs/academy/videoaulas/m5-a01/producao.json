@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a01",
+  "title": "Programa versus plano",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 214,
+  "estimatedMinutesAt140Wpm": 1.5,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O calendário anual lista três visitas. O plano da visita de março detalha entrevistas, critérios e horários para a oficina.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "O programa organiza um conjunto de auditorias ao longo de um período, com objetivos, prioridades, recursos e acompanhamento. O plano organiza uma auditoria específica, com escopo, critérios, atividades, horários e equipe. Não confunda calendário com programa completo ou agenda com comprovação de execução.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "O programa precisa orientar prioridades, recursos e acompanhamento do conjunto de auditorias. O plano detalha uma auditoria específica. Investigue como mudanças e resultados anteriores influenciaram a programação, em vez de considerar as datas como prova suficiente de gestão.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "O que ainda precisa ser examinado para entender o programa de auditorias além desse calendário?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

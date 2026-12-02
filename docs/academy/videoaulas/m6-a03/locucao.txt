@@ -1,0 +1,13 @@
+Caso fictício: O formulário antigo permanece disponível, mas não se sabe se foi utilizado nas ordens incompletas. A relação causal ainda é uma hipótese.
+
+Nesta aula, vamos estudar análise de causas. Fundamentar desvios, comunicar limites e verificar eficácia.
+
+Reconstitua a sequência e teste explicações com fatos. Use porquês, diagrama de causas ou outra ferramenta adequada. Diferencie hipótese, fator contribuinte e causa sustentada. A ferramenta organiza o raciocínio, não prova automaticamente a causa. Considere condições organizacionais, interfaces e eficácia de barreiras.
+
+A disponibilidade da versão antiga é uma pista. Para ligá-la às ordens, examine versão utilizada, histórico de acesso e relatos verificáveis. Considere outra explicação e procure evidências capazes de refutá-la. Uma ferramenta causal organiza essa análise, mas não prova o resultado.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Quais evidências poderiam confirmar ou refutar essa hipótese? Proponha também uma explicação alternativa.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

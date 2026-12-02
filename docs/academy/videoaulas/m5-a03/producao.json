@@ -1,0 +1,38 @@
+{
+  "lessonId": "m5-a03",
+  "title": "Equipe e imparcialidade",
+  "module": "Técnicas de auditoria: Planejamento e execução",
+  "objective": "Preparar programa, plano, amostragem e entrevistas.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 221,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A auditora gerencia o processo que seria examinado. A equipe pode precisar de outra composição ou de medidas para proteger a objetividade.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Selecione pessoas com competência adequada à complexidade dos processos e disciplinas. Identifique conflitos de interesse e evite auditar o próprio trabalho quando isso comprometer objetividade. Uma pessoa pode precisar de apoio de especialista técnico. Curso concluído é um componente de desenvolvimento, não evidência universal de competência em qualquer setor.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A competência necessária depende do processo e das disciplinas auditadas. Um conflito de interesse deve ser identificado antes da execução. Avalie outra composição ou medidas adequadas à objetividade, sem declarar que a simples conclusão de um curso resolve a situação.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Como você identificaria e trataria esse conflito antes de iniciar as atividades?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

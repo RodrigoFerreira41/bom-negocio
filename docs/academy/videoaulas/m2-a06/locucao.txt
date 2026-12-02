@@ -1,0 +1,13 @@
+Caso fictício: Após revisar a liberação, a oficina acompanha reincidências por tipo de serviço e volume de ordens. Apenas contar ações concluídas não mostra o resultado.
+
+Nesta aula, vamos estudar desempenho e melhoria. Investigar requisitos de clientes, operação, medição e liberação.
+
+Cruze retrabalho, reclamações, atrasos e resultados de auditorias. Pergunte como os dados mudaram uma decisão. Ação corretiva deve considerar causas e possibilidade de recorrência. Corrigir uma peça e investigar por que ela foi liberada são atividades diferentes. A eficácia precisa ser avaliada com critério e tempo compatíveis com a ação.
+
+O indicador precisa mostrar o resultado que se deseja melhorar. Uma taxa de reincidência requer definir ocorrência, período e denominador. Compare serviços semelhantes e investigue se a alteração no volume ou na complexidade explica parte da diferença.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Escolha um indicador de resultado e explique como evitar uma comparação enganosa entre meses.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

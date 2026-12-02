@@ -1,0 +1,13 @@
+Caso fictício: A auditoria abrange recebimento e liberação na oficina durante novembro. O armazenamento no fornecedor não faz parte do escopo acordado.
+
+Nesta aula, vamos estudar escopo e critérios. Preparar programa, plano, amostragem e entrevistas.
+
+Defina processos, unidades, limites e período amostrado. Critérios podem incluir requisitos das normas, documentos internos e obrigações aplicáveis explicitamente selecionadas. Não amplie conclusões para áreas não auditadas. A redação do escopo deve ser compreensível para a organização e para quem lerá o relatório.
+
+Uma conclusão deve indicar processos, unidade, período e amostra. Uma pista sobre o fornecedor pode justificar comunicação ou atividade futura, mas não amplia automaticamente o escopo executado. Registre a limitação e a decisão acordada para tratar a informação.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Redija uma conclusão que respeite esses limites e indique como tratar uma pista fora do escopo.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

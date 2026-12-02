@@ -1,0 +1,38 @@
+{
+  "lessonId": "m3-a03",
+  "title": "Obrigações aplicáveis",
+  "module": "Meio ambiente: Interpretação aplicada",
+  "objective": "Relacionar aspectos, impactos, obrigações e controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 223,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A planilha da oficina lista uma licença, mas não demonstra como cada condição pertinente foi verificada. A validade isolada não encerra a análise.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Diferencie identificar obrigações, incorporá-las ao trabalho e avaliar seu atendimento. Uma lista de legislação sem análise de aplicabilidade não demonstra que cada obrigação foi atendida. Verifique condicionantes, licenças e evidências pertinentes ao caso. Não invente legislação, validade de documento ou obrigação de transporte de resíduo sem confirmar a jurisdição e a atividade.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Uma obrigação precisa ter aplicabilidade examinada. A licença válida é uma fonte, mas suas condições podem demandar evidências específicas. Diferencie identificação da obrigação, incorporação ao processo e avaliação do atendimento. Não invente uma exigência legal para completar o exercício.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Prepare um roteiro para vincular obrigação aplicável, responsável e evidência de atendimento.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

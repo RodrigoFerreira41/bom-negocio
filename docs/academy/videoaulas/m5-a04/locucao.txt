@@ -1,0 +1,13 @@
+Caso fictício: Foram selecionadas três ordens por criticidade entre 200 encerradas. A escolha é intencional e não estima uma taxa populacional.
+
+Nesta aula, vamos estudar amostragem e riscos da auditoria. Preparar programa, plano, amostragem e entrevistas.
+
+Priorize mudanças, desempenho, criticidade e resultados anteriores. Registre como a amostra foi escolhida e suas limitações. Uma amostra intencional de três ordens não permite afirmar uma taxa estatística para toda a população. Planeje acesso, disponibilidade, segurança, idioma, privacidade e possibilidade de evidências indisponíveis.
+
+A escolha por criticidade pode ser útil para o objetivo. Ela não transforma três ordens em amostra estatisticamente representativa de duzentas. Registre os critérios de seleção e evite projetar uma taxa de falha para a população sem método que a sustente.
+
+Volte ao caso apresentado. Separe o que foi informado, o critério citado e o que ainda precisa ser verificado. Registre a identificação da fonte antes de formular a conclusão. A explicação deve continuar válida quando outro auditor consultar os mesmos fatos.
+
+Registre a justificativa da amostra e uma limitação que deve aparecer no relatório.
+
+Pause o vídeo e registre sua resposta. Depois, verifique se ela indica uma fonte de evidência, uma decisão de investigação e uma limitação. Este exemplo é didático e fictício. A leitura das referências oficiais e a revisão técnica por requisito continuam necessárias.

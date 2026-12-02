@@ -1,0 +1,38 @@
+{
+  "lessonId": "m4-a03",
+  "title": "Hierarquia de controles",
+  "module": "Saúde e segurança do trabalho",
+  "objective": "Investigar perigos, participação e eficácia dos controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 222,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A proposta para reduzir exposição inclui apenas troca de luvas. O estudo não informa se alternativas de processo foram avaliadas.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Analise alternativas de eliminação, substituição e controles de engenharia antes de depender somente de medidas administrativas e EPI. Verifique se as escolhas consideram o trabalho real e são mantidas. Um treinamento não corrige automaticamente um projeto inadequado, e o uso de EPI não torna dispensável examinar medidas de prevenção de nível superior.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "O fornecimento de luvas pode ser pertinente, mas não demonstra que outras alternativas foram examinadas. Pergunte sobre mudanças de processo, substituição e medidas de engenharia. Registre as fontes da decisão e como os controles escolhidos são mantidos.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Que evidências demonstrariam a análise das alternativas de controle, além do fornecimento de EPI?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lessonId": "m4-a02",
+  "title": "Perigos e riscos",
+  "module": "Saúde e segurança do trabalho",
+  "objective": "Investigar perigos, participação e eficácia dos controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 228,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A análise da tarefa descreve operação normal, mas não aborda a energia residual mencionada pela equipe de manutenção.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Identifique fontes e situações com potencial de dano, pessoas expostas, exposição e controles existentes. Em manutenção de bomba, energias perigosas, movimentação de cargas, ruído e contato com produtos podem ser pertinentes. Uma avaliação genérica pode deixar de representar a tarefa real. O auditor não substitui o responsável técnico no dimensionamento de controles.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Comece pela tarefa e suas condições. Pergunte o que muda durante a manutenção, quem pode estar exposto e como a energia residual foi considerada. O auditor avalia a sistemática e suas evidências, sem comandar uma intervenção ou substituir o responsável técnico.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Formule perguntas para verificar se a avaliação representa a tarefa e as pessoas expostas, sem prescrever a execução.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

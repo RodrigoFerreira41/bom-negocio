@@ -1,0 +1,38 @@
+{
+  "lessonId": "m3-a05",
+  "title": "Emergências e mudanças",
+  "module": "Meio ambiente: Interpretação aplicada",
+  "objective": "Relacionar aspectos, impactos, obrigações e controles.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 205,
+  "estimatedMinutesAt140Wpm": 1.5,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O volume armazenado aumentou após uma mudança de contrato. O exercício de resposta ainda usa o cenário anterior.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Investigue cenários plausíveis, recursos, responsabilidades e exercícios. O importante é verificar prontidão e aprendizagem. Mudanças de produto, local, volume ou processo podem modificar aspectos e controles. Considere condições ambientais relevantes ao contexto, sem tratar qualquer fenômeno como significativo sem avaliação.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "Investigue como o aumento de volume foi analisado e se alterou o cenário considerado. Compare recursos, responsabilidades e registros do exercício anterior. Um exercício realizado não prova que todas as condições posteriores permanecem cobertas.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Que mudanças e registros de aprendizagem você examinaria antes de avaliar a adequação da preparação?",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

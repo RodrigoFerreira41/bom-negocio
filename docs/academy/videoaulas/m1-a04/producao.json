@@ -1,0 +1,38 @@
+{
+  "lessonId": "m1-a04",
+  "title": "Integração sem perda de especificidade",
+  "module": "Fundamentos, estrutura harmonizada e integração",
+  "objective": "Mapear processos, interfaces e controles integrados.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 212,
+  "estimatedMinutesAt140Wpm": 1.5,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: A aquisição de um desengraxante exige examinar sua adequação à limpeza, a destinação do resíduo e a exposição dos trabalhadores.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Uma compra de produto químico pode afetar especificação técnica, impactos ambientais e exposição ocupacional. Uma aprovação única pode integrar o fluxo, mas os três critérios precisam ser considerados. Em auditoria, faça perguntas integradas e mantenha rastreabilidade do critério específico de cada constatação.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "O comprador pode coordenar a aprovação, mas precisa conhecer os critérios de cada disciplina. Investigue quem avalia a especificação, quem examina os efeitos ambientais e quem verifica os riscos ocupacionais. Compartilhar o fluxo não elimina essas responsabilidades.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Proponha uma pergunta de auditoria para cada uma das três disciplinas nessa compra.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}

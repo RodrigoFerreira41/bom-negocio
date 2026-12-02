@@ -1,0 +1,21 @@
+O procedimento existe. A equipe foi treinada. Mesmo assim, ninguém sabe explicar quem autoriza a liberação de uma bomba depois da manutenção. O que essa situação permite concluir sobre o sistema de gestão?
+
+Vamos trabalhar com uma oficina inteiramente fictícia. O serviço começa com o pedido do cliente, passa pelo planejamento, pela manutenção e pela inspeção, e termina na entrega. O objetivo desta aula é acompanhar esse processo e distinguir uma regra escrita de um controle que funciona.
+
+Um sistema de gestão organiza responsabilidades, decisões, recursos e controles para alcançar resultados. Ele não se resume à coleção de procedimentos. Para entender seu funcionamento, precisamos observar como o trabalho atravessa as etapas e como cada decisão é sustentada.
+
+Na nossa oficina, o pedido define o resultado esperado. O planejamento identifica os recursos e as condições necessárias. A execução produz registros do serviço. A inspeção compara o resultado com o critério de aceitação. A liberação identifica quem decidiu e com que fundamento.
+
+Agora vamos mudar uma condição. Imagine que o procedimento determine uma inspeção final, mas as duas últimas ordens não identifiquem quem autorizou a entrega. Um supervisor afirma que sempre acompanha o teste. O trabalhador informa que a assinatura fica em outro documento.
+
+Esses relatos não são a mesma coisa que evidência de autorização. Também não demonstram, sozinhos, que o teste deixou de acontecer. A trilha do auditor deve procurar o documento mencionado, verificar sua ligação com as ordens e esclarecer quem possuía autoridade para decidir.
+
+Organize o raciocínio em três partes. Primeiro, o critério, isto é, o que o procedimento interno exige. Depois, os fatos verificáveis, como os campos das ordens e os registros relacionados. Por fim, a conclusão possível dentro da amostra. Se ainda falta uma fonte relevante, registre a dúvida e continue a investigação.
+
+A integração amplia esse olhar. Uma manutenção pode precisar atender à especificação do cliente, controlar o óleo usado e prevenir exposição a energias perigosas. Qualidade, meio ambiente e segurança se conectam no mesmo processo, mas cada disciplina mantém seus critérios. Um formulário único não prova que todos esses controles funcionam.
+
+No mapa da oficina, associe a cada etapa uma responsabilidade, uma decisão e uma evidência. No recebimento, o pedido aceito. Na manutenção, os registros da execução. Na inspeção, o resultado comparado ao critério. Na liberação, a decisão autorizada. Para os controles ambientais e de segurança, identifique as fontes pertinentes ao caso, sem inventar informações que não foram fornecidas.
+
+Faça uma pausa e responda. Quais duas evidências você pediria para verificar se a responsabilidade de liberação é conhecida e exercida? Explique o que cada uma ajudaria a esclarecer.
+
+Ao revisar sua resposta, procure uma ligação clara entre processo, responsabilidade e resultado. A existência do documento é um ponto de partida. A conclusão sobre o funcionamento do sistema exige evidências relacionadas ao trabalho. Este exemplo é didático e fictício. Ele não reproduz cláusulas normativas nem substitui a consulta às referências oficiais.

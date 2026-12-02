@@ -1,0 +1,38 @@
+{
+  "lessonId": "m6-a03",
+  "title": "Análise de causas",
+  "module": "Constatações, causas e relatório",
+  "objective": "Fundamentar desvios, comunicar limites e verificar eficácia.",
+  "spokenTextFile": "locucao.txt",
+  "voice": "Lucilene - Clear & Trustworthy",
+  "voiceId": "e808da2329754929803c8bd98dc36857",
+  "language": "pt-BR",
+  "target": "Aprendizagem em auditoria interna SGI",
+  "status": "Roteiro editorial para revisão técnica e produção audiovisual",
+  "words": 217,
+  "estimatedMinutesAt140Wpm": 1.6,
+  "measuredDuration": null,
+  "videoReady": false,
+  "beats": [
+    {
+      "id": "caso",
+      "narration": "Caso fictício: O formulário antigo permanece disponível, mas não se sabe se foi utilizado nas ordens incompletas. A relação causal ainda é uma hipótese.",
+      "visual": "Revelar fatos do caso fictício e suas lacunas, sem apresentar hipótese como prova."
+    },
+    {
+      "id": "conceito",
+      "narration": "Reconstitua a sequência e teste explicações com fatos. Use porquês, diagrama de causas ou outra ferramenta adequada. Diferencie hipótese, fator contribuinte e causa sustentada. A ferramenta organiza o raciocínio, não prova automaticamente a causa. Considere condições organizacionais, interfaces e eficácia de barreiras.",
+      "visual": "Construir progressivamente o mecanismo e suas relações, com rótulos exatos."
+    },
+    {
+      "id": "investigacao",
+      "narration": "A disponibilidade da versão antiga é uma pista. Para ligá-la às ordens, examine versão utilizada, histórico de acesso e relatos verificáveis. Considere outra explicação e procure evidências capazes de refutá-la. Uma ferramenta causal organiza essa análise, mas não prova o resultado.",
+      "visual": "Confrontar fonte, critério e limite da conclusão usando o mesmo exemplo."
+    },
+    {
+      "id": "atividade",
+      "narration": "Quais evidências poderiam confirmar ou refutar essa hipótese? Proponha também uma explicação alternativa.",
+      "visual": "Exibir a atividade e manter pausa de leitura."
+    }
+  ]
+}
