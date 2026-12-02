@@ -11,5 +11,5 @@ const pause=host.querySelector('[data-pause]');const sync=()=>{pause.textContent
 const show=n=>{index=(n+slides.length)%slides.length;host.querySelectorAll('.training-slide').forEach((el,i)=>el.hidden=i!==index);host.querySelectorAll('[data-slide]').forEach((el,i)=>el.setAttribute('aria-pressed',String(i===index)));};
 host.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-slide'))show(Number(b.dataset.slide));if(b.hasAttribute('data-step'))show(index+Number(b.dataset.step));if(b.hasAttribute('data-pause')){paused=!paused;sync();}});
 let focused=false;host.addEventListener('focusin',()=>{focused=true;});host.addEventListener('focusout',e=>{focused=host.contains(e.relatedTarget);});
-const timer=setInterval(()=>{if(!host.isConnected){clearInterval(timer);return;}if(!paused&&!focused&&!document.hidden)show(index+1);},6500);
+const timer=setInterval(()=>{if(!host.isConnected){clearInterval(timer);return;}if(!paused&&!document.hidden)show(index+1);},6500);
 }
