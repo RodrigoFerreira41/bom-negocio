@@ -1,0 +1,459 @@
+{
+  "date": "2026-12-02",
+  "type": "Cenas offshore sintéticas ilustrativas, produzidas individualmente por tema com OpenAI ImageGen",
+  "usage": "Banner e miniatura de curso. Sem fotos de concorrentes, sem alegação de equipe ou instalação própria. Elementos gráficos de fundo não são diagramas técnicos de ensino.",
+  "count": 45,
+  "totalBytes": 5723180,
+  "assets": [
+    {
+      "id": "qsms-001",
+      "title": "5W2H",
+      "scheduledDate": "2026-12-02",
+      "path": "/academia/imagens/qsms-001.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 131052,
+      "sha256": "4f111171824f9244723af9324d921dca0de7e1548fd13c4c1fbba3dfe89d5b59"
+    },
+    {
+      "id": "qsms-002",
+      "title": "APR / APP",
+      "scheduledDate": "2026-12-03",
+      "path": "/academia/imagens/qsms-002.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 140254,
+      "sha256": "2cef0222d84c0f05829c8f5dfe638a64ae005aef89c4970d42a4ba5cda2d0284"
+    },
+    {
+      "id": "qsms-003",
+      "title": "HAZOP",
+      "scheduledDate": "2026-12-04",
+      "path": "/academia/imagens/qsms-003.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 124120,
+      "sha256": "c126ca00174d91565ad486cbb6cf81a0ef8eafa84f25ff8356b5c5abca99f531"
+    },
+    {
+      "id": "qsms-004",
+      "title": "HAZID",
+      "scheduledDate": "2026-12-05",
+      "path": "/academia/imagens/qsms-004.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 109078,
+      "sha256": "88a7413c2dea602f6c781655957f6555578c111f775e457fcd8bdf9fa9a0b1b3"
+    },
+    {
+      "id": "qsms-005",
+      "title": "Ishikawa - Espinha de Peixe: Fundamentos",
+      "scheduledDate": "2026-12-06",
+      "path": "/academia/imagens/qsms-005.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 123828,
+      "sha256": "4e6f971a6da5c73f25c6817692bfaf563dbdca1eaa83f75f3240957729def8b4"
+    },
+    {
+      "id": "qsms-006",
+      "title": "Árvore dos Porquês: Estrutura e encadeamento causal",
+      "scheduledDate": "2026-12-07",
+      "path": "/academia/imagens/qsms-006.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 134766,
+      "sha256": "cc9a61c7e257b64c2e231c038cba90ef12fa5040be8adb01c926bc698163db15"
+    },
+    {
+      "id": "qsms-007",
+      "title": "8D",
+      "scheduledDate": "2026-12-08",
+      "path": "/academia/imagens/qsms-007.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 137074,
+      "sha256": "ca9f6cabb9976688f9449e196ec5ce56c44e90782b6e7dbffbf3938ec8b3f833"
+    },
+    {
+      "id": "qsms-008",
+      "title": "Árvore de Causas",
+      "scheduledDate": "2026-12-09",
+      "path": "/academia/imagens/qsms-008.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 120696,
+      "sha256": "6f15b3b4ae82a7292bf11e8494bda37ec1736b629f4a5184c1e409109d791f09"
+    },
+    {
+      "id": "qsms-009",
+      "title": "Mapa de Processos",
+      "scheduledDate": "2026-12-10",
+      "path": "/academia/imagens/qsms-009.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 103682,
+      "sha256": "75cb5812a3d1a42f7e00791051619927108e92970b1ef9d9b7a2c14fc194f2e1"
+    },
+    {
+      "id": "qsms-010",
+      "title": "Fluxograma",
+      "scheduledDate": "2026-12-11",
+      "path": "/academia/imagens/qsms-010.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 130918,
+      "sha256": "a75bbb228d7be5680f92766785f6ff86b2f9675d98597e0fbf6eb915c3b885e9"
+    },
+    {
+      "id": "qsms-011",
+      "title": "Folha de Verificação",
+      "scheduledDate": "2026-12-12",
+      "path": "/academia/imagens/qsms-011.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 122212,
+      "sha256": "78b9e32ea9c015cc4fadf3033eba2f6ce5781441db67877344d71b2698d9f6c0"
+    },
+    {
+      "id": "qsms-012",
+      "title": "Diagrama de Ishikawa: Aplicação integrada em QSMS",
+      "scheduledDate": "2026-12-13",
+      "path": "/academia/imagens/qsms-012.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 123718,
+      "sha256": "be68c26c56453a2fcd3aca2e8d3f097a99601259e75fc646baf39737961d5fd6"
+    },
+    {
+      "id": "qsms-013",
+      "title": "6 Ms: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição",
+      "scheduledDate": "2026-12-14",
+      "path": "/academia/imagens/qsms-013.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 112788,
+      "sha256": "295fb5a42e5af99c81902ac8cf85d4d7873fea74f13831f5ee5b1dca152afbba"
+    },
+    {
+      "id": "qsms-014",
+      "title": "Diagrama de Pareto",
+      "scheduledDate": "2026-12-15",
+      "path": "/academia/imagens/qsms-014.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 148536,
+      "sha256": "61ffb9094e69a69ebde87ee8a531418552bab06c033caefbcdc87ce8fe434f3a"
+    },
+    {
+      "id": "qsms-015",
+      "title": "Histograma",
+      "scheduledDate": "2026-12-16",
+      "path": "/academia/imagens/qsms-015.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 114608,
+      "sha256": "9f93c00e9c321994174f7411b3bb3eda97e934f964146020b00318ab8a533989"
+    },
+    {
+      "id": "qsms-016",
+      "title": "Diagrama de Dispersão",
+      "scheduledDate": "2026-12-17",
+      "path": "/academia/imagens/qsms-016.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 117082,
+      "sha256": "bb12427669489a055f5c386c5c9c16cb444c3f656be5e6d56a4703b0dc7b7e97"
+    },
+    {
+      "id": "qsms-017",
+      "title": "Carta de Controle - CEP",
+      "scheduledDate": "2026-12-18",
+      "path": "/academia/imagens/qsms-017.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 113630,
+      "sha256": "09edc14f36768d94eb4f5b6d9b939ce3ca5e5ba23241e1272d361569e9d8634b"
+    },
+    {
+      "id": "qsms-018",
+      "title": "Diagrama de Afinidade",
+      "scheduledDate": "2026-12-19",
+      "path": "/academia/imagens/qsms-018.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 130168,
+      "sha256": "650e5921c796afdd9883f0cd20161322a62fccd113e3e61729115ab8805625ae"
+    },
+    {
+      "id": "qsms-019",
+      "title": "Diagrama de Relações",
+      "scheduledDate": "2026-12-20",
+      "path": "/academia/imagens/qsms-019.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 111042,
+      "sha256": "357a928c38cdcdda56aa9a2c65944321981daeef47422c426cb22190d2a6520a"
+    },
+    {
+      "id": "qsms-020",
+      "title": "Diagrama de Árvore",
+      "scheduledDate": "2026-12-21",
+      "path": "/academia/imagens/qsms-020.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 125182,
+      "sha256": "6ab1a7107fe152b90b4ff8490e4810c99bbd1e0e43dee3d2db6bc1ec6ec4742a"
+    },
+    {
+      "id": "qsms-021",
+      "title": "Diagrama de Matriz",
+      "scheduledDate": "2026-12-22",
+      "path": "/academia/imagens/qsms-021.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 168248,
+      "sha256": "e53e5289fbd4c723bbe8f4fbfdff2c773f4dd11c39ea6f82b1d47ec050e7cbd0"
+    },
+    {
+      "id": "qsms-022",
+      "title": "Análise Matricial de Dados",
+      "scheduledDate": "2026-12-23",
+      "path": "/academia/imagens/qsms-022.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 115810,
+      "sha256": "ae3c7580560b931aeb79df756ec5c2e8a5dd56f80410757c1db19477998d1c40"
+    },
+    {
+      "id": "qsms-023",
+      "title": "Diagrama de Processo de Decisão - PDPC",
+      "scheduledDate": "2026-12-24",
+      "path": "/academia/imagens/qsms-023.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 101492,
+      "sha256": "629dee217728098c7b72870d23fa447850233d9943c3f8403d3f22a51407b1b6"
+    },
+    {
+      "id": "qsms-024",
+      "title": "Diagrama de Setas",
+      "scheduledDate": "2026-12-25",
+      "path": "/academia/imagens/qsms-024.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 133514,
+      "sha256": "335cf2767e47943f2c90be79e6801653037f53e8e815f8ae738e39bc4060d224"
+    },
+    {
+      "id": "qsms-025",
+      "title": "Introdução ao SGQ",
+      "scheduledDate": "2026-12-26",
+      "path": "/academia/imagens/qsms-025.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 141564,
+      "sha256": "1d029891cdd92e93073aa081c07dc965c9375fa89f30d8297540246ec56a48dc"
+    },
+    {
+      "id": "qsms-026",
+      "title": "Introdução ao Lean",
+      "scheduledDate": "2026-12-27",
+      "path": "/academia/imagens/qsms-026.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 138212,
+      "sha256": "fe268fa83b4d8b7ea8310272ed4b08ee7aef91b3f76df84d066de13c721f20b7"
+    },
+    {
+      "id": "qsms-027",
+      "title": "Introdução ao Six Sigma",
+      "scheduledDate": "2026-12-28",
+      "path": "/academia/imagens/qsms-027.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 121104,
+      "sha256": "0141a412abf7e39c92f0c5a5f2f22ea7d0e523a4144bc0fa3192b508e91e14e0"
+    },
+    {
+      "id": "qsms-028",
+      "title": "Melhoria Contínua",
+      "scheduledDate": "2026-12-29",
+      "path": "/academia/imagens/qsms-028.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 129204,
+      "sha256": "3db4007a1e26cca57fa8b1282003e834c43dd6279b9423f1f5d2c7da2695d566"
+    },
+    {
+      "id": "qsms-029",
+      "title": "Análise de Causa Raiz",
+      "scheduledDate": "2026-12-30",
+      "path": "/academia/imagens/qsms-029.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 108404,
+      "sha256": "972de6250a810e55a03ab981571dbac20c71e02e199e92092a767f6dcda63adf"
+    },
+    {
+      "id": "qsms-030",
+      "title": "5 Porquês: Aplicação e verificação de causas",
+      "scheduledDate": "2026-12-31",
+      "path": "/academia/imagens/qsms-030.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 141892,
+      "sha256": "438d4cb429a8b873aec4618abb9821c4bab3d034e5513f3e3b3e672c2970d81c"
+    },
+    {
+      "id": "qsms-031",
+      "title": "Brainstorming / Brainwriting",
+      "scheduledDate": "2027-01-01",
+      "path": "/academia/imagens/qsms-031.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 132636,
+      "sha256": "ab12437364f67db40335a87ea472d7e045d0dd86ae1fe433dc6bdabc863d5d10"
+    },
+    {
+      "id": "qsms-032",
+      "title": "MASP",
+      "scheduledDate": "2027-01-02",
+      "path": "/academia/imagens/qsms-032.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 119942,
+      "sha256": "270c76794f7991d8c09d6ec222c501bab45099029b875bc60f103e403d1a3226"
+    },
+    {
+      "id": "qsms-033",
+      "title": "Priorização e Risco",
+      "scheduledDate": "2027-01-03",
+      "path": "/academia/imagens/qsms-033.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 108300,
+      "sha256": "f79ae4ebb800c36f82ca0bb9cd6a395e86986e636b8104a80456040754d86392"
+    },
+    {
+      "id": "qsms-034",
+      "title": "Matriz GUT",
+      "scheduledDate": "2027-01-04",
+      "path": "/academia/imagens/qsms-034.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 122004,
+      "sha256": "831d48d88b343cee77b15803ed807b5bc89ad0a691e148dad7ac202699720161"
+    },
+    {
+      "id": "qsms-035",
+      "title": "Matriz de Riscos",
+      "scheduledDate": "2027-01-05",
+      "path": "/academia/imagens/qsms-035.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 109748,
+      "sha256": "20d7780df52f90ad808de5459397f85b9e6e38555dfe0f1739ae757250d45fc6"
+    },
+    {
+      "id": "qsms-036",
+      "title": "FMEA - PFMEA",
+      "scheduledDate": "2027-01-06",
+      "path": "/academia/imagens/qsms-036.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 143454,
+      "sha256": "d8867e7027af331a6bbbf2f87212f729fe87197bd8fea0e6d2f3757c3607dff4"
+    },
+    {
+      "id": "qsms-037",
+      "title": "Matriz BCG",
+      "scheduledDate": "2027-01-07",
+      "path": "/academia/imagens/qsms-037.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 132470,
+      "sha256": "a505dd46f9a983c6c93cf47188e59f6cb6ba9f05416d2d879c7c76f8412c0778"
+    },
+    {
+      "id": "qsms-038",
+      "title": "Ciclo PDCA",
+      "scheduledDate": "2027-01-08",
+      "path": "/academia/imagens/qsms-038.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 130232,
+      "sha256": "3758f312307ff8fc33e470d105ed6c0eaa16d34204b968baaf1d6a73f8d966b9"
+    },
+    {
+      "id": "qsms-039",
+      "title": "DMAIC",
+      "scheduledDate": "2027-01-09",
+      "path": "/academia/imagens/qsms-039.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 136206,
+      "sha256": "d8fd8af936944ebefe5cc51a662b3848dd33ff7143db7ca75d2a88d3aa924b58"
+    },
+    {
+      "id": "qsms-040",
+      "title": "Relatório A3",
+      "scheduledDate": "2027-01-10",
+      "path": "/academia/imagens/qsms-040.webp",
+      "width": 1672,
+      "height": 941,
+      "bytes": 117626,
+      "sha256": "a72c36a8a0f80ffa4221ca821a56de6752801082decafd6b009987631332d7f0"
+    },
+    {
+      "id": "qsms-041",
+      "title": "Mapeamento e Organização: SIPOC",
+      "scheduledDate": "2027-01-11",
+      "path": "/academia/imagens/qsms-041.webp",
+      "width": 1942,
+      "height": 809,
+      "bytes": 113246,
+      "sha256": "5b9a31d9fc2b6fa275fa2747ea7333c4050527102c2dbc33d775a8dd20e6a374"
+    },
+    {
+      "id": "qsms-042",
+      "title": "Diagrama de Tartaruga",
+      "scheduledDate": "2027-01-12",
+      "path": "/academia/imagens/qsms-042.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 141442,
+      "sha256": "1a331cae2f83e772ac0c3e78f5fec7db8157c5bfd838db15ef155082265871e0"
+    },
+    {
+      "id": "qsms-043",
+      "title": "5S",
+      "scheduledDate": "2027-01-13",
+      "path": "/academia/imagens/qsms-043.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 154790,
+      "sha256": "46b98676901fad553c8d9ad8525129c4dda06f7bb468f235dc71784a9f717bfa"
+    },
+    {
+      "id": "qsms-044",
+      "title": "Kanban",
+      "scheduledDate": "2027-01-14",
+      "path": "/academia/imagens/qsms-044.webp",
+      "width": 1774,
+      "height": 887,
+      "bytes": 156500,
+      "sha256": "50599cb31cd569eeef173d338ba926799799162fcc16e20d210c9bac9c500103"
+    },
+    {
+      "id": "qsms-045",
+      "title": "QFD",
+      "scheduledDate": "2027-01-15",
+      "path": "/academia/imagens/qsms-045.webp",
+      "width": 1752,
+      "height": 897,
+      "bytes": 130706,
+      "sha256": "03cf3d84294744f4fa5e12ff729cad175ac6e6e1cd2bb176b27874039870360b"
+    }
+  ]
+}

@@ -6,7 +6,7 @@ export function capitalizeAfterColon(text){
 export function reviewVisibleCopy(root){
   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
   let node;while((node=walker.nextNode())){
-    if(node.parentElement?.closest('textarea,input,pre,code,script,style,[contenteditable]'))continue;
+    if(node.parentElement?.closest('textarea,input,pre,code,script,style,[contenteditable],[data-user-content]'))continue;
     const corrected=capitalizeAfterColon(node.nodeValue);
     if(corrected!==node.nodeValue)node.nodeValue=corrected;
   }
