@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import worker,{api} from '../server/worker.js';
 import {TestD1} from './sqlite-adapter.js';
 import {course} from '../public/academia/course-data.js';
+import {scheduledCourses,academyPolicy} from '../public/academia/catalog-data.js';
 import {totp,verifyTotp} from '../server/academy/mfa.js';
 import {validateBank,selectQuestions,gradePractice} from '../server/academy/assessment.js';
 import {validateOffer,quote} from '../server/academy/commerce.js';
@@ -21,6 +22,32 @@ const rubric=()=>Object.fromEntries([['plan',20],['questions',15],['evidence',20
 
 test('seven reconciled modules preserve 42 lessons and proposed 40 hours',()=>{assert.equal(course.modules.length,7);assert.equal(course.modules.flatMap(m=>m.lessons).length,42);assert.equal(course.modules.reduce((n,m)=>n+m.hoursProposed,0),40);assert.equal(course.hoursValidated,false);assert.equal(course.complement.required,false);assert(course.modules.every(m=>m.lessons.every(l=>l.video===null&&l.text.length>200)));});
 test('public catalog works without database and private routes fail closed',async()=>{assert.equal((await call({},null,'/catalog')).status,200);assert.equal((await call({},null,'/dashboard')).status,401);const e=env(),p=await register(e,'aluno');e.DB.db.exec('DROP TABLE academy_schema');assert.equal((await call(e,p,'/dashboard')).status,503);assert.equal((await api(req('/status'),e)).status,200);});
+test('planned catalog preserves all 45 consecutive dates and distinct commercial models without activating sales',async()=>{
+  const catalog=await data({},null,'/catalog');
+  assert.equal(catalog.scheduledCourses.length,45);
+  assert.equal(new Set(scheduledCourses.map(c=>c.id)).size,45);
+  assert.equal(scheduledCourses[0].scheduledDate,'2026-12-02');
+  assert.equal(scheduledCourses.at(-1).scheduledDate,'2027-01-15');
+  scheduledCourses.forEach((c,i)=>{
+    assert.equal(c.scheduledDate,new Date(Date.UTC(2026,11,2+i)).toISOString().slice(0,10));
+    assert(c.scheduledAt.endsWith('T08:00:00-03:00'));
+    assert.equal(c.commercialModel,'free_optional');assert.equal(c.priceCents,0);assert.equal(c.certificatePriceCents,3000);
+    assert.equal(c.status,'planned');assert.equal(c.enrollmentEnabled,false);
+  });
+  assert.equal(catalog.policy.timezone,'America/Sao_Paulo');assert.equal(catalog.paymentsEnabled,false);
+  const audit=catalog.courses.find(c=>c.id==='sgi-integrado');
+  assert.equal(audit.commercialModel,'paid_included');assert.equal(audit.priceCents,null);assert.equal(audit.certificatePriceCents,0);
+  assert.deepEqual(academyPolicy.plans.map(p=>p.name),['Bronze','Prata','Ouro']);
+  assert(academyPolicy.plans.every(p=>p.priceCents===null&&p.purchaseEnabled===false));
+  assert.equal(academyPolicy.bundle.purchaseEnabled,false);
+});
+test('planned course or wrong edition cannot silently create an SGI pilot enrollment',async()=>{
+  const e=env(),p=await register(e,'aluno-calendario');
+  assert.equal((await call(e,p,'/enroll','POST',{acceptPilot:true,courseId:'qsms-001'})).status,409);
+  assert.equal((await call(e,p,'/enroll','POST',{acceptPilot:true,courseId:course.id,edition:'inexistente'})).status,409);
+  assert.equal((await e.DB.prepare('SELECT COUNT(*) AS n FROM academy_enrollments').first()).n,0);
+  assert.equal((await data(e,p,'/enroll','POST',{acceptPilot:true,courseId:course.id,edition:course.version})).courseId,course.id);
+});
 test('TOTP matches RFC 6238 vector and rejects malformed codes',async()=>{assert.equal(await totp(secret,Math.floor(59/30),8),'94287082');assert.equal(await verifyTotp(secret,'287082',59),1);assert.equal(await verifyTotp(secret,'000000',59),null);assert.equal(await verifyTotp(secret,'28708x',59),null);});
 test('enrollment, progress, version conflicts and course isolation are enforced by server',async()=>{const e=env(),a=await register(e,'aluno-a'),b=await register(e,'aluno-b');assert.equal((await call(e,a,'/dashboard')).status,403);await enroll(e,a);assert.equal((await call(e,b,'/progress','PUT',{lessonId:'m1-a01',revision:0,note:'Outro',completed:true})).status,403);const body={lessonId:'m1-a01',revision:0,note:'Anotação privada',completed:true,userId:b.user.id};assert.equal((await data(e,a,'/progress','PUT',body)).revision,1);assert.equal((await call(e,a,'/progress','PUT',body)).status,409);assert.equal((await data(e,a,'/dashboard')).progress[0].note,'Anotação privada');await enroll(e,b);assert.equal((await data(e,b,'/dashboard')).progress.length,0);assert.equal((await call(e,a,'/progress','PUT',{...body,lessonId:'outro-curso-a01'})).status,400);assert.equal((await call(e,a,'/activity','PUT',{moduleId:'m1',revision:0,response:'curta'})).status,400);e.ACADEMY_PILOT_ENABLED='false';assert.equal((await call(e,b,'/enroll','POST',{acceptPilot:true})).status,503);});
 test('administrator needs password, MFA and a grant bound to their authenticated session',async()=>{const e=env(),s=await staff(e),other=await register(e,'outro');assert.equal((await call(e,s,'/admin/overview')).status,403);assert.equal((await call(e,other,'/admin/overview','GET',undefined,s.token)).status,403);assert.equal((await call(e,s,'/admin/overview','GET',undefined,s.token)).status,200);const repeated=await call(e,s,'/admin/unlock','POST',{password:'senha-de-teste-123456',code:await totp(secret,Math.floor(Date.now()/30000))});assert.equal(repeated.status,409);await api(req('/auth/logout','POST',{},s.cookie),e);assert.equal((await call(e,s,'/admin/overview','GET',undefined,s.token)).status,401);});

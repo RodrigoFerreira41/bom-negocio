@@ -55,3 +55,13 @@ Não alterar `ACADEMY_RELEASE_APPROVED`, `ACADEMY_HOURS_VALIDATED`, `ACADEMY_ISS
 ## Evidência e validação
 
 `npm run check`, `npm test` e `npx wrangler@4 deploy --dry-run`. Testes abrangem isolamento, matrícula, revisão concorrente, MFA/RFC 6238, papéis, seleção e sigilo de prova, rubrica, autoaprovação, elegibilidade, propriedade/revogação de certificado, SAC, portabilidade, exclusão de conta, backup/restauração local e migração aditiva. Inspeção visual de módulos, pesquisa e PDFs. Nenhum pagamento real, assinatura ou certificado de produção foi emitido.
+
+## Configuração inicial conforme prompt v1.12
+
+- Calendário público separado dos sete módulos SGI: 45 cursos temáticos, 02/12/2026–15/01/2027, 08:00 America/Sao_Paulo. Cada item permanece programado, sem matrícula ou certificação automática pela passagem da data.
+- Política compartilhada entre interface e catálogo da API: cursos temáticos gratuitos com certificado opcional de R$ 30,00 após aprovação e pagamento confirmado.
+- Auditor Interno: preço fixo null/a definir, certificado incluído sem cobrança extra, piloto preservado. A referência de R$ 697 da pesquisa não é preço aplicado.
+- Bronze, Prata, Ouro e pacote completo em preparação, preços e benefícios indefinidos, sem compra ativa.
+- ISO 19011 integra a apresentação da formação. A revisão ilustrada e interativa da apostila e os casos completos permanecem em produção; o PDF V2 não foi substituído nesta configuração.
+- O catálogo planejado não altera a arquitetura de aprendizagem de curso único. Antes de abrir cursos temáticos, implementar seleção e isolamento por curso/edição nas rotas privadas e validar materiais completos.
+- Cadastro, pagamentos, MFA, banco, credenciais e critérios de emissão existentes são preservados. A API rejeita pedido de matrícula piloto que indique outro curso ou edição.

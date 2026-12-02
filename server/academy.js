@@ -1,4 +1,5 @@
 import {course} from '../public/academia/course-data.js';
+import {academyPolicy,scheduledCourses} from '../public/academia/catalog-data.js';
 import {ApiError,fail,readJSON,token,sha256,now,passwordHash,same,validatePassword,secureHeaders} from './security.js';
 import {verifyTotp,newSecret,encryptSecret,decryptSecret} from './academy/mfa.js';
 import {validateBank,selectQuestions,publicQuestions,gradeExam,gradePractice} from './academy/assessment.js';
@@ -43,7 +44,7 @@ async function eligibility(env,user){
 }
 export async function academyAPI(request,env,user,rate){
   const url=new URL(request.url),path=url.pathname.slice('/api/academy'.length),method=request.method;
-  if(path==='/catalog'&&method==='GET')return json({courses:[course],paymentsEnabled:false});
+  if(path==='/catalog'&&method==='GET')return json({courses:[course],scheduledCourses,policy:academyPolicy,paymentsEnabled:false});
   const ready=await schemaReady(env);
   if(path==='/status'&&method==='GET')return json({schemaReady:ready,pilotEnabled:ready&&env.ACADEMY_PILOT_ENABLED==='true',releaseApproved:env.ACADEMY_RELEASE_APPROVED==='true',staffRole:ready?await staffRole(env,user):null,mfaConfigured:Boolean(ready&&user&&await mfaSecret(env,user)),paymentsEnabled:false,tutorMode:'Busca no material, sem IA conectada',videoCount:0});
   if(path.startsWith('/verify/')&&method==='GET'){
@@ -134,7 +135,7 @@ export async function academyAPI(request,env,user,rate){
   }
   if(path==='/enroll'&&method==='POST'){
     if(env.ACADEMY_PILOT_ENABLED!=='true')fail(503,'Matrículas piloto ainda não habilitadas.');
-    const b=await readJSON(request,4096);if(b.acceptPilot!==true)fail(400,'Confirme as condições do piloto sem certificado ou cobrança.');
+    const b=await readJSON(request,4096);if(b.courseId!==undefined&&b.courseId!==courseId)fail(409,'Este curso está programado e ainda não recebe matrículas.');if(b.edition!==undefined&&b.edition!==edition)fail(409,'Edição de curso indisponível.');if(b.acceptPilot!==true)fail(400,'Confirme as condições do piloto sem certificado ou cobrança.');
     await rate(env,'academy-enroll:'+user.id,5);await stmt(env,'INSERT INTO academy_enrollments(user_id,course_id,edition,status,origin,certificate_right,created_at) VALUES(?,?,?,?,?,0,?) ON CONFLICT(user_id,course_id,edition) DO NOTHING',user.id,courseId,edition,'active','free-pilot',now()).run();return json({ok:true,courseId,edition,certificateRight:false},201);
   }
   if(path==='/me'&&method==='GET'){

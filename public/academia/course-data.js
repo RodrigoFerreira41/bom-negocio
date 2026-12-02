@@ -11,7 +11,9 @@ export const course = {
   "minimumGrade": 70,
   "commercialModel": "paid_included",
   "priceCents": null,
-  "certificatePriceCents": null,
+  "certificatePriceCents": 0,
+  "priceStatus": "pending",
+  "certificateIncluded": true,
   "requirements": [
     "Todas as aulas e atividades obrigatórias",
     "Mínimo de 70% na teoria",
