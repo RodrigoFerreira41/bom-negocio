@@ -194,10 +194,15 @@
       "moduleId": "m3",
       "script": "m3-a02/locucao.txt",
       "words": 236,
-      "status": "blocked-speech-quota",
-      "audio": null,
-      "video": null,
-      "technicalReview": "pending"
+      "status": "preliminary-video",
+      "audio": "produced-ai-voice-generator",
+      "video": "m3-a02_PRELIMINAR.mp4",
+      "technicalReview": "pending",
+      "durationSeconds": 100.944,
+      "listeningReview": "not_performed",
+      "captions": "pending",
+      "visualTiming": "estimated_by_script_sections",
+      "libraryFileId": "libfile_026e0d62c7b081918e799bf2e16e6e5d"
     },
     {
       "id": "m3-a03",
@@ -205,10 +210,15 @@
       "moduleId": "m3",
       "script": "m3-a03/locucao.txt",
       "words": 223,
-      "status": "blocked-speech-quota",
-      "audio": null,
-      "video": null,
-      "technicalReview": "pending"
+      "status": "preliminary-video",
+      "audio": "produced-ai-voice-generator",
+      "video": "m3-a03_PRELIMINAR.mp4",
+      "technicalReview": "pending",
+      "durationSeconds": 99.408,
+      "listeningReview": "not_performed",
+      "captions": "pending",
+      "visualTiming": "estimated_by_script_sections",
+      "libraryFileId": "libfile_6a5dcad149fc81919a8e8e0484d498e5"
     },
     {
       "id": "m3-a04",
@@ -216,10 +226,15 @@
       "moduleId": "m3",
       "script": "m3-a04/locucao.txt",
       "words": 219,
-      "status": "blocked-speech-quota",
-      "audio": null,
-      "video": null,
-      "technicalReview": "pending"
+      "status": "preliminary-video",
+      "audio": "produced-ai-voice-generator",
+      "video": "m3-a04_PRELIMINAR.mp4",
+      "technicalReview": "pending",
+      "durationSeconds": 93.984,
+      "listeningReview": "not_performed",
+      "captions": "pending",
+      "visualTiming": "estimated_by_script_sections",
+      "libraryFileId": "libfile_5998796a38f48191a5378b301498a559"
     },
     {
       "id": "m3-a05",
@@ -520,13 +535,13 @@
     }
   ],
   "blockers": [
-    "30 aulas ainda sem vídeo; AI Voice Generator disponível com cota limitada e licença comercial ainda não conferida",
+    "27 aulas ainda sem vídeo; AI Voice Generator disponível com cota limitada e licença comercial ainda não conferida",
     "Revisão técnica e audição integral pendentes",
     "Hospedagem privada dos vídeos pendente",
     "Mercado Pago: Conta e integração real ainda não validadas",
     "Novos MP4: Legendas, sincronização precisa e revisão audiovisual pendentes"
   ],
-  "renderedVideoCount": 12,
+  "renderedVideoCount": 15,
   "completeCourse": false,
   "launchApproved": false,
   "productionProjectLibraryFileId": "libfile_3f2e1cd5bb048191b1f42af01236dd9f",
@@ -546,6 +561,14 @@
         "m3-a01"
       ],
       "libraryFileId": "libfile_ef49551e9d4c81918855ab79a6271313"
+    },
+    {
+      "lessons": [
+        "m3-a02",
+        "m3-a03",
+        "m3-a04"
+      ],
+      "libraryFileId": "libfile_d499b0c51fe4819197ca7be319c3ff2f"
     }
   ]
 }
