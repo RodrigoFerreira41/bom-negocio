@@ -9,11 +9,12 @@
       "body": "Roteiro autoral de estudo de qualidade, com comentários e casos fictícios. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material. O material não reproduz a norma integral. A interpretação completa por item e o comparativo definitivo dependem do texto integral licenciado.",
       "tip": "Leia o documento normativo aplicável junto com o roteiro de estudo.",
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
-      "visual": "Relação entre referência, disciplina e aplicação.",
-      "alt": "Interpretação: ISO 9001:2026",
-      "image": "norma-1-01.svg",
+      "visual": "Fotografia técnica ilustrativa gerada para o treinamento. Profissionais com EPIs e macacões vermelhos ou laranjas.",
+      "alt": "Cena técnica ilustrativa de inspeção da qualidade",
+      "image": "premium/quality.jpg",
       "wordCount": 56,
-      "kind": "reading"
+      "kind": "reading",
+      "cover": true
     },
     {
       "number": 2,
@@ -25,12 +26,38 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "4 · Contexto",
-      "image": "norma-1-02.svg",
+      "image": "premium/tecnico-002.svg",
       "wordCount": 59,
       "kind": "reading"
     },
     {
       "number": 3,
+      "module": 1,
+      "title": "Aplicação: 4 · Contexto",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Não conclua pela existência de uma matriz de contexto. Conecte uma condição identificada a uma decisão real do processo, ao limite do sistema e a um resultado esperado. Uma atividade omitida do escopo é uma pista: antes de classificar, examine as fronteiras declaradas e o requisito aplicável.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Qual condição alterou o planejamento?",
+        "Como o escopo representa os serviços executados?",
+        "Que processo demonstra tratamento dessa condição?"
+      ],
+      "evidence": [
+        "Escopo aprovado",
+        "Mapa de processos",
+        "Decisão de planejamento"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 4 · Contexto",
+      "image": "premium/aplicacao-003.svg",
+      "kind": "case",
+      "wordCount": 47,
+      "appliedTo": "2"
+    },
+    {
+      "number": 4,
       "module": 1,
       "title": "5 · Liderança",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -39,12 +66,38 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "5 · Liderança",
-      "image": "norma-1-03.svg",
+      "image": "premium/tecnico-003.svg",
       "wordCount": 72,
       "kind": "reading"
     },
     {
-      "number": 4,
+      "number": 5,
+      "module": 1,
+      "title": "Aplicação: 5 · Liderança",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "A entrevista com a direção deve ser confrontada com decisões, recursos e acompanhamento. Valores declarados só podem ser avaliados com critério claro e fatos observáveis. Não transforme discordância pessoal sobre estilo de gestão em não conformidade. Na análise da revisão de 2026, confirme no texto completo a localização e o alcance de cultura e conduta ética.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Que decisão recente protegeu o resultado do cliente?",
+        "Como responsabilidades foram comunicadas e exercidas?",
+        "Como a liderança acompanha um desvio recorrente?"
+      ],
+      "evidence": [
+        "Decisões registradas",
+        "Responsabilidades",
+        "Acompanhamento de metas"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 5 · Liderança",
+      "image": "premium/aplicacao-005.svg",
+      "kind": "case",
+      "wordCount": 56,
+      "appliedTo": "4"
+    },
+    {
+      "number": 6,
       "module": 1,
       "title": "6 · Planejamento",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -53,12 +106,38 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "6 · Planejamento",
-      "image": "norma-1-04.svg",
+      "image": "premium/tecnico-004.svg",
       "wordCount": 70,
       "kind": "reading"
     },
     {
-      "number": 5,
+      "number": 7,
+      "module": 1,
+      "title": "Aplicação: 6 · Planejamento",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Riscos e oportunidades precisam ser compreendidos por sua finalidade, não apenas separados em planilhas. A investigação deve mostrar efeitos sobre resultados, decisões e controles. Na mudança do prazo comercial, investigue capacidade e interfaces antes de concluir falha de planejamento. A classificação na edição nova depende da redação integral aplicável.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Qual consequência do prazo novo foi avaliada?",
+        "Que oportunidade recebeu uma decisão concreta?",
+        "Quem acompanha o resultado da ação?"
+      ],
+      "evidence": [
+        "Avaliação da mudança",
+        "Plano de ação",
+        "Indicador e responsável"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 6 · Planejamento",
+      "image": "premium/aplicacao-007.svg",
+      "kind": "case",
+      "wordCount": 49,
+      "appliedTo": "6"
+    },
+    {
+      "number": 8,
       "module": 1,
       "title": "7 · Apoio",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -67,12 +146,38 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "7 · Apoio",
-      "image": "norma-1-05.svg",
+      "image": "premium/tecnico-005.svg",
       "wordCount": 58,
       "kind": "reading"
     },
     {
-      "number": 6,
+      "number": 9,
+      "module": 1,
+      "title": "Aplicação: 7 · Apoio",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Um certificado de treinamento é uma fonte, não prova suficiente de competência em qualquer situação. Observe a atividade, examine o critério de capacidade e confirme como a organização avaliou o desempenho. Um registro ausente não permite declarar incapacidade sem investigação. Confronte também o acesso a instruções e recursos.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Como foi definida a competência necessária?",
+        "Que execução demonstrou capacidade?",
+        "Como a revisão vigente chega ao ponto de uso?"
+      ],
+      "evidence": [
+        "Critério de competência",
+        "Avaliação prática",
+        "Instrução vigente"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 7 · Apoio",
+      "image": "premium/aplicacao-009.svg",
+      "kind": "case",
+      "wordCount": 48,
+      "appliedTo": "8"
+    },
+    {
+      "number": 10,
       "module": 1,
       "title": "8 · Operação",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -81,12 +186,38 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "8 · Operação",
-      "image": "norma-1-06.svg",
+      "image": "premium/tecnico-006.svg",
       "wordCount": 62,
       "kind": "reading"
     },
     {
-      "number": 7,
+      "number": 11,
+      "module": 1,
+      "title": "Aplicação: 8 · Operação",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Siga uma entrega do requisito à liberação. Compare pedido, método, resultado, decisão e rastreabilidade. Se um valor ficou fora do critério contratual, procure concessão, retrabalho ou outra decisão autorizada. Limite a constatação ao que a amostra demonstra; não conclua que todo o processo falha a partir de um caso sem avaliar extensão.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Qual critério autorizou a liberação?",
+        "Quem avaliou o resultado divergente?",
+        "Como a saída foi identificada e controlada?"
+      ],
+      "evidence": [
+        "Pedido e especificação",
+        "Resultado da verificação",
+        "Registro da decisão"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 8 · Operação",
+      "image": "premium/aplicacao-011.svg",
+      "kind": "case",
+      "wordCount": 52,
+      "appliedTo": "10"
+    },
+    {
+      "number": 12,
       "module": 1,
       "title": "9 · Avaliação de desempenho",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -95,12 +226,38 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "9 · Avaliação de desempenho",
-      "image": "norma-1-07.svg",
+      "image": "premium/tecnico-007.svg",
       "wordCount": 50,
       "kind": "reading"
     },
     {
-      "number": 8,
+      "number": 13,
+      "module": 1,
+      "title": "Aplicação: 9 · Avaliação de desempenho",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Verifique a qualidade da medição antes de interpretar tendência. Um prazo médio favorável pode coexistir com erros de conteúdo. A análise precisa relacionar objetivos, critérios de medição, confiabilidade dos dados e decisões. Auditoria e análise crítica têm finalidades próprias e podem compartilhar informações sem perder seus resultados esperados.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "O indicador representa qual objetivo?",
+        "Como os dados foram conferidos?",
+        "Que decisão ocorreu e qual foi seu efeito?"
+      ],
+      "evidence": [
+        "Definição do indicador",
+        "Base de dados",
+        "Decisão e acompanhamento"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 9 · Avaliação de desempenho",
+      "image": "premium/aplicacao-013.svg",
+      "kind": "case",
+      "wordCount": 48,
+      "appliedTo": "12"
+    },
+    {
+      "number": 14,
       "module": 1,
       "title": "10 · Melhoria",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -109,12 +266,38 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "10 · Melhoria",
-      "image": "norma-1-08.svg",
+      "image": "premium/tecnico-008.svg",
       "wordCount": 56,
       "kind": "reading"
     },
     {
-      "number": 9,
+      "number": 15,
+      "module": 1,
+      "title": "Aplicação: 10 · Melhoria",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Diferencie ocorrência corrigida de causa tratada. Uma ação só pode ser considerada eficaz depois de verificação adequada ao efeito pretendido. Repetição do problema exige investigar o que permaneceu no sistema, sem adotar automaticamente culpa individual ou treinamento como solução. Defina período, amostra e critério de eficácia.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "O que foi corrigido imediatamente?",
+        "Qual evidência sustenta a causa considerada?",
+        "Como foi verificada a prevenção da repetição?"
+      ],
+      "evidence": [
+        "Registro do desvio",
+        "Análise de causa",
+        "Verificação de eficácia"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 10 · Melhoria",
+      "image": "premium/aplicacao-015.svg",
+      "kind": "case",
+      "wordCount": 46,
+      "appliedTo": "14"
+    },
+    {
+      "number": 16,
       "module": 1,
       "title": "Caso integrado: Critério e evidência",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -123,12 +306,12 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "Caso integrado: Critério e evidência",
-      "image": "norma-1-09.svg",
+      "image": "premium/tecnico-009.svg",
       "wordCount": 57,
       "kind": "case"
     },
     {
-      "number": 10,
+      "number": 17,
       "module": 1,
       "title": "Comparação: ISO 9001:2015 × ISO 9001:2026",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -137,12 +320,12 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "Comparação: ISO 9001:2015 × ISO 9001:2026",
-      "image": "norma-1-10.svg",
+      "image": "premium/tecnico-010.svg",
       "wordCount": 56,
       "kind": "reading"
     },
     {
-      "number": 11,
+      "number": 18,
       "module": 1,
       "title": "Comentário do instrutor e gabarito",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -151,12 +334,12 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "Comentário do instrutor e gabarito",
-      "image": "norma-1-11.svg",
+      "image": "premium/tecnico-011.svg",
       "wordCount": 56,
       "kind": "reading"
     },
     {
-      "number": 12,
+      "number": 19,
       "module": 1,
       "title": "Fixação e aprofundamento",
       "subtitle": "ISO 9001:2026 · Qualidade",
@@ -165,98 +348,490 @@
       "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
       "visual": "Relação entre referência, disciplina e aplicação.",
       "alt": "Fixação e aprofundamento",
-      "image": "norma-1-12.svg",
+      "image": "premium/tecnico-012.svg",
       "wordCount": 59,
       "kind": "reading"
     }
   ],
-  "plannedPages": 158,
-  "publishedModules": 10,
-  "totalModules": 10,
+  "plannedPages": 270,
+  "publishedModules": 17,
+  "totalModules": 17,
   "modules": [
     {
       "id": 1,
       "title": "ISO 9001:2026 · Interpretação e estudos de caso",
       "start": 1,
-      "end": 12,
-      "pages": 12,
+      "end": 19,
+      "pages": 19,
       "status": "Roteiro autoral; texto normativo integral pendente",
-      "source": "https://www.iso.org/standard/9001"
+      "source": "https://www.iso.org/standard/9001",
+      "syllabus": [
+        "Interpretação: ISO 9001:2026",
+        "4 · Contexto",
+        "5 · Liderança",
+        "6 · Planejamento",
+        "7 · Apoio",
+        "8 · Operação",
+        "9 · Avaliação de desempenho",
+        "10 · Melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 9001:2015 × ISO 9001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
       "id": 2,
       "title": "ISO 14001:2026 · Interpretação e estudos de caso",
-      "start": 13,
-      "end": 24,
-      "pages": 12,
+      "start": 20,
+      "end": 38,
+      "pages": 19,
       "status": "Roteiro autoral; texto normativo integral pendente",
-      "source": "https://www.iso.org/standard/14001"
+      "source": "https://www.iso.org/standard/14001",
+      "syllabus": [
+        "Interpretação: ISO 14001:2026",
+        "4 · Contexto",
+        "5 · Liderança",
+        "6 · Aspectos e obrigações",
+        "7 · Apoio",
+        "8 · Operação e emergência",
+        "9 · Avaliação de conformidade",
+        "10 · Melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 14001:2015 × ISO 14001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
       "id": 3,
       "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
-      "start": 25,
-      "end": 36,
-      "pages": 12,
+      "start": 39,
+      "end": 57,
+      "pages": 19,
       "status": "Roteiro autoral; texto normativo integral pendente",
-      "source": "https://www.iso.org/standard/45001"
+      "source": "https://www.iso.org/standard/45001",
+      "syllabus": [
+        "Interpretação: ISO/DIS 45001:2026",
+        "4 · Contexto de SST",
+        "5 · Consulta e participação",
+        "6 · Perigos e riscos",
+        "7 · Competência e apoio",
+        "8 · Controles operacionais",
+        "9 · Avaliação e acompanhamento",
+        "10 · Incidentes e melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 45001:2018 × ISO/DIS 45001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
       "id": 4,
       "title": "ISO 19011:2026 · Interpretação e estudos de caso",
-      "start": 37,
-      "end": 48,
-      "pages": 12,
+      "start": 58,
+      "end": 76,
+      "pages": 19,
       "status": "Roteiro autoral; texto normativo integral pendente",
-      "source": "https://www.iso.org/standard/19011"
+      "source": "https://www.iso.org/standard/19011",
+      "syllabus": [
+        "Interpretação: ISO 19011:2026",
+        "4 · Princípios de auditoria",
+        "5 · Programa de auditoria",
+        "6 · Início e preparação",
+        "6 · Coleta de evidências",
+        "6 · Constatações e conclusões",
+        "6 · Auditoria remota",
+        "7 · Competência do auditor",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 19011:2018 × ISO 19011:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
       "id": 5,
-      "title": "Contexto e referências",
-      "start": 49,
-      "end": 56,
-      "pages": 8,
-      "status": "Manuscrito para revisão normativa"
+      "title": "Fundamentos, estrutura harmonizada e integração",
+      "start": 77,
+      "end": 86,
+      "pages": 10,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m1",
+      "syllabus": [
+        "Um sistema que funciona",
+        "Processos e PDCA",
+        "Contexto e partes interessadas",
+        "Integração sem perda de especificidade",
+        "Risco, resultado e evidência"
+      ],
+      "activity": {
+        "title": "Manutenção integrada de uma bomba",
+        "instructions": "A partir do cenário fictício, represente o serviço do pedido à entrega e indique um registro verificável para cada disciplina.",
+        "fields": [
+          "Objetivo",
+          "entrada",
+          "atividade",
+          "saída",
+          "responsável",
+          "interface",
+          "critério",
+          "evidência"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
       "id": 6,
-      "title": "Interpretação integrada",
-      "start": 57,
-      "end": 94,
-      "pages": 38,
-      "status": "Manuscrito para revisão normativa"
+      "title": "Qualidade: Interpretação aplicada",
+      "start": 87,
+      "end": 98,
+      "pages": 12,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m2",
+      "syllabus": [
+        "Compromisso e liderança",
+        "Requisitos do cliente",
+        "Planejamento e operação",
+        "Fornecedores e medição",
+        "Liberação e saída não conforme",
+        "Desempenho e melhoria"
+      ],
+      "activity": {
+        "title": "OS-104: Decisão de liberação",
+        "instructions": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
+        "fields": [
+          "Pedido",
+          "critério de aceitação",
+          "resultado",
+          "autorização",
+          "rastreabilidade e limitação"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
       "id": 7,
-      "title": "Comparação entre edições",
-      "start": 95,
-      "end": 112,
-      "pages": 18,
-      "status": "Manuscrito para revisão normativa"
+      "title": "Meio ambiente: Interpretação aplicada",
+      "start": 99,
+      "end": 110,
+      "pages": 12,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m3",
+      "syllabus": [
+        "Aspectos e impactos",
+        "Significância e ciclo de vida",
+        "Obrigações aplicáveis",
+        "Controle operacional",
+        "Emergências e mudanças",
+        "Desempenho ambiental"
+      ],
+      "activity": {
+        "title": "OBS-02: Armazenamento de óleo usado",
+        "instructions": "Descreva atividade, aspecto, impacto potencial, controle, observação e pergunta complementar.",
+        "fields": [
+          "Atividade",
+          "aspecto",
+          "impacto",
+          "condição operacional",
+          "critério",
+          "controle e evidência"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
       "id": 8,
-      "title": "Auditoria na prática",
-      "start": 113,
-      "end": 134,
-      "pages": 22,
-      "status": "Manuscrito para revisão normativa"
+      "title": "Saúde e segurança do trabalho",
+      "start": 111,
+      "end": 122,
+      "pages": 12,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m4",
+      "syllabus": [
+        "Pessoas e participação",
+        "Perigos e riscos",
+        "Hierarquia de controles",
+        "Mudanças, terceiros e aquisições",
+        "Incidentes e emergências",
+        "Saúde, desempenho e confidencialidade"
+      ],
+      "activity": {
+        "title": "EB-17: Verificação antes da tarefa",
+        "instructions": "Escreva cinco perguntas abertas e indique uma condição para interromper a auditoria com segurança.",
+        "fields": [
+          "Fonte de perigo",
+          "exposição",
+          "controle",
+          "responsável",
+          "verificação e autorização"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
       "id": 9,
-      "title": "Estudos de caso",
-      "start": 135,
-      "end": 146,
-      "pages": 12,
-      "status": "Manuscrito para revisão normativa"
+      "title": "Técnicas de auditoria: Planejamento e execução",
+      "start": 123,
+      "end": 142,
+      "pages": 20,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m5",
+      "syllabus": [
+        "Programa versus plano",
+        "Escopo e critérios",
+        "Equipe e imparcialidade",
+        "Amostragem e riscos da auditoria",
+        "Remota e híbrida",
+        "Abertura",
+        "Entrevista útil",
+        "Trilhas e triangulação",
+        "Constatação bem escrita",
+        "Conformidade e oportunidades"
+      ],
+      "activity": {
+        "title": "Um dia de auditoria na oficina",
+        "instructions": "Monte agenda com horário, processo, critério, amostra, interlocutor e riscos da auditoria.",
+        "fields": [
+          "Objetivo",
+          "escopo",
+          "critério",
+          "amostra",
+          "agenda",
+          "equipe",
+          "método e limitações"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
       "id": 10,
-      "title": "Fixação e consulta",
-      "start": 147,
-      "end": 158,
+      "title": "Constatações, causas e relatório",
+      "start": 143,
+      "end": 152,
+      "pages": 10,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m6",
+      "syllabus": [
+        "Encerramento e relatório",
+        "Correção e ação corretiva",
+        "Análise de causas",
+        "Plano de ação",
+        "Eficácia"
+      ],
+      "activity": {
+        "title": "Da constatação à eficácia",
+        "instructions": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+        "fields": [
+          "Critério",
+          "fato",
+          "lacuna",
+          "extensão",
+          "correção",
+          "causa demonstrada",
+          "ação",
+          "prazo e eficácia"
+        ],
+        "minimumCharacters": 160
+      }
+    },
+    {
+      "id": 11,
+      "title": "Laboratório integrado e avaliação",
+      "start": 153,
+      "end": 160,
+      "pages": 8,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m7",
+      "syllabus": [
+        "Preparação do laboratório",
+        "Execução simulada",
+        "Entregas e defesa",
+        "Revisão do exercício"
+      ],
+      "activity": {
+        "title": "Atlântica Serviços Integrados",
+        "instructions": "Entregue plano, cinco perguntas, três registros de evidência, duas constatações, uma dúvida fundamentada e relatório limitado ao escopo.",
+        "fields": [
+          "Plano",
+          "amostra",
+          "entrevistas",
+          "evidências",
+          "constatações",
+          "limites",
+          "relatório e acompanhamento"
+        ],
+        "minimumCharacters": 160
+      }
+    },
+    {
+      "id": 12,
+      "title": "Contexto e referências",
+      "start": 161,
+      "end": 168,
+      "pages": 8,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Auditor Interno de SGI",
+        "O que significa integrar?",
+        "Estrutura comum, aplicação específica",
+        "Qual documento pode sustentar a conclusão?",
+        "Requisito de gestão e diretriz de auditoria",
+        "Auditoria combinada e integrada",
+        "Quem audita e para qual finalidade?",
+        "Antes de concluir, investigue"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Interpretação integrada",
+      "start": 169,
+      "end": 206,
+      "pages": 38,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Contexto",
+        "Partes interessadas",
+        "Escopo do SGI",
+        "Processos e interfaces",
+        "Comprometimento da liderança",
+        "Políticas do sistema",
+        "Papéis e autoridades",
+        "Consulta e participação",
+        "Riscos e oportunidades",
+        "Aspectos e impactos ambientais",
+        "Obrigações de conformidade",
+        "Perigos e riscos de SST",
+        "Planejamento das ações",
+        "Objetivos e indicadores",
+        "Planejamento de mudanças",
+        "Recursos necessários",
+        "Competência",
+        "Conscientização",
+        "Comunicação",
+        "Informação documentada",
+        "Planejamento operacional",
+        "Requisitos de produtos e serviços",
+        "Projeto e desenvolvimento",
+        "Provedores externos",
+        "Produção e prestação do serviço",
+        "Liberação e saídas não conformes",
+        "Ciclo de vida e controle ambiental",
+        "Preparação para emergências",
+        "Hierarquia e controle de perigos",
+        "Contratadas e temas da revisão",
+        "Monitoramento e medição",
+        "Satisfação do cliente",
+        "Avaliação de conformidade ambiental",
+        "Auditoria interna",
+        "Análise crítica pela direção",
+        "Não conformidade e ação corretiva",
+        "Incidentes e investigação",
+        "Melhoria contínua"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Comparação entre edições",
+      "start": 207,
+      "end": 224,
+      "pages": 18,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "ISO 9001 — Termos e referências",
+        "ISO 9001 — Cultura e ética",
+        "ISO 9001 — Riscos e mudanças",
+        "Análise crítica — ISO 9001",
+        "ISO 14001 — Riscos e planejamento",
+        "ISO 14001 — Avaliação de atendimento",
+        "ISO 14001 — Estrutura da melhoria",
+        "Análise crítica — ISO 14001",
+        "ISO/DIS 45001 — Saúde e retorno",
+        "ISO/DIS 45001 — Mudanças e fornecimentos",
+        "ISO/DIS 45001 — Incidentes e melhoria",
+        "Análise crítica — ISO/DIS 45001",
+        "ISO 19011 — Princípios e programa",
+        "ISO 19011 — Condução e competência",
+        "ISO 19011 — Auditoria remota e anexos",
+        "Análise crítica — ISO 19011",
+        "O que pode ser feito agora",
+        "O que precisa aguardar confirmação"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Auditoria na prática",
+      "start": 225,
+      "end": 246,
+      "pages": 22,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Princípios que sustentam a auditoria",
+        "Ética e confidencialidade na condução",
+        "Objetivos do programa",
+        "Riscos e oportunidades do programa",
+        "Recursos e extensão do programa",
+        "Competência do auditor",
+        "Avaliação e independência",
+        "Iniciar a auditoria",
+        "Preparar a auditoria",
+        "Montar o plano integrado",
+        "Lista de verificação combinada",
+        "Reunião de abertura",
+        "Entrevistas com gestores e trabalhadores",
+        "Coleta e verificação de evidências",
+        "Amostragem e limites",
+        "Redigir constatações",
+        "Concluir e encerrar",
+        "Relatório e acompanhamento",
+        "Quando a auditoria remota é viável?",
+        "Verificar evidências digitais",
+        "Conduzir entrevistas a distância",
+        "Decidir sobre limitações remotas"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Estudos de caso",
+      "start": 247,
+      "end": 258,
       "pages": 12,
-      "status": "Manuscrito para revisão normativa"
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Caso 1 — Riscos e oportunidades no SGI",
+        "Caso 1 — Registros e entrevista",
+        "Caso 1 — Gabarito comentado",
+        "Caso 2 — Mudança no processo",
+        "Caso 2 — Registros e entrevista",
+        "Caso 2 — Gabarito comentado",
+        "Caso 3 — Conformidade ambiental em auditoria remota",
+        "Caso 3 — Registros e entrevista",
+        "Caso 3 — Gabarito comentado",
+        "Caso 4 — Contratada e participação",
+        "Caso 4 — Registros e entrevista",
+        "Caso 4 — Gabarito comentado"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Fixação e consulta",
+      "start": 259,
+      "end": 270,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Fixação — Questões 1 e 2",
+        "Fixação — Questões 3 e 4",
+        "Fixação — Questões 5 e 6",
+        "Fixação — Questões 7 e 8",
+        "Fixação — Questões 9 e 10",
+        "Fixação — Questões 11 e 12",
+        "Gabarito — Questões 1 a 4",
+        "Gabarito — Questões 5 a 8",
+        "Gabarito — Questões 9 a 12",
+        "Checklist — Antes e durante",
+        "Checklist — Ao concluir",
+        "Glossário essencial"
+      ]
     }
   ],
   "quiz": [
@@ -381,7 +956,8 @@
       "why": "Implementação e efeito da ação são etapas diferentes de verificação."
     }
   ],
-  "status": "Roteiro autoral em revisão técnica. Não contém reprodução integral das normas. Comercialização pendente.",
+  "status": "Apostila autoral em revisão. Textos normativos integrais de 2026 ainda não fornecidos.",
   "releaseApproved": false,
-  "version": "sgi-flipbook-158-v2"
+  "version": "sgi-premium-270-v4",
+  "preservedOriginalLessons": 42
 }
