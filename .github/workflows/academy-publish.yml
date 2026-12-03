@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/academy-publish.yml
+      - public/cloud.js
       - public/academia/**
       - server/academy.js
       - server/academy/**
