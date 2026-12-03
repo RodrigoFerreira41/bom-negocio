@@ -9,16 +9,17 @@ export const academyPolicy = {
   scheduledStatus: 'Programado · Em produção',
   plannedAccess: 'Conteúdo e avaliações gratuitos após publicação. Certificado opcional por R$ 30,00 após aprovação e pagamento confirmado.',
   auditAccess: 'Auditor Interno SGI: R$ 499,00, com certificado incluído após aprovação. As leituras atuais são demonstração e piloto.',
-  loyaltyMonthlyPriceCents: 9900,
-  billingInterval: 'month',
+  loyaltyMonthlyPriceCents: null,
+  billingInterval: 'one_time',
   plans: [
-    {id: 'bronze', name: 'Bronze', accessMonths: 1},
-    {id: 'prata', name: 'Prata', accessMonths: 6},
-    {id: 'ouro', name: 'Ouro', accessMonths: 12}
+    {id: 'bronze', name: 'Bronze', accessMonths: 1, monthlyPriceCents: 14999, totalPriceCents: 14999, auditorIncluded: false, blocked: true},
+    {id: 'prata', name: 'Prata', accessMonths: 6, monthlyPriceCents: 12999, totalPriceCents: 77994, auditorIncluded: true, blocked: false},
+    {id: 'ouro', name: 'Ouro', accessMonths: 12, monthlyPriceCents: 9999, totalPriceCents: 119988, auditorIncluded: true, blocked: false}
   ].map(plan => ({
-    ...plan, status: 'draft', monthlyPriceCents: 9900, billingInterval: 'month',
-    benefits: null, certificateAllowance: null, purchaseEnabled: false,
-    automaticRenewal: null, upfrontPayment: null
+    ...plan, status: plan.blocked ? 'blocked' : 'draft', billingInterval: 'one_time',
+    benefits: plan.auditorIncluded ? ['Auditor Interno SGI'] : [],
+    certificateAllowance: null, purchaseEnabled: false,
+    automaticRenewal: false, upfrontPayment: true, paymentMethod: 'credit_card'
   })),
   bundle: {status: 'draft', priceCents: null, coverage: null, purchaseEnabled: false}
 };

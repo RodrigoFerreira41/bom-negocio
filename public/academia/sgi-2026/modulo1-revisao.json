@@ -1,0 +1,296 @@
+{
+  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "pages": [
+    {
+      "title": "Auditor Interno de SGI",
+      "subtitle": "Qualidade, Meio Ambiente e SST",
+      "body": "Neste módulo, você reconhecerá como processos de qualidade, meio ambiente e SST podem ser examinados de forma integrada. Aprenderá a distinguir requisito de orientação, identificar o tipo de auditoria e verificar a edição do documento usado como critério. A formação está organizada em seis módulos. Este manuscrito reúne 110 páginas em seis módulos, para revisão técnica antes da liberação comercial.",
+      "tip": "Antes de usar uma norma, confirme sua edição, seu status e a disponibilidade do texto aplicável.",
+      "image": "01-reuniao-offshore.jpg",
+      "alt": "Equipe offshore reunida, com macacões vermelhos ou laranjas e EPIs",
+      "visual": "Fotografia ilustrativa de reunião pré-tarefa.",
+      "reference": "Objetivos didáticos do módulo.",
+      "number": 1,
+      "wordCount": 82,
+      "module": 1,
+      "kind": "reading"
+    },
+    {
+      "title": "O que significa integrar?",
+      "subtitle": "Um processo, diferentes resultados",
+      "body": "Uma aquisição pode afetar a conformidade do serviço, a geração de resíduos e a exposição ocupacional. O SGI permite coordenar responsabilidades, comunicação e controles. Integrar não significa apagar diferenças entre disciplinas. Ao seguir uma compra, o auditor pode aproveitar a mesma entrevista e os mesmos registros, mas precisa verificar quais critérios de qualidade, ambiente e SST realmente se aplicam.",
+      "tip": "Use uma trilha comum de investigação e mantenha rastreabilidade dos critérios de cada disciplina.",
+      "image": "02-integracao-processos.svg",
+      "alt": "Qualidade, meio ambiente e SST convergem para processos compartilhados",
+      "visual": "Esquema de convergência das três disciplinas.",
+      "reference": "3.2 — Base de auditoria combinada na edição 2018; atualização 2026: [CONFIRMAR NA NORMA COMPLETA].",
+      "number": 2,
+      "wordCount": 94,
+      "module": 1,
+      "kind": "reading"
+    },
+    {
+      "title": "Estrutura comum, aplicação específica",
+      "subtitle": "Como percorrer as cláusulas 4 a 10",
+      "body": "Contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria organizam a leitura das normas de gestão. Essa organização facilita montar uma trilha integrada, mas não torna todas as exigências equivalentes. Em cada processo, identifique o resultado pretendido e a particularidade de cada disciplina. A correspondência detalhada das edições 2026 exige o texto completo: [CONFIRMAR NA NORMA COMPLETA].",
+      "tip": "Não use a semelhança dos títulos como prova de que um único controle atende a todas as normas.",
+      "image": "03-estrutura-harmonizada.svg",
+      "alt": "Sete blocos da estrutura de gestão numerados de quatro a dez",
+      "visual": "Mapa vertical das cláusulas 4 a 10.",
+      "reference": "4 a 10 — Estrutura verificada na edição 2018 de SST; correspondência final 2026 pendente.",
+      "number": 3,
+      "wordCount": 98,
+      "module": 1,
+      "kind": "reading"
+    },
+    {
+      "title": "Qual documento pode sustentar a conclusão?",
+      "subtitle": "Edição, status e disponibilidade",
+      "body": "As edições ISO 9001:2026, ISO 14001:2026 e ISO 19011:2026 são referências do programa; seus textos finais não estão disponíveis nos anexos: [CONFIRMAR NA NORMA COMPLETA]. O arquivo ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar] é uma amostra de 15 páginas. Ele permite examinar somente o conteúdo recebido. Datas, transição e diferenças ainda não comprovadas não serão tratadas como requisitos confirmados.",
+      "tip": "Uma capa ou um sumário não substitui a leitura do requisito. Separe propostas de revisão dos critérios vigentes.",
+      "image": "04-controle-das-fontes.svg",
+      "alt": "Quadro com quatro referências e situação dos respectivos anexos",
+      "visual": "Painel de controle das fontes recebidas.",
+      "reference": "Identificação dos arquivos; cláusulas ausentes: [CONFIRMAR NA NORMA COMPLETA].",
+      "number": 4,
+      "wordCount": 93,
+      "module": 1,
+      "kind": "reading"
+    },
+    {
+      "title": "Requisito de gestão e diretriz de auditoria",
+      "subtitle": "Critério não é a mesma coisa que método",
+      "body": "A obrigação de realizar auditorias internas deve ser verificada no requisito aplicável da norma de gestão. A norma de auditoria orienta como organizar e conduzir o trabalho. Uma recomendação metodológica não se transforma automaticamente em obrigação para o auditado. Quando um método é adotado em procedimento interno ou contrato, esse compromisso também pode integrar o critério aplicável. A redação da edição 2026 permanece [CONFIRMAR NA NORMA COMPLETA].",
+      "tip": "Ao redigir uma constatação, identifique a origem da obrigação. Não atribua à diretriz uma exigência que ela não estabelece.",
+      "image": "05-requisito-diretriz.svg",
+      "alt": "Dois campos distinguem critério de atendimento e orientação metodológica",
+      "visual": "Quadro comparativo entre requisito e diretriz.",
+      "reference": "9.2 — Base da edição 2018 de SST; 1 — Escopo da diretriz de auditoria de 2018.",
+      "number": 5,
+      "wordCount": 109,
+      "module": 1,
+      "kind": "reading"
+    },
+    {
+      "title": "Auditoria combinada e integrada",
+      "subtitle": "Coletar em conjunto, concluir com rastreabilidade",
+      "body": "Uma auditoria pode examinar, em conjunto, sistemas de diferentes disciplinas. Quando esses sistemas fazem parte de um SGI, a investigação acompanha processos e interfaces compartilhados. Uma evidência pode ser útil a mais de um critério, desde que essa relação seja demonstrada. Auditoria conjunta é outro conceito: Envolve mais de uma organização auditora. Não confunda integração dos sistemas com composição da equipe.",
+      "tip": "Registre a qual critério cada evidência responde; não replique a mesma conclusão nas três disciplinas sem verificar sua aplicabilidade.",
+      "image": "06-auditoria-combinada.svg",
+      "alt": "Três trilhas ligam critérios, evidências e conclusões próprias",
+      "visual": "Trilhas paralelas de uma auditoria combinada.",
+      "reference": "3.2 e 3.3 — Base da diretriz de auditoria de 2018; edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
+      "number": 6,
+      "wordCount": 103,
+      "module": 1,
+      "kind": "reading"
+    },
+    {
+      "title": "Quem audita e para qual finalidade?",
+      "subtitle": "Auditorias de 1ª, 2ª e 3ª parte",
+      "body": "Na auditoria de primeira parte, a própria organização, ou alguém em seu nome, avalia seu sistema. Na segunda parte, um cliente ou outra parte interessada pode examinar um fornecedor. Na terceira parte, uma organização independente conduz a avaliação, por exemplo para certificação. Uma auditoria interna não emite certificação do sistema. O tipo de auditoria depende da relação entre as partes, e não somente do vínculo empregatício do auditor.",
+      "tip": "Confirme a finalidade e quem representa quem antes de definir o tipo de auditoria.",
+      "image": "07-tipos-de-auditoria.svg",
+      "alt": "Três cartões mostram auditoria própria, de cliente e independente",
+      "visual": "Mapa das relações entre as partes.",
+      "reference": "3.1 — Base da diretriz de auditoria de 2018; alterações de 2026: [CONFIRMAR NA NORMA COMPLETA].",
+      "number": 7,
+      "wordCount": 104,
+      "module": 1,
+      "kind": "reading"
+    },
+    {
+      "title": "Antes de concluir, investigue",
+      "subtitle": "Aplicação em um processo offshore fictício",
+      "body": "A Atlântica Serviços compra um produto de limpeza. O fornecedor declara conformidade com a especificação, mas resíduos e exposição ocupacional não foram avaliados. Antes de concluir, quais critérios você confirmaria? Quais registros, entrevistas e observações verificaria?",
+      "tip": "Separe o fato observado, a informação que falta e a conclusão que a evidência realmente permite sustentar.",
+      "image": "08-verificacao-offshore.jpg",
+      "alt": "Profissionais offshore conferem registros e equipamento com macacões vermelhos e laranjas e EPIs",
+      "visual": "Fotografia ilustrativa de verificação de registros.",
+      "reference": "Exercício didático sem nota e sem classificação normativa antecipada.",
+      "activity": true,
+      "number": 8,
+      "wordCount": 68,
+      "module": 1,
+      "kind": "reading"
+    }
+  ],
+  "plannedPages": 110,
+  "publishedModules": 6,
+  "totalModules": 6,
+  "modules": [
+    {
+      "id": 1,
+      "title": "Contexto e referências",
+      "start": 1,
+      "end": 8,
+      "pages": 8,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 2,
+      "title": "Interpretação integrada",
+      "start": 9,
+      "end": 46,
+      "pages": 38,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 3,
+      "title": "Comparação entre edições",
+      "start": 47,
+      "end": 64,
+      "pages": 18,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 4,
+      "title": "Auditoria na prática",
+      "start": 65,
+      "end": 86,
+      "pages": 22,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 5,
+      "title": "Estudos de caso",
+      "start": 87,
+      "end": 98,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 6,
+      "title": "Fixação e consulta",
+      "start": 99,
+      "end": 110,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Integrar um sistema significa eliminar particularidades?",
+      "options": [
+        "Sim, um único critério substitui todos.",
+        "Não, processos podem ser comuns e critérios específicos continuam aplicáveis.",
+        "Sim, se a direção aprovar."
+      ],
+      "answer": 1,
+      "why": "A integração compartilha rotinas e preserva particularidades pertinentes."
+    },
+    {
+      "q": "O tipo de auditoria depende principalmente de quê?",
+      "options": [
+        "Da relação entre as partes e da finalidade.",
+        "Do tamanho da empresa.",
+        "Da duração da entrevista."
+      ],
+      "answer": 0,
+      "why": "Primeira, segunda e terceira parte distinguem relações e finalidades."
+    },
+    {
+      "q": "Qual abordagem distingue expectativa de obrigação?",
+      "options": [
+        "Tratar todas como obrigatórias.",
+        "Ignorar expectativas externas.",
+        "Verificar pertinência, aplicabilidade e compromissos aceitos."
+      ],
+      "answer": 2,
+      "why": "Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado."
+    },
+    {
+      "q": "Uma lista de presença prova competência?",
+      "options": [
+        "Sempre.",
+        "Não, isoladamente.",
+        "Apenas quando digital."
+      ],
+      "answer": 1,
+      "why": "Participação e capacidade demonstrada são evidências diferentes."
+    },
+    {
+      "q": "Uma licença válida comprova atendimento a todas as condições?",
+      "options": [
+        "Sim.",
+        "Somente se impressa.",
+        "Não; as condições aplicáveis precisam ser avaliadas."
+      ],
+      "answer": 2,
+      "why": "Licenciamento e avaliação do atendimento não são equivalentes."
+    },
+    {
+      "q": "Qual trilha apoia a análise de mudança?",
+      "options": [
+        "Efeitos, responsabilidades e controles pertinentes.",
+        "Somente custo da compra.",
+        "Apenas a data da alteração."
+      ],
+      "answer": 0,
+      "why": "A análise deve considerar os efeitos sobre resultados e controles aplicáveis."
+    },
+    {
+      "q": "O que sustenta uma constatação?",
+      "options": [
+        "Opinião e experiência pessoal.",
+        "Critério, evidência e conclusão coerente.",
+        "Número de pessoas entrevistadas."
+      ],
+      "answer": 1,
+      "why": "A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável."
+    },
+    {
+      "q": "Uma entrevista sem confirmação permite o quê?",
+      "options": [
+        "Concluir automaticamente conformidade.",
+        "Encerrar a auditoria.",
+        "Iniciar uma trilha e buscar outras evidências pertinentes."
+      ],
+      "answer": 2,
+      "why": "Relatos devem ser avaliados em contexto e conforme sua verificabilidade."
+    },
+    {
+      "q": "Qual cuidado é essencial na amostragem?",
+      "options": [
+        "Reconhecer seus limites.",
+        "Garantir ausência absoluta de falhas.",
+        "Examinar somente o registro mais recente."
+      ],
+      "answer": 0,
+      "why": "Amostragem não elimina a incerteza e precisa ser coerente com o objetivo."
+    },
+    {
+      "q": "Como tratar uma limitação remota?",
+      "options": [
+        "Ignorá-la.",
+        "Registrar seu efeito e avaliar complementação.",
+        "Transformá-la sempre em não conformidade."
+      ],
+      "answer": 1,
+      "why": "Falta de acesso pode limitar a conclusão e exigir outro método."
+    },
+    {
+      "q": "A orientação do DIS é automaticamente critério vigente?",
+      "options": [
+        "Sim.",
+        "Sim, se estiver no sumário.",
+        "Não; proposta e requisito aplicável devem ser separados."
+      ],
+      "answer": 2,
+      "why": "ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável."
+    },
+    {
+      "q": "Concluir uma ação demonstra eficácia?",
+      "options": [
+        "Não, é preciso verificar o resultado pertinente.",
+        "Sempre.",
+        "Somente com assinatura da direção."
+      ],
+      "answer": 0,
+      "why": "Implementação e efeito da ação são etapas diferentes de verificação."
+    }
+  ],
+  "status": "Manuscrito completo para revisão. Textos finais 2026 e validação acadêmica e financeira pendentes.",
+  "releaseApproved": false,
+  "version": "sgi-flipbook-110-v1"
+}

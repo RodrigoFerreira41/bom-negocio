@@ -1,0 +1,23 @@
+name: Preparar e-mail de atendimento
+on:
+  push:
+    branches: [main]
+    paths: [scripts/support-email.mjs, .github/workflows/support-email.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: node scripts/support-email.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          SUPPORT_EMAIL_DESTINATION: ${{ secrets.SUPPORT_EMAIL_DESTINATION }}

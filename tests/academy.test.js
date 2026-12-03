@@ -38,11 +38,14 @@ test('planned catalog preserves all 45 consecutive dates and distinct commercial
   const audit=catalog.courses.find(c=>c.id==='sgi-integrado');
   assert.equal(audit.commercialModel,'paid_included');assert.equal(audit.priceCents,49900);assert.equal(audit.certificatePriceCents,0);
   assert.deepEqual(academyPolicy.plans.map(p=>p.name),['Bronze','Prata','Ouro']);
-  assert(academyPolicy.plans.every(p=>p.monthlyPriceCents===9900&&p.purchaseEnabled===false));
+  assert.deepEqual(academyPolicy.plans.map(p=>p.totalPriceCents),[14999,77994,119988]);
+  assert(academyPolicy.plans.every(p=>p.totalPriceCents===p.monthlyPriceCents*p.accessMonths&&p.purchaseEnabled===false));
+  assert.deepEqual(academyPolicy.plans.map(p=>p.auditorIncluded),[false,true,true]);
+  assert.equal(academyPolicy.plans[0].blocked,true);
   assert.equal(academyPolicy.bundle.purchaseEnabled,false);
   assert.deepEqual(academyPolicy.plans.map(p=>p.accessMonths),[1,6,12]);
-  assert.equal(academyPolicy.loyaltyMonthlyPriceCents,9900);
-  assert(academyPolicy.plans.every(p=>p.automaticRenewal===null&&p.upfrontPayment===null));
+  assert.equal(academyPolicy.loyaltyMonthlyPriceCents,null);
+  assert(academyPolicy.plans.every(p=>p.automaticRenewal===false&&p.upfrontPayment===true));
 });
 test('planned course or wrong edition cannot silently create an SGI pilot enrollment',async()=>{
   const e=env(),p=await register(e,'aluno-calendario');

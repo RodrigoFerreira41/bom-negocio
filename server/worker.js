@@ -169,6 +169,7 @@ export default {
     const path=new URL(request.url).pathname;
     try{
       if(path==='/api'||path.startsWith('/api/'))return await api(request,env,ctx);
+      if(/^\/academia\/sgi-2026\/(?:course\.json|modulo[1-6]-revisao\.(?:json|pdf)|curso-completo-revisao\.pdf)$/.test(path)){const person=authReady(env)?await sessionUser(request,env):null;if(!person)return reply({error:'Entre na conta administrativa para revisar o manuscrito completo.'},401);if(!admin(person,env))return reply({error:'Manuscrito em revisão. Acesso comercial ainda não liberado.'},403);}
       const response=await env.ASSETS.fetch(request);return new Response(response.body,{status:response.status,statusText:response.statusText,headers:secureHeaders(new Headers(response.headers))});
     }catch(error){return reply({error:error instanceof ApiError?error.message:'Serviço temporariamente indisponível. Tente novamente mais tarde.'},error instanceof ApiError?error.status:503);}
   }

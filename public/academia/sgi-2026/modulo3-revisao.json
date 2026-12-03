@@ -1,0 +1,609 @@
+{
+  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "pages": [
+    {
+      "number": 47,
+      "module": 3,
+      "title": "ISO 9001 — Termos e referências",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 9001, Termos e referências, Impacto na auditoria.",
+      "alt": "ISO 9001 — Termos e referências - ISO 9001, Termos e referências, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 9001",
+        "Termos e referências",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Termos e referências",
+        "before": "Termos remetidos à referência normativa.",
+        "after": "Cláusula 3 e relação com ISO 9000. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "047-diagrama.svg"
+    },
+    {
+      "number": 48,
+      "module": 3,
+      "title": "ISO 9001 — Cultura e ética",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 9001, Cultura e ética, Impacto na auditoria.",
+      "alt": "ISO 9001 — Cultura e ética - ISO 9001, Cultura e ética, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 9001",
+        "Cultura e ética",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Cultura e ética",
+        "before": "Liderança, ambiente e conscientização já sustentam a gestão.",
+        "after": "Alcance e localização dos acréscimos informados. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "048-diagrama.svg"
+    },
+    {
+      "number": 49,
+      "module": 3,
+      "title": "ISO 9001 — Riscos e mudanças",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 9001, Riscos e mudanças, Impacto na auditoria.",
+      "alt": "ISO 9001 — Riscos e mudanças - ISO 9001, Riscos e mudanças, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 9001",
+        "Riscos e mudanças",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Riscos e mudanças",
+        "before": "6.1 trata riscos e oportunidades; 6.3 trata mudanças.",
+        "after": "Separação 6.1.1 a 6.1.3, anexos e ISO 9002. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "049-diagrama.svg"
+    },
+    {
+      "number": 50,
+      "module": 3,
+      "title": "Análise crítica — ISO 9001",
+      "subtitle": "Comparação entre edições",
+      "body": "Uma nova organização pode facilitar a leitura sem modificar a obrigação. Também pode criar ambiguidade quando títulos semelhantes escondem alcances diferentes. Examine quais conceitos foram esclarecidos, qual decisão mudou e qual evidência passa a ser pertinente. Para esta referência, o texto integral de 2026 não foi recebido: [CONFIRMAR NA NORMA COMPLETA].",
+      "tip": "Não transforme expectativa de revisão em constatação normativa.",
+      "reference": "Análise metodológica das fontes disponíveis.",
+      "visual": "Esquema didático: Clareza, Ambiguidade, Aplicação.",
+      "alt": "Análise crítica — ISO 9001 - Clareza, Ambiguidade, Aplicação",
+      "kind": "reading",
+      "labels": [
+        "Clareza",
+        "Ambiguidade",
+        "Aplicação"
+      ],
+      "wordCount": 69,
+      "image": "050-diagrama.svg"
+    },
+    {
+      "number": 51,
+      "module": 3,
+      "title": "ISO 14001 — Riscos e planejamento",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 14001, Riscos e planejamento, Impacto na auditoria.",
+      "alt": "ISO 14001 — Riscos e planejamento - ISO 14001, Riscos e planejamento, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 14001",
+        "Riscos e planejamento",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Riscos e planejamento",
+        "before": "6.1.4 organiza planejamento de ações.",
+        "after": "Correspondência com 6.1.4 e 6.1.5 informadas. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "051-diagrama.svg"
+    },
+    {
+      "number": 52,
+      "module": 3,
+      "title": "ISO 14001 — Avaliação de atendimento",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 14001, Avaliação de atendimento, Impacto na auditoria.",
+      "alt": "ISO 14001 — Avaliação de atendimento - ISO 14001, Avaliação de atendimento, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 14001",
+        "Avaliação de atendimento",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Avaliação de atendimento",
+        "before": "9.1.2 trata atendimento às obrigações aplicáveis.",
+        "after": "Mudança de título e eventual alteração de conteúdo. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "052-diagrama.svg"
+    },
+    {
+      "number": 53,
+      "module": 3,
+      "title": "ISO 14001 — Estrutura da melhoria",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 14001, Estrutura da melhoria, Impacto na auditoria.",
+      "alt": "ISO 14001 — Estrutura da melhoria - ISO 14001, Estrutura da melhoria, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 14001",
+        "Estrutura da melhoria",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Estrutura da melhoria",
+        "before": "10.2 trata não conformidade; 10.3 trata melhoria.",
+        "after": "Conteúdo e correspondência da reorganização informada. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "053-diagrama.svg"
+    },
+    {
+      "number": 54,
+      "module": 3,
+      "title": "Análise crítica — ISO 14001",
+      "subtitle": "Comparação entre edições",
+      "body": "Uma nova organização pode facilitar a leitura sem modificar a obrigação. Também pode criar ambiguidade quando títulos semelhantes escondem alcances diferentes. Examine quais conceitos foram esclarecidos, qual decisão mudou e qual evidência passa a ser pertinente. Para esta referência, o texto integral de 2026 não foi recebido: [CONFIRMAR NA NORMA COMPLETA].",
+      "tip": "Não transforme expectativa de revisão em constatação normativa.",
+      "reference": "Análise metodológica das fontes disponíveis.",
+      "visual": "Esquema didático: Clareza, Ambiguidade, Aplicação.",
+      "alt": "Análise crítica — ISO 14001 - Clareza, Ambiguidade, Aplicação",
+      "kind": "reading",
+      "labels": [
+        "Clareza",
+        "Ambiguidade",
+        "Aplicação"
+      ],
+      "wordCount": 69,
+      "image": "054-diagrama.svg"
+    },
+    {
+      "number": 55,
+      "module": 3,
+      "title": "ISO/DIS 45001 — Saúde e retorno",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível. [RASCUNHO DIS – pode mudar].",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO/DIS 45001, Saúde e retorno, Impacto na auditoria.",
+      "alt": "ISO/DIS 45001 — Saúde e retorno - ISO/DIS 45001, Saúde e retorno, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO/DIS 45001",
+        "Saúde e retorno",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Saúde e retorno",
+        "before": "A base 2018 aborda lesões, agravos e controle de riscos.",
+        "after": "Títulos de saúde ocupacional e retorno aparecem no sumário recebido. [CONFIRMAR NA NORMA COMPLETA]. [RASCUNHO DIS – pode mudar].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 55,
+      "image": "055-diagrama.svg"
+    },
+    {
+      "number": 56,
+      "module": 3,
+      "title": "ISO/DIS 45001 — Mudanças e fornecimentos",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível. [RASCUNHO DIS – pode mudar].",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO/DIS 45001, Mudanças e fornecimentos, Impacto na auditoria.",
+      "alt": "ISO/DIS 45001 — Mudanças e fornecimentos - ISO/DIS 45001, Mudanças e fornecimentos, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO/DIS 45001",
+        "Mudanças e fornecimentos",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Mudanças e fornecimentos",
+        "before": "8.1.3 trata mudança; 8.1.4 trata aquisição.",
+        "after": "Correspondências propostas em 6.3 e 8.1.3 a 8.1.6. [CONFIRMAR NA NORMA COMPLETA]. [RASCUNHO DIS – pode mudar].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 55,
+      "image": "056-diagrama.svg"
+    },
+    {
+      "number": 57,
+      "module": 3,
+      "title": "ISO/DIS 45001 — Incidentes e melhoria",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível. [RASCUNHO DIS – pode mudar].",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO/DIS 45001, Incidentes e melhoria, Impacto na auditoria.",
+      "alt": "ISO/DIS 45001 — Incidentes e melhoria - ISO/DIS 45001, Incidentes e melhoria, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO/DIS 45001",
+        "Incidentes e melhoria",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Incidentes e melhoria",
+        "before": "10.2 inclui incidentes; 10.3 trata melhoria.",
+        "after": "Localização dos requisitos de incidente e extensão do Anexo A. [CONFIRMAR NA NORMA COMPLETA]. [RASCUNHO DIS – pode mudar].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 55,
+      "image": "057-diagrama.svg"
+    },
+    {
+      "number": 58,
+      "module": 3,
+      "title": "Análise crítica — ISO/DIS 45001",
+      "subtitle": "Comparação entre edições",
+      "body": "Uma nova organização pode facilitar a leitura sem modificar a obrigação. Também pode criar ambiguidade quando títulos semelhantes escondem alcances diferentes. Examine quais conceitos foram esclarecidos, qual decisão mudou e qual evidência passa a ser pertinente. Para esta referência, o texto integral de 2026 não foi recebido: [CONFIRMAR NA NORMA COMPLETA]. [RASCUNHO DIS – pode mudar].",
+      "tip": "Não transforme expectativa de revisão em constatação normativa.",
+      "reference": "Análise metodológica das fontes disponíveis.",
+      "visual": "Esquema didático: Clareza, Ambiguidade, Aplicação.",
+      "alt": "Análise crítica — ISO/DIS 45001 - Clareza, Ambiguidade, Aplicação",
+      "kind": "reading",
+      "labels": [
+        "Clareza",
+        "Ambiguidade",
+        "Aplicação"
+      ],
+      "wordCount": 74,
+      "image": "058-diagrama.svg"
+    },
+    {
+      "number": 59,
+      "module": 3,
+      "title": "ISO 19011 — Princípios e programa",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 19011, Princípios e programa, Impacto na auditoria.",
+      "alt": "ISO 19011 — Princípios e programa - ISO 19011, Princípios e programa, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 19011",
+        "Princípios e programa",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Princípios e programa",
+        "before": "2018 orienta princípios, programa e seus riscos.",
+        "after": "Texto final 2026 não recebido. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "059-diagrama.svg"
+    },
+    {
+      "number": 60,
+      "module": 3,
+      "title": "ISO 19011 — Condução e competência",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 19011, Condução e competência, Impacto na auditoria.",
+      "alt": "ISO 19011 — Condução e competência - ISO 19011, Condução e competência, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 19011",
+        "Condução e competência",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Condução e competência",
+        "before": "2018 orienta planejamento, condução e competência.",
+        "after": "Comparação depende da leitura integral das duas edições. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 50,
+      "image": "060-diagrama.svg"
+    },
+    {
+      "number": 61,
+      "module": 3,
+      "title": "ISO 19011 — Auditoria remota e anexos",
+      "subtitle": "Comparação entre edições",
+      "body": "Compare redação e finalidade antes de classificar uma diferença. A classificação INCLUÍDO, ALTERADO ou REMOVIDO permanece pendente quando o texto novo não está disponível.",
+      "tip": "Ausência de título não comprova retirada de uma obrigação.",
+      "reference": "Referência por cláusula: [CONFIRMAR NA NORMA COMPLETA].",
+      "visual": "Esquema didático: ISO 19011, Auditoria remota e anexos, Impacto na auditoria.",
+      "alt": "ISO 19011 — Auditoria remota e anexos - ISO 19011, Auditoria remota e anexos, Impacto na auditoria",
+      "kind": "reading",
+      "labels": [
+        "ISO 19011",
+        "Auditoria remota e anexos",
+        "Impacto na auditoria"
+      ],
+      "comparison": {
+        "theme": "Auditoria remota e anexos",
+        "before": "A orientação 2018 já considera ambientes virtuais.",
+        "after": "Não anunciar o tema como inteiramente novo sem comparar. [CONFIRMAR NA NORMA COMPLETA].",
+        "classification": "[CONFIRMAR NA NORMA COMPLETA]",
+        "impact": "Rastrear o critério e atualizar a trilha somente após conferir o texto."
+      },
+      "wordCount": 51,
+      "image": "061-diagrama.svg"
+    },
+    {
+      "number": 62,
+      "module": 3,
+      "title": "Análise crítica — ISO 19011",
+      "subtitle": "Comparação entre edições",
+      "body": "Uma nova organização pode facilitar a leitura sem modificar a obrigação. Também pode criar ambiguidade quando títulos semelhantes escondem alcances diferentes. Examine quais conceitos foram esclarecidos, qual decisão mudou e qual evidência passa a ser pertinente. Para esta referência, o texto integral de 2026 não foi recebido: [CONFIRMAR NA NORMA COMPLETA].",
+      "tip": "Não transforme expectativa de revisão em constatação normativa.",
+      "reference": "Análise metodológica das fontes disponíveis.",
+      "visual": "Esquema didático: Clareza, Ambiguidade, Aplicação.",
+      "alt": "Análise crítica — ISO 19011 - Clareza, Ambiguidade, Aplicação",
+      "kind": "reading",
+      "labels": [
+        "Clareza",
+        "Ambiguidade",
+        "Aplicação"
+      ],
+      "wordCount": 69,
+      "image": "062-diagrama.svg"
+    },
+    {
+      "number": 63,
+      "module": 3,
+      "title": "O que pode ser feito agora",
+      "subtitle": "Comparação entre edições",
+      "body": "Organize inventário de documentos, critérios utilizados, responsabilidades e interfaces. Identifique onde uma alteração normativa, se confirmada, afetaria procedimentos, competência ou evidências. Essa preparação não exige declarar uma transição concluída. Os requisitos finais ausentes permanecem [CONFIRMAR NA NORMA COMPLETA].",
+      "tip": "Registre a edição usada em cada auditoria.",
+      "reference": "Aplicação didática.",
+      "visual": "Esquema didático: Inventário, Impacto potencial, Conferência.",
+      "alt": "O que pode ser feito agora - Inventário, Impacto potencial, Conferência",
+      "kind": "reading",
+      "labels": [
+        "Inventário",
+        "Impacto potencial",
+        "Conferência"
+      ],
+      "wordCount": 53,
+      "image": "063-diagrama.svg"
+    },
+    {
+      "number": 64,
+      "module": 3,
+      "title": "O que precisa aguardar confirmação",
+      "subtitle": "Comparação entre edições",
+      "body": "Uma proposta de SST não substitui automaticamente o critério vigente. ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. Aguarde o texto aplicável para concluir a comparação de requisitos, prazos ou obrigações específicas. Nas demais referências 2026 ausentes, mantenha [CONFIRMAR NA NORMA COMPLETA].",
+      "tip": "Planejar a atualização é diferente de afirmar conformidade com uma edição não examinada.",
+      "reference": "Controle didático de referências.",
+      "visual": "Esquema didático: Proposta, Confirmação, Critério aplicável.",
+      "alt": "O que precisa aguardar confirmação - Proposta, Confirmação, Critério aplicável",
+      "kind": "reading",
+      "labels": [
+        "Proposta",
+        "Confirmação",
+        "Critério aplicável"
+      ],
+      "wordCount": 64,
+      "image": "064-diagrama.svg"
+    }
+  ],
+  "plannedPages": 110,
+  "publishedModules": 6,
+  "totalModules": 6,
+  "modules": [
+    {
+      "id": 1,
+      "title": "Contexto e referências",
+      "start": 1,
+      "end": 8,
+      "pages": 8,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 2,
+      "title": "Interpretação integrada",
+      "start": 9,
+      "end": 46,
+      "pages": 38,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 3,
+      "title": "Comparação entre edições",
+      "start": 47,
+      "end": 64,
+      "pages": 18,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 4,
+      "title": "Auditoria na prática",
+      "start": 65,
+      "end": 86,
+      "pages": 22,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 5,
+      "title": "Estudos de caso",
+      "start": 87,
+      "end": 98,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 6,
+      "title": "Fixação e consulta",
+      "start": 99,
+      "end": 110,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Integrar um sistema significa eliminar particularidades?",
+      "options": [
+        "Sim, um único critério substitui todos.",
+        "Não, processos podem ser comuns e critérios específicos continuam aplicáveis.",
+        "Sim, se a direção aprovar."
+      ],
+      "answer": 1,
+      "why": "A integração compartilha rotinas e preserva particularidades pertinentes."
+    },
+    {
+      "q": "O tipo de auditoria depende principalmente de quê?",
+      "options": [
+        "Da relação entre as partes e da finalidade.",
+        "Do tamanho da empresa.",
+        "Da duração da entrevista."
+      ],
+      "answer": 0,
+      "why": "Primeira, segunda e terceira parte distinguem relações e finalidades."
+    },
+    {
+      "q": "Qual abordagem distingue expectativa de obrigação?",
+      "options": [
+        "Tratar todas como obrigatórias.",
+        "Ignorar expectativas externas.",
+        "Verificar pertinência, aplicabilidade e compromissos aceitos."
+      ],
+      "answer": 2,
+      "why": "Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado."
+    },
+    {
+      "q": "Uma lista de presença prova competência?",
+      "options": [
+        "Sempre.",
+        "Não, isoladamente.",
+        "Apenas quando digital."
+      ],
+      "answer": 1,
+      "why": "Participação e capacidade demonstrada são evidências diferentes."
+    },
+    {
+      "q": "Uma licença válida comprova atendimento a todas as condições?",
+      "options": [
+        "Sim.",
+        "Somente se impressa.",
+        "Não; as condições aplicáveis precisam ser avaliadas."
+      ],
+      "answer": 2,
+      "why": "Licenciamento e avaliação do atendimento não são equivalentes."
+    },
+    {
+      "q": "Qual trilha apoia a análise de mudança?",
+      "options": [
+        "Efeitos, responsabilidades e controles pertinentes.",
+        "Somente custo da compra.",
+        "Apenas a data da alteração."
+      ],
+      "answer": 0,
+      "why": "A análise deve considerar os efeitos sobre resultados e controles aplicáveis."
+    },
+    {
+      "q": "O que sustenta uma constatação?",
+      "options": [
+        "Opinião e experiência pessoal.",
+        "Critério, evidência e conclusão coerente.",
+        "Número de pessoas entrevistadas."
+      ],
+      "answer": 1,
+      "why": "A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável."
+    },
+    {
+      "q": "Uma entrevista sem confirmação permite o quê?",
+      "options": [
+        "Concluir automaticamente conformidade.",
+        "Encerrar a auditoria.",
+        "Iniciar uma trilha e buscar outras evidências pertinentes."
+      ],
+      "answer": 2,
+      "why": "Relatos devem ser avaliados em contexto e conforme sua verificabilidade."
+    },
+    {
+      "q": "Qual cuidado é essencial na amostragem?",
+      "options": [
+        "Reconhecer seus limites.",
+        "Garantir ausência absoluta de falhas.",
+        "Examinar somente o registro mais recente."
+      ],
+      "answer": 0,
+      "why": "Amostragem não elimina a incerteza e precisa ser coerente com o objetivo."
+    },
+    {
+      "q": "Como tratar uma limitação remota?",
+      "options": [
+        "Ignorá-la.",
+        "Registrar seu efeito e avaliar complementação.",
+        "Transformá-la sempre em não conformidade."
+      ],
+      "answer": 1,
+      "why": "Falta de acesso pode limitar a conclusão e exigir outro método."
+    },
+    {
+      "q": "A orientação do DIS é automaticamente critério vigente?",
+      "options": [
+        "Sim.",
+        "Sim, se estiver no sumário.",
+        "Não; proposta e requisito aplicável devem ser separados."
+      ],
+      "answer": 2,
+      "why": "ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável."
+    },
+    {
+      "q": "Concluir uma ação demonstra eficácia?",
+      "options": [
+        "Não, é preciso verificar o resultado pertinente.",
+        "Sempre.",
+        "Somente com assinatura da direção."
+      ],
+      "answer": 0,
+      "why": "Implementação e efeito da ação são etapas diferentes de verificação."
+    }
+  ],
+  "status": "Manuscrito completo para revisão. Textos finais 2026 e validação acadêmica e financeira pendentes.",
+  "releaseApproved": false,
+  "version": "sgi-flipbook-110-v1"
+}
