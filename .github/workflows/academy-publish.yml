@@ -10,6 +10,7 @@ on:
       - server/academy.js
       - server/academy/**
       - server/worker.js
+      - server/identity.js
       - wrangler.jsonc
       - package.json
       - package-lock.json
