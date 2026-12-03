@@ -1,5 +1,5 @@
 export class CloudClient {
-  constructor(notify=()=>{},fetcher=fetch){this.notify=notify;this.fetcher=fetcher;this.user=null;this.config={authEnabled:false,registrationEnabled:false,providers:[]};this.revision=0;this.pending=null;this.running=null;this.timer=null;this.blocked=false;}
+  constructor(notify=()=>{},fetcher=(...args)=>globalThis.fetch(...args)){this.notify=notify;this.fetcher=fetcher;this.user=null;this.config={authEnabled:false,registrationEnabled:false,providers:[]};this.revision=0;this.pending=null;this.running=null;this.timer=null;this.blocked=false;}
   async api(path,options={}){
     let response;
     try{response=await this.fetcher('/api'+path,{credentials:'same-origin',...options,headers:{'Content-Type':'application/json',...options.headers},signal:options.signal||AbortSignal.timeout(65000)});}catch{throw new Error('Não foi possível acessar o servidor. Nenhuma repetição automática foi feita.');}
