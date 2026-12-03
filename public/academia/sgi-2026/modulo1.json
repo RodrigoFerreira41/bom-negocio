@@ -1,107 +1,763 @@
 {
-  "title": "Auditor Interno de SGI",
-  "module": "Contexto e referências",
-  "pages": [
+  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "plannedPages": 270,
+  "publishedModules": 17,
+  "totalModules": 17,
+  "modules": [
     {
-      "title": "Auditor Interno de SGI",
-      "subtitle": "Qualidade, Meio Ambiente e SST",
-      "body": "Neste módulo, você reconhecerá como processos de qualidade, meio ambiente e SST podem ser examinados de forma integrada. Aprenderá a distinguir requisito de orientação, identificar o tipo de auditoria e verificar a edição do documento usado como critério. A formação está organizada em seis módulos. Esta entrega contém somente o Módulo 1; os demais permanecem em preparação.",
-      "tip": "Antes de usar uma norma, confirme sua edição, seu status e a disponibilidade do texto aplicável.",
-      "image": "01-reuniao-offshore.jpg",
-      "alt": "Equipe offshore reunida, com macacões vermelhos ou laranjas e EPIs",
-      "visual": "Fotografia ilustrativa de reunião pré-tarefa.",
-      "reference": "Objetivos didáticos do módulo.",
-      "number": 1,
-      "wordCount": 82
+      "id": 1,
+      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "start": 1,
+      "end": 19,
+      "pages": 19,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/9001",
+      "syllabus": [
+        "Interpretação: ISO 9001:2026",
+        "4 · Contexto",
+        "5 · Liderança",
+        "6 · Planejamento",
+        "7 · Apoio",
+        "8 · Operação",
+        "9 · Avaliação de desempenho",
+        "10 · Melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 9001:2015 × ISO 9001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
-      "title": "O que significa integrar?",
-      "subtitle": "Um processo, diferentes resultados",
-      "body": "Uma aquisição pode afetar a conformidade do serviço, a geração de resíduos e a exposição ocupacional. O SGI permite coordenar responsabilidades, comunicação e controles. Integrar não significa apagar diferenças entre disciplinas. Ao seguir uma compra, o auditor pode aproveitar a mesma entrevista e os mesmos registros, mas precisa verificar quais critérios de qualidade, ambiente e SST realmente se aplicam.",
-      "tip": "Use uma trilha comum de investigação e mantenha rastreabilidade dos critérios de cada disciplina.",
-      "image": "02-integracao-processos.svg",
-      "alt": "Qualidade, meio ambiente e SST convergem para processos compartilhados",
-      "visual": "Esquema de convergência das três disciplinas.",
-      "reference": "3.2 — Base de auditoria combinada na edição 2018; atualização 2026: Texto integral em revisão técnica.",
-      "number": 2,
-      "wordCount": 94
+      "id": 2,
+      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "start": 20,
+      "end": 38,
+      "pages": 19,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/14001",
+      "syllabus": [
+        "Interpretação: ISO 14001:2026",
+        "4 · Contexto",
+        "5 · Liderança",
+        "6 · Aspectos e obrigações",
+        "7 · Apoio",
+        "8 · Operação e emergência",
+        "9 · Avaliação de conformidade",
+        "10 · Melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 14001:2015 × ISO 14001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
-      "title": "Estrutura comum, aplicação específica",
-      "subtitle": "Como percorrer as cláusulas 4 a 10",
-      "body": "Contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria organizam a leitura das normas de gestão. Essa organização facilita montar uma trilha integrada, mas não torna todas as exigências equivalentes. Em cada processo, identifique o resultado pretendido e a particularidade de cada disciplina. A correspondência detalhada das edições 2026 exige o texto completo: Texto integral em revisão técnica.",
-      "tip": "Não use a semelhança dos títulos como prova de que um único controle atende a todas as normas.",
-      "image": "03-estrutura-harmonizada.svg",
-      "alt": "Sete blocos da estrutura de gestão numerados de quatro a dez",
-      "visual": "Mapa vertical das cláusulas 4 a 10.",
-      "reference": "4 a 10 — Estrutura verificada na edição 2018 de SST; correspondência final 2026 pendente.",
-      "number": 3,
-      "wordCount": 98
+      "id": 3,
+      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "start": 39,
+      "end": 57,
+      "pages": 19,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/45001",
+      "syllabus": [
+        "Interpretação: ISO/DIS 45001:2026",
+        "4 · Contexto de SST",
+        "5 · Consulta e participação",
+        "6 · Perigos e riscos",
+        "7 · Competência e apoio",
+        "8 · Controles operacionais",
+        "9 · Avaliação e acompanhamento",
+        "10 · Incidentes e melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 45001:2018 × ISO/DIS 45001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
-      "title": "Qual documento pode sustentar a conclusão?",
-      "subtitle": "Edição, status e disponibilidade",
-      "body": "As edições ISO 9001:2026, ISO 14001:2026 e ISO 19011:2026 são referências do programa; seus textos finais não estão disponíveis nos anexos: Texto integral em revisão técnica. O arquivo ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar] é uma amostra de 15 páginas. Ele permite examinar somente o conteúdo recebido. Datas, transição e diferenças ainda não comprovadas não serão tratadas como requisitos confirmados.",
-      "tip": "Uma capa ou um sumário não substitui a leitura do requisito. Separe propostas de revisão dos critérios vigentes.",
-      "image": "04-controle-das-fontes.svg",
-      "alt": "Quadro com quatro referências e situação dos respectivos anexos",
-      "visual": "Painel de controle das fontes recebidas.",
-      "reference": "Identificação dos arquivos; cláusulas ausentes: Texto integral em revisão técnica.",
-      "number": 4,
-      "wordCount": 93
+      "id": 4,
+      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "start": 58,
+      "end": 76,
+      "pages": 19,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/19011",
+      "syllabus": [
+        "Interpretação: ISO 19011:2026",
+        "4 · Princípios de auditoria",
+        "5 · Programa de auditoria",
+        "6 · Início e preparação",
+        "6 · Coleta de evidências",
+        "6 · Constatações e conclusões",
+        "6 · Auditoria remota",
+        "7 · Competência do auditor",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 19011:2018 × ISO 19011:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ]
     },
     {
-      "title": "Requisito de gestão e diretriz de auditoria",
-      "subtitle": "Critério não é a mesma coisa que método",
-      "body": "A obrigação de realizar auditorias internas deve ser verificada no requisito aplicável da norma de gestão. A norma de auditoria orienta como organizar e conduzir o trabalho. Uma recomendação metodológica não se transforma automaticamente em obrigação para o auditado. Quando um método é adotado em procedimento interno ou contrato, esse compromisso também pode integrar o critério aplicável. A redação da edição 2026 permanece Texto integral em revisão técnica.",
-      "tip": "Ao redigir uma constatação, identifique a origem da obrigação. Não atribua à diretriz uma exigência que ela não estabelece.",
-      "image": "05-requisito-diretriz.svg",
-      "alt": "Dois campos distinguem critério de atendimento e orientação metodológica",
-      "visual": "Quadro comparativo entre requisito e diretriz.",
-      "reference": "9.2 — Base da edição 2018 de SST; 1 — Escopo da diretriz de auditoria de 2018.",
-      "number": 5,
-      "wordCount": 109
+      "id": 5,
+      "title": "Fundamentos, estrutura harmonizada e integração",
+      "start": 77,
+      "end": 86,
+      "pages": 10,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m1",
+      "syllabus": [
+        "Um sistema que funciona",
+        "Processos e PDCA",
+        "Contexto e partes interessadas",
+        "Integração sem perda de especificidade",
+        "Risco, resultado e evidência"
+      ],
+      "activity": {
+        "title": "Manutenção integrada de uma bomba",
+        "instructions": "A partir do cenário fictício, represente o serviço do pedido à entrega e indique um registro verificável para cada disciplina.",
+        "fields": [
+          "Objetivo",
+          "entrada",
+          "atividade",
+          "saída",
+          "responsável",
+          "interface",
+          "critério",
+          "evidência"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
-      "title": "Auditoria combinada e integrada",
-      "subtitle": "Coletar em conjunto, concluir com rastreabilidade",
-      "body": "Uma auditoria pode examinar, em conjunto, sistemas de diferentes disciplinas. Quando esses sistemas fazem parte de um SGI, a investigação acompanha processos e interfaces compartilhados. Uma evidência pode ser útil a mais de um critério, desde que essa relação seja demonstrada. Auditoria conjunta é outro conceito: Envolve mais de uma organização auditora. Não confunda integração dos sistemas com composição da equipe.",
-      "tip": "Registre a qual critério cada evidência responde; não replique a mesma conclusão nas três disciplinas sem verificar sua aplicabilidade.",
-      "image": "06-auditoria-combinada.svg",
-      "alt": "Três trilhas ligam critérios, evidências e conclusões próprias",
-      "visual": "Trilhas paralelas de uma auditoria combinada.",
-      "reference": "3.2 e 3.3 — Base da diretriz de auditoria de 2018; edição 2026: Texto integral em revisão técnica.",
-      "number": 6,
-      "wordCount": 103
+      "id": 6,
+      "title": "Qualidade: Interpretação aplicada",
+      "start": 87,
+      "end": 98,
+      "pages": 12,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m2",
+      "syllabus": [
+        "Compromisso e liderança",
+        "Requisitos do cliente",
+        "Planejamento e operação",
+        "Fornecedores e medição",
+        "Liberação e saída não conforme",
+        "Desempenho e melhoria"
+      ],
+      "activity": {
+        "title": "OS-104: Decisão de liberação",
+        "instructions": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
+        "fields": [
+          "Pedido",
+          "critério de aceitação",
+          "resultado",
+          "autorização",
+          "rastreabilidade e limitação"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
-      "title": "Quem audita e para qual finalidade?",
-      "subtitle": "Auditorias de 1ª, 2ª e 3ª parte",
-      "body": "Na auditoria de primeira parte, a própria organização, ou alguém em seu nome, avalia seu sistema. Na segunda parte, um cliente ou outra parte interessada pode examinar um fornecedor. Na terceira parte, uma organização independente conduz a avaliação, por exemplo para certificação. Uma auditoria interna não emite certificação do sistema. O tipo de auditoria depende da relação entre as partes, e não somente do vínculo empregatício do auditor.",
-      "tip": "Confirme a finalidade e quem representa quem antes de definir o tipo de auditoria.",
-      "image": "07-tipos-de-auditoria.svg",
-      "alt": "Três cartões mostram auditoria própria, de cliente e independente",
-      "visual": "Mapa das relações entre as partes.",
-      "reference": "3.1 — Base da diretriz de auditoria de 2018; alterações de 2026: Texto integral em revisão técnica.",
-      "number": 7,
-      "wordCount": 104
+      "id": 7,
+      "title": "Meio ambiente: Interpretação aplicada",
+      "start": 99,
+      "end": 110,
+      "pages": 12,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m3",
+      "syllabus": [
+        "Aspectos e impactos",
+        "Significância e ciclo de vida",
+        "Obrigações aplicáveis",
+        "Controle operacional",
+        "Emergências e mudanças",
+        "Desempenho ambiental"
+      ],
+      "activity": {
+        "title": "OBS-02: Armazenamento de óleo usado",
+        "instructions": "Descreva atividade, aspecto, impacto potencial, controle, observação e pergunta complementar.",
+        "fields": [
+          "Atividade",
+          "aspecto",
+          "impacto",
+          "condição operacional",
+          "critério",
+          "controle e evidência"
+        ],
+        "minimumCharacters": 160
+      }
     },
     {
-      "title": "Antes de concluir, investigue",
-      "subtitle": "Aplicação em um processo offshore fictício",
-      "body": "A Atlântica Serviços compra um produto de limpeza. O fornecedor declara conformidade com a especificação, mas resíduos e exposição ocupacional não foram avaliados. Antes de concluir, quais critérios você confirmaria? Quais registros, entrevistas e observações verificaria?",
-      "tip": "Separe o fato observado, a informação que falta e a conclusão que a evidência realmente permite sustentar.",
-      "image": "08-verificacao-offshore.jpg",
-      "alt": "Profissionais offshore conferem registros e equipamento com macacões vermelhos e laranjas e EPIs",
-      "visual": "Fotografia ilustrativa de verificação de registros.",
-      "reference": "Exercício didático sem nota e sem classificação normativa antecipada.",
-      "activity": true,
-      "number": 8,
-      "wordCount": 68
+      "id": 8,
+      "title": "Saúde e segurança do trabalho",
+      "start": 111,
+      "end": 122,
+      "pages": 12,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m4",
+      "syllabus": [
+        "Pessoas e participação",
+        "Perigos e riscos",
+        "Hierarquia de controles",
+        "Mudanças, terceiros e aquisições",
+        "Incidentes e emergências",
+        "Saúde, desempenho e confidencialidade"
+      ],
+      "activity": {
+        "title": "EB-17: Verificação antes da tarefa",
+        "instructions": "Escreva cinco perguntas abertas e indique uma condição para interromper a auditoria com segurança.",
+        "fields": [
+          "Fonte de perigo",
+          "exposição",
+          "controle",
+          "responsável",
+          "verificação e autorização"
+        ],
+        "minimumCharacters": 160
+      }
+    },
+    {
+      "id": 9,
+      "title": "Técnicas de auditoria: Planejamento e execução",
+      "start": 123,
+      "end": 142,
+      "pages": 20,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m5",
+      "syllabus": [
+        "Programa versus plano",
+        "Escopo e critérios",
+        "Equipe e imparcialidade",
+        "Amostragem e riscos da auditoria",
+        "Remota e híbrida",
+        "Abertura",
+        "Entrevista útil",
+        "Trilhas e triangulação",
+        "Constatação bem escrita",
+        "Conformidade e oportunidades"
+      ],
+      "activity": {
+        "title": "Um dia de auditoria na oficina",
+        "instructions": "Monte agenda com horário, processo, critério, amostra, interlocutor e riscos da auditoria.",
+        "fields": [
+          "Objetivo",
+          "escopo",
+          "critério",
+          "amostra",
+          "agenda",
+          "equipe",
+          "método e limitações"
+        ],
+        "minimumCharacters": 160
+      }
+    },
+    {
+      "id": 10,
+      "title": "Constatações, causas e relatório",
+      "start": 143,
+      "end": 152,
+      "pages": 10,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m6",
+      "syllabus": [
+        "Encerramento e relatório",
+        "Correção e ação corretiva",
+        "Análise de causas",
+        "Plano de ação",
+        "Eficácia"
+      ],
+      "activity": {
+        "title": "Da constatação à eficácia",
+        "instructions": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+        "fields": [
+          "Critério",
+          "fato",
+          "lacuna",
+          "extensão",
+          "correção",
+          "causa demonstrada",
+          "ação",
+          "prazo e eficácia"
+        ],
+        "minimumCharacters": 160
+      }
+    },
+    {
+      "id": 11,
+      "title": "Laboratório integrado e avaliação",
+      "start": 153,
+      "end": 160,
+      "pages": 8,
+      "status": "Módulo original preservado na íntegra",
+      "originModuleId": "m7",
+      "syllabus": [
+        "Preparação do laboratório",
+        "Execução simulada",
+        "Entregas e defesa",
+        "Revisão do exercício"
+      ],
+      "activity": {
+        "title": "Atlântica Serviços Integrados",
+        "instructions": "Entregue plano, cinco perguntas, três registros de evidência, duas constatações, uma dúvida fundamentada e relatório limitado ao escopo.",
+        "fields": [
+          "Plano",
+          "amostra",
+          "entrevistas",
+          "evidências",
+          "constatações",
+          "limites",
+          "relatório e acompanhamento"
+        ],
+        "minimumCharacters": 160
+      }
+    },
+    {
+      "id": 12,
+      "title": "Contexto e referências",
+      "start": 161,
+      "end": 168,
+      "pages": 8,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Auditor Interno de SGI",
+        "O que significa integrar?",
+        "Estrutura comum, aplicação específica",
+        "Qual documento pode sustentar a conclusão?",
+        "Requisito de gestão e diretriz de auditoria",
+        "Auditoria combinada e integrada",
+        "Quem audita e para qual finalidade?",
+        "Antes de concluir, investigue"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Interpretação integrada",
+      "start": 169,
+      "end": 206,
+      "pages": 38,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Contexto",
+        "Partes interessadas",
+        "Escopo do SGI",
+        "Processos e interfaces",
+        "Comprometimento da liderança",
+        "Políticas do sistema",
+        "Papéis e autoridades",
+        "Consulta e participação",
+        "Riscos e oportunidades",
+        "Aspectos e impactos ambientais",
+        "Obrigações de conformidade",
+        "Perigos e riscos de SST",
+        "Planejamento das ações",
+        "Objetivos e indicadores",
+        "Planejamento de mudanças",
+        "Recursos necessários",
+        "Competência",
+        "Conscientização",
+        "Comunicação",
+        "Informação documentada",
+        "Planejamento operacional",
+        "Requisitos de produtos e serviços",
+        "Projeto e desenvolvimento",
+        "Provedores externos",
+        "Produção e prestação do serviço",
+        "Liberação e saídas não conformes",
+        "Ciclo de vida e controle ambiental",
+        "Preparação para emergências",
+        "Hierarquia e controle de perigos",
+        "Contratadas e temas da revisão",
+        "Monitoramento e medição",
+        "Satisfação do cliente",
+        "Avaliação de conformidade ambiental",
+        "Auditoria interna",
+        "Análise crítica pela direção",
+        "Não conformidade e ação corretiva",
+        "Incidentes e investigação",
+        "Melhoria contínua"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Comparação entre edições",
+      "start": 207,
+      "end": 224,
+      "pages": 18,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "ISO 9001 — Termos e referências",
+        "ISO 9001 — Cultura e ética",
+        "ISO 9001 — Riscos e mudanças",
+        "Análise crítica — ISO 9001",
+        "ISO 14001 — Riscos e planejamento",
+        "ISO 14001 — Avaliação de atendimento",
+        "ISO 14001 — Estrutura da melhoria",
+        "Análise crítica — ISO 14001",
+        "ISO/DIS 45001 — Saúde e retorno",
+        "ISO/DIS 45001 — Mudanças e fornecimentos",
+        "ISO/DIS 45001 — Incidentes e melhoria",
+        "Análise crítica — ISO/DIS 45001",
+        "ISO 19011 — Princípios e programa",
+        "ISO 19011 — Condução e competência",
+        "ISO 19011 — Auditoria remota e anexos",
+        "Análise crítica — ISO 19011",
+        "O que pode ser feito agora",
+        "O que precisa aguardar confirmação"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Auditoria na prática",
+      "start": 225,
+      "end": 246,
+      "pages": 22,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Princípios que sustentam a auditoria",
+        "Ética e confidencialidade na condução",
+        "Objetivos do programa",
+        "Riscos e oportunidades do programa",
+        "Recursos e extensão do programa",
+        "Competência do auditor",
+        "Avaliação e independência",
+        "Iniciar a auditoria",
+        "Preparar a auditoria",
+        "Montar o plano integrado",
+        "Lista de verificação combinada",
+        "Reunião de abertura",
+        "Entrevistas com gestores e trabalhadores",
+        "Coleta e verificação de evidências",
+        "Amostragem e limites",
+        "Redigir constatações",
+        "Concluir e encerrar",
+        "Relatório e acompanhamento",
+        "Quando a auditoria remota é viável?",
+        "Verificar evidências digitais",
+        "Conduzir entrevistas a distância",
+        "Decidir sobre limitações remotas"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Estudos de caso",
+      "start": 247,
+      "end": 258,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Caso 1 — Riscos e oportunidades no SGI",
+        "Caso 1 — Registros e entrevista",
+        "Caso 1 — Gabarito comentado",
+        "Caso 2 — Mudança no processo",
+        "Caso 2 — Registros e entrevista",
+        "Caso 2 — Gabarito comentado",
+        "Caso 3 — Conformidade ambiental em auditoria remota",
+        "Caso 3 — Registros e entrevista",
+        "Caso 3 — Gabarito comentado",
+        "Caso 4 — Contratada e participação",
+        "Caso 4 — Registros e entrevista",
+        "Caso 4 — Gabarito comentado"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Fixação e consulta",
+      "start": 259,
+      "end": 270,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa",
+      "syllabus": [
+        "Fixação — Questões 1 e 2",
+        "Fixação — Questões 3 e 4",
+        "Fixação — Questões 5 e 6",
+        "Fixação — Questões 7 e 8",
+        "Fixação — Questões 9 e 10",
+        "Fixação — Questões 11 e 12",
+        "Gabarito — Questões 1 a 4",
+        "Gabarito — Questões 5 a 8",
+        "Gabarito — Questões 9 a 12",
+        "Checklist — Antes e durante",
+        "Checklist — Ao concluir",
+        "Glossário essencial"
+      ]
     }
   ],
-  "plannedPages": 110,
-  "publishedModules": 1,
-  "totalModules": 6,
-  "status": "Módulo 1 para avaliação; atualização normativa integral pendente."
+  "quiz": [
+    {
+      "q": "Integrar um sistema significa eliminar particularidades?",
+      "options": [
+        "Sim, um único critério substitui todos.",
+        "Não, processos podem ser comuns e critérios específicos continuam aplicáveis.",
+        "Sim, se a direção aprovar."
+      ],
+      "answer": 1,
+      "why": "A integração compartilha rotinas e preserva particularidades pertinentes."
+    },
+    {
+      "q": "O tipo de auditoria depende principalmente de quê?",
+      "options": [
+        "Da relação entre as partes e da finalidade.",
+        "Do tamanho da empresa.",
+        "Da duração da entrevista."
+      ],
+      "answer": 0,
+      "why": "Primeira, segunda e terceira parte distinguem relações e finalidades."
+    },
+    {
+      "q": "Qual abordagem distingue expectativa de obrigação?",
+      "options": [
+        "Tratar todas como obrigatórias.",
+        "Ignorar expectativas externas.",
+        "Verificar pertinência, aplicabilidade e compromissos aceitos."
+      ],
+      "answer": 2,
+      "why": "Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado."
+    },
+    {
+      "q": "Uma lista de presença prova competência?",
+      "options": [
+        "Sempre.",
+        "Não, isoladamente.",
+        "Apenas quando digital."
+      ],
+      "answer": 1,
+      "why": "Participação e capacidade demonstrada são evidências diferentes."
+    },
+    {
+      "q": "Uma licença válida comprova atendimento a todas as condições?",
+      "options": [
+        "Sim.",
+        "Somente se impressa.",
+        "Não; as condições aplicáveis precisam ser avaliadas."
+      ],
+      "answer": 2,
+      "why": "Licenciamento e avaliação do atendimento não são equivalentes."
+    },
+    {
+      "q": "Qual trilha apoia a análise de mudança?",
+      "options": [
+        "Efeitos, responsabilidades e controles pertinentes.",
+        "Somente custo da compra.",
+        "Apenas a data da alteração."
+      ],
+      "answer": 0,
+      "why": "A análise deve considerar os efeitos sobre resultados e controles aplicáveis."
+    },
+    {
+      "q": "O que sustenta uma constatação?",
+      "options": [
+        "Opinião e experiência pessoal.",
+        "Critério, evidência e conclusão coerente.",
+        "Número de pessoas entrevistadas."
+      ],
+      "answer": 1,
+      "why": "A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável."
+    },
+    {
+      "q": "Uma entrevista sem confirmação permite o quê?",
+      "options": [
+        "Concluir automaticamente conformidade.",
+        "Encerrar a auditoria.",
+        "Iniciar uma trilha e buscar outras evidências pertinentes."
+      ],
+      "answer": 2,
+      "why": "Relatos devem ser avaliados em contexto e conforme sua verificabilidade."
+    },
+    {
+      "q": "Qual cuidado é essencial na amostragem?",
+      "options": [
+        "Reconhecer seus limites.",
+        "Garantir ausência absoluta de falhas.",
+        "Examinar somente o registro mais recente."
+      ],
+      "answer": 0,
+      "why": "Amostragem não elimina a incerteza e precisa ser coerente com o objetivo."
+    },
+    {
+      "q": "Como tratar uma limitação remota?",
+      "options": [
+        "Ignorá-la.",
+        "Registrar seu efeito e avaliar complementação.",
+        "Transformá-la sempre em não conformidade."
+      ],
+      "answer": 1,
+      "why": "Falta de acesso pode limitar a conclusão e exigir outro método."
+    },
+    {
+      "q": "A orientação do DIS é automaticamente critério vigente?",
+      "options": [
+        "Sim.",
+        "Sim, se estiver no sumário.",
+        "Não; proposta e requisito aplicável devem ser separados."
+      ],
+      "answer": 2,
+      "why": "ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável."
+    },
+    {
+      "q": "Concluir uma ação demonstra eficácia?",
+      "options": [
+        "Não, é preciso verificar o resultado pertinente.",
+        "Sempre.",
+        "Somente com assinatura da direção."
+      ],
+      "answer": 0,
+      "why": "Implementação e efeito da ação são etapas diferentes de verificação."
+    }
+  ],
+  "status": "Apostila autoral em revisão. Textos normativos integrais de 2026 ainda não fornecidos.",
+  "releaseApproved": false,
+  "version": "sgi-premium-270-v4",
+  "preservedOriginalLessons": 42,
+  "pages": [
+    {
+      "number": 1,
+      "module": 1,
+      "title": "Interpretação: ISO 9001:2026",
+      "subtitle": "ISO 9001:2026 · Qualidade",
+      "body": "Roteiro autoral de estudo de qualidade, com comentários e casos fictícios. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material. O material não reproduz a norma integral. A interpretação completa por item e o comparativo definitivo dependem do texto integral licenciado.",
+      "tip": "Leia o documento normativo aplicável junto com o roteiro de estudo.",
+      "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Fotografia técnica ilustrativa gerada para o treinamento. Profissionais com EPIs e macacões vermelhos ou laranjas.",
+      "alt": "Cena técnica ilustrativa de inspeção da qualidade",
+      "image": "premium/quality.jpg",
+      "wordCount": 56,
+      "kind": "reading",
+      "cover": true
+    },
+    {
+      "number": 2,
+      "module": 1,
+      "title": "4 · Contexto",
+      "subtitle": "ISO 9001:2026 · Qualidade",
+      "body": "Relacione contexto, partes interessadas, escopo e processos. Trilha de estudo da edição anterior: identifique entradas e saídas, responsáveis e requisitos do cliente. Caso: uma unidade executa serviços incluídos no contrato, mas não aparece no escopo descrito. Pergunte quais fronteiras foram definidas, quais requisitos são aplicáveis e como os processos se conectam.",
+      "tip": "Escopo formal e atividade real precisam ser confrontados.",
+      "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "4 · Contexto",
+      "image": "premium/tecnico-002.svg",
+      "wordCount": 59,
+      "kind": "reading"
+    },
+    {
+      "number": 3,
+      "module": 1,
+      "title": "Aplicação: 4 · Contexto",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Não conclua pela existência de uma matriz de contexto. Conecte uma condição identificada a uma decisão real do processo, ao limite do sistema e a um resultado esperado. Uma atividade omitida do escopo é uma pista: antes de classificar, examine as fronteiras declaradas e o requisito aplicável.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Qual condição alterou o planejamento?",
+        "Como o escopo representa os serviços executados?",
+        "Que processo demonstra tratamento dessa condição?"
+      ],
+      "evidence": [
+        "Escopo aprovado",
+        "Mapa de processos",
+        "Decisão de planejamento"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 4 · Contexto",
+      "image": "premium/aplicacao-003.svg",
+      "kind": "case",
+      "wordCount": 47,
+      "appliedTo": "2"
+    },
+    {
+      "number": 4,
+      "module": 1,
+      "title": "5 · Liderança",
+      "subtitle": "ISO 9001:2026 · Qualidade",
+      "body": "Na base anterior, a liderança direciona o sistema e sustenta responsabilidades. Use como exercício a reunião em que a direção aprova metas sem discutir reclamações recorrentes. Pergunte como prioridades são decididas, como as responsabilidades são compreendidas e como a liderança acompanha resultados. A análise de cultura e conduta ética da edição 2026 exige o texto completo para interpretação por requisito.",
+      "tip": "Não transforme uma percepção sobre comportamento em constatação sem evidência e critério.",
+      "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "5 · Liderança",
+      "image": "premium/tecnico-003.svg",
+      "wordCount": 72,
+      "kind": "reading"
+    },
+    {
+      "number": 5,
+      "module": 1,
+      "title": "Aplicação: 5 · Liderança",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "A entrevista com a direção deve ser confrontada com decisões, recursos e acompanhamento. Valores declarados só podem ser avaliados com critério claro e fatos observáveis. Não transforme discordância pessoal sobre estilo de gestão em não conformidade. Na análise da revisão de 2026, confirme no texto completo a localização e o alcance de cultura e conduta ética.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Que decisão recente protegeu o resultado do cliente?",
+        "Como responsabilidades foram comunicadas e exercidas?",
+        "Como a liderança acompanha um desvio recorrente?"
+      ],
+      "evidence": [
+        "Decisões registradas",
+        "Responsabilidades",
+        "Acompanhamento de metas"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 5 · Liderança",
+      "image": "premium/aplicacao-005.svg",
+      "kind": "case",
+      "wordCount": 56,
+      "appliedTo": "4"
+    },
+    {
+      "number": 6,
+      "module": 1,
+      "title": "6 · Planejamento",
+      "subtitle": "ISO 9001:2026 · Qualidade",
+      "body": "Examine como riscos, oportunidades, objetivos e mudanças se relacionam às condições do processo. Caso: um novo prazo comercial foi aceito sem verificar capacidade. Pergunte o que pode afetar a entrega, quais oportunidades foram consideradas e como a mudança será acompanhada. Use os registros anteriores como base didática; não atribua uma redação específica à edição nova sem consultá-la.",
+      "tip": "Uma lista única pode ser insuficiente, mas seu formato, sozinho, não prova descumprimento.",
+      "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "6 · Planejamento",
+      "image": "premium/tecnico-004.svg",
+      "wordCount": 70,
+      "kind": "reading"
+    },
+    {
+      "number": 7,
+      "module": 1,
+      "title": "Aplicação: 6 · Planejamento",
+      "subtitle": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "body": "Riscos e oportunidades precisam ser compreendidos por sua finalidade, não apenas separados em planilhas. A investigação deve mostrar efeitos sobre resultados, decisões e controles. Na mudança do prazo comercial, investigue capacidade e interfaces antes de concluir falha de planejamento. A classificação na edição nova depende da redação integral aplicável.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Qual consequência do prazo novo foi avaliada?",
+        "Que oportunidade recebeu uma decisão concreta?",
+        "Quem acompanha o resultado da ação?"
+      ],
+      "evidence": [
+        "Avaliação da mudança",
+        "Plano de ação",
+        "Indicador e responsável"
+      ],
+      "caseText": "",
+      "reference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 6 · Planejamento",
+      "image": "premium/aplicacao-007.svg",
+      "kind": "case",
+      "wordCount": 49,
+      "appliedTo": "6"
+    },
+    {
+      "number": 8,
+      "module": 1,
+      "title": "7 · Apoio",
+      "subtitle": "ISO 9001:2026 · Qualidade",
+      "body": "Recursos, competência, conscientização, comunicação e informação documentada devem apoiar o funcionamento dos processos, conforme a base anterior. Caso: o operador participou de uma apresentação, mas não consegue executar uma verificação necessária. Pergunte como a capacidade foi demonstrada, quais recursos estão disponíveis e como versões de instruções são controladas.",
+      "tip": "Presença em treinamento e competência demonstrada não são evidências equivalentes.",
+      "reference": "Roteiro baseado em ISO 9001:2015. Publicada em setembro de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "7 · Apoio",
+      "image": "premium/tecnico-005.svg",
+      "wordCount": 58,
+      "kind": "reading"
+    }
+  ],
+  "preview": true,
+  "previewPages": 8
 }
