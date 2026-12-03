@@ -19,3 +19,6 @@ Conferência HTTP da URL nesta execução retornou 403 pelo ambiente de consulta
 Preservados 22 MP4 preliminares. Narração integral m4-a06 enviada para AI Voice Generator, voz clear. Resultado recebido: queued, contexto 7f0d4291ab8f4691a30a8273b6762034. Nenhum arquivo de áudio baixado/verificado e nenhum novo MP4 nesta execução. Consultar esse projeto antes de reenviar para evitar duplicação. Licença comercial, saldo, legendas, audição, revisão técnica e hospedagem privada seguem pendentes. Não confundir resposta da ferramenta com produção final.
 
 Próximo tema: QSMS-003, HAZOP, 04/12/2026.
+
+## Confirmação de implantação
+Commit dos materiais: 23d6dfc4bfe951c5fc67047f0eb4d66de8460a63. Workflow 47093642243 concluído com sucesso; validação 47093642266 também aprovada. Consulta posterior por HTTP confirmou course.json com ID qsms-002, 16 páginas e status 200; material.pdf também HTTP 200, aberto integralmente com 16 páginas. Visão geral das 16 páginas e detalhe do caso inspecionados. O 403 inicial descreve somente a primeira tentativa, superada por esta consulta. Conferência visual em navegador/celular continua pendente. Não declarar lançamento acadêmico completo.
