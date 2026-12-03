@@ -338,10 +338,15 @@
       "moduleId": "m4",
       "script": "m4-a05/locucao.txt",
       "words": 224,
-      "status": "blocked-speech-quota",
-      "audio": null,
-      "video": null,
-      "technicalReview": "pending"
+      "status": "preliminary-video",
+      "audio": "produced-ai-voice-generator",
+      "video": "m4-a05_PRELIMINAR.mp4",
+      "technicalReview": "pending",
+      "durationSeconds": 97.944,
+      "listeningReview": "not_performed",
+      "captions": "pending",
+      "visualTiming": "estimated_by_script_sections",
+      "libraryFileId": "libfile_ba67cec03b748191b4b330a53af1e74f"
     },
     {
       "id": "m4-a06",
@@ -565,13 +570,13 @@
     }
   ],
   "blockers": [
-    "21 aulas ainda sem vídeo; AI Voice Generator disponível com cota limitada e licença comercial ainda não conferida",
+    "20 aulas ainda sem vídeo; AI Voice Generator disponível com cota limitada e licença comercial ainda não conferida",
     "Revisão técnica e audição integral pendentes",
     "Hospedagem privada dos vídeos pendente",
     "Mercado Pago: Conta e integração real ainda não validadas",
     "Novos MP4: Legendas, sincronização precisa e revisão audiovisual pendentes"
   ],
-  "renderedVideoCount": 21,
+  "renderedVideoCount": 22,
   "completeCourse": false,
   "launchApproved": false,
   "productionProjectLibraryFileId": "libfile_3f2e1cd5bb048191b1f42af01236dd9f",
@@ -615,6 +620,12 @@
         "m4-a04"
       ],
       "libraryFileId": "libfile_6a9eb89c73cc8191a8750a9d832d7024"
+    },
+    {
+      "lessons": [
+        "m4-a05"
+      ],
+      "libraryFileId": "libfile_45b4e535ed2481919be20331f19216d0"
     }
   ]
 }
