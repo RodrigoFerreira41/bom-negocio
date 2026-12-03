@@ -6,3 +6,26 @@ test('daily exam is private, enforces complete reading and keeps grades separate
 test('subscriber simulator and complete SGI manuscripts cannot be read anonymously or through encoded names',async()=>{const {e,person}=await setup(),a=await person();for(const path of ['/academia/simulator.js','/academia//simulator.js','/academia/sgi-2026/course.json','/academia/sgi-2026/modulo10-revisao.pdf','/academia//sgi-2026/course.json'])assert.equal((await worker.fetch(request(path),e,{})).status,401);assert.equal((await worker.fetch(request('/academia/sgi-2026/course%2ejson'),e,{})).status,400);assert.equal((await worker.fetch(request('/academia/simulator.js',a),e,{})).status,403);assert.equal((await worker.fetch(request('/academia/sgi-2026/course.json',a),e,{})).status,403);await e.DB.prepare('INSERT INTO academy_subscriptions(user_id,active_until,source) VALUES(?,?,?)').bind(a.user.id,Math.floor(Date.now()/1000)+3600,'test-only').run();assert.equal((await worker.fetch(request('/academia/simulator.js',a),e,{})).status,200);assert.equal((await worker.fetch(request('/academia/sgi-2026/course.json',a),e,{})).status,403);e.ADMIN_USER_ID=a.user.id;assert.equal((await worker.fetch(request('/academia/sgi-2026/course.json',a),e,{})).status,200);});
 
 test('APR progress, attempts and certificate requests remain separate from 5W2H',async()=>{const {e,person}=await setup(),a=await person();const base='/api/academy/daily/';for(let page=1;page<=16;page++)await worker.fetch(request(base+'qsms-002/progress',a,'PUT',{page}),e,{});const result=await worker.fetch(request(base+'qsms-002/exam',a,'POST',{answers:[1,2,0,1,2]}),e,{});assert.equal((await result.json()).grade,100);const untouched=await worker.fetch(request(base+'qsms-001/state',a),e,{});const s=await untouched.json();assert.deepEqual(s.pages,[]);assert.equal(s.bestGrade,null);assert.equal(s.attempts,0);assert.equal(s.certificateRequested,false);assert.equal((await worker.fetch(request(base+'qsms-001/certificate-request',a,'POST',{}),e,{})).status,403);});
+
+test('HAZOP pilot preserves legacy slots, isolates progress and keeps assessment and certificate off',async()=>{
+ const {e,person}=await setup(),a=await person(),b=await person();
+ const root='/api/academy/thematic/qsms-003/hazop-2026-01/';
+ const call=(action,p,m='GET',body)=>worker.fetch(request(root+action,p,m,body),e,{});
+ assert.equal((await call('state',a)).status,404);
+ e.ACADEMY_HAZOP_PILOT_ENABLED='true';
+ assert.equal((await call('state')).status,401);
+ assert.equal((await call('enroll',a,'POST',{})).status,403);
+ for(const p of [a,b])await e.DB.prepare(`INSERT INTO user_profiles(user_id,email_hash,cpf_hash,full_name_cipher,email_cipher,cpf_cipher,terms_version,privacy_version,accepted_at)
+  VALUES(?,?,?,?,?,?,?,?,?)`).bind(p.user.id,'email-'+p.user.id,'cpf-'+p.user.id,'test','test','test','test','test',1).run();
+ for(const id of ['qsms-001','qsms-002'])await e.DB.prepare('INSERT INTO academy_daily_progress(user_id,course_id,updated_at) VALUES(?,?,?)').bind(b.user.id,id,1).run();
+ assert.equal((await call('enroll',b,'POST',{})).status,409);
+ assert.equal((await call('progress',a,'PUT',{page:1})).status,403);
+ assert.equal((await call('enroll',a,'POST',{})).status,200);
+ assert.equal((await call('enroll',a,'POST',{})).status,200);
+ assert.equal((await call('progress',a,'PUT',{page:151})).status,400);
+ for(const p of [1,150,1])assert.equal((await call('progress',a,'PUT',{page:p})).status,200);
+ assert.deepEqual((await (await call('state',a)).json()).pages,[1,150]);
+ assert.deepEqual((await (await call('state',b)).json()).pages,[]);
+ assert.equal((await call('exam',a)).status,404);
+ assert.equal((await call('certificate-request',a,'POST',{})).status,404);
+});
