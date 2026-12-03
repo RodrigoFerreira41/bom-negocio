@@ -231,5 +231,20 @@
     "unlimitedAttempts": true,
     "certificateFeeCents": 3000
   },
-  "hoursValidated": null
+  "hoursValidated": null,
+  "edition": "apr-app-2026-01",
+  "resources": [
+    {
+      "title": "Caderno editável, caso e rubrica de prática",
+      "url": "pratica.html"
+    },
+    {
+      "title": "Modelo APR/APP editável (CSV)",
+      "url": "modelo-apr.csv"
+    },
+    {
+      "title": "Apostila editável (HTML)",
+      "url": "apostila-editavel.html"
+    }
+  ]
 }

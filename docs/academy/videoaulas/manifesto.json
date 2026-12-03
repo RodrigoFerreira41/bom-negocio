@@ -357,7 +357,16 @@
       "status": "blocked-speech-quota",
       "audio": null,
       "video": null,
-      "technicalReview": "pending"
+      "technicalReview": "pending",
+      "lastGenerationAttempt": {
+        "date": "2026-12-03",
+        "provider": "ai-voice-generator",
+        "voice": "clear",
+        "contextId": "7f0d4291ab8f4691a30a8273b6762034",
+        "providerStatus": "queued",
+        "audioFileVerified": false,
+        "videoProduced": false
+      }
     },
     {
       "id": "m5-a01",
