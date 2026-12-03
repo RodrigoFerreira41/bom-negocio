@@ -16,7 +16,7 @@ export const academyPolicy = {
     {id: 'prata', name: 'Prata', accessMonths: 6, monthlyPriceCents: 12999, totalPriceCents: 77994, auditorIncluded: true, blocked: false},
     {id: 'ouro', name: 'Ouro', accessMonths: 12, monthlyPriceCents: 9999, totalPriceCents: 119988, auditorIncluded: true, blocked: false}
   ].map(plan => ({
-    ...plan, status: plan.blocked ? 'blocked' : 'draft', billingInterval: 'one_time',
+    ...plan, blocked: true, status: 'blocked', billingInterval: 'one_time',
     benefits: plan.auditorIncluded ? ['Auditor Interno SGI'] : [],
     certificateAllowance: null, purchaseEnabled: false,
     automaticRenewal: false, upfrontPayment: true, paymentMethod: 'credit_card'
@@ -29,22 +29,26 @@ export const scheduledCourses = [
     "title": "5W2H",
     "scheduledDate": "2026-12-02",
     "scheduledAt": "2026-12-02T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-001/",
+    "materialPDF": "/academia/cursos/qsms-001/material.pdf"
   },
   {
     "id": "qsms-002",
     "title": "APR / APP",
     "scheduledDate": "2026-12-03",
     "scheduledAt": "2026-12-03T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-002/",
+    "materialPDF": "/academia/cursos/qsms-002/material.pdf"
   },
   {
     "id": "qsms-003",

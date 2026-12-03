@@ -33,7 +33,7 @@ for i,p in enumerate(data['pages']):
   table.drawOn(c,37,396-bh-tableh)
  c.setFillColor(HexColor('#edf5f6'));c.roundRect(37,77,521,88,8,fill=1,stroke=0);c.setFillColor(HexColor('#176d76'));c.setFont('SGIB',11);c.drawString(51,144,'Dica do auditor');tip=Paragraph(html.escape(p['tip']),normal);_,th=tip.wrap(491,55);assert th<=55;tip.drawOn(c,51,132-th)
  ref=Paragraph('Referência de apoio: '+html.escape(p['reference']),small);_,rh=ref.wrap(521,30);ref.drawOn(c,37,65-rh)
- c.setStrokeColor(HexColor('#ccdce2'));c.line(37,30,558,30);c.setFont('SGI',8);c.setFillColor(HexColor('#4a6974'));c.drawString(37,18,'Bomnegocioia | Edições finais 2026 pendentes de conferência');c.drawRightString(558,18,f'{i+1} / 110');c.showPage()
+ c.setStrokeColor(HexColor('#ccdce2'));c.line(37,30,558,30);c.setFont('SGI',8);c.setFillColor(HexColor('#4a6974'));c.drawString(37,18,'Bomnegocioia | Edições finais 2026 pendentes de conferência');c.drawRightString(558,18,f'{i+1} / {len(data["pages"])}');c.showPage()
 c.save();doc=fitz.open(raw)
 for i,path,box in svgs:
  v=fitz.open(path);pdf=fitz.open('pdf',v.convert_to_pdf());doc[i].show_pdf_page(fitz.Rect(*box),pdf,overlay=False)

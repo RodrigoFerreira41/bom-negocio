@@ -2,777 +2,264 @@
   "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
   "pages": [
     {
-      "number": 9,
-      "module": 2,
-      "title": "Contexto",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Conhecer condições internas e externas que afetam resultados. Integração: As três disciplinas compartilham a análise, com efeitos próprios. Audite: O que mudou? / Como afeta resultados? / Que decisão foi tomada? Evidências: análises, decisões e resultados. Exemplo de não conformidade, após confirmar o critério: Questões relevantes conhecidas não foram consideradas no planejamento. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "4.1",
-      "visual": "Esquema didático: Contexto, Efeito, Decisão.",
-      "alt": "Contexto - Contexto, Efeito, Decisão",
-      "kind": "reading",
-      "labels": [
-        "Contexto",
-        "Efeito",
-        "Decisão"
-      ],
-      "wordCount": 76,
-      "image": "009-diagrama.svg"
-    },
-    {
-      "number": 10,
-      "module": 2,
-      "title": "Partes interessadas",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Determinar partes pertinentes e necessidades aplicáveis. Integração: Expectativas não viram obrigações automaticamente. Audite: Quem é pertinente? / Qual obrigação se aplica? / Como foi comunicada? Evidências: contratos, consultas e requisitos. Exemplo de não conformidade, após confirmar o critério: Exigência aceita do cliente não chegou à operação. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "4.2",
-      "visual": "Esquema didático: Parte interessada, Aplicabilidade, Comunicação.",
-      "alt": "Partes interessadas - Parte interessada, Aplicabilidade, Comunicação",
-      "kind": "reading",
-      "labels": [
-        "Parte interessada",
-        "Aplicabilidade",
-        "Comunicação"
-      ],
-      "wordCount": 71,
-      "image": "010-diagrama.svg"
-    },
-    {
-      "number": 11,
-      "module": 2,
-      "title": "Escopo do SGI",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Definir fronteiras e aplicabilidade do sistema. Integração: Unidades, atividades e interfaces precisam ser compreendidas. Audite: Quais unidades? / Quais atividades? / Que interface foi excluída? Evidências: escopo, serviços e limites. Exemplo de não conformidade, após confirmar o critério: O escopo declarado não corresponde às atividades abrangidas. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "4.3",
-      "visual": "Esquema didático: Fronteira, Atividade, Interface.",
-      "alt": "Escopo do SGI - Fronteira, Atividade, Interface",
-      "kind": "reading",
-      "labels": [
-        "Fronteira",
-        "Atividade",
-        "Interface"
-      ],
-      "wordCount": 70,
-      "image": "011-diagrama.svg"
-    },
-    {
-      "number": 12,
-      "module": 2,
-      "title": "Processos e interfaces",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Organizar processos e suas interações para alcançar resultados. Integração: Um fluxo pode reunir controles das três disciplinas. Audite: Qual entrada? / Quem decide? / Como a saída é aceita? Evidências: fluxos, responsabilidades e registros. Exemplo de não conformidade, após confirmar o critério: Uma transferência entre áreas perdeu o requisito aceito. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "4.4",
-      "visual": "Esquema didático: Entrada, Transformação, Saída.",
-      "alt": "Processos e interfaces - Entrada, Transformação, Saída",
-      "kind": "reading",
-      "labels": [
-        "Entrada",
-        "Transformação",
-        "Saída"
-      ],
-      "wordCount": 74,
-      "image": "012-diagrama.svg"
-    },
-    {
       "number": 13,
       "module": 2,
-      "title": "Comprometimento da liderança",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Sustentar o sistema com decisões, responsabilidades e recursos. Integração: Resultados precisam ser acompanhados além da assinatura documental. Audite: Qual prioridade? / Que recurso foi aprovado? / Como acompanha resultados? Evidências: decisões, recursos e acompanhamento. Exemplo de não conformidade, após confirmar o critério: Uma responsabilidade necessária não foi assegurada pela direção. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "5.1",
-      "visual": "Esquema didático: Compromisso, Decisão, Acompanhamento.",
-      "alt": "Comprometimento da liderança - Compromisso, Decisão, Acompanhamento",
-      "kind": "reading",
-      "labels": [
-        "Compromisso",
-        "Decisão",
-        "Acompanhamento"
-      ],
-      "wordCount": 74,
-      "image": "013-diagrama.svg"
+      "title": "Interpretação: ISO 14001:2026",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Roteiro autoral de estudo de meio ambiente, com comentários e casos fictícios. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material. O material não reproduz a norma integral. A interpretação completa por item e o comparativo definitivo dependem do texto integral licenciado.",
+      "tip": "Leia o documento normativo aplicável junto com o roteiro de estudo.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Interpretação: ISO 14001:2026",
+      "image": "norma-2-01.svg",
+      "wordCount": 57,
+      "kind": "reading"
     },
     {
       "number": 14,
       "module": 2,
-      "title": "Políticas do sistema",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Estabelecer compromissos coerentes com o contexto e a disciplina. Integração: A forma pode ser integrada, preservando os compromissos específicos. Audite: Qual compromisso? / Quem o conhece? / Como orienta a rotina? Evidências: políticas, comunicação e práticas. Exemplo de não conformidade, após confirmar o critério: A equipe não recebeu comunicação da política aplicável. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "5.2",
-      "visual": "Esquema didático: Compromisso, Comunicação, Prática.",
-      "alt": "Políticas do sistema - Compromisso, Comunicação, Prática",
-      "kind": "reading",
-      "labels": [
-        "Compromisso",
-        "Comunicação",
-        "Prática"
-      ],
-      "wordCount": 76,
-      "image": "014-diagrama.svg"
+      "title": "4 · Contexto",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Considere condições ambientais, atividades, interfaces e partes interessadas pertinentes ao sistema. Caso: a empresa amplia armazenamento sem atualizar a compreensão de sua interação com o entorno. Pergunte quais mudanças foram percebidas, quem pode ser afetado e como os limites do sistema representam as operações.",
+      "tip": "Contexto não se resume a uma lista genérica de forças e fraquezas.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "4 · Contexto",
+      "image": "norma-2-02.svg",
+      "wordCount": 56,
+      "kind": "reading"
     },
     {
       "number": 15,
       "module": 2,
-      "title": "Papéis e autoridades",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Definir e comunicar responsabilidades e autoridades pertinentes. Integração: A integração deve esclarecer decisões nas interfaces. Audite: Quem libera? / Quem interrompe? / Quem trata o conflito? Evidências: atribuições, entrevistas e decisões. Exemplo de não conformidade, após confirmar o critério: A autoridade de liberação não foi definida ou comunicada. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "5.3",
-      "visual": "Esquema didático: Responsabilidade, Autoridade, Interface.",
-      "alt": "Papéis e autoridades - Responsabilidade, Autoridade, Interface",
-      "kind": "reading",
-      "labels": [
-        "Responsabilidade",
-        "Autoridade",
-        "Interface"
-      ],
-      "wordCount": 72,
-      "image": "015-diagrama.svg"
+      "title": "5 · Liderança",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Avalie direcionamento, responsabilidades e apoio da liderança ao desempenho ambiental na base anterior. Caso: uma prioridade de produção impede uma manutenção de controle ambiental planejada. Pergunte como decisões são tomadas, como recursos são aprovados e quem acompanha compromissos assumidos.",
+      "tip": "Demonstre a conexão entre decisões e controles; não avalie liderança apenas por entrevista.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "5 · Liderança",
+      "image": "norma-2-03.svg",
+      "wordCount": 52,
+      "kind": "reading"
     },
     {
       "number": 16,
       "module": 2,
-      "title": "Consulta e participação",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Envolver trabalhadores nos processos pertinentes de SST. Integração: Participação não se limita à assinatura de presença. Audite: Quem participou? / Que barreiras existem? / Que decisão incorporou contribuições? Evidências: consultas, contribuições e respostas. Exemplo de não conformidade, após confirmar o critério: Trabalhadores não foram envolvidos no processo de SST aplicável. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "5.4",
-      "visual": "Esquema didático: Trabalhadores, Contribuição, Decisão.",
-      "alt": "Consulta e participação - Trabalhadores, Contribuição, Decisão",
-      "kind": "reading",
-      "labels": [
-        "Trabalhadores",
-        "Contribuição",
-        "Decisão"
-      ],
-      "wordCount": 74,
-      "image": "016-diagrama.svg"
+      "title": "6 · Aspectos e obrigações",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Relacione atividades, aspectos, impactos, critérios de significância e obrigações aplicáveis, considerando a perspectiva de ciclo de vida da base anterior. Caso: o fornecedor altera uma embalagem e a equipe não avalia destinação e requisitos. Pergunte qual aspecto mudou, qual critério se aplica e quem precisa agir.",
+      "tip": "Perspectiva de ciclo de vida não equivale automaticamente a uma avaliação completa de ciclo de vida.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "6 · Aspectos e obrigações",
+      "image": "norma-2-04.svg",
+      "wordCount": 62,
+      "kind": "reading"
     },
     {
       "number": 17,
       "module": 2,
-      "title": "Riscos e oportunidades",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Determinar condições que afetem os resultados do sistema. Integração: Relacionar a análise às particularidades de cada disciplina. Audite: Qual resultado? / Qual condição? / Qual resposta foi aplicada? Evidências: análises, ações e resultados. Exemplo de não conformidade, após confirmar o critério: Um risco relevante identificado não recebeu tratamento planejado. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.1",
-      "visual": "Esquema didático: Resultado, Condição, Resposta.",
-      "alt": "Riscos e oportunidades - Resultado, Condição, Resposta",
-      "kind": "reading",
-      "labels": [
-        "Resultado",
-        "Condição",
-        "Resposta"
-      ],
-      "wordCount": 73,
-      "image": "017-diagrama.svg"
+      "title": "7 · Apoio",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Examine recursos, competências, comunicação e documentos ambientais necessários às atividades. Caso: uma equipe terceirizada desconhece a segregação prevista. Pergunte quais orientações recebeu, como sua capacidade foi verificada e quais informações acompanham mudanças.",
+      "tip": "Confirme compreensão no trabalho, além da existência de um material enviado.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "7 · Apoio",
+      "image": "norma-2-05.svg",
+      "wordCount": 43,
+      "kind": "reading"
     },
     {
       "number": 18,
       "module": 2,
-      "title": "Aspectos e impactos ambientais",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Identificar aspectos e impactos associados às atividades pertinentes. Integração: A significância ambiental não substitui a avaliação de SST. Audite: Qual atividade? / Qual impacto? / Como foi determinada a significância? Evidências: levantamento, critérios e controles. Exemplo de não conformidade, após confirmar o critério: Atividade abrangida não foi considerada na identificação ambiental. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.1.2",
-      "visual": "Esquema didático: Atividade, Aspecto, Impacto.",
-      "alt": "Aspectos e impactos ambientais - Atividade, Aspecto, Impacto",
-      "kind": "reading",
-      "labels": [
-        "Atividade",
-        "Aspecto",
-        "Impacto"
-      ],
-      "wordCount": 75,
-      "image": "018-diagrama.svg"
+      "title": "8 · Operação e emergência",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Use a base anterior para estudar controles operacionais, interfaces externas e preparação para emergências ambientais. Caso: um vazamento previsto no cenário não tem meios de contenção verificados. Pergunte como o cenário foi identificado, quais barreiras foram mantidas e como a resposta é exercitada.",
+      "tip": "Simulação documental e capacidade real de resposta precisam ser distinguidas.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "8 · Operação e emergência",
+      "image": "norma-2-06.svg",
+      "wordCount": 53,
+      "kind": "reading"
     },
     {
       "number": 19,
       "module": 2,
-      "title": "Obrigações de conformidade",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Determinar obrigações ambientais aplicáveis e seu acesso. Integração: Uma lista genérica não demonstra aplicabilidade. Audite: Qual obrigação? / Qual condição exige? / Quem acompanha mudanças? Evidências: licenças, requisitos e avaliações. Exemplo de não conformidade, após confirmar o critério: Condição aplicável da licença não foi considerada no controle. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.1.3",
-      "visual": "Esquema didático: Obrigação, Aplicabilidade, Controle.",
-      "alt": "Obrigações de conformidade - Obrigação, Aplicabilidade, Controle",
-      "kind": "reading",
-      "labels": [
-        "Obrigação",
-        "Aplicabilidade",
-        "Controle"
-      ],
-      "wordCount": 71,
-      "image": "019-diagrama.svg"
+      "title": "9 · Avaliação de conformidade",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Diferencie monitoramento do desempenho e avaliação do atendimento às obrigações aplicáveis. Caso: a licença está válida, mas ninguém demonstra avaliação de suas condições. Pergunte quais obrigações foram identificadas, qual evidência sustenta o atendimento e como desvios são tratados.",
+      "tip": "Documento válido não comprova atendimento a cada condição aplicável.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "9 · Avaliação de conformidade",
+      "image": "norma-2-07.svg",
+      "wordCount": 47,
+      "kind": "reading"
     },
     {
       "number": 20,
       "module": 2,
-      "title": "Perigos e riscos de SST",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Identificar perigos e avaliar riscos pertinentes ao trabalho. Integração: Considerar atividades, pessoas e mudanças relevantes. Audite: Qual perigo? / Quem está exposto? / Qual controle funciona? Evidências: avaliações, observações e entrevistas. Exemplo de não conformidade, após confirmar o critério: Atividade de contratada ficou fora da avaliação pertinente. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.1.2",
-      "visual": "Esquema didático: Perigo, Exposição, Controle.",
-      "alt": "Perigos e riscos de SST - Perigo, Exposição, Controle",
-      "kind": "reading",
-      "labels": [
-        "Perigo",
-        "Exposição",
-        "Controle"
-      ],
-      "wordCount": 71,
-      "image": "020-diagrama.svg"
+      "title": "10 · Melhoria",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Acompanhe desvio, resposta, causa e eficácia, com base na edição anterior. Caso: resíduos voltam a ser misturados após uma orientação genérica. Pergunte quais condições favorecem a repetição, qual mudança foi implementada e como o resultado foi medido. A ordem das subcláusulas de 2026 deve ser interpretada no texto integral.",
+      "tip": "Mudança de posição de um tema não demonstra retirada de sua obrigação.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "10 · Melhoria",
+      "image": "norma-2-08.svg",
+      "wordCount": 61,
+      "kind": "reading"
     },
     {
       "number": 21,
       "module": 2,
-      "title": "Planejamento das ações",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Relacionar ações a riscos, oportunidades e objetivos pertinentes. Integração: A ação integrada precisa ter responsável e resultado verificável. Audite: O que será feito? / Quem acompanha? / Como avaliar o efeito? Evidências: planos, responsáveis e resultados. Exemplo de não conformidade, após confirmar o critério: A ação prevista não foi integrada à execução do processo. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.1; 6.2",
-      "visual": "Esquema didático: Ação, Responsável, Resultado.",
-      "alt": "Planejamento das ações - Ação, Responsável, Resultado",
-      "kind": "reading",
-      "labels": [
-        "Ação",
-        "Responsável",
-        "Resultado"
-      ],
-      "wordCount": 79,
-      "image": "021-diagrama.svg"
+      "title": "Caso integrado: Critério e evidência",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "A Atlântico amplia um contrato e altera equipe, equipamento e registros. Para meio ambiente, descreva um requisito a verificar, duas fontes de evidência e uma pergunta aberta. Use a edição aplicável e diferencie fatos, hipóteses e limites. Não atribua requisitos à edição nova com base apenas no título ou no sumário.",
+      "tip": "Explique como cada evidência sustenta a conclusão.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Caso integrado: Critério e evidência",
+      "image": "norma-2-09.svg",
+      "wordCount": 58,
+      "kind": "case"
     },
     {
       "number": 22,
       "module": 2,
-      "title": "Objetivos e indicadores",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Definir objetivos e acompanhar seu atendimento. Integração: O indicador precisa representar o resultado pretendido. Audite: Qual meta? / Qual dado sustenta? / Como reage ao desvio? Evidências: objetivos, dados e decisões. Exemplo de não conformidade, após confirmar o critério: Objetivo definido não teve acompanhamento planejado. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.2",
-      "visual": "Esquema didático: Objetivo, Indicador, Decisão.",
-      "alt": "Objetivos e indicadores - Objetivo, Indicador, Decisão",
-      "kind": "reading",
-      "labels": [
-        "Objetivo",
-        "Indicador",
-        "Decisão"
-      ],
-      "wordCount": 69,
-      "image": "022-diagrama.svg"
+      "title": "Comparação: ISO 14001:2015 × ISO 14001:2026",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Compare cada tema com os dois textos lado a lado. Registre: redação anterior parafraseada, redação nova parafraseada, referência, efeito e classificação. Sem o texto novo integral, a classificação permanece em revisão. Inclusão de título, renumeração e retirada de subseção não provam, isoladamente, inclusão ou remoção de obrigação. ",
+      "tip": "Considere intenção, abrangência e efeito prático, além da numeração.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Comparação: ISO 14001:2015 × ISO 14001:2026",
+      "image": "norma-2-10.svg",
+      "wordCount": 56,
+      "kind": "reading"
     },
     {
       "number": 23,
       "module": 2,
-      "title": "Planejamento de mudanças",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Avaliar efeitos das mudanças conforme os critérios aplicáveis. Integração: Base: Qualidade e SST nas edições anteriores; correspondência ambiental exige conferência. Audite: O que mudou? / Quais efeitos? / Como preservou controles? Evidências: avaliações, aprovações e execução. Exemplo de não conformidade, após confirmar o critério: Mudança foi implementada sem controles exigidos pelo critério. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.3; 8.1.3",
-      "visual": "Esquema didático: Mudança, Efeitos, Controles.",
-      "alt": "Planejamento de mudanças - Mudança, Efeitos, Controles",
-      "kind": "reading",
-      "labels": [
-        "Mudança",
-        "Efeitos",
-        "Controles"
-      ],
-      "wordCount": 77,
-      "image": "023-diagrama.svg"
+      "title": "Comentário do instrutor e gabarito",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Uma resposta consistente identifica critério aplicável, evidência verificável e conclusão proporcional. Documentos incompletos podem indicar necessidade de investigação, mas a classificação exige demonstrar o vínculo com o requisito. Recomendações devem ser distinguidas das não conformidades. Preserve confidencialidade e registre limitações que afetam a confiança no resultado.",
+      "tip": "Se faltar evidência essencial, registre a limitação e avalie complemento.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Comentário do instrutor e gabarito",
+      "image": "norma-2-11.svg",
+      "wordCount": 56,
+      "kind": "reading"
     },
     {
       "number": 24,
       "module": 2,
-      "title": "Recursos necessários",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Prover recursos adequados ao funcionamento do sistema. Integração: Pessoas, infraestrutura e meios dependem da atividade. Audite: Qual necessidade? / Qual recurso falta? / Como afeta o resultado? Evidências: dimensionamento, condições e resultados. Exemplo de não conformidade, após confirmar o critério: Recurso necessário ao controle previsto não foi disponibilizado. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "7.1",
-      "visual": "Esquema didático: Necessidade, Recurso, Adequação.",
-      "alt": "Recursos necessários - Necessidade, Recurso, Adequação",
+      "title": "Fixação e aprofundamento",
+      "subtitle": "ISO 14001:2026 · Meio ambiente",
+      "body": "Revise o que é específico da disciplina e o que pode compartilhar processos no SGI. Anote três perguntas de auditoria e escolha evidências capazes de confirmar sua resposta. Vídeos complementares ajudam na compreensão, mas não substituem o texto normativo licenciado nem validam automaticamente uma alteração de edição.",
+      "tip": "Prefira compreender o critério a memorizar apenas o número de uma cláusula.",
+      "reference": "Roteiro baseado em ISO 14001:2015. Publicada em abril de 2026. Texto integral licenciado ainda não disponível neste material.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Fixação e aprofundamento",
+      "image": "norma-2-12.svg",
+      "wordCount": 59,
       "kind": "reading",
-      "labels": [
-        "Necessidade",
-        "Recurso",
-        "Adequação"
-      ],
-      "wordCount": 72,
-      "image": "024-diagrama.svg"
-    },
-    {
-      "number": 25,
-      "module": 2,
-      "title": "Competência",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Assegurar capacidade pertinente às atividades que afetam resultados. Integração: Presença em treinamento é uma evidência possível, não prova suficiente. Audite: Qual capacidade? / Como demonstrou? / Como avaliou a ação? Evidências: critérios, demonstrações e avaliações. Exemplo de não conformidade, após confirmar o critério: Pessoa executa tarefa sem competência requerida demonstrada. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "7.2",
-      "visual": "Esquema didático: Critério, Capacidade, Avaliação.",
-      "alt": "Competência - Critério, Capacidade, Avaliação",
-      "kind": "reading",
-      "labels": [
-        "Critério",
-        "Capacidade",
-        "Avaliação"
-      ],
-      "wordCount": 74,
-      "image": "025-diagrama.svg"
-    },
-    {
-      "number": 26,
-      "module": 2,
-      "title": "Conscientização",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Assegurar compreensão dos compromissos e das consequências pertinentes. Integração: Relacionar o tema à atividade real de cada equipe. Audite: Qual compromisso? / Qual contribuição? / Qual consequência do desvio? Evidências: entrevistas, comunicação e práticas. Exemplo de não conformidade, após confirmar o critério: Equipe desconhece a consequência pertinente do descumprimento. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "7.3",
-      "visual": "Esquema didático: Compromisso, Contribuição, Consequência.",
-      "alt": "Conscientização - Compromisso, Contribuição, Consequência",
-      "kind": "reading",
-      "labels": [
-        "Compromisso",
-        "Contribuição",
-        "Consequência"
-      ],
-      "wordCount": 73,
-      "image": "026-diagrama.svg"
-    },
-    {
-      "number": 27,
-      "module": 2,
-      "title": "Comunicação",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Organizar comunicações pertinentes ao sistema. Integração: Conteúdo, destinatário e oportunidade precisam fazer sentido. Audite: O que comunicar? / A quem? / Como verifica compreensão? Evidências: rotinas, mensagens e entrevistas. Exemplo de não conformidade, após confirmar o critério: Informação relevante não alcançou o responsável pela ação. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "7.4",
-      "visual": "Esquema didático: Conteúdo, Destinatário, Compreensão.",
-      "alt": "Comunicação - Conteúdo, Destinatário, Compreensão",
-      "kind": "reading",
-      "labels": [
-        "Conteúdo",
-        "Destinatário",
-        "Compreensão"
-      ],
-      "wordCount": 69,
-      "image": "027-diagrama.svg"
-    },
-    {
-      "number": 28,
-      "module": 2,
-      "title": "Informação documentada",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Controlar a informação necessária à operação e à comprovação. Integração: Meio digital ou físico não elimina controle de revisão. Audite: Qual versão? / Quem acessa? / Como recupera o registro? Evidências: documentos, permissões e registros. Exemplo de não conformidade, após confirmar o critério: A operação utilizou critério superado por falha de controle. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "7.5",
-      "visual": "Esquema didático: Versão, Disponibilidade, Integridade.",
-      "alt": "Informação documentada - Versão, Disponibilidade, Integridade",
-      "kind": "reading",
-      "labels": [
-        "Versão",
-        "Disponibilidade",
-        "Integridade"
-      ],
-      "wordCount": 76,
-      "image": "028-diagrama.svg"
-    },
-    {
-      "number": 29,
-      "module": 2,
-      "title": "Planejamento operacional",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Estabelecer critérios e controles adequados à execução. Integração: Seguir o fluxo permite examinar qualidade, ambiente e SST. Audite: Qual critério? / Qual condição necessária? / Como verifica execução? Evidências: planos, controles e resultados. Exemplo de não conformidade, após confirmar o critério: Etapa executada sem o controle operacional definido. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.1",
-      "visual": "Esquema didático: Critério, Execução, Verificação.",
-      "alt": "Planejamento operacional - Critério, Execução, Verificação",
-      "kind": "reading",
-      "labels": [
-        "Critério",
-        "Execução",
-        "Verificação"
-      ],
-      "wordCount": 72,
-      "image": "029-diagrama.svg"
-    },
-    {
-      "number": 30,
-      "module": 2,
-      "title": "Requisitos de produtos e serviços",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Compreender e analisar requisitos antes de assumir compromissos. Integração: Trilha específica de qualidade, conectada à operação integrada. Audite: O que foi aceito? / Há capacidade? / Como trata alterações? Evidências: pedidos, contratos e análises. Exemplo de não conformidade, após confirmar o critério: Requisito aceito não foi analisado antes do compromisso. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.2",
-      "visual": "Esquema didático: Necessidade, Aceite, Comunicação.",
-      "alt": "Requisitos de produtos e serviços - Necessidade, Aceite, Comunicação",
-      "kind": "reading",
-      "labels": [
-        "Necessidade",
-        "Aceite",
-        "Comunicação"
-      ],
-      "wordCount": 74,
-      "image": "030-diagrama.svg"
-    },
-    {
-      "number": 31,
-      "module": 2,
-      "title": "Projeto e desenvolvimento",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Controlar etapas pertinentes de projeto e desenvolvimento. Integração: Aplicabilidade depende das atividades e do escopo. Audite: Quais entradas? / Como verifica resultados? / Quem aprova mudanças? Evidências: entradas, análises e validações. Exemplo de não conformidade, após confirmar o critério: Saída do projeto foi liberada sem a verificação prevista. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.3",
-      "visual": "Esquema didático: Entrada de projeto, Controle, Saída.",
-      "alt": "Projeto e desenvolvimento - Entrada de projeto, Controle, Saída",
-      "kind": "reading",
-      "labels": [
-        "Entrada de projeto",
-        "Controle",
-        "Saída"
-      ],
-      "wordCount": 74,
-      "image": "031-diagrama.svg"
-    },
-    {
-      "number": 32,
-      "module": 2,
-      "title": "Provedores externos",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Controlar fornecimentos que influenciem a conformidade da entrega. Integração: A intensidade do controle depende da influência do fornecimento. Audite: Qual requisito enviado? / Como seleciona? / Como acompanha desempenho? Evidências: pedidos, avaliações e recebimentos. Exemplo de não conformidade, após confirmar o critério: Fornecedor recebeu especificação incompleta para o serviço. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.4",
-      "visual": "Esquema didático: Especificação, Fornecimento, Aceitação.",
-      "alt": "Provedores externos - Especificação, Fornecimento, Aceitação",
-      "kind": "reading",
-      "labels": [
-        "Especificação",
-        "Fornecimento",
-        "Aceitação"
-      ],
-      "wordCount": 73,
-      "image": "032-diagrama.svg"
-    },
-    {
-      "number": 33,
-      "module": 2,
-      "title": "Produção e prestação do serviço",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Executar em condições controladas e preservar requisitos aplicáveis. Integração: Identificação e rastreabilidade devem atender à necessidade real. Audite: Qual instrução? / Qual identificação? / Como preserva a saída? Evidências: ordens, identificação e condições. Exemplo de não conformidade, após confirmar o critério: Serviço realizado fora da condição operacional estabelecida. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.5",
-      "visual": "Esquema didático: Condição, Execução, Preservação.",
-      "alt": "Produção e prestação do serviço - Condição, Execução, Preservação",
-      "kind": "reading",
-      "labels": [
-        "Condição",
-        "Execução",
-        "Preservação"
-      ],
-      "wordCount": 72,
-      "image": "033-diagrama.svg"
-    },
-    {
-      "number": 34,
-      "module": 2,
-      "title": "Liberação e saídas não conformes",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Liberar conforme critérios e controlar saídas não conformes. Integração: Urgência não substitui autorização pertinente. Audite: O que foi verificado? / Quem autorizou? / Como evitou uso indevido? Evidências: ensaios, liberações e disposições. Exemplo de não conformidade, após confirmar o critério: Saída liberada sem atendimento ou concessão aplicável. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.6; 8.7",
-      "visual": "Esquema didático: Verificação, Liberação, Disposição.",
-      "alt": "Liberação e saídas não conformes - Verificação, Liberação, Disposição",
-      "kind": "reading",
-      "labels": [
-        "Verificação",
-        "Liberação",
-        "Disposição"
-      ],
-      "wordCount": 72,
-      "image": "034-diagrama.svg"
-    },
-    {
-      "number": 35,
-      "module": 2,
-      "title": "Ciclo de vida e controle ambiental",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Considerar etapas pertinentes e controles ambientais aplicáveis. Integração: Não confundir perspectiva com obrigação universal de estudo completo. Audite: Que etapa influencia? / Que requisito transmite? / Como controla o resíduo? Evidências: análises, aquisições e destinação. Exemplo de não conformidade, após confirmar o critério: Impacto pertinente de etapa influenciável não foi considerado. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "6.1.2; 8.1",
-      "visual": "Esquema didático: Aquisição, Uso, Destinação.",
-      "alt": "Ciclo de vida e controle ambiental - Aquisição, Uso, Destinação",
-      "kind": "reading",
-      "labels": [
-        "Aquisição",
-        "Uso",
-        "Destinação"
-      ],
-      "wordCount": 76,
-      "image": "035-diagrama.svg"
-    },
-    {
-      "number": 36,
-      "module": 2,
-      "title": "Preparação para emergências",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Preparar resposta a cenários ambientais e de SST pertinentes. Integração: Um simulado integrado deve avaliar resultados específicos. Audite: Qual cenário? / Quem responde? / O teste demonstrou capacidade? Evidências: planos, exercícios e avaliações. Exemplo de não conformidade, após confirmar o critério: Cenário identificado não recebeu preparação pertinente. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.2",
-      "visual": "Esquema didático: Cenário, Resposta, Teste.",
-      "alt": "Preparação para emergências - Cenário, Resposta, Teste",
-      "kind": "reading",
-      "labels": [
-        "Cenário",
-        "Resposta",
-        "Teste"
-      ],
-      "wordCount": 71,
-      "image": "036-diagrama.svg"
-    },
-    {
-      "number": 37,
-      "module": 2,
-      "title": "Hierarquia e controle de perigos",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Buscar eliminação de perigos e redução de riscos de SST. Integração: EPI não substitui automaticamente a avaliação de outras medidas. Audite: Pode eliminar? / Qual barreira coletiva? / Como verifica o controle? Evidências: decisões, barreiras e observação. Exemplo de não conformidade, após confirmar o critério: Controle escolhido não atende ao processo de redução requerido. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.1.2",
-      "visual": "Esquema didático: Eliminar, Reduzir, Verificar.",
-      "alt": "Hierarquia e controle de perigos - Eliminar, Reduzir, Verificar",
-      "kind": "reading",
-      "labels": [
-        "Eliminar",
-        "Reduzir",
-        "Verificar"
-      ],
-      "wordCount": 78,
-      "image": "037-diagrama.svg"
-    },
-    {
-      "number": 38,
-      "module": 2,
-      "title": "Contratadas e temas da revisão",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Coordenar controles pertinentes às atividades externas na base de 2018. Integração: Saúde ocupacional e retorno no DIS: [RASCUNHO DIS – pode mudar]. Conteúdo integral ausente. Audite: Quem coordena? / Quais perigos? / Quem foi consultado? Evidências: contratos, coordenação e consultas. Exemplo de não conformidade, após confirmar o critério: Atividade externa sem os controles aplicáveis definidos. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "8.1.4",
-      "visual": "Esquema didático: Contratada, Coordenação, Trabalhadores.",
-      "alt": "Contratadas e temas da revisão - Contratada, Coordenação, Trabalhadores",
-      "kind": "reading",
-      "labels": [
-        "Contratada",
-        "Coordenação",
-        "Trabalhadores"
-      ],
-      "wordCount": 79,
-      "image": "038-diagrama.svg"
-    },
-    {
-      "number": 39,
-      "module": 2,
-      "title": "Monitoramento e medição",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Definir o que acompanhar e como avaliar resultados. Integração: Cada disciplina precisa de indicadores pertinentes. Audite: Qual dado? / Qual método? / Que decisão resulta? Evidências: medições, análises e decisões. Exemplo de não conformidade, após confirmar o critério: Resultado exigido não foi monitorado pelo método definido. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "9.1.1",
-      "visual": "Esquema didático: Dado, Método, Decisão.",
-      "alt": "Monitoramento e medição - Dado, Método, Decisão",
-      "kind": "reading",
-      "labels": [
-        "Dado",
-        "Método",
-        "Decisão"
-      ],
-      "wordCount": 70,
-      "image": "039-diagrama.svg"
-    },
-    {
-      "number": 40,
-      "module": 2,
-      "title": "Satisfação do cliente",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Acompanhar informações pertinentes à percepção do cliente. Integração: Trilha de qualidade, distinta da conformidade ambiental. Audite: Qual fonte? / Como analisa? / Como usa o resultado? Evidências: retornos, reclamações e análises. Exemplo de não conformidade, após confirmar o critério: Percepção do cliente não foi acompanhada conforme previsto. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "9.1.2",
-      "visual": "Esquema didático: Percepção, Análise, Resposta.",
-      "alt": "Satisfação do cliente - Percepção, Análise, Resposta",
-      "kind": "reading",
-      "labels": [
-        "Percepção",
-        "Análise",
-        "Resposta"
-      ],
-      "wordCount": 71,
-      "image": "040-diagrama.svg"
-    },
-    {
-      "number": 41,
-      "module": 2,
-      "title": "Avaliação de conformidade ambiental",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Avaliar atendimento às obrigações ambientais aplicáveis. Integração: Ter licença não demonstra atendimento a todas as condições. Audite: Qual obrigação? / Quando avaliou? / Qual evidência de atendimento? Evidências: avaliações, condições e ações. Exemplo de não conformidade, após confirmar o critério: Condição aplicável não recebeu avaliação conforme o processo. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "9.1.2",
-      "visual": "Esquema didático: Obrigação, Evidência, Situação.",
-      "alt": "Avaliação de conformidade ambiental - Obrigação, Evidência, Situação",
-      "kind": "reading",
-      "labels": [
-        "Obrigação",
-        "Evidência",
-        "Situação"
-      ],
-      "wordCount": 72,
-      "image": "041-diagrama.svg"
-    },
-    {
-      "number": 42,
-      "module": 2,
-      "title": "Auditoria interna",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Avaliar o sistema por auditorias planejadas e pertinentes. Integração: Uma agenda pode reunir disciplinas preservando seus critérios. Audite: Qual objetivo? / Qual amostra? / Como tratou resultados? Evidências: programa, planos e relatórios. Exemplo de não conformidade, após confirmar o critério: Processo abrangido deixou de ser auditado conforme o programa. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "9.2",
-      "visual": "Esquema didático: Programa, Auditoria, Acompanhamento.",
-      "alt": "Auditoria interna - Programa, Auditoria, Acompanhamento",
-      "kind": "reading",
-      "labels": [
-        "Programa",
-        "Auditoria",
-        "Acompanhamento"
-      ],
-      "wordCount": 73,
-      "image": "042-diagrama.svg"
-    },
-    {
-      "number": 43,
-      "module": 2,
-      "title": "Análise crítica pela direção",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Avaliar o sistema e decidir sobre necessidades de melhoria. Integração: Reunião integrada deve cobrir entradas e decisões pertinentes. Audite: Que informação entrou? / Que decisão saiu? / Quem acompanha? Evidências: informações, decisões e ações. Exemplo de não conformidade, após confirmar o critério: Tema requerido não foi considerado na análise crítica. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "9.3",
-      "visual": "Esquema didático: Informação, Decisão, Ação.",
-      "alt": "Análise crítica pela direção - Informação, Decisão, Ação",
-      "kind": "reading",
-      "labels": [
-        "Informação",
-        "Decisão",
-        "Ação"
-      ],
-      "wordCount": 74,
-      "image": "043-diagrama.svg"
-    },
-    {
-      "number": 44,
-      "module": 2,
-      "title": "Não conformidade e ação corretiva",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Tratar a condição e avaliar ações sobre causas pertinentes. Integração: Corrigir o item não demonstra prevenção de recorrência. Audite: O que corrigiu? / Qual causa confirmou? / Como verificou eficácia? Evidências: investigações, ações e resultados. Exemplo de não conformidade, após confirmar o critério: Ação encerrada sem a avaliação de eficácia requerida. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "10.2",
-      "visual": "Esquema didático: Correção, Causa, Eficácia.",
-      "alt": "Não conformidade e ação corretiva - Correção, Causa, Eficácia",
-      "kind": "reading",
-      "labels": [
-        "Correção",
-        "Causa",
-        "Eficácia"
-      ],
-      "wordCount": 75,
-      "image": "044-diagrama.svg"
-    },
-    {
-      "number": 45,
-      "module": 2,
-      "title": "Incidentes e investigação",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Investigar incidentes conforme o critério de SST de 2018. Integração: Localização no DIS: [RASCUNHO DIS – pode mudar]. Conteúdo ausente. Audite: O que ocorreu? / Quem participou? / Que controle foi revisto? Evidências: relatos, investigação e controles. Exemplo de não conformidade, após confirmar o critério: Incidente pertinente não foi tratado conforme o processo aplicável. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "10.2",
-      "visual": "Esquema didático: Ocorrência, Investigação, Aprendizado.",
-      "alt": "Incidentes e investigação - Ocorrência, Investigação, Aprendizado",
-      "kind": "reading",
-      "labels": [
-        "Ocorrência",
-        "Investigação",
-        "Aprendizado"
-      ],
-      "wordCount": 78,
-      "image": "045-diagrama.svg"
-    },
-    {
-      "number": 46,
-      "module": 2,
-      "title": "Melhoria contínua",
-      "subtitle": "Interpretação integrada",
-      "body": "Base nas edições anteriores. Exigência: Usar resultados para melhorar o sistema nas edições anteriores. Integração: A numeração das edições 2026 precisa ser conferida. Audite: Qual resultado melhorou? / Que ação contribuiu? / Como sustenta o ganho? Evidências: resultados comparados e ações. Exemplo de não conformidade, após confirmar o critério: Processo requerido de melhoria não foi aplicado ao sistema. Edição 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confirme aplicabilidade e evidências antes de concluir.",
-      "reference": "10.3",
-      "visual": "Esquema didático: Resultado, Melhoria, Sustentação.",
-      "alt": "Melhoria contínua - Resultado, Melhoria, Sustentação",
-      "kind": "reading",
-      "labels": [
-        "Resultado",
-        "Melhoria",
-        "Sustentação"
-      ],
-      "wordCount": 77,
-      "image": "046-diagrama.svg"
+      "video": {
+        "id": "QUpIGxL3Ask",
+        "title": "Bureau Veritas Brasil: Estratégias alinhadas à ISO 14001:2026",
+        "url": "https://www.youtube.com/watch?v=QUpIGxL3Ask"
+      }
     }
   ],
-  "plannedPages": 110,
-  "publishedModules": 6,
-  "totalModules": 6,
+  "plannedPages": 158,
+  "publishedModules": 10,
+  "totalModules": 10,
   "modules": [
     {
       "id": 1,
-      "title": "Contexto e referências",
+      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
       "start": 1,
-      "end": 8,
+      "end": 12,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/9001"
+    },
+    {
+      "id": 2,
+      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "start": 13,
+      "end": 24,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/14001"
+    },
+    {
+      "id": 3,
+      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "start": 25,
+      "end": 36,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/45001"
+    },
+    {
+      "id": 4,
+      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "start": 37,
+      "end": 48,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 5,
+      "title": "Contexto e referências",
+      "start": 49,
+      "end": 56,
       "pages": 8,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "Interpretação integrada",
-      "start": 9,
-      "end": 46,
+      "start": 57,
+      "end": 94,
       "pages": 38,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "Comparação entre edições",
-      "start": 47,
-      "end": 64,
+      "start": 95,
+      "end": 112,
       "pages": 18,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "Auditoria na prática",
-      "start": 65,
-      "end": 86,
+      "start": 113,
+      "end": 134,
       "pages": 22,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "Estudos de caso",
-      "start": 87,
-      "end": 98,
+      "start": 135,
+      "end": 146,
       "pages": 12,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "Fixação e consulta",
-      "start": 99,
-      "end": 110,
+      "start": 147,
+      "end": 158,
       "pages": 12,
       "status": "Manuscrito para revisão normativa"
     }
@@ -899,7 +386,7 @@
       "why": "Implementação e efeito da ação são etapas diferentes de verificação."
     }
   ],
-  "status": "Manuscrito completo para revisão. Textos finais 2026 e validação acadêmica e financeira pendentes.",
+  "status": "Roteiro autoral em revisão técnica. Não contém reprodução integral das normas. Comercialização pendente.",
   "releaseApproved": false,
-  "version": "sgi-flipbook-110-v1"
+  "version": "sgi-flipbook-158-v2"
 }

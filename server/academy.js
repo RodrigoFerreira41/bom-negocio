@@ -1,3 +1,6 @@
+import {dailyAPI} from './academy/daily.js';
+import {supportAgents,supportAnswer} from './academy/sac.js';
+import {studentIdentity,seal,unseal} from './identity.js';
 import {paymentReadiness,createCheckout,hasPaymentRight} from './academy/mercadopago.js';
 import {course} from '../public/academia/course-data.js';
 import {academyPolicy,scheduledCourses} from '../public/academia/catalog-data.js';
@@ -45,6 +48,10 @@ async function eligibility(env,user){
 }
 export async function academyAPI(request,env,user,rate){
   const url=new URL(request.url),path=url.pathname.slice('/api/academy'.length),method=request.method;
+  if(path.startsWith('/daily/'))return dailyAPI(request,env,user,rate);
+  if(path==='/subscription'&&method==='GET'){let active=false;if(user){if(user.id===env.ADMIN_USER_ID)active=true;else try{active=Boolean(await stmt(env,'SELECT user_id FROM academy_subscriptions WHERE user_id=? AND active_until>?',user.id,now()).first());}catch{}}return json({active});}
+  if(path==='/sac'&&method==='GET')return json({agents:supportAgents,automated:true});
+  if(path==='/sac'&&method==='POST'){await rate(env,'sac:'+request.headers.get('cf-connecting-ip'),30);const b=await readJSON(request,1000);const answer=supportAnswer(b.topic);if(!answer)fail(400,'Escolha uma área de atendimento.');return json(answer);}
   if(path==='/catalog'&&method==='GET')return json({courses:[course],scheduledCourses,policy:academyPolicy,paymentsEnabled:false});
   const ready=await schemaReady(env);
   if(path==='/status'&&method==='GET')return json({schemaReady:ready,pilotEnabled:ready&&env.ACADEMY_PILOT_ENABLED==='true',releaseApproved:env.ACADEMY_RELEASE_APPROVED==='true',staffRole:ready?await staffRole(env,user):null,mfaConfigured:Boolean(ready&&user&&await mfaSecret(env,user)),paymentsEnabled:false,tutorMode:'Busca no material, sem IA conectada',videoCount:0});
@@ -52,7 +59,7 @@ export async function academyAPI(request,env,user,rate){
     if(!ready)fail(503,'Verificação de certificados ainda não configurada.');
     const code=path.slice(8);if(!/^[a-f0-9]{64}$/.test(code))fail(404,'Certificado não localizado.');
     const row=await stmt(env,'SELECT snapshot_json,issued_at,revoked_at FROM academy_certificates WHERE code=?',code).first();if(!row)fail(404,'Certificado não localizado.');
-    const s=JSON.parse(row.snapshot_json);return json({valid:!row.revoked_at,course:s.title,edition:s.edition,issuedAt:row.issued_at,revokedAt:row.revoked_at,issuer:s.issuer});
+    const s=JSON.parse(row.snapshot_json.startsWith('sealed:')?await unseal(env,row.snapshot_json.slice(7)):row.snapshot_json);return json({valid:!row.revoked_at,course:s.title,edition:s.edition,issuedAt:row.issued_at,revokedAt:row.revoked_at,issuer:s.issuer});
   }
   if(!user)fail(401,'Entre na sua conta para continuar.');
   if(!ready)fail(503,'Módulos privados aguardam aplicação da migração da Academia.');
@@ -166,7 +173,7 @@ export async function academyAPI(request,env,user,rate){
   if(path.startsWith('/certificates/')&&method==='GET'){
     const id=path.slice('/certificates/'.length).replace(/\.pdf$/,'');const row=await stmt(env,'SELECT * FROM academy_certificates WHERE id=? AND user_id=?',id,user.id).first();if(!row||row.revoked_at)fail(404,'Certificado não disponível.');
     const origin=env.ACADEMY_PUBLIC_ORIGIN;if(!/^https:\/\/(www\.)?bomnegocioia\.com\.br$/.test(origin||''))fail(503,'Origem de verificação não configurada.');
-    const s=JSON.parse(row.snapshot_json),pdf=certificatePDF(s,origin+'/academia/verificar.html?codigo='+row.code);
+    const s=JSON.parse(row.snapshot_json.startsWith('sealed:')?await unseal(env,row.snapshot_json.slice(7)):row.snapshot_json),pdf=certificatePDF(s,origin+'/academia/verificar.html?codigo='+row.code);
     return new Response(pdf,{headers:secureHeaders(new Headers({'Content-Type':'application/pdf','Content-Disposition':'attachment; filename="certificado-sgi.pdf"'}),true)});
   }
   await enrollment(env,user);
@@ -189,7 +196,7 @@ export async function academyAPI(request,env,user,rate){
     if(existing)return json({id:existing.id,expiresAt:existing.expires_at,questions:publicQuestions(JSON.parse(existing.questions_json))});
     const bank=await stmt(env,'SELECT id,questions_json FROM academy_banks WHERE course_id=? AND edition=? ORDER BY created_at DESC,id DESC LIMIT 1',courseId,edition).first();if(!bank)fail(503,'Banco de questões privado ainda não revisado e importado pelo instrutor.');
     const questions=selectQuestions(JSON.parse(bank.questions_json)),id=crypto.randomUUID();
-    const row=await stmt(env,'INSERT INTO academy_exams(id,user_id,course_id,edition,bank_id,questions_json,created_at,expires_at) SELECT ?,?,?,?,?,?,?,? WHERE (SELECT COUNT(*) FROM academy_exams WHERE user_id=? AND course_id=? AND edition=?)<3 RETURNING id',id,user.id,courseId,edition,bank.id,JSON.stringify(questions),now(),now()+7200,user.id,courseId,edition).first();if(!row)fail(403,'Limite de três tentativas atingido. Solicite revisão no SAC.');
+    const row=await stmt(env,'INSERT INTO academy_exams(id,user_id,course_id,edition,bank_id,questions_json,created_at,expires_at) VALUES(?,?,?,?,?,?,?,?) RETURNING id',id,user.id,courseId,edition,bank.id,JSON.stringify(questions),now(),now()+7200).first();
     return json({id,expiresAt:now()+7200,questions:publicQuestions(questions)},201);
   }
   if(path==='/exam/submit'&&method==='POST'){
@@ -205,9 +212,9 @@ export async function academyAPI(request,env,user,rate){
   }
   if(path==='/eligibility'&&method==='GET')return json(await eligibility(env,user));
   if(path==='/certificates/issue'&&method==='POST'){
-    const state=await eligibility(env,user);if(!state.certificateEligible)fail(403,state.reasons.join(' '));const b=await readJSON(request,4096),studentName=text(b.studentName,5,100);
-    const snapshot={studentName,title:course.title,edition,hours:40,date:new Date().toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),issuer:text(env.ACADEMY_ISSUER_NAME,3,120),signatory:text(env.ACADEMY_SIGNATORY_NAME,3,120),code:token()};const id=crypto.randomUUID();
-    await stmt(env,'INSERT INTO academy_certificates(id,code,user_id,course_id,edition,snapshot_json,issued_at) VALUES(?,?,?,?,?,?,?) ON CONFLICT(user_id,course_id,edition) DO NOTHING',id,snapshot.code,user.id,courseId,edition,JSON.stringify(snapshot),now()).run();const row=await stmt(env,'SELECT id FROM academy_certificates WHERE user_id=? AND course_id=? AND edition=?',user.id,courseId,edition).first();return json({id:row.id},201);
+    const state=await eligibility(env,user);if(!state.certificateEligible)fail(403,state.reasons.join(' '));const b=await readJSON(request,4096),identity=await studentIdentity(env,user);if(!identity)fail(403,'Complete seus dados de identificação antes da emissão.');const studentName=identity.name;
+    const snapshot={studentName,cpf:identity.cpf,location:"Macaé, RJ",completionDate:new Date().toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),syllabus:course.modules.map(m=>m.title),title:course.title,edition,hours:40,date:new Date().toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),issuer:text(env.ACADEMY_ISSUER_NAME,3,120),signatory:text(env.ACADEMY_SIGNATORY_NAME,3,120),code:token()};const id=crypto.randomUUID();
+    await stmt(env,'INSERT INTO academy_certificates(id,code,user_id,course_id,edition,snapshot_json,issued_at) VALUES(?,?,?,?,?,?,?) ON CONFLICT(user_id,course_id,edition) DO NOTHING',id,snapshot.code,user.id,courseId,edition,'sealed:'+await seal(env,JSON.stringify(snapshot)),now()).run();const row=await stmt(env,'SELECT id FROM academy_certificates WHERE user_id=? AND course_id=? AND edition=?',user.id,courseId,edition).first();return json({id:row.id},201);
   }
   fail(404,'Operação da Academia não encontrada.');
 }

@@ -1,0 +1,637 @@
+{
+  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "pages": [
+    {
+      "number": 113,
+      "module": 8,
+      "title": "Princípios que sustentam a auditoria",
+      "subtitle": "Auditoria na prática",
+      "body": "Integridade, apresentação justa, cuidado profissional, confidencialidade, independência e abordagens por evidência e risco orientam a atuação. Examine como cada princípio aparece em decisões concretas. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Declare limites e conflitos de interesse.",
+      "reference": "4 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Princípio, Conduta, Confiança.",
+      "alt": "Princípios que sustentam a auditoria - Princípio, Conduta, Confiança",
+      "kind": "reading",
+      "labels": [
+        "Princípio",
+        "Conduta",
+        "Confiança"
+      ],
+      "wordCount": 50,
+      "image": "065-diagrama.svg"
+    },
+    {
+      "number": 114,
+      "module": 8,
+      "title": "Ética e confidencialidade na condução",
+      "subtitle": "Auditoria na prática",
+      "body": "Proteja documentos e relatos. Não use informações obtidas na auditoria para finalidade incompatível. Ao comunicar resultados, diferencie fato, interpretação e limitação. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Uma conclusão precisa resistir à revisão por outro auditor.",
+      "reference": "4 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Informação, Proteção, Comunicação.",
+      "alt": "Ética e confidencialidade na condução - Informação, Proteção, Comunicação",
+      "kind": "reading",
+      "labels": [
+        "Informação",
+        "Proteção",
+        "Comunicação"
+      ],
+      "wordCount": 50,
+      "image": "066-diagrama.svg"
+    },
+    {
+      "number": 115,
+      "module": 8,
+      "title": "Objetivos do programa",
+      "subtitle": "Auditoria na prática",
+      "body": "Defina por que as auditorias serão realizadas e como apoiarão a avaliação do sistema. Relacione o programa às prioridades pertinentes, sem limitar o objetivo à preparação para certificação. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Objetivo do programa orienta seleção e extensão das auditorias.",
+      "reference": "5.2 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Prioridade, Objetivo, Programa.",
+      "alt": "Objetivos do programa - Prioridade, Objetivo, Programa",
+      "kind": "reading",
+      "labels": [
+        "Prioridade",
+        "Objetivo",
+        "Programa"
+      ],
+      "wordCount": 57,
+      "image": "067-diagrama.svg"
+    },
+    {
+      "number": 116,
+      "module": 8,
+      "title": "Riscos e oportunidades do programa",
+      "subtitle": "Auditoria na prática",
+      "body": "Avalie disponibilidade de pessoas, acesso, tempo, dados e tecnologia. Uma amostra insuficiente ou um especialista indisponível pode comprometer o objetivo. Considere oportunidades de coordenação e melhoria. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Risco do programa não é o mesmo que risco operacional do auditado.",
+      "reference": "5.3 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Recurso, Limitação, Resposta.",
+      "alt": "Riscos e oportunidades do programa - Recurso, Limitação, Resposta",
+      "kind": "reading",
+      "labels": [
+        "Recurso",
+        "Limitação",
+        "Resposta"
+      ],
+      "wordCount": 58,
+      "image": "068-diagrama.svg"
+    },
+    {
+      "number": 117,
+      "module": 8,
+      "title": "Recursos e extensão do programa",
+      "subtitle": "Auditoria na prática",
+      "body": "Dimensione equipe, tempo e métodos conforme complexidade, locais e importância dos processos. Reavalie o programa quando surgirem mudanças e resultados relevantes. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Distribuir auditorias não significa dar a todas a mesma duração.",
+      "reference": "5.4 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Complexidade, Recursos, Extensão.",
+      "alt": "Recursos e extensão do programa - Complexidade, Recursos, Extensão",
+      "kind": "reading",
+      "labels": [
+        "Complexidade",
+        "Recursos",
+        "Extensão"
+      ],
+      "wordCount": 51,
+      "image": "069-diagrama.svg"
+    },
+    {
+      "number": 118,
+      "module": 8,
+      "title": "Competência do auditor",
+      "subtitle": "Auditoria na prática",
+      "body": "Combine conhecimento de auditoria, entendimento do setor e critérios das disciplinas. Reconheça limites pessoais e use especialista quando necessário. Formação e experiência precisam sustentar a tarefa atribuída. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Certificado de curso não demonstra sozinho competência para qualquer escopo.",
+      "reference": "7.2 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Conhecimento, Habilidade, Aplicação.",
+      "alt": "Competência do auditor - Conhecimento, Habilidade, Aplicação",
+      "kind": "reading",
+      "labels": [
+        "Conhecimento",
+        "Habilidade",
+        "Aplicação"
+      ],
+      "wordCount": 57,
+      "image": "070-diagrama.svg"
+    },
+    {
+      "number": 119,
+      "module": 8,
+      "title": "Avaliação e independência",
+      "subtitle": "Auditoria na prática",
+      "body": "Avalie competência por métodos pertinentes e acompanhe desenvolvimento. Em empresa pequena, identifique conflitos e organize revisão independente ou apoio externo proporcional. Não declare independência apenas pelo cargo. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Registre como o conflito foi tratado.",
+      "reference": "7.3 a 7.6; 4 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Conflito, Medida, Revisão.",
+      "alt": "Avaliação e independência - Conflito, Medida, Revisão",
+      "kind": "reading",
+      "labels": [
+        "Conflito",
+        "Medida",
+        "Revisão"
+      ],
+      "wordCount": 56,
+      "image": "071-diagrama.svg"
+    },
+    {
+      "number": 120,
+      "module": 8,
+      "title": "Iniciar a auditoria",
+      "subtitle": "Auditoria na prática",
+      "body": "Confirme contato, objetivo, escopo, critérios e viabilidade. Verifique acesso às pessoas, documentos e locais. Se faltarem condições essenciais, comunique a limitação antes de executar um plano inviável. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "A viabilidade precisa ser coerente com o objetivo.",
+      "reference": "6.2 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Contato, Condições, Viabilidade.",
+      "alt": "Iniciar a auditoria - Contato, Condições, Viabilidade",
+      "kind": "reading",
+      "labels": [
+        "Contato",
+        "Condições",
+        "Viabilidade"
+      ],
+      "wordCount": 55,
+      "image": "072-diagrama.svg"
+    },
+    {
+      "number": 121,
+      "module": 8,
+      "title": "Preparar a auditoria",
+      "subtitle": "Auditoria na prática",
+      "body": "Examine informações iniciais e organize trilhas de investigação. Planeje interfaces e amostras pertinentes. Preparação documental não substitui observar como os processos funcionam. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Procure divergências que mereçam esclarecimento.",
+      "reference": "6.3 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Informação inicial, Trilha, Amostra.",
+      "alt": "Preparar a auditoria - Informação inicial, Trilha, Amostra",
+      "kind": "reading",
+      "labels": [
+        "Informação inicial",
+        "Trilha",
+        "Amostra"
+      ],
+      "wordCount": 48,
+      "image": "073-diagrama.svg"
+    },
+    {
+      "number": 122,
+      "module": 8,
+      "title": "Montar o plano integrado",
+      "subtitle": "Auditoria na prática",
+      "body": "Indique objetivo, escopo, critérios, equipe, horários e métodos. Uma visita a compras pode reunir qualidade, ambiente e SST, mantendo critérios específicos. Preveja entrevistas e ajustes proporcionais. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "O plano é instrumento de coordenação, não roteiro imutável.",
+      "reference": "6.3.2 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Objetivo, Agenda, Critérios.",
+      "alt": "Montar o plano integrado - Objetivo, Agenda, Critérios",
+      "kind": "reading",
+      "labels": [
+        "Objetivo",
+        "Agenda",
+        "Critérios"
+      ],
+      "wordCount": 55,
+      "image": "074-diagrama.svg"
+    },
+    {
+      "number": 123,
+      "module": 8,
+      "title": "Lista de verificação combinada",
+      "subtitle": "Auditoria na prática",
+      "body": "Para cada processo, relacione pergunta, critério e evidência possível. Exemplo: Na compra de produto químico, investigar especificação, aspectos ambientais e perigos da tarefa. Evite perguntas que aceitem apenas sim ou não. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Checklist apoia a investigação; não limita o que pode ser examinado.",
+      "reference": "6.3; 6.4 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Processo, Pergunta, Evidência.",
+      "alt": "Lista de verificação combinada - Processo, Pergunta, Evidência",
+      "kind": "reading",
+      "labels": [
+        "Processo",
+        "Pergunta",
+        "Evidência"
+      ],
+      "wordCount": 63,
+      "image": "075-diagrama.svg"
+    },
+    {
+      "number": 124,
+      "module": 8,
+      "title": "Reunião de abertura",
+      "subtitle": "Auditoria na prática",
+      "body": "Apresente objetivo, escopo, critérios, equipe e forma de comunicação. Confirme logística e tratamento de limitações. Esclareça como resultados serão comunicados e como dúvidas serão tratadas. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Alinhar entendimento reduz conflito na condução.",
+      "reference": "6.4.3 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Alinhamento, Logística, Comunicação.",
+      "alt": "Reunião de abertura - Alinhamento, Logística, Comunicação",
+      "kind": "reading",
+      "labels": [
+        "Alinhamento",
+        "Logística",
+        "Comunicação"
+      ],
+      "wordCount": 51,
+      "image": "076-diagrama.svg"
+    },
+    {
+      "number": 125,
+      "module": 8,
+      "title": "Entrevistas com gestores e trabalhadores",
+      "subtitle": "Auditoria na prática",
+      "body": "Use perguntas abertas, escute e confronte informações com registros e observação. Inclua trabalhadores pertinentes à atividade, respeitando confidencialidade e condições adequadas de participação. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Não transforme a entrevista em busca de culpados.",
+      "reference": "6.4 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Pergunta, Escuta, Verificação.",
+      "alt": "Entrevistas com gestores e trabalhadores - Pergunta, Escuta, Verificação",
+      "kind": "reading",
+      "labels": [
+        "Pergunta",
+        "Escuta",
+        "Verificação"
+      ],
+      "wordCount": 51,
+      "image": "077-diagrama.svg"
+    },
+    {
+      "number": 126,
+      "module": 8,
+      "title": "Coleta e verificação de evidências",
+      "subtitle": "Auditoria na prática",
+      "body": "Relacione a informação ao critério e confirme sua confiabilidade. Uma declaração pode iniciar a trilha, mas nem sempre sustenta a conclusão sozinha. Registre identificação suficiente para rastrear a amostra. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Verificável não significa obrigatoriamente impresso.",
+      "reference": "6.4.7 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Informação, Verificação, Evidência.",
+      "alt": "Coleta e verificação de evidências - Informação, Verificação, Evidência",
+      "kind": "reading",
+      "labels": [
+        "Informação",
+        "Verificação",
+        "Evidência"
+      ],
+      "wordCount": 54,
+      "image": "078-diagrama.svg"
+    },
+    {
+      "number": 127,
+      "module": 8,
+      "title": "Amostragem e limites",
+      "subtitle": "Auditoria na prática",
+      "body": "Selecione amostras conforme objetivo, riscos e informação disponível. Documente o que foi examinado e reconheça limites. Um resultado amostral não garante ausência de falhas em toda a organização. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Amplie a investigação quando a evidência justificar.",
+      "reference": "6.4; A — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: População, Seleção, Limite.",
+      "alt": "Amostragem e limites - População, Seleção, Limite",
+      "kind": "reading",
+      "labels": [
+        "População",
+        "Seleção",
+        "Limite"
+      ],
+      "wordCount": 56,
+      "image": "079-diagrama.svg"
+    },
+    {
+      "number": 128,
+      "module": 8,
+      "title": "Redigir constatações",
+      "subtitle": "Auditoria na prática",
+      "body": "Relacione critério, evidência e conclusão. Descreva o que foi observado sem imputar intenção. Diferencie não conformidade de informação insuficiente e de sugestão de melhoria. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "A causa ainda não investigada não pertence à descrição factual.",
+      "reference": "6.4.8 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Critério, Fato, Conclusão.",
+      "alt": "Redigir constatações - Critério, Fato, Conclusão",
+      "kind": "reading",
+      "labels": [
+        "Critério",
+        "Fato",
+        "Conclusão"
+      ],
+      "wordCount": 54,
+      "image": "080-diagrama.svg"
+    },
+    {
+      "number": 129,
+      "module": 8,
+      "title": "Concluir e encerrar",
+      "subtitle": "Auditoria na prática",
+      "body": "Consolide resultados diante do objetivo e comunique conclusões e limitações. Dê oportunidade para esclarecer divergências factuais. Não confunda concordância do auditado com necessidade de alterar uma constatação sustentada. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Conclusão e constatação têm níveis de abrangência diferentes.",
+      "reference": "6.4.9; 6.4.10 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Resultados, Conclusão, Encerramento.",
+      "alt": "Concluir e encerrar - Resultados, Conclusão, Encerramento",
+      "kind": "reading",
+      "labels": [
+        "Resultados",
+        "Conclusão",
+        "Encerramento"
+      ],
+      "wordCount": 57,
+      "image": "081-diagrama.svg"
+    },
+    {
+      "number": 130,
+      "module": 8,
+      "title": "Relatório e acompanhamento",
+      "subtitle": "Auditoria na prática",
+      "body": "Organize escopo, critérios, resultados e limites de forma compreensível. Acompanhe as ações conforme os arranjos definidos. Encerrar uma tarefa do plano não demonstra automaticamente eficácia. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Relatório deve permitir compreender a base da conclusão.",
+      "reference": "6.5; 6.7 — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Relatório, Ação, Eficácia.",
+      "alt": "Relatório e acompanhamento - Relatório, Ação, Eficácia",
+      "kind": "reading",
+      "labels": [
+        "Relatório",
+        "Ação",
+        "Eficácia"
+      ],
+      "wordCount": 54,
+      "image": "082-diagrama.svg"
+    },
+    {
+      "number": 131,
+      "module": 8,
+      "title": "Quando a auditoria remota é viável?",
+      "subtitle": "Auditoria na prática",
+      "body": "Compare objetivo com acesso a documentos, pessoas e condições de observação. Confirme conectividade, autorização e proteção da informação. Se um controle exigir verificação presencial, registre a limitação e ajuste o método. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Disponibilidade de câmera não demonstra cobertura suficiente.",
+      "reference": "6.2; A — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Objetivo, Acesso, Método.",
+      "alt": "Quando a auditoria remota é viável? - Objetivo, Acesso, Método",
+      "kind": "reading",
+      "labels": [
+        "Objetivo",
+        "Acesso",
+        "Método"
+      ],
+      "wordCount": 59,
+      "image": "083-diagrama.svg"
+    },
+    {
+      "number": 132,
+      "module": 8,
+      "title": "Verificar evidências digitais",
+      "subtitle": "Auditoria na prática",
+      "body": "Examine origem, contexto e integridade de registros digitais. Uma fotografia isolada pode não mostrar data, localização ou representatividade. Use fontes complementares para reduzir incerteza. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Evite concluir sobre toda a operação a partir de uma única tela.",
+      "reference": "6.4; A — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Origem, Contexto, Integridade.",
+      "alt": "Verificar evidências digitais - Origem, Contexto, Integridade",
+      "kind": "reading",
+      "labels": [
+        "Origem",
+        "Contexto",
+        "Integridade"
+      ],
+      "wordCount": 57,
+      "image": "084-diagrama.svg"
+    },
+    {
+      "number": 133,
+      "module": 8,
+      "title": "Conduzir entrevistas a distância",
+      "subtitle": "Auditoria na prática",
+      "body": "Combine horários, condições de privacidade e alternativas para falhas técnicas. Confirme se o entrevistado consegue explicar o trabalho sem interferência indevida. Gravação depende de autorização e finalidade pertinente. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Confidencialidade também se aplica à plataforma utilizada.",
+      "reference": "6.4; A — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Acordo, Entrevista, Proteção.",
+      "alt": "Conduzir entrevistas a distância - Acordo, Entrevista, Proteção",
+      "kind": "reading",
+      "labels": [
+        "Acordo",
+        "Entrevista",
+        "Proteção"
+      ],
+      "wordCount": 56,
+      "image": "085-diagrama.svg"
+    },
+    {
+      "number": 134,
+      "module": 8,
+      "title": "Decidir sobre limitações remotas",
+      "subtitle": "Auditoria na prática",
+      "body": "Diferencie evidência suficiente, evidência contraditória e ponto não verificável remotamente. Planeje complementação quando necessária. O relatório deve explicar o efeito da limitação sobre objetivo e conclusões. Correspondência com 2026: Texto integral em revisão técnica.",
+      "tip": "Não transforme falta de acesso em prova automática de não conformidade.",
+      "reference": "6.4 a 6.7; A — Base de auditoria na edição 2018.",
+      "visual": "Esquema didático: Evidência, Limitação, Complementação.",
+      "alt": "Decidir sobre limitações remotas - Evidência, Limitação, Complementação",
+      "kind": "reading",
+      "labels": [
+        "Evidência",
+        "Limitação",
+        "Complementação"
+      ],
+      "wordCount": 60,
+      "image": "086-diagrama.svg"
+    }
+  ],
+  "plannedPages": 158,
+  "publishedModules": 10,
+  "totalModules": 10,
+  "modules": [
+    {
+      "id": 1,
+      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "start": 1,
+      "end": 12,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/9001"
+    },
+    {
+      "id": 2,
+      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "start": 13,
+      "end": 24,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/14001"
+    },
+    {
+      "id": 3,
+      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "start": 25,
+      "end": 36,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/45001"
+    },
+    {
+      "id": 4,
+      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "start": 37,
+      "end": 48,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 5,
+      "title": "Contexto e referências",
+      "start": 49,
+      "end": 56,
+      "pages": 8,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 6,
+      "title": "Interpretação integrada",
+      "start": 57,
+      "end": 94,
+      "pages": 38,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 7,
+      "title": "Comparação entre edições",
+      "start": 95,
+      "end": 112,
+      "pages": 18,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 8,
+      "title": "Auditoria na prática",
+      "start": 113,
+      "end": 134,
+      "pages": 22,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 9,
+      "title": "Estudos de caso",
+      "start": 135,
+      "end": 146,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 10,
+      "title": "Fixação e consulta",
+      "start": 147,
+      "end": 158,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Integrar um sistema significa eliminar particularidades?",
+      "options": [
+        "Sim, um único critério substitui todos.",
+        "Não, processos podem ser comuns e critérios específicos continuam aplicáveis.",
+        "Sim, se a direção aprovar."
+      ],
+      "answer": 1,
+      "why": "A integração compartilha rotinas e preserva particularidades pertinentes."
+    },
+    {
+      "q": "O tipo de auditoria depende principalmente de quê?",
+      "options": [
+        "Da relação entre as partes e da finalidade.",
+        "Do tamanho da empresa.",
+        "Da duração da entrevista."
+      ],
+      "answer": 0,
+      "why": "Primeira, segunda e terceira parte distinguem relações e finalidades."
+    },
+    {
+      "q": "Qual abordagem distingue expectativa de obrigação?",
+      "options": [
+        "Tratar todas como obrigatórias.",
+        "Ignorar expectativas externas.",
+        "Verificar pertinência, aplicabilidade e compromissos aceitos."
+      ],
+      "answer": 2,
+      "why": "Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado."
+    },
+    {
+      "q": "Uma lista de presença prova competência?",
+      "options": [
+        "Sempre.",
+        "Não, isoladamente.",
+        "Apenas quando digital."
+      ],
+      "answer": 1,
+      "why": "Participação e capacidade demonstrada são evidências diferentes."
+    },
+    {
+      "q": "Uma licença válida comprova atendimento a todas as condições?",
+      "options": [
+        "Sim.",
+        "Somente se impressa.",
+        "Não; as condições aplicáveis precisam ser avaliadas."
+      ],
+      "answer": 2,
+      "why": "Licenciamento e avaliação do atendimento não são equivalentes."
+    },
+    {
+      "q": "Qual trilha apoia a análise de mudança?",
+      "options": [
+        "Efeitos, responsabilidades e controles pertinentes.",
+        "Somente custo da compra.",
+        "Apenas a data da alteração."
+      ],
+      "answer": 0,
+      "why": "A análise deve considerar os efeitos sobre resultados e controles aplicáveis."
+    },
+    {
+      "q": "O que sustenta uma constatação?",
+      "options": [
+        "Opinião e experiência pessoal.",
+        "Critério, evidência e conclusão coerente.",
+        "Número de pessoas entrevistadas."
+      ],
+      "answer": 1,
+      "why": "A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável."
+    },
+    {
+      "q": "Uma entrevista sem confirmação permite o quê?",
+      "options": [
+        "Concluir automaticamente conformidade.",
+        "Encerrar a auditoria.",
+        "Iniciar uma trilha e buscar outras evidências pertinentes."
+      ],
+      "answer": 2,
+      "why": "Relatos devem ser avaliados em contexto e conforme sua verificabilidade."
+    },
+    {
+      "q": "Qual cuidado é essencial na amostragem?",
+      "options": [
+        "Reconhecer seus limites.",
+        "Garantir ausência absoluta de falhas.",
+        "Examinar somente o registro mais recente."
+      ],
+      "answer": 0,
+      "why": "Amostragem não elimina a incerteza e precisa ser coerente com o objetivo."
+    },
+    {
+      "q": "Como tratar uma limitação remota?",
+      "options": [
+        "Ignorá-la.",
+        "Registrar seu efeito e avaliar complementação.",
+        "Transformá-la sempre em não conformidade."
+      ],
+      "answer": 1,
+      "why": "Falta de acesso pode limitar a conclusão e exigir outro método."
+    },
+    {
+      "q": "A orientação do DIS é automaticamente critério vigente?",
+      "options": [
+        "Sim.",
+        "Sim, se estiver no sumário.",
+        "Não; proposta e requisito aplicável devem ser separados."
+      ],
+      "answer": 2,
+      "why": "ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável."
+    },
+    {
+      "q": "Concluir uma ação demonstra eficácia?",
+      "options": [
+        "Não, é preciso verificar o resultado pertinente.",
+        "Sempre.",
+        "Somente com assinatura da direção."
+      ],
+      "answer": 0,
+      "why": "Implementação e efeito da ação são etapas diferentes de verificação."
+    }
+  ],
+  "status": "Roteiro autoral em revisão técnica. Não contém reprodução integral das normas. Comercialização pendente.",
+  "releaseApproved": false,
+  "version": "sgi-flipbook-158-v2"
+}

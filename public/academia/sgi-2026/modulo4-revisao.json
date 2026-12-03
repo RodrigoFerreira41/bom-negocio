@@ -2,473 +2,264 @@
   "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
   "pages": [
     {
-      "number": 65,
+      "number": 37,
       "module": 4,
-      "title": "Princípios que sustentam a auditoria",
-      "subtitle": "Auditoria na prática",
-      "body": "Integridade, apresentação justa, cuidado profissional, confidencialidade, independência e abordagens por evidência e risco orientam a atuação. Examine como cada princípio aparece em decisões concretas. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Declare limites e conflitos de interesse.",
-      "reference": "4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Princípio, Conduta, Confiança.",
-      "alt": "Princípios que sustentam a auditoria - Princípio, Conduta, Confiança",
-      "kind": "reading",
-      "labels": [
-        "Princípio",
-        "Conduta",
-        "Confiança"
-      ],
-      "wordCount": 50,
-      "image": "065-diagrama.svg"
-    },
-    {
-      "number": 66,
-      "module": 4,
-      "title": "Ética e confidencialidade na condução",
-      "subtitle": "Auditoria na prática",
-      "body": "Proteja documentos e relatos. Não use informações obtidas na auditoria para finalidade incompatível. Ao comunicar resultados, diferencie fato, interpretação e limitação. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Uma conclusão precisa resistir à revisão por outro auditor.",
-      "reference": "4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Informação, Proteção, Comunicação.",
-      "alt": "Ética e confidencialidade na condução - Informação, Proteção, Comunicação",
-      "kind": "reading",
-      "labels": [
-        "Informação",
-        "Proteção",
-        "Comunicação"
-      ],
-      "wordCount": 50,
-      "image": "066-diagrama.svg"
-    },
-    {
-      "number": 67,
-      "module": 4,
-      "title": "Objetivos do programa",
-      "subtitle": "Auditoria na prática",
-      "body": "Defina por que as auditorias serão realizadas e como apoiarão a avaliação do sistema. Relacione o programa às prioridades pertinentes, sem limitar o objetivo à preparação para certificação. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Objetivo do programa orienta seleção e extensão das auditorias.",
-      "reference": "5.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Prioridade, Objetivo, Programa.",
-      "alt": "Objetivos do programa - Prioridade, Objetivo, Programa",
-      "kind": "reading",
-      "labels": [
-        "Prioridade",
-        "Objetivo",
-        "Programa"
-      ],
+      "title": "Interpretação: ISO 19011:2026",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Roteiro autoral de estudo de auditoria, com comentários e casos fictícios. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação. O material não reproduz a norma integral. A interpretação completa por item e o comparativo definitivo dependem do texto integral licenciado.",
+      "tip": "Leia o documento normativo aplicável junto com o roteiro de estudo.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Interpretação: ISO 19011:2026",
+      "image": "norma-4-01.svg",
       "wordCount": 57,
-      "image": "067-diagrama.svg"
+      "kind": "reading"
     },
     {
-      "number": 68,
+      "number": 38,
       "module": 4,
-      "title": "Riscos e oportunidades do programa",
-      "subtitle": "Auditoria na prática",
-      "body": "Avalie disponibilidade de pessoas, acesso, tempo, dados e tecnologia. Uma amostra insuficiente ou um especialista indisponível pode comprometer o objetivo. Considere oportunidades de coordenação e melhoria. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Risco do programa não é o mesmo que risco operacional do auditado.",
-      "reference": "5.3 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Recurso, Limitação, Resposta.",
-      "alt": "Riscos e oportunidades do programa - Recurso, Limitação, Resposta",
-      "kind": "reading",
-      "labels": [
-        "Recurso",
-        "Limitação",
-        "Resposta"
-      ],
+      "title": "4 · Princípios de auditoria",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "A ISO 19011 orienta a condução da auditoria; não cria, por si, uma obrigação de certificação. Pela base 2018, estude integridade, apresentação justa, cuidado profissional, confidencialidade, independência, evidência e risco. Caso: o auditor omite uma limitação de acesso. Pergunte como isso afeta a confiabilidade do relatório.",
+      "tip": "Uma orientação só se torna critério obrigatório quando incorporada de modo aplicável.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "4 · Princípios de auditoria",
+      "image": "norma-4-02.svg",
       "wordCount": 58,
-      "image": "068-diagrama.svg"
+      "kind": "reading"
     },
     {
-      "number": 69,
+      "number": 39,
       "module": 4,
-      "title": "Recursos e extensão do programa",
-      "subtitle": "Auditoria na prática",
-      "body": "Dimensione equipe, tempo e métodos conforme complexidade, locais e importância dos processos. Reavalie o programa quando surgirem mudanças e resultados relevantes. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Distribuir auditorias não significa dar a todas a mesma duração.",
-      "reference": "5.4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Complexidade, Recursos, Extensão.",
-      "alt": "Recursos e extensão do programa - Complexidade, Recursos, Extensão",
-      "kind": "reading",
-      "labels": [
-        "Complexidade",
-        "Recursos",
-        "Extensão"
-      ],
-      "wordCount": 51,
-      "image": "069-diagrama.svg"
-    },
-    {
-      "number": 70,
-      "module": 4,
-      "title": "Competência do auditor",
-      "subtitle": "Auditoria na prática",
-      "body": "Combine conhecimento de auditoria, entendimento do setor e critérios das disciplinas. Reconheça limites pessoais e use especialista quando necessário. Formação e experiência precisam sustentar a tarefa atribuída. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Certificado de curso não demonstra sozinho competência para qualquer escopo.",
-      "reference": "7.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Conhecimento, Habilidade, Aplicação.",
-      "alt": "Competência do auditor - Conhecimento, Habilidade, Aplicação",
-      "kind": "reading",
-      "labels": [
-        "Conhecimento",
-        "Habilidade",
-        "Aplicação"
-      ],
+      "title": "5 · Programa de auditoria",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Pela base 2018, conecte objetivos do programa, contexto, riscos, oportunidades e recursos. Caso: todas as unidades recebem o mesmo tempo apesar de mudanças e desempenhos diferentes. Pergunte qual objetivo orientou a programação, quais prioridades foram consideradas e como a eficácia do programa é acompanhada.",
+      "tip": "Programa é a gestão de um conjunto de auditorias; plano detalha uma auditoria.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "5 · Programa de auditoria",
+      "image": "norma-4-03.svg",
       "wordCount": 57,
-      "image": "070-diagrama.svg"
+      "kind": "reading"
     },
     {
-      "number": 71,
+      "number": 40,
       "module": 4,
-      "title": "Avaliação e independência",
-      "subtitle": "Auditoria na prática",
-      "body": "Avalie competência por métodos pertinentes e acompanhe desenvolvimento. Em empresa pequena, identifique conflitos e organize revisão independente ou apoio externo proporcional. Não declare independência apenas pelo cargo. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Registre como o conflito foi tratado.",
-      "reference": "7.3 a 7.6; 4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Conflito, Medida, Revisão.",
-      "alt": "Avaliação e independência - Conflito, Medida, Revisão",
-      "kind": "reading",
-      "labels": [
-        "Conflito",
-        "Medida",
-        "Revisão"
-      ],
+      "title": "6 · Início e preparação",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Defina objetivo, escopo, critérios, equipe, viabilidade e métodos. Caso: a equipe planeja auditar um processo sem acesso aos registros essenciais. Pergunte se o objetivo é viável, quais recursos faltam e como a limitação será tratada. A numeração e os detalhes da edição 2026 precisam do texto integral.",
+      "tip": "Critério claro evita transformar preferência do auditor em exigência.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "6 · Início e preparação",
+      "image": "norma-4-04.svg",
       "wordCount": 56,
-      "image": "071-diagrama.svg"
+      "kind": "reading"
     },
     {
-      "number": 72,
+      "number": 41,
       "module": 4,
-      "title": "Iniciar a auditoria",
-      "subtitle": "Auditoria na prática",
-      "body": "Confirme contato, objetivo, escopo, critérios e viabilidade. Verifique acesso às pessoas, documentos e locais. Se faltarem condições essenciais, comunique a limitação antes de executar um plano inviável. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "A viabilidade precisa ser coerente com o objetivo.",
-      "reference": "6.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Contato, Condições, Viabilidade.",
-      "alt": "Iniciar a auditoria - Contato, Condições, Viabilidade",
-      "kind": "reading",
-      "labels": [
-        "Contato",
-        "Condições",
-        "Viabilidade"
-      ],
-      "wordCount": 55,
-      "image": "072-diagrama.svg"
+      "title": "6 · Coleta de evidências",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Pela base 2018, organize entrevistas, observação e análise de registros com amostragem adequada. Caso: uma entrevista descreve uma prática que os registros não confirmam. Pergunte quais outras fontes podem esclarecer a divergência e quais limites precisam ser registrados.",
+      "tip": "Não preencha lacunas com fatos plausíveis; procure confirmação ou registre a limitação.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "6 · Coleta de evidências",
+      "image": "norma-4-05.svg",
+      "wordCount": 50,
+      "kind": "reading"
     },
     {
-      "number": 73,
+      "number": 42,
       "module": 4,
-      "title": "Preparar a auditoria",
-      "subtitle": "Auditoria na prática",
-      "body": "Examine informações iniciais e organize trilhas de investigação. Planeje interfaces e amostras pertinentes. Preparação documental não substitui observar como os processos funcionam. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Procure divergências que mereçam esclarecimento.",
-      "reference": "6.3 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Informação inicial, Trilha, Amostra.",
-      "alt": "Preparar a auditoria - Informação inicial, Trilha, Amostra",
-      "kind": "reading",
-      "labels": [
-        "Informação inicial",
-        "Trilha",
-        "Amostra"
-      ],
-      "wordCount": 48,
-      "image": "073-diagrama.svg"
+      "title": "6 · Constatações e conclusões",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Compare evidência com critério aplicável e apresente conclusão proporcional. Caso: um formulário incompleto foi encontrado em uma amostra pequena. Pergunte qual requisito é afetado, o que exatamente foi verificado e até onde a conclusão pode alcançar. Diferencie constatação, opinião e recomendação.",
+      "tip": "Uma constatação verificável informa critério, evidência e desvio de forma coerente.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "6 · Constatações e conclusões",
+      "image": "norma-4-06.svg",
+      "wordCount": 52,
+      "kind": "reading"
     },
     {
-      "number": 74,
+      "number": 43,
       "module": 4,
-      "title": "Montar o plano integrado",
-      "subtitle": "Auditoria na prática",
-      "body": "Indique objetivo, escopo, critérios, equipe, horários e métodos. Uma visita a compras pode reunir qualidade, ambiente e SST, mantendo critérios específicos. Preveja entrevistas e ajustes proporcionais. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "O plano é instrumento de coordenação, não roteiro imutável.",
-      "reference": "6.3.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Objetivo, Agenda, Critérios.",
-      "alt": "Montar o plano integrado - Objetivo, Agenda, Critérios",
-      "kind": "reading",
-      "labels": [
-        "Objetivo",
-        "Agenda",
-        "Critérios"
-      ],
-      "wordCount": 55,
-      "image": "074-diagrama.svg"
+      "title": "6 · Auditoria remota",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Na base 2018, métodos virtuais exigem análise de viabilidade, confidencialidade e limites. Caso: a câmera não permite verificar uma condição operacional. Pergunte como complementar a evidência, quais dados podem ser compartilhados e se a conclusão precisa ser restringida. Não grave pessoas ou documentos sem necessidade e autorização pertinente.",
+      "tip": "A impossibilidade de observar pode ser limitação de método, não não conformidade automática.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "6 · Auditoria remota",
+      "image": "norma-4-07.svg",
+      "wordCount": 61,
+      "kind": "reading"
     },
     {
-      "number": 75,
+      "number": 44,
       "module": 4,
-      "title": "Lista de verificação combinada",
-      "subtitle": "Auditoria na prática",
-      "body": "Para cada processo, relacione pergunta, critério e evidência possível. Exemplo: Na compra de produto químico, investigar especificação, aspectos ambientais e perigos da tarefa. Evite perguntas que aceitem apenas sim ou não. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Checklist apoia a investigação; não limita o que pode ser examinado.",
-      "reference": "6.3; 6.4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Processo, Pergunta, Evidência.",
-      "alt": "Lista de verificação combinada - Processo, Pergunta, Evidência",
-      "kind": "reading",
-      "labels": [
-        "Processo",
-        "Pergunta",
-        "Evidência"
-      ],
-      "wordCount": 63,
-      "image": "075-diagrama.svg"
+      "title": "7 · Competência do auditor",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Considere conhecimentos, habilidades, comportamento e avaliação da competência na base 2018. Caso: um auditor experiente em qualidade assume uma análise especializada de SST sem apoio. Pergunte qual competência é necessária, como foi demonstrada e quando envolver especialista.",
+      "tip": "Experiência geral não substitui competência específica para toda situação.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "7 · Competência do auditor",
+      "image": "norma-4-08.svg",
+      "wordCount": 46,
+      "kind": "reading"
     },
     {
-      "number": 76,
+      "number": 45,
       "module": 4,
-      "title": "Reunião de abertura",
-      "subtitle": "Auditoria na prática",
-      "body": "Apresente objetivo, escopo, critérios, equipe e forma de comunicação. Confirme logística e tratamento de limitações. Esclareça como resultados serão comunicados e como dúvidas serão tratadas. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Alinhar entendimento reduz conflito na condução.",
-      "reference": "6.4.3 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Alinhamento, Logística, Comunicação.",
-      "alt": "Reunião de abertura - Alinhamento, Logística, Comunicação",
-      "kind": "reading",
-      "labels": [
-        "Alinhamento",
-        "Logística",
-        "Comunicação"
-      ],
-      "wordCount": 51,
-      "image": "076-diagrama.svg"
-    },
-    {
-      "number": 77,
-      "module": 4,
-      "title": "Entrevistas com gestores e trabalhadores",
-      "subtitle": "Auditoria na prática",
-      "body": "Use perguntas abertas, escute e confronte informações com registros e observação. Inclua trabalhadores pertinentes à atividade, respeitando confidencialidade e condições adequadas de participação. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Não transforme a entrevista em busca de culpados.",
-      "reference": "6.4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Pergunta, Escuta, Verificação.",
-      "alt": "Entrevistas com gestores e trabalhadores - Pergunta, Escuta, Verificação",
-      "kind": "reading",
-      "labels": [
-        "Pergunta",
-        "Escuta",
-        "Verificação"
-      ],
-      "wordCount": 51,
-      "image": "077-diagrama.svg"
-    },
-    {
-      "number": 78,
-      "module": 4,
-      "title": "Coleta e verificação de evidências",
-      "subtitle": "Auditoria na prática",
-      "body": "Relacione a informação ao critério e confirme sua confiabilidade. Uma declaração pode iniciar a trilha, mas nem sempre sustenta a conclusão sozinha. Registre identificação suficiente para rastrear a amostra. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Verificável não significa obrigatoriamente impresso.",
-      "reference": "6.4.7 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Informação, Verificação, Evidência.",
-      "alt": "Coleta e verificação de evidências - Informação, Verificação, Evidência",
-      "kind": "reading",
-      "labels": [
-        "Informação",
-        "Verificação",
-        "Evidência"
-      ],
-      "wordCount": 54,
-      "image": "078-diagrama.svg"
-    },
-    {
-      "number": 79,
-      "module": 4,
-      "title": "Amostragem e limites",
-      "subtitle": "Auditoria na prática",
-      "body": "Selecione amostras conforme objetivo, riscos e informação disponível. Documente o que foi examinado e reconheça limites. Um resultado amostral não garante ausência de falhas em toda a organização. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Amplie a investigação quando a evidência justificar.",
-      "reference": "6.4; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: População, Seleção, Limite.",
-      "alt": "Amostragem e limites - População, Seleção, Limite",
-      "kind": "reading",
-      "labels": [
-        "População",
-        "Seleção",
-        "Limite"
-      ],
-      "wordCount": 56,
-      "image": "079-diagrama.svg"
-    },
-    {
-      "number": 80,
-      "module": 4,
-      "title": "Redigir constatações",
-      "subtitle": "Auditoria na prática",
-      "body": "Relacione critério, evidência e conclusão. Descreva o que foi observado sem imputar intenção. Diferencie não conformidade de informação insuficiente e de sugestão de melhoria. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "A causa ainda não investigada não pertence à descrição factual.",
-      "reference": "6.4.8 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Critério, Fato, Conclusão.",
-      "alt": "Redigir constatações - Critério, Fato, Conclusão",
-      "kind": "reading",
-      "labels": [
-        "Critério",
-        "Fato",
-        "Conclusão"
-      ],
-      "wordCount": 54,
-      "image": "080-diagrama.svg"
-    },
-    {
-      "number": 81,
-      "module": 4,
-      "title": "Concluir e encerrar",
-      "subtitle": "Auditoria na prática",
-      "body": "Consolide resultados diante do objetivo e comunique conclusões e limitações. Dê oportunidade para esclarecer divergências factuais. Não confunda concordância do auditado com necessidade de alterar uma constatação sustentada. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Conclusão e constatação têm níveis de abrangência diferentes.",
-      "reference": "6.4.9; 6.4.10 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Resultados, Conclusão, Encerramento.",
-      "alt": "Concluir e encerrar - Resultados, Conclusão, Encerramento",
-      "kind": "reading",
-      "labels": [
-        "Resultados",
-        "Conclusão",
-        "Encerramento"
-      ],
+      "title": "Caso integrado: Critério e evidência",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "A Atlântico amplia um contrato e altera equipe, equipamento e registros. Para auditoria, descreva um requisito a verificar, duas fontes de evidência e uma pergunta aberta. Use a edição aplicável e diferencie fatos, hipóteses e limites. Não atribua requisitos à edição nova com base apenas no título ou no sumário.",
+      "tip": "Explique como cada evidência sustenta a conclusão.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Caso integrado: Critério e evidência",
+      "image": "norma-4-09.svg",
       "wordCount": 57,
-      "image": "081-diagrama.svg"
+      "kind": "case"
     },
     {
-      "number": 82,
+      "number": 46,
       "module": 4,
-      "title": "Relatório e acompanhamento",
-      "subtitle": "Auditoria na prática",
-      "body": "Organize escopo, critérios, resultados e limites de forma compreensível. Acompanhe as ações conforme os arranjos definidos. Encerrar uma tarefa do plano não demonstra automaticamente eficácia. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Relatório deve permitir compreender a base da conclusão.",
-      "reference": "6.5; 6.7 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Relatório, Ação, Eficácia.",
-      "alt": "Relatório e acompanhamento - Relatório, Ação, Eficácia",
-      "kind": "reading",
-      "labels": [
-        "Relatório",
-        "Ação",
-        "Eficácia"
-      ],
-      "wordCount": 54,
-      "image": "082-diagrama.svg"
+      "title": "Comparação: ISO 19011:2018 × ISO 19011:2026",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Compare cada tema com os dois textos lado a lado. Registre: redação anterior parafraseada, redação nova parafraseada, referência, efeito e classificação. Sem o texto novo integral, a classificação permanece em revisão. Inclusão de título, renumeração e retirada de subseção não provam, isoladamente, inclusão ou remoção de obrigação. ",
+      "tip": "Considere intenção, abrangência e efeito prático, além da numeração.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Comparação: ISO 19011:2018 × ISO 19011:2026",
+      "image": "norma-4-10.svg",
+      "wordCount": 56,
+      "kind": "reading"
     },
     {
-      "number": 83,
+      "number": 47,
       "module": 4,
-      "title": "Quando a auditoria remota é viável?",
-      "subtitle": "Auditoria na prática",
-      "body": "Compare objetivo com acesso a documentos, pessoas e condições de observação. Confirme conectividade, autorização e proteção da informação. Se um controle exigir verificação presencial, registre a limitação e ajuste o método. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Disponibilidade de câmera não demonstra cobertura suficiente.",
-      "reference": "6.2; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Objetivo, Acesso, Método.",
-      "alt": "Quando a auditoria remota é viável? - Objetivo, Acesso, Método",
-      "kind": "reading",
-      "labels": [
-        "Objetivo",
-        "Acesso",
-        "Método"
-      ],
+      "title": "Comentário do instrutor e gabarito",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Uma resposta consistente identifica critério aplicável, evidência verificável e conclusão proporcional. Documentos incompletos podem indicar necessidade de investigação, mas a classificação exige demonstrar o vínculo com o requisito. Recomendações devem ser distinguidas das não conformidades. Preserve confidencialidade e registre limitações que afetam a confiança no resultado.",
+      "tip": "Se faltar evidência essencial, registre a limitação e avalie complemento.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Comentário do instrutor e gabarito",
+      "image": "norma-4-11.svg",
+      "wordCount": 56,
+      "kind": "reading"
+    },
+    {
+      "number": 48,
+      "module": 4,
+      "title": "Fixação e aprofundamento",
+      "subtitle": "ISO 19011:2026 · Auditoria",
+      "body": "Revise o que é específico da disciplina e o que pode compartilhar processos no SGI. Anote três perguntas de auditoria e escolha evidências capazes de confirmar sua resposta. Vídeos complementares ajudam na compreensão, mas não substituem o texto normativo licenciado nem validam automaticamente uma alteração de edição.",
+      "tip": "Prefira compreender o critério a memorizar apenas o número de uma cláusula.",
+      "reference": "Roteiro baseado em ISO 19011:2018. Publicada em maio de 2026. Diretriz de auditoria, não norma de requisitos de certificação.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Fixação e aprofundamento",
+      "image": "norma-4-12.svg",
       "wordCount": 59,
-      "image": "083-diagrama.svg"
-    },
-    {
-      "number": 84,
-      "module": 4,
-      "title": "Verificar evidências digitais",
-      "subtitle": "Auditoria na prática",
-      "body": "Examine origem, contexto e integridade de registros digitais. Uma fotografia isolada pode não mostrar data, localização ou representatividade. Use fontes complementares para reduzir incerteza. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Evite concluir sobre toda a operação a partir de uma única tela.",
-      "reference": "6.4; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Origem, Contexto, Integridade.",
-      "alt": "Verificar evidências digitais - Origem, Contexto, Integridade",
       "kind": "reading",
-      "labels": [
-        "Origem",
-        "Contexto",
-        "Integridade"
-      ],
-      "wordCount": 57,
-      "image": "084-diagrama.svg"
-    },
-    {
-      "number": 85,
-      "module": 4,
-      "title": "Conduzir entrevistas a distância",
-      "subtitle": "Auditoria na prática",
-      "body": "Combine horários, condições de privacidade e alternativas para falhas técnicas. Confirme se o entrevistado consegue explicar o trabalho sem interferência indevida. Gravação depende de autorização e finalidade pertinente. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Confidencialidade também se aplica à plataforma utilizada.",
-      "reference": "6.4; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Acordo, Entrevista, Proteção.",
-      "alt": "Conduzir entrevistas a distância - Acordo, Entrevista, Proteção",
-      "kind": "reading",
-      "labels": [
-        "Acordo",
-        "Entrevista",
-        "Proteção"
-      ],
-      "wordCount": 56,
-      "image": "085-diagrama.svg"
-    },
-    {
-      "number": 86,
-      "module": 4,
-      "title": "Decidir sobre limitações remotas",
-      "subtitle": "Auditoria na prática",
-      "body": "Diferencie evidência suficiente, evidência contraditória e ponto não verificável remotamente. Planeje complementação quando necessária. O relatório deve explicar o efeito da limitação sobre objetivo e conclusões. Correspondência com 2026: [CONFIRMAR NA NORMA COMPLETA].",
-      "tip": "Não transforme falta de acesso em prova automática de não conformidade.",
-      "reference": "6.4 a 6.7; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Evidência, Limitação, Complementação.",
-      "alt": "Decidir sobre limitações remotas - Evidência, Limitação, Complementação",
-      "kind": "reading",
-      "labels": [
-        "Evidência",
-        "Limitação",
-        "Complementação"
-      ],
-      "wordCount": 60,
-      "image": "086-diagrama.svg"
+      "video": {
+        "id": "sXxIUNUpoJQ",
+        "title": "ISO 19011: Diretrizes para auditorias — complemento sobre edição anterior",
+        "url": "https://www.youtube.com/watch?v=sXxIUNUpoJQ"
+      }
     }
   ],
-  "plannedPages": 110,
-  "publishedModules": 6,
-  "totalModules": 6,
+  "plannedPages": 158,
+  "publishedModules": 10,
+  "totalModules": 10,
   "modules": [
     {
       "id": 1,
-      "title": "Contexto e referências",
+      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
       "start": 1,
-      "end": 8,
+      "end": 12,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/9001"
+    },
+    {
+      "id": 2,
+      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "start": 13,
+      "end": 24,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/14001"
+    },
+    {
+      "id": 3,
+      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "start": 25,
+      "end": 36,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/45001"
+    },
+    {
+      "id": 4,
+      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "start": 37,
+      "end": 48,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 5,
+      "title": "Contexto e referências",
+      "start": 49,
+      "end": 56,
       "pages": 8,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "Interpretação integrada",
-      "start": 9,
-      "end": 46,
+      "start": 57,
+      "end": 94,
       "pages": 38,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "Comparação entre edições",
-      "start": 47,
-      "end": 64,
+      "start": 95,
+      "end": 112,
       "pages": 18,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "Auditoria na prática",
-      "start": 65,
-      "end": 86,
+      "start": 113,
+      "end": 134,
       "pages": 22,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "Estudos de caso",
-      "start": 87,
-      "end": 98,
+      "start": 135,
+      "end": 146,
       "pages": 12,
       "status": "Manuscrito para revisão normativa"
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "Fixação e consulta",
-      "start": 99,
-      "end": 110,
+      "start": 147,
+      "end": 158,
       "pages": 12,
       "status": "Manuscrito para revisão normativa"
     }
@@ -595,7 +386,7 @@
       "why": "Implementação e efeito da ação são etapas diferentes de verificação."
     }
   ],
-  "status": "Manuscrito completo para revisão. Textos finais 2026 e validação acadêmica e financeira pendentes.",
+  "status": "Roteiro autoral em revisão técnica. Não contém reprodução integral das normas. Comercialização pendente.",
   "releaseApproved": false,
-  "version": "sgi-flipbook-110-v1"
+  "version": "sgi-flipbook-158-v2"
 }

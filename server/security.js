@@ -16,6 +16,7 @@ export function secureHeaders(headers=new Headers(),api=false) {
   headers.set('X-Content-Type-Options','nosniff');headers.set('Referrer-Policy','strict-origin-when-cross-origin');
   headers.set('X-Frame-Options','DENY');headers.set('Permissions-Policy','camera=(), microphone=(), geolocation=()');
   headers.set('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'");
+  if(!api)headers.set('Content-Security-Policy',headers.get('Content-Security-Policy')+"; frame-src https://www.youtube-nocookie.com");
   if(api){headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');}
   return headers;
 }

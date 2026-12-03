@@ -1,3 +1,4 @@
+import {registerProfile,findEmailUser,requestReset,resetPassword} from './identity.js';
 import {paymentWebhook} from './academy/mercadopago.js';
 import {academyAPI} from './academy.js';
 import {ownerSetupStatus,createPrivateOwner} from './owner-setup.js';
@@ -41,6 +42,12 @@ export async function api(request,env,ctx={},upstream=fetch){
     await rate(env,'owner-setup:'+request.headers.get('cf-connecting-ip'),5);
     return reply(await createPrivateOwner(request,env),201);
   }
+  if(['/api/auth/signup','/api/auth/request-reset','/api/auth/reset-password'].includes(path)&&method==='POST'){
+    await rate(env,'identity:'+request.headers.get('cf-connecting-ip'),8);
+    if(path==='/api/auth/signup'){if(!registrationReady(env))fail(403,'Novos cadastros aguardam liberação.');return reply(await registerProfile(request,env),201);}
+    if(path==='/api/auth/request-reset')return reply(await requestReset(request,env,upstream));
+    return reply(await resetPassword(request,env));
+  }
   if(path.startsWith('/api/auth/')&&method==='POST'){
     await rate(env,'ip:'+request.headers.get('cf-connecting-ip'),15);
     const body=await readJSON(request,4096);
@@ -49,10 +56,11 @@ export async function api(request,env,ctx={},upstream=fetch){
       if(raw)await statement(env,'DELETE FROM sessions WHERE token_hash=?',await sha256(raw)).run();
       return reply({ok:true},200,sessionCookie('',true));
     }
-    const name=username(body.username);await rate(env,'user:'+name,10);
+    const emailLogin=path==='/api/auth/login'&&String(body.username||'').includes('@');
+    const name=emailLogin?String(body.username).trim().toLowerCase():username(body.username);await rate(env,'user:'+name,10);
     const password=validatePassword(body.password);
     if(path==='/api/auth/register'){
-      if(!registrationReady(env))fail(403,'Novos cadastros ainda não estão liberados.');
+      if(!registrationReady(env)||env.AUTH_PROFILE_REQUIRED==='true')fail(403,'Use a página de cadastro completo.');
       if(body.acceptTerms!==true)fail(400,'Leia e aceite as condições e a política de dados.');
       const salt=token(),recoveryCode=token(),userId=crypto.randomUUID(),hash=await passwordHash(password,salt,env.AUTH_PEPPER);
       try{
@@ -62,7 +70,7 @@ export async function api(request,env,ctx={},upstream=fetch){
       }catch(error){if(error instanceof ApiError)throw error;fail(409,'Não foi possível cadastrar este usuário. Escolha outro nome ou tente entrar.');}
       return reply({user:{id:userId,username:name,credits:0,admin:admin({id:userId},env)},recoveryCode},201,await openSession(env,userId));
     }
-    const user=await statement(env,'SELECT * FROM users WHERE username=?',name).first();
+    const user=emailLogin?await findEmailUser(env,name):await statement(env,'SELECT * FROM users WHERE username=?',name).first();
     if(path==='/api/auth/login'){
       const hash=await passwordHash(password,user?.salt||'00000000000000000000000000000000',env.AUTH_PEPPER);
       if(!user||!same(hash,user.password_hash))fail(401,'Usuário ou senha inválidos.');
@@ -166,10 +174,17 @@ export async function api(request,env,ctx={},upstream=fetch){
 
 export default {
   async fetch(request,env,ctx){
-    const path=new URL(request.url).pathname;
+    const rawPath=new URL(request.url).pathname,path=rawPath.replace(/\/{2,}/g,'/');
     try{
+      if(rawPath.includes('%')){let decoded;try{decoded=decodeURIComponent(rawPath);}catch{fail(400,'Endereço inválido.');}if(decoded.toLowerCase().startsWith('/academia/'))fail(400,'Endereço não canônico.');}
       if(path==='/api'||path.startsWith('/api/'))return await api(request,env,ctx);
-      if(/^\/academia\/sgi-2026\/(?:course\.json|modulo[1-6]-revisao\.(?:json|pdf)|curso-completo-revisao\.pdf)$/.test(path)){const person=authReady(env)?await sessionUser(request,env):null;if(!person)return reply({error:'Entre na conta administrativa para revisar o manuscrito completo.'},401);if(!admin(person,env))return reply({error:'Manuscrito em revisão. Acesso comercial ainda não liberado.'},403);}
+      if(path.toLowerCase()==='/academia/simulator.js'){
+        const user=authReady(env)?await sessionUser(request,env):null;
+        if(!user)fail(401,'Entre para continuar.');
+        const subscribed=user.id===env.ADMIN_USER_ID||Boolean(await statement(env,'SELECT user_id FROM academy_subscriptions WHERE user_id=? AND active_until>?',user.id,now()).first());
+        if(!subscribed)fail(403,'Recurso exclusivo para assinantes ativos.');
+      }
+      if(/^\/academia\/sgi-2026\/(?:course\.json|modulo(?:[1-9]|10)-revisao\.(?:json|pdf)|curso-completo-revisao\.pdf)$/i.test(path)){const person=authReady(env)?await sessionUser(request,env):null;if(!person)return reply({error:'Entre na conta administrativa para revisar o manuscrito completo.'},401);if(!admin(person,env))return reply({error:'Manuscrito em revisão. Acesso comercial ainda não liberado.'},403);}
       const response=await env.ASSETS.fetch(request);return new Response(response.body,{status:response.status,statusText:response.statusText,headers:secureHeaders(new Headers(response.headers))});
     }catch(error){return reply({error:error instanceof ApiError?error.message:'Serviço temporariamente indisponível. Tente novamente mais tarde.'},error instanceof ApiError?error.status:503);}
   }

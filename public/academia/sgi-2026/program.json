@@ -1,0 +1,92 @@
+{
+  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "plannedPages": 158,
+  "modules": [
+    {
+      "id": 1,
+      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "start": 1,
+      "end": 12,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/9001"
+    },
+    {
+      "id": 2,
+      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "start": 13,
+      "end": 24,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/14001"
+    },
+    {
+      "id": 3,
+      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "start": 25,
+      "end": 36,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/45001"
+    },
+    {
+      "id": 4,
+      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "start": 37,
+      "end": 48,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 5,
+      "title": "Contexto e referências",
+      "start": 49,
+      "end": 56,
+      "pages": 8,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 6,
+      "title": "Interpretação integrada",
+      "start": 57,
+      "end": 94,
+      "pages": 38,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 7,
+      "title": "Comparação entre edições",
+      "start": 95,
+      "end": 112,
+      "pages": 18,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 8,
+      "title": "Auditoria na prática",
+      "start": 113,
+      "end": 134,
+      "pages": 22,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 9,
+      "title": "Estudos de caso",
+      "start": 135,
+      "end": 146,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 10,
+      "title": "Fixação e consulta",
+      "start": 147,
+      "end": 158,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    }
+  ],
+  "status": "Roteiro autoral em revisão técnica. Não contém reprodução integral das normas. Comercialização pendente.",
+  "version": "sgi-flipbook-158-v2"
+}

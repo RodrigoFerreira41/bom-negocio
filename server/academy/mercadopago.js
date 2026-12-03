@@ -10,7 +10,7 @@ export async function paymentReadiness(env){
  if(!['test','production'].includes(env.MP_ENVIRONMENT))reasons.push('Ambiente de pagamento não definido.');
  if(env.ACADEMY_PAYMENT_VALIDATED!=='true')reasons.push('Validação financeira ponta a ponta pendente.');
  if(env.ACADEMY_RELEASE_APPROVED!=='true'||env.ACADEMY_HOURS_VALIDATED!=='40'||env.LEGAL_READY!=='true')reasons.push('Validação técnica e pedagógica do curso pendente.');
- if(env.ACADEMY_VIDEO_RELEASE_APPROVED!=='true'||course.modules.some(m=>m.lessons.some(l=>!l.video)))reasons.push('Videoaulas completas e revisadas pendentes.');
+ if(env.ACADEMY_FLIPBOOK_RELEASE_APPROVED!=='true')reasons.push('Flipbooks completos e revisados pendentes.');
  let schema=false;try{schema=!!await statement(env,"SELECT version FROM academy_schema WHERE version='0003_academy_payments'").first();}catch{}
  if(!schema)reasons.push('Migração financeira pendente.');
  return {provider:'mercadopago',ready:reasons.length===0&&env.MP_ENVIRONMENT==='production'&&env.ACADEMY_PAYMENTS_ENABLED==='true',configured:secretReady(env),environment:env.MP_ENVIRONMENT==='production'?'production':'test',reasons,enabled:env.ACADEMY_PAYMENTS_ENABLED==='true',schema};
@@ -25,7 +25,8 @@ export async function createCheckout(request,env,user,fetcher=fetch,testing=fals
  const state=await paymentReadiness(env);const testAllowed=testing&&env.MP_ENVIRONMENT==='test'&&env.ACADEMY_PAYMENTS_TEST_ENABLED==='true'&&state.configured&&state.schema;if(!state.ready&&!testAllowed)fail(503,'Checkout indisponível. '+state.reasons.join(' '));
  const b=await readJSON(request,4096),key=request.headers.get('Idempotency-Key')||'';
  if(!/^[a-f0-9-]{36}$/.test(key))fail(400,'Identificador de tentativa inválido.');
- if(b.courseId!==course.id||b.edition!==course.version||Object.keys(b).some(k=>!['courseId','edition'].includes(k)))fail(400,'Oferta indisponível.');
+ if(b.courseId!==course.id||b.edition!==course.version||Object.keys(b).some(k=>!['courseId','edition','paymentMethod'].includes(k)))fail(400,'Oferta indisponível.');
+ const paymentMethod=b.paymentMethod||'credit_card';if(!['credit_card','pix'].includes(paymentMethod))fail(400,'Escolha Pix ou cartão de crédito à vista.');
  if(course.priceCents!==49900||course.certificatePriceCents!==0)fail(503,'Oferta precisa de revisão comercial.');
  const right=await statement(env,'SELECT 1 AS ok FROM academy_entitlements WHERE user_id=? AND course_id=? AND edition=? AND active=1',user.id,course.id,course.version).first();
  const old=await statement(env,'SELECT certificate_right FROM academy_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,course.id,course.version).first();
@@ -35,7 +36,7 @@ export async function createCheckout(request,env,user,fetcher=fetch,testing=fals
  if(!inserted){const prior=await statement(env,'SELECT * FROM academy_payment_intents WHERE user_id=? AND idempotency_key=?',user.id,key).first();if(prior?.checkout_url&&prior.status==='pending')return {id:prior.id,url:checkoutURL(prior.checkout_url,test),environment:state.environment};fail(409,'Tentativa anterior em conciliação. Consulte o histórico antes de tentar novamente.');}
  const base=env.ACADEMY_PUBLIC_ORIGIN;
  if(!['https://bomnegocioia.com.br','https://www.bomnegocioia.com.br'].includes(base))fail(503,'Origem comercial não confirmada.');
- const preference=await api(env,'/checkout/preferences','POST',{items:[{id:course.id,title:course.title,quantity:1,currency_id:'BRL',unit_price:499}],external_reference:id,metadata:{intent_id:id,course_id:course.id,edition:course.version},back_urls:{success:base+'/academia/#compras',pending:base+'/academia/#compras',failure:base+'/academia/#compras'},notification_url:base+'/api/academy/payments/mercadopago/webhook',payment_methods:{installments:1},expires:true,expiration_date_to:new Date((now()+86400)*1000).toISOString()},fetcher);
+ const preference=await api(env,'/checkout/preferences','POST',{items:[{id:course.id,title:course.title,quantity:1,currency_id:'BRL',unit_price:499}],external_reference:id,metadata:{intent_id:id,course_id:course.id,edition:course.version},back_urls:{success:base+'/academia/#compras',pending:base+'/academia/#compras',failure:base+'/academia/#compras'},notification_url:base+'/api/academy/payments/mercadopago/webhook',payment_methods:{installments:1,default_payment_method_id:paymentMethod==='pix'?'pix':undefined,excluded_payment_types:['ticket','atm','debit_card',...(paymentMethod==='pix'?['credit_card']:['bank_transfer'])].map(id=>({id}))},expires:true,expiration_date_to:new Date((now()+86400)*1000).toISOString()},fetcher);
  if(String(preference.collector_id)!==env.MP_COLLECTOR_ID||typeof preference.id!=='string')fail(503,'Conta recebedora não corresponde à configuração.');
  const url=checkoutURL(test?preference.sandbox_init_point:preference.init_point,test);
  await statement(env,"UPDATE academy_payment_intents SET preference_id=?,checkout_url=?,status='pending' WHERE id=? AND status='creating'",preference.id,url,id).run();

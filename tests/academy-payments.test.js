@@ -18,8 +18,8 @@ async function fixture(live=1){
  const payment={id:456,collector_id:123,currency_id:'BRL',transaction_amount:499,transaction_amount_refunded:0,external_reference:'intent',live_mode:!!live,status:'approved',captured:true,date_last_updated:'2026-12-02T12:00:00Z',metadata:{intent_id:'intent',course_id:course.id,edition:course.version}};
  return {env,intent,payment};
 }
-test('production checkout remains closed while videos and financial validation are pending',async()=>{
- const {env}=await fixture();const s=await paymentReadiness(env);assert.equal(s.ready,false);assert(s.reasons.some(x=>x.includes('Videoaulas')));
+test('production checkout remains closed while flipbooks and financial validation are pending',async()=>{
+ const {env}=await fixture();const s=await paymentReadiness(env);assert.equal(s.ready,false);assert(s.reasons.some(x=>x.includes('Flipbooks')));
  let calls=0;await assert.rejects(()=>createCheckout(new Request('https://bomnegocioia.com.br/api/academy/checkout'),env,{id:'u'},async()=>{calls++;}),e=>e.status===503);assert.equal(calls,0);
 });
 test('webhook authenticates exact provider manifest and rejects replay window or tampering',async()=>{
@@ -53,4 +53,11 @@ test('test checkout uses server amount, verified seller and stable attempt key w
  const fetcher=async(url,init)=>{calls++;assert.equal(url,'https://api.mercadopago.com/checkout/preferences');const b=JSON.parse(init.body);assert.equal(b.items[0].unit_price,499);assert.equal(b.items[0].quantity,1);return Response.json({collector_id:123,id:'pref',sandbox_init_point:'https://sandbox.mercadopago.com.br/checkout/pay?pref_id=pref'});};
  const a=await createCheckout(request(),env,{id:'u'},fetcher,true);const b=await createCheckout(request(),env,{id:'u'},fetcher,true);assert.equal(a.id,b.id);assert.equal(calls,1);
  await assert.rejects(()=>createCheckout(request({courseId:course.id,edition:course.version,priceCents:1}),env,{id:'u'},fetcher,true),e=>e.status===400);
+});
+test('Pix and credit-card choices do not change the server price and exclude the opposite payment type',async()=>{
+ for(const method of ['pix','credit_card']){const {env}=await fixture(0);env.ACADEMY_PAYMENTS_TEST_ENABLED='true';let preference;
+ const request=new Request('https://bomnegocioia.com.br/api/academy/checkout',{method:'POST',headers:{'Content-Type':'application/json','Idempotency-Key':crypto.randomUUID()},body:JSON.stringify({courseId:course.id,edition:course.version,paymentMethod:method})});
+ await createCheckout(request,env,{id:'u'},async(url,init)=>{preference=JSON.parse(init.body);return Response.json({collector_id:123,id:'pref-'+method,sandbox_init_point:'https://sandbox.mercadopago.com.br/checkout/pay?pref_id=sample'});},true);
+ assert.equal(preference.items[0].unit_price,499);assert.equal(preference.payment_methods.installments,1);assert(preference.payment_methods.excluded_payment_types.some(t=>t.id===(method==='pix'?'credit_card':'bank_transfer')));
+ }
 });

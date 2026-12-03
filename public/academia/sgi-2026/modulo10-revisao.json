@@ -1,0 +1,471 @@
+{
+  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "pages": [
+    {
+      "number": 147,
+      "module": 10,
+      "title": "Fixação — Questões 1 e 2",
+      "subtitle": "Fixação e consulta",
+      "body": "1. Integrar um sistema significa eliminar particularidades? A) Sim, um único critério substitui todos. B) Não, processos podem ser comuns e critérios específicos continuam aplicáveis. C) Sim, se a direção aprovar.\n2. O tipo de auditoria depende principalmente de quê? A) Da relação entre as partes e da finalidade. B) Do tamanho da empresa. C) Da duração da entrevista.",
+      "tip": "Responda antes de consultar o gabarito.",
+      "reference": "Exercício didático de aprendizagem.",
+      "visual": "Esquema didático: Pergunta 1, Escolha fundamentada, Pergunta 2.",
+      "alt": "Fixação — Questões 1 e 2 - Pergunta 1, Escolha fundamentada, Pergunta 2",
+      "kind": "quiz",
+      "labels": [
+        "Pergunta 1",
+        "Escolha fundamentada",
+        "Pergunta 2"
+      ],
+      "questionIds": [
+        0,
+        1
+      ],
+      "wordCount": 77,
+      "image": "099-diagrama.svg"
+    },
+    {
+      "number": 148,
+      "module": 10,
+      "title": "Fixação — Questões 3 e 4",
+      "subtitle": "Fixação e consulta",
+      "body": "3. Qual abordagem distingue expectativa de obrigação? A) Tratar todas como obrigatórias. B) Ignorar expectativas externas. C) Verificar pertinência, aplicabilidade e compromissos aceitos.\n4. Uma lista de presença prova competência? A) Sempre. B) Não, isoladamente. C) Apenas quando digital.",
+      "tip": "Responda antes de consultar o gabarito.",
+      "reference": "Exercício didático de aprendizagem.",
+      "visual": "Esquema didático: Pergunta 3, Escolha fundamentada, Pergunta 4.",
+      "alt": "Fixação — Questões 3 e 4 - Pergunta 3, Escolha fundamentada, Pergunta 4",
+      "kind": "quiz",
+      "labels": [
+        "Pergunta 3",
+        "Escolha fundamentada",
+        "Pergunta 4"
+      ],
+      "questionIds": [
+        2,
+        3
+      ],
+      "wordCount": 57,
+      "image": "100-diagrama.svg"
+    },
+    {
+      "number": 149,
+      "module": 10,
+      "title": "Fixação — Questões 5 e 6",
+      "subtitle": "Fixação e consulta",
+      "body": "5. Uma licença válida comprova atendimento a todas as condições? A) Sim. B) Somente se impressa. C) Não; as condições aplicáveis precisam ser avaliadas.\n6. Qual trilha apoia a análise de mudança? A) Efeitos, responsabilidades e controles pertinentes. B) Somente custo da compra. C) Apenas a data da alteração.",
+      "tip": "Responda antes de consultar o gabarito.",
+      "reference": "Exercício didático de aprendizagem.",
+      "visual": "Esquema didático: Pergunta 5, Escolha fundamentada, Pergunta 6.",
+      "alt": "Fixação — Questões 5 e 6 - Pergunta 5, Escolha fundamentada, Pergunta 6",
+      "kind": "quiz",
+      "labels": [
+        "Pergunta 5",
+        "Escolha fundamentada",
+        "Pergunta 6"
+      ],
+      "questionIds": [
+        4,
+        5
+      ],
+      "wordCount": 67,
+      "image": "101-diagrama.svg"
+    },
+    {
+      "number": 150,
+      "module": 10,
+      "title": "Fixação — Questões 7 e 8",
+      "subtitle": "Fixação e consulta",
+      "body": "7. O que sustenta uma constatação? A) Opinião e experiência pessoal. B) Critério, evidência e conclusão coerente. C) Número de pessoas entrevistadas.\n8. Uma entrevista sem confirmação permite o quê? A) Concluir automaticamente conformidade. B) Encerrar a auditoria. C) Iniciar uma trilha e buscar outras evidências pertinentes.",
+      "tip": "Responda antes de consultar o gabarito.",
+      "reference": "Exercício didático de aprendizagem.",
+      "visual": "Esquema didático: Pergunta 7, Escolha fundamentada, Pergunta 8.",
+      "alt": "Fixação — Questões 7 e 8 - Pergunta 7, Escolha fundamentada, Pergunta 8",
+      "kind": "quiz",
+      "labels": [
+        "Pergunta 7",
+        "Escolha fundamentada",
+        "Pergunta 8"
+      ],
+      "questionIds": [
+        6,
+        7
+      ],
+      "wordCount": 65,
+      "image": "102-diagrama.svg"
+    },
+    {
+      "number": 151,
+      "module": 10,
+      "title": "Fixação — Questões 9 e 10",
+      "subtitle": "Fixação e consulta",
+      "body": "9. Qual cuidado é essencial na amostragem? A) Reconhecer seus limites. B) Garantir ausência absoluta de falhas. C) Examinar somente o registro mais recente.\n10. Como tratar uma limitação remota? A) Ignorá-la. B) Registrar seu efeito e avaliar complementação. C) Transformá-la sempre em não conformidade.",
+      "tip": "Responda antes de consultar o gabarito.",
+      "reference": "Exercício didático de aprendizagem.",
+      "visual": "Esquema didático: Pergunta 9, Escolha fundamentada, Pergunta 10.",
+      "alt": "Fixação — Questões 9 e 10 - Pergunta 9, Escolha fundamentada, Pergunta 10",
+      "kind": "quiz",
+      "labels": [
+        "Pergunta 9",
+        "Escolha fundamentada",
+        "Pergunta 10"
+      ],
+      "questionIds": [
+        8,
+        9
+      ],
+      "wordCount": 63,
+      "image": "103-diagrama.svg"
+    },
+    {
+      "number": 152,
+      "module": 10,
+      "title": "Fixação — Questões 11 e 12",
+      "subtitle": "Fixação e consulta",
+      "body": "11. A orientação do DIS é automaticamente critério vigente? A) Sim. B) Sim, se estiver no sumário. C) Não; proposta e requisito aplicável devem ser separados.\n12. Concluir uma ação demonstra eficácia? A) Não, é preciso verificar o resultado pertinente. B) Sempre. C) Somente com assinatura da direção.",
+      "tip": "Responda antes de consultar o gabarito.",
+      "reference": "Exercício didático de aprendizagem.",
+      "visual": "Esquema didático: Pergunta 11, Escolha fundamentada, Pergunta 12.",
+      "alt": "Fixação — Questões 11 e 12 - Pergunta 11, Escolha fundamentada, Pergunta 12",
+      "kind": "quiz",
+      "labels": [
+        "Pergunta 11",
+        "Escolha fundamentada",
+        "Pergunta 12"
+      ],
+      "questionIds": [
+        10,
+        11
+      ],
+      "wordCount": 66,
+      "image": "104-diagrama.svg"
+    },
+    {
+      "number": 153,
+      "module": 10,
+      "title": "Gabarito — Questões 1 a 4",
+      "subtitle": "Fixação e consulta",
+      "body": "1. B: A integração compartilha rotinas e preserva particularidades pertinentes.\n2. A: Primeira, segunda e terceira parte distinguem relações e finalidades.\n3. C: Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado.\n4. B: Participação e capacidade demonstrada são evidências diferentes.",
+      "tip": "Revise o raciocínio, não apenas a letra.",
+      "reference": "Gabarito didático, sem certificação automática.",
+      "visual": "Esquema didático: Resposta, Justificativa, Revisão.",
+      "alt": "Gabarito — Questões 1 a 4 - Resposta, Justificativa, Revisão",
+      "kind": "answers",
+      "labels": [
+        "Resposta",
+        "Justificativa",
+        "Revisão"
+      ],
+      "wordCount": 61,
+      "image": "105-diagrama.svg"
+    },
+    {
+      "number": 154,
+      "module": 10,
+      "title": "Gabarito — Questões 5 a 8",
+      "subtitle": "Fixação e consulta",
+      "body": "5. C: Licenciamento e avaliação do atendimento não são equivalentes.\n6. A: A análise deve considerar os efeitos sobre resultados e controles aplicáveis.\n7. B: A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável.\n8. C: Relatos devem ser avaliados em contexto e conforme sua verificabilidade.",
+      "tip": "Revise o raciocínio, não apenas a letra.",
+      "reference": "Gabarito didático, sem certificação automática.",
+      "visual": "Esquema didático: Resposta, Justificativa, Revisão.",
+      "alt": "Gabarito — Questões 5 a 8 - Resposta, Justificativa, Revisão",
+      "kind": "answers",
+      "labels": [
+        "Resposta",
+        "Justificativa",
+        "Revisão"
+      ],
+      "wordCount": 66,
+      "image": "106-diagrama.svg"
+    },
+    {
+      "number": 155,
+      "module": 10,
+      "title": "Gabarito — Questões 9 a 12",
+      "subtitle": "Fixação e consulta",
+      "body": "9. A: Amostragem não elimina a incerteza e precisa ser coerente com o objetivo.\n10. B: Falta de acesso pode limitar a conclusão e exigir outro método.\n11. C: ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável.\n12. A: Implementação e efeito da ação são etapas diferentes de verificação.",
+      "tip": "Revise o raciocínio, não apenas a letra.",
+      "reference": "Gabarito didático, sem certificação automática.",
+      "visual": "Esquema didático: Resposta, Justificativa, Revisão.",
+      "alt": "Gabarito — Questões 9 a 12 - Resposta, Justificativa, Revisão",
+      "kind": "answers",
+      "labels": [
+        "Resposta",
+        "Justificativa",
+        "Revisão"
+      ],
+      "wordCount": 73,
+      "image": "107-diagrama.svg"
+    },
+    {
+      "number": 156,
+      "module": 10,
+      "title": "Checklist — Antes e durante",
+      "subtitle": "Fixação e consulta",
+      "body": "Confirme objetivo, escopo, critérios, equipe, competência, independência e viabilidade. Organize trilhas por processo. Prepare entrevistas com gestores e trabalhadores pertinentes. Durante a execução, relacione registros, observações e relatos. Proteja informações e registre limitações.",
+      "tip": "A lista apoia a investigação, mas não substitui julgamento fundamentado.",
+      "reference": "4; 5; 6 — Base de auditoria de 2018.",
+      "visual": "Esquema didático: Preparação, Investigação, Rastreabilidade.",
+      "alt": "Checklist — Antes e durante - Preparação, Investigação, Rastreabilidade",
+      "kind": "reading",
+      "labels": [
+        "Preparação",
+        "Investigação",
+        "Rastreabilidade"
+      ],
+      "wordCount": 57,
+      "image": "108-diagrama.svg"
+    },
+    {
+      "number": 157,
+      "module": 10,
+      "title": "Checklist — Ao concluir",
+      "subtitle": "Fixação e consulta",
+      "body": "Revise critério, evidência, conclusão e limites. Diferencie constatação, hipótese de causa e recomendação. Comunique resultados e organize acompanhamento. Para concluir a formação comercial, serão necessários requisitos acadêmicos e financeiros efetivamente implementados; esta apostila não comprova essa validação.",
+      "tip": "Não encerre eficácia apenas porque tarefas foram concluídas.",
+      "reference": "6.4 a 6.7 — Base de auditoria de 2018.",
+      "visual": "Esquema didático: Constatação, Comunicação, Acompanhamento.",
+      "alt": "Checklist — Ao concluir - Constatação, Comunicação, Acompanhamento",
+      "kind": "reading",
+      "labels": [
+        "Constatação",
+        "Comunicação",
+        "Acompanhamento"
+      ],
+      "wordCount": 59,
+      "image": "109-diagrama.svg"
+    },
+    {
+      "number": 158,
+      "module": 10,
+      "title": "Glossário essencial",
+      "subtitle": "Fixação e consulta",
+      "body": "Critério: Referência usada na avaliação. Evidência: Informação verificável pertinente ao critério. Constatação: Resultado da comparação. Escopo: Limites e abrangência. Amostra: Parte selecionada do conjunto. Correção: Tratamento da condição identificada. Ação corretiva: Tratamento das causas para evitar recorrência. Eficácia: Alcance do resultado pretendido. DIS: Projeto em consulta, sujeito a alterações.",
+      "tip": "Use os termos para esclarecer a análise, não para tornar o relato mais difícil.",
+      "reference": "3 — Base terminológica da diretriz de 2018.",
+      "visual": "Esquema didático: Termo, Significado, Aplicação.",
+      "alt": "Glossário essencial - Termo, Significado, Aplicação",
+      "kind": "reading",
+      "labels": [
+        "Termo",
+        "Significado",
+        "Aplicação"
+      ],
+      "wordCount": 76,
+      "image": "110-diagrama.svg"
+    }
+  ],
+  "plannedPages": 158,
+  "publishedModules": 10,
+  "totalModules": 10,
+  "modules": [
+    {
+      "id": 1,
+      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "start": 1,
+      "end": 12,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/9001"
+    },
+    {
+      "id": 2,
+      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "start": 13,
+      "end": 24,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/14001"
+    },
+    {
+      "id": 3,
+      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "start": 25,
+      "end": 36,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/45001"
+    },
+    {
+      "id": 4,
+      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "start": 37,
+      "end": 48,
+      "pages": 12,
+      "status": "Roteiro autoral; texto normativo integral pendente",
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 5,
+      "title": "Contexto e referências",
+      "start": 49,
+      "end": 56,
+      "pages": 8,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 6,
+      "title": "Interpretação integrada",
+      "start": 57,
+      "end": 94,
+      "pages": 38,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 7,
+      "title": "Comparação entre edições",
+      "start": 95,
+      "end": 112,
+      "pages": 18,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 8,
+      "title": "Auditoria na prática",
+      "start": 113,
+      "end": 134,
+      "pages": 22,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 9,
+      "title": "Estudos de caso",
+      "start": 135,
+      "end": 146,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    },
+    {
+      "id": 10,
+      "title": "Fixação e consulta",
+      "start": 147,
+      "end": 158,
+      "pages": 12,
+      "status": "Manuscrito para revisão normativa"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Integrar um sistema significa eliminar particularidades?",
+      "options": [
+        "Sim, um único critério substitui todos.",
+        "Não, processos podem ser comuns e critérios específicos continuam aplicáveis.",
+        "Sim, se a direção aprovar."
+      ],
+      "answer": 1,
+      "why": "A integração compartilha rotinas e preserva particularidades pertinentes."
+    },
+    {
+      "q": "O tipo de auditoria depende principalmente de quê?",
+      "options": [
+        "Da relação entre as partes e da finalidade.",
+        "Do tamanho da empresa.",
+        "Da duração da entrevista."
+      ],
+      "answer": 0,
+      "why": "Primeira, segunda e terceira parte distinguem relações e finalidades."
+    },
+    {
+      "q": "Qual abordagem distingue expectativa de obrigação?",
+      "options": [
+        "Tratar todas como obrigatórias.",
+        "Ignorar expectativas externas.",
+        "Verificar pertinência, aplicabilidade e compromissos aceitos."
+      ],
+      "answer": 2,
+      "why": "Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado."
+    },
+    {
+      "q": "Uma lista de presença prova competência?",
+      "options": [
+        "Sempre.",
+        "Não, isoladamente.",
+        "Apenas quando digital."
+      ],
+      "answer": 1,
+      "why": "Participação e capacidade demonstrada são evidências diferentes."
+    },
+    {
+      "q": "Uma licença válida comprova atendimento a todas as condições?",
+      "options": [
+        "Sim.",
+        "Somente se impressa.",
+        "Não; as condições aplicáveis precisam ser avaliadas."
+      ],
+      "answer": 2,
+      "why": "Licenciamento e avaliação do atendimento não são equivalentes."
+    },
+    {
+      "q": "Qual trilha apoia a análise de mudança?",
+      "options": [
+        "Efeitos, responsabilidades e controles pertinentes.",
+        "Somente custo da compra.",
+        "Apenas a data da alteração."
+      ],
+      "answer": 0,
+      "why": "A análise deve considerar os efeitos sobre resultados e controles aplicáveis."
+    },
+    {
+      "q": "O que sustenta uma constatação?",
+      "options": [
+        "Opinião e experiência pessoal.",
+        "Critério, evidência e conclusão coerente.",
+        "Número de pessoas entrevistadas."
+      ],
+      "answer": 1,
+      "why": "A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável."
+    },
+    {
+      "q": "Uma entrevista sem confirmação permite o quê?",
+      "options": [
+        "Concluir automaticamente conformidade.",
+        "Encerrar a auditoria.",
+        "Iniciar uma trilha e buscar outras evidências pertinentes."
+      ],
+      "answer": 2,
+      "why": "Relatos devem ser avaliados em contexto e conforme sua verificabilidade."
+    },
+    {
+      "q": "Qual cuidado é essencial na amostragem?",
+      "options": [
+        "Reconhecer seus limites.",
+        "Garantir ausência absoluta de falhas.",
+        "Examinar somente o registro mais recente."
+      ],
+      "answer": 0,
+      "why": "Amostragem não elimina a incerteza e precisa ser coerente com o objetivo."
+    },
+    {
+      "q": "Como tratar uma limitação remota?",
+      "options": [
+        "Ignorá-la.",
+        "Registrar seu efeito e avaliar complementação.",
+        "Transformá-la sempre em não conformidade."
+      ],
+      "answer": 1,
+      "why": "Falta de acesso pode limitar a conclusão e exigir outro método."
+    },
+    {
+      "q": "A orientação do DIS é automaticamente critério vigente?",
+      "options": [
+        "Sim.",
+        "Sim, se estiver no sumário.",
+        "Não; proposta e requisito aplicável devem ser separados."
+      ],
+      "answer": 2,
+      "why": "ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável."
+    },
+    {
+      "q": "Concluir uma ação demonstra eficácia?",
+      "options": [
+        "Não, é preciso verificar o resultado pertinente.",
+        "Sempre.",
+        "Somente com assinatura da direção."
+      ],
+      "answer": 0,
+      "why": "Implementação e efeito da ação são etapas diferentes de verificação."
+    }
+  ],
+  "status": "Roteiro autoral em revisão técnica. Não contém reprodução integral das normas. Comercialização pendente.",
+  "releaseApproved": false,
+  "version": "sgi-flipbook-158-v2"
+}

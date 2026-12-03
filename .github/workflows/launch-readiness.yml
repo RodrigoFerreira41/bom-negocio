@@ -1,0 +1,25 @@
+name: Preparar cadastro e verificar lançamento
+on:
+  push:
+    branches: [main]
+    paths: [migrations/0004_identity.sql, migrations/0005_daily.sql, scripts/academy/launch-ops.mjs, .github/workflows/launch-readiness.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: bom-negocio-cloudflare-database
+  cancel-in-progress: false
+jobs:
+  readiness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: node scripts/academy/launch-ops.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

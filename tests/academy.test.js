@@ -1,3 +1,4 @@
+import {seal,identityHash} from '../server/identity.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker,{api} from '../server/worker.js';
@@ -11,7 +12,7 @@ import {certificatePDF} from '../server/academy/certificate.js';
 const origin='https://bomnegocioia.com.br',secret='GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ';
 const env=()=>({DB:new TestD1(),AUTH_PEPPER:'test-only-pepper-never-a-production-secret'.repeat(2),AUTH_REGISTRATION_ENABLED:'true',LEGAL_READY:'true',OPERATOR_NAME:'Operador fictício',OPERATOR_CONTACT:'test@example.invalid',ACADEMY_PILOT_ENABLED:'true'});
 const req=(path,method='GET',body,cookie='',adminToken='')=>new Request(origin+'/api'+path,{method,headers:{'Content-Type':'application/json',Origin:origin,'CF-Connecting-IP':'192.0.2.5',Cookie:cookie,'X-Academy-Admin':adminToken},body:body===undefined?undefined:JSON.stringify(body)});
-async function register(e,name){const r=await api(req('/auth/register','POST',{username:name,password:'senha-de-teste-123456',acceptTerms:true}),e);return {cookie:r.headers.get('set-cookie').split(';')[0],user:(await r.json()).user};}
+async function register(e,name){const r=await api(req('/auth/register','POST',{username:name,password:'senha-de-teste-123456',acceptTerms:true}),e);const user=(await r.json()).user;await e.DB.prepare('INSERT INTO user_profiles(user_id,email_hash,cpf_hash,full_name_cipher,email_cipher,cpf_cipher,terms_version,privacy_version,accepted_at) VALUES(?,?,?,?,?,?,?,?,1)').bind(user.id,await identityHash(e,'email',name+'@example.invalid'),await identityHash(e,'cpf',user.id),await seal(e,'Aluno Fictício '+name),await seal(e,name+'@example.invalid'),await seal(e,'11144477735'),'test','test').run();return {cookie:r.headers.get('set-cookie').split(';')[0],user};}
 async function call(e,person,path,method='GET',body,token=''){return worker.fetch(req('/academy'+path,method,body,person?.cookie||'',token),e,{});}
 async function data(e,p,path,method='GET',body,t=''){const r=await call(e,p,path,method,body,t);const d=await r.json();assert(r.ok,JSON.stringify(d));return d;}
 async function enroll(e,p){return data(e,p,'/enroll','POST',{acceptPilot:true});}
@@ -32,7 +33,7 @@ test('planned catalog preserves all 45 consecutive dates and distinct commercial
     assert.equal(c.scheduledDate,new Date(Date.UTC(2026,11,2+i)).toISOString().slice(0,10));
     assert(c.scheduledAt.endsWith('T08:00:00-03:00'));
     assert.equal(c.commercialModel,'free_optional');assert.equal(c.priceCents,0);assert.equal(c.certificatePriceCents,3000);
-    assert.equal(c.status,'planned');assert.equal(c.enrollmentEnabled,false);
+    assert.equal(c.status,i<2?'published':'planned');assert.equal(c.enrollmentEnabled,false);
   });
   assert.equal(catalog.policy.timezone,'America/Sao_Paulo');assert.equal(catalog.paymentsEnabled,false);
   const audit=catalog.courses.find(c=>c.id==='sgi-integrado');

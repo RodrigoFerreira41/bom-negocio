@@ -20,7 +20,7 @@ A carga é proposta e depende de piloto. As aulas são leituras autorais e trans
 - Catálogo pesquisável, módulos, aulas, atividades, biblioteca, apostila PDF e sete resumos PDF.
 - Kit editável do auditor, três casos por disciplina e dossiê integrado inteiramente fictícios.
 - Painel do aluno, matrícula piloto sem cobrança, progresso e anotações no servidor, com controle de revisão por aula e atividade.
-- Banco privado versionado, seleção de 20 questões no servidor, respostas sem gabarito e correção idempotente. Pré-requisitos são verificados no servidor. Até três tentativas de duas horas.
+- Banco privado versionado, seleção de 20 questões no servidor, respostas sem gabarito e correção idempotente. Pré-requisitos são verificados no servidor. Tentativas ilimitadas, com duração de até duas horas e limitação temporária contra abuso.
 - Laboratório, entrega prática, rubrica humana por dimensão, impedimento de autoaprovação e tratamento de falha crítica.
 - Elegibilidade de emissão, PDF com QR local, consulta pública mínima, histórico privado e revogação. Emissão permanece bloqueada até cumprir condições acadêmicas, comerciais e validação técnica.
 - SAC com protocolo privado, categorias, retorno e encaminhamento. Busca local cita aula; não é apresentada como IA conectada.

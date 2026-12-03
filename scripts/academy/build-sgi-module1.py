@@ -10,7 +10,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.lib.utils import ImageReader
 root=Path(__file__).resolve().parents[2];out=root/'public/academia/sgi-2026';data=json.loads((out/'modulo1.json').read_text())
 font=Path('/usr/share/fonts/truetype/dejavu');pdfmetrics.registerFont(TTFont('SGI',str(font/'DejaVuSans.ttf')));pdfmetrics.registerFont(TTFont('SGI-Bold',str(font/'DejaVuSans-Bold.ttf')))
-body=ParagraphStyle('body',fontName='SGI',fontSize=12.5,leading=18.5,textColor=HexColor('#1c3e4a'))
+body=ParagraphStyle('body',fontName='SGI',fontSize=12.5,leading=18.5,alignment=4,textColor=HexColor('#1c3e4a'))
 small=ParagraphStyle('small',fontName='SGI',fontSize=8.8,leading=12,textColor=HexColor('#486a76'))
 title=ParagraphStyle('title',fontName='SGI-Bold',fontSize=23,leading=28,textColor=HexColor('#173e4c'))
 logo=fitz.open(root/'public/assets/logo.svg').get_page_pixmap(0,matrix=fitz.Matrix(2,2));logo=ImageReader(BytesIO(logo.tobytes('png')))

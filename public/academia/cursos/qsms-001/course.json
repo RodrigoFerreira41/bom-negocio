@@ -1,0 +1,240 @@
+{
+  "id": "qsms-001",
+  "title": "5W2H: Plano de ação na prática",
+  "scheduledDate": "2026-12-02",
+  "status": "published",
+  "releaseApproved": true,
+  "pages": [
+    {
+      "number": 1,
+      "module": 1,
+      "title": "5W2H: Do plano ao resultado",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Ao concluir, você organizará ações com objetivo, responsável, prazo, modo de execução e recursos verificáveis. O estudo usa a empresa fictícia Atlântico Serviços. A equipe quer reduzir devoluções de relatórios por informações incompletas. O 5W2H será empregado para organizar a solução, enquanto a investigação da causa exigirá análise própria.",
+      "tip": "Defina primeiro o resultado esperado; preencher campos não resolve o problema.",
+      "image": "qsms-001-01.svg",
+      "alt": "Esquema de Objetivo, Ação, Resultado",
+      "visual": "Esquema didático: Objetivo, Ação, Resultado.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 60
+    },
+    {
+      "number": 2,
+      "module": 1,
+      "title": "Antes de planejar: Delimite o problema",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "A equipe registrou 12 devoluções entre 80 relatórios no mês: 15%. O indicador usa o mesmo critério de devolução ao longo do período. Antes de propor treinamento, separe erro de preenchimento, instrução ambígua, falha de sistema e requisito novo do cliente. Um plano baseado em causa presumida pode consumir recursos sem melhorar o processo.",
+      "tip": "Busque registros de origem e um critério estável para contar o problema.",
+      "image": "qsms-001-02.svg",
+      "alt": "Esquema de 80 relatórios, 12 devoluções, 15%",
+      "visual": "Esquema didático: 80 relatórios, 12 devoluções, 15%.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 66
+    },
+    {
+      "number": 3,
+      "module": 1,
+      "title": "What: O que será feito?",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Troque “melhorar os relatórios” por uma entrega observável: revisar o formulário, testar o checklist com cinco usuários e publicar a versão aprovada. Cada ação deve ser suficientemente específica para alguém verificar sua conclusão. Se uma linha contém entregas muito diferentes, divida-a e preserve a relação entre elas.",
+      "tip": "Uma boa ação começa com verbo e termina em entrega verificável.",
+      "image": "qsms-001-03.svg",
+      "alt": "Esquema de Revisar, Testar, Publicar",
+      "visual": "Esquema didático: Revisar, Testar, Publicar.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 58
+    },
+    {
+      "number": 4,
+      "module": 1,
+      "title": "Why: Por que realizar a ação?",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Relacione a ação ao problema e ao resultado pretendido. Revisar campos obrigatórios pode reduzir omissões, desde que os dados mostrem essa causa. Registre a hipótese e o indicador que a testará. Evite justificativas vagas, como “porque é importante”, que não ajudam a priorizar nem a verificar eficácia.",
+      "tip": "Pergunte qual evidência liga a ação à causa considerada.",
+      "image": "qsms-001-04.svg",
+      "alt": "Esquema de Problema, Causa avaliada, Justificativa",
+      "visual": "Esquema didático: Problema, Causa avaliada, Justificativa.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 56
+    },
+    {
+      "number": 5,
+      "module": 1,
+      "title": "Where: Onde a ação se aplica?",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Defina unidade, processo, contrato ou sistema. No exemplo, o piloto abrange relatórios de manutenção do contrato A, produzidos na base de Macaé. A delimitação evita declarar que a solução vale para toda a empresa antes do teste. Inclua interfaces afetadas, como aprovação do cliente e armazenamento das evidências.",
+      "tip": "Escopo do piloto e escopo da implantação podem ser diferentes.",
+      "image": "qsms-001-05.svg",
+      "alt": "Esquema de Base Macaé, Contrato A, Interface cliente",
+      "visual": "Esquema didático: Base Macaé, Contrato A, Interface cliente.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 58
+    },
+    {
+      "number": 6,
+      "module": 1,
+      "title": "When: Prazo e sequência",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Defina início, entrega e dependências. A revisão do formulário termina antes do teste, e o teste antecede a publicação. Um prazo deve ser compatível com recursos e validações necessárias. Se houver atraso, registre a causa, o efeito sobre o objetivo e a decisão tomada, preservando a data originalmente acordada.",
+      "tip": "Reprogramar exige justificativa; trocar a data silenciosamente apaga a história.",
+      "image": "qsms-001-06.svg",
+      "alt": "Esquema de Revisão, Piloto, Implantação",
+      "visual": "Esquema didático: Revisão, Piloto, Implantação.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 59
+    },
+    {
+      "number": 7,
+      "module": 1,
+      "title": "Who: Responsabilidade clara",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Designe uma pessoa responsável pela entrega e identifique apoios. “Todos” não explica quem acompanha impedimentos ou solicita recursos. No caso, Ana coordena a revisão, Paulo configura o sistema e a liderança aprova a publicação. Confirme que cada responsável compreende a ação, possui autoridade compatível e aceita o prazo.",
+      "tip": "Responsável por executar e responsável por aprovar podem ser pessoas distintas.",
+      "image": "qsms-001-07.svg",
+      "alt": "Esquema de Ana coordena, Paulo configura, Liderança aprova",
+      "visual": "Esquema didático: Ana coordena, Paulo configura, Liderança aprova.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 59
+    },
+    {
+      "number": 8,
+      "module": 1,
+      "title": "How: Método de execução",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Descreva passos, critérios e pontos de verificação. A equipe consulta devoluções, revisa campos, testa cinco relatórios e coleta comentários antes de publicar. O método precisa ser claro para quem executa, sem transformar o 5W2H em um procedimento excessivamente detalhado. Se necessário, vincule uma instrução controlada ao plano.",
+      "tip": "Verifique se o método pode ser executado com os recursos disponíveis.",
+      "image": "qsms-001-08.svg",
+      "alt": "Esquema de Consultar, Experimentar, Validar",
+      "visual": "Esquema didático: Consultar, Experimentar, Validar.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 58
+    },
+    {
+      "number": 9,
+      "module": 1,
+      "title": "How much: Recursos e custo",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Estime horas, materiais, serviços e limitações. Um piloto pode demandar oito horas da equipe e duas horas de configuração, mesmo sem compra externa. Registre premissas e aprovadores. Não confunda custo previsto com gasto efetivo e não declare custo zero apenas porque o trabalho será feito por empregados próprios.",
+      "tip": "A estimativa deve ajudar a decidir; precisão falsa não melhora o plano.",
+      "image": "qsms-001-09.svg",
+      "alt": "Esquema de Horas, Materiais, Aprovação",
+      "visual": "Esquema didático: Horas, Materiais, Aprovação.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 60
+    },
+    {
+      "number": 10,
+      "module": 1,
+      "title": "Exemplo integrado de uma ação",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "O quê: revisar campos obrigatórios. Por quê: reduzir omissões identificadas. Onde: contrato A, base Macaé. Quando: até 10/12, após validar requisitos. Quem: Ana. Como: analisar 12 devoluções, testar checklist e aprovar nova versão. Quanto: dez horas internas estimadas. Evidência de conclusão: formulário publicado. Eficácia: comparar a taxa de devolução após a implantação.",
+      "tip": "Conclusão da ação e eficácia da solução são verificações diferentes.",
+      "image": "qsms-001-10.svg",
+      "alt": "Esquema de Sete campos, Entrega, Indicador",
+      "visual": "Esquema didático: Sete campos, Entrega, Indicador.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 62
+    },
+    {
+      "number": 11,
+      "module": 1,
+      "title": "Acompanhe sem burocracia",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Use estados simples: não iniciada, em execução, impedida e concluída. Cada mudança relevante deve ter data e observação objetiva. O acompanhamento pergunta o que bloqueia o trabalho e qual decisão é necessária. Um painel inteiramente verde não prova resultado: confronte a situação informada com a entrega e com o desempenho do processo.",
+      "tip": "Amostre entregas concluídas e procure evidência além do status do painel.",
+      "image": "qsms-001-11.svg",
+      "alt": "Esquema de Situação, Evidência, Decisão",
+      "visual": "Esquema didático: Situação, Evidência, Decisão.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 63
+    },
+    {
+      "number": 12,
+      "module": 1,
+      "title": "Verifique a eficácia",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Após quatro semanas, suponha que houve cinco devoluções em 100 relatórios: 5%. Compare o indicador com a linha de base de 15%, mas examine mudanças de volume, complexidade e critérios do cliente. A redução é um sinal favorável; a conclusão de eficácia precisa considerar se outras alterações explicam o resultado e se a melhoria se mantém.",
+      "tip": "Defina previamente período de observação, critério e responsável pela análise.",
+      "image": "qsms-001-12.svg",
+      "alt": "Esquema de Antes: 15%, Depois: 5%, Análise",
+      "visual": "Esquema didático: Antes: 15%, Depois: 5%, Análise.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 66
+    },
+    {
+      "number": 13,
+      "module": 1,
+      "title": "Caso prático: Plano sem dono",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "A Atlântico registra “treinar equipe, assim que possível, sem custo”. Duas semanas depois, ninguém confirma a entrega. Escreva uma versão auditável com os sete campos. Escolha o que verificar primeiro: a cor do painel, o responsável e a entrega, ou a quantidade de assinaturas. Justifique sua escolha com os limites do cenário.",
+      "tip": "Comece por responsabilidade e entrega; não invente que um treinamento já foi realizado.",
+      "image": "qsms-001-13.svg",
+      "alt": "Esquema de Plano vago, Sua revisão, Justificativa",
+      "visual": "Esquema didático: Plano vago, Sua revisão, Justificativa.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 65
+    },
+    {
+      "number": 14,
+      "module": 1,
+      "title": "Gabarito comentado do caso",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Uma resposta consistente identifica conteúdo do treinamento, público, motivo baseado em evidência, local, prazo, responsável, método e recursos estimados. Inclui como comprovar conclusão e como verificar efeito. Não existe um prazo universal obrigatório para todo plano. A solução deve ser adequada ao problema; treinamento não substitui correção de um formulário mal desenhado.",
+      "tip": "Avalie a coerência da proposta, não a coincidência com uma frase do gabarito.",
+      "image": "qsms-001-14.svg",
+      "alt": "Esquema de Coerência, Execução, Eficácia",
+      "visual": "Esquema didático: Coerência, Execução, Eficácia.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 65
+    },
+    {
+      "number": 15,
+      "module": 1,
+      "title": "Vídeo e exercício de aplicação",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Assista ao conteúdo complementar do Sebrae Santa Catarina sobre plano de ação 5W2H. Depois, registre uma melhoria fictícia da sua rotina e preencha os sete campos. Compare a ação proposta com o objetivo inicial. O vídeo amplia a prática; as condições comerciais e o certificado pertencem exclusivamente à Bomnegocioia.",
+      "tip": "Antes de incorporar uma dica, verifique se ela se aplica ao seu processo.",
+      "image": "qsms-001-15.svg",
+      "alt": "Esquema de Assistir, Aplicar, Revisar",
+      "visual": "Esquema didático: Assistir, Aplicar, Revisar.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 62,
+      "video": {
+        "id": "afnj14AV7s8",
+        "title": "Sebrae SC: Como usar o plano de ação 5W2H",
+        "url": "https://www.youtube.com/watch?v=afnj14AV7s8"
+      }
+    },
+    {
+      "number": 16,
+      "module": 1,
+      "title": "Fechamento e prova final",
+      "subtitle": "5W2H: Plano de ação na prática",
+      "body": "Checklist: problema delimitado, causa avaliada, sete campos coerentes, recursos aceitos, evidência definida e eficácia acompanhada. A prova possui cinco questões e aprovação mínima de 70%, com novas tentativas. Salve as páginas estudadas na sua conta. O certificado é opcional, com taxa de R$ 30,00 após aprovação e habilitação da emissão.",
+      "tip": "Um bom plano permite decidir e aprender, não apenas comprovar preenchimento.",
+      "image": "qsms-001-16.svg",
+      "alt": "Esquema de Revisar, Responder, Concluir",
+      "visual": "Esquema didático: Revisar, Responder, Concluir.",
+      "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
+      "wordCount": 61
+    }
+  ],
+  "sources": [
+    {
+      "title": "ASQ - Problem solving e 5W2H",
+      "url": "https://asq.org/quality-resources/problem-solving"
+    },
+    {
+      "title": "Sebrae SC - Plano de ação 5W2H",
+      "url": "https://www.youtube.com/watch?v=afnj14AV7s8"
+    }
+  ],
+  "pdf": "material.pdf",
+  "assessment": {
+    "questions": 5,
+    "minimumGrade": 70,
+    "unlimitedAttempts": true,
+    "certificateFeeCents": 3000
+  },
+  "hoursValidated": null
+}
