@@ -29,3 +29,28 @@ test('HAZOP pilot preserves legacy slots, isolates progress and keeps assessment
  assert.equal((await call('exam',a)).status,404);
  assert.equal((await call('certificate-request',a,'POST',{})).status,404);
 });
+
+test('thematic exam requires private configuration and completed module; saves only each student’s grades',async()=>{
+ const {e,person}=await setup(),a=await person(),b=await person();
+ const root='/api/academy/thematic/qsms-003/hazop-2026-01/';
+ const call=(action,p,m='GET',body)=>worker.fetch(request(root+action,p,m,body),e,{});
+ e.ACADEMY_HAZOP_PILOT_ENABLED=e.ACADEMY_HAZOP_ASSESSMENT_ENABLED='true';
+ for(const p of [a,b]){
+  await e.DB.prepare('INSERT INTO user_profiles VALUES(?,?,?,?,?,?,?,?,?)').bind(p.user.id,'e'+p.user.id,'c'+p.user.id,'test','test','test','test','test',1).run();
+  assert.equal((await call('enroll',p,'POST',{})).status,200);
+ }
+ assert.equal((await call('exam?module=1',a)).status,503);
+ e.ACADEMY_HAZOP_BANK=JSON.stringify(Array.from({length:10},(_,m)=>Array.from({length:5},(_,i)=>({prompt:'Synthetic '+m+' '+i,options:['a','b','c'],correct:1}))));
+ assert.equal((await call('exam?module=1',a,'POST',{answers:[1,1,1,1,1]})).status,403);
+ for(let p=1;p<=150;p++)await e.DB.prepare('INSERT INTO academy_thematic_pages VALUES(?,?,?,?,?)').bind(a.user.id,'qsms-003','hazop-2026-01',p,1).run();
+ const q=await (await call('exam?module=1',a)).json();
+ assert.equal(q.questions.length,5);assert(!JSON.stringify(q).includes('correct'));
+ for(let module=1;module<=10;module++){
+  const res=await call('exam?module='+module,a,'POST',{answers:[1,1,1,1,0]});
+  assert.equal((await res.json()).grade,8);
+ }
+ await call('exam?module=1',a,'POST',{answers:[0,0,0,0,0]});
+ const own=await (await call('results',a)).json();
+ assert.equal(own.average,8);assert.equal(own.modules[0].attempts,2);assert.equal(own.theoryApproved,true);assert.equal(own.certificateAvailable,false);
+ assert.deepEqual((await (await call('results',b)).json()).modules,[]);
+});
