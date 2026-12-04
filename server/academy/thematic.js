@@ -1,3 +1,5 @@
+import ishikawaEnvelope from './ishikawa-bank.encrypted.js';
+import {ishikawa} from './ishikawa-config.js';
 import {thematicEligibility,thematicCheckout,thematicCertificate} from './thematic-completion.js';
 import hazidEnvelope from './hazid-bank.encrypted.js';
 import {loadEncryptedBank} from './private-bank.js';
@@ -6,7 +8,8 @@ import {fail,readJSON,now,secureHeaders} from '../security.js';
 
 const editions={
   'qsms-003':{edition:'hazop-2026-01',prefix:'ACADEMY_HAZOP',rate:'hazop'},
-  'qsms-004':{edition:'hazid-2026-01',prefix:'ACADEMY_HAZID',rate:'hazid'}
+  'qsms-004':{edition:'hazid-2026-01',prefix:'ACADEMY_HAZID',rate:'hazid'},
+  'qsms-005':{edition:'ishikawa-fundamentos-2026-01',prefix:'ACADEMY_ISHIKAWA',rate:'ishikawa'}
 };
 const pageCount=150;
 const json=data=>new Response(JSON.stringify(data),{headers:secureHeaders(new Headers({'Content-Type':'application/json'}),true)});
@@ -14,7 +17,7 @@ const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 
 async function privateBank(env,config){
   try{
-    const bank=JSON.parse(env[config.prefix+'_BANK']||'null')||(config.prefix==='ACADEMY_HAZID'?await loadEncryptedBank(env,hazidEnvelope):null);
+    const bank=JSON.parse(env[config.prefix+'_BANK']||'null')||(config.prefix==='ACADEMY_HAZID'?await loadEncryptedBank(env,hazidEnvelope):config.prefix==='ACADEMY_ISHIKAWA'?await loadEncryptedBank(env,ishikawaEnvelope,'ACADEMY_ISHIKAWA_BANK_PRIVATE_KEY','qsms-005:ishikawa-fundamentos-2026-01'):null);
     if(Array.isArray(bank)&&bank.length===10&&bank.every(m=>Array.isArray(m)&&m.length===5&&m.every(q=>
       typeof q?.prompt==='string'&&q.prompt.length>0&&Array.isArray(q.options)&&q.options.length===3
       &&q.options.every(x=>typeof x==='string'&&x.length>0)&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3)))return bank;
@@ -41,12 +44,13 @@ export async function thematicAPI(request,env,user,rate,authorize){
     if(env[config.prefix+'_PRACTICE_ENABLED']!=='true')fail(404,'Prática oficial ainda indisponível.');
     return json(await thematicPractice(request,env,user,id,version,action,rate,authorize));
   }
-  if(id==='qsms-004'&&['eligibility','checkout','certificate'].includes(action)){
-    if(!await sql(env,"SELECT version FROM academy_schema WHERE version='0009_thematic_commerce'").first())fail(503,'Conclusão HAZID aguarda atualização do banco.');
-    const state=await thematicEligibility(env,user);
+  if(['qsms-004','qsms-005'].includes(id)&&['eligibility','checkout','certificate'].includes(action)){
+    const course=id==='qsms-005'?ishikawa:undefined,requiredSchema=id==='qsms-005'?'0010_ishikawa_commerce':'0009_thematic_commerce';
+    if(!await sql(env,'SELECT version FROM academy_schema WHERE version=?',requiredSchema).first())fail(503,'Conclusão temática aguarda atualização do banco.');
+    const state=await thematicEligibility(env,user,course);
     if(action==='eligibility'&&request.method==='GET')return json(state);
-    if(request.method==='POST'&&action==='checkout'){await rate(env,'hazid-checkout:'+user.id,5,3600);return json(await thematicCheckout(request,env,user,state));}
-    if(request.method==='POST'&&action==='certificate'){await rate(env,'hazid-certificate:'+user.id,5,3600);return json(await thematicCertificate(env,user,state));}
+    if(request.method==='POST'&&action==='checkout'){await rate(env,config.rate+'-checkout:'+user.id,5,3600);return json(await thematicCheckout(request,env,user,state,fetch,course));}
+    if(request.method==='POST'&&action==='certificate'){await rate(env,config.rate+'-certificate:'+user.id,5,3600);return json(await thematicCertificate(env,user,state,course));}
     fail(405,'Método indisponível.');
   }
   const profile=await sql(env,'SELECT user_id FROM user_profiles WHERE user_id=?',user.id).first();

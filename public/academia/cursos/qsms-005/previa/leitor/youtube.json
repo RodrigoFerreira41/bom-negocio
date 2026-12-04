@@ -1,0 +1,42 @@
+{
+  "policy": "youtube-complementary-only",
+  "generatedVideosRequired": false,
+  "verifiedMetadataDate": "2026-12-04",
+  "playbackValidation": "Metadados e origem técnica verificados; reprodução regional e legendas dependem do YouTube.",
+  "items": [
+    {
+      "id": "ByXvr6zg56M",
+      "title": "Fishbone Diagram",
+      "author": "ASQ",
+      "language": "Inglês",
+      "year": "Ano não confirmado",
+      "modules": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "purpose": "Observar como organizar hipóteses em categorias e construir a espinha de peixe.",
+      "source": "https://www.youtube.com/watch?v=ByXvr6zg56M",
+      "limit": "Introdução complementar. O diagrama não substitui a verificação por evidências; legendas dependem do provedor."
+    },
+    {
+      "id": "387chd8p54c",
+      "title": "Whiteboard: Cause and Effect Diagrams",
+      "author": "Institute for Healthcare Improvement",
+      "language": "Inglês",
+      "year": "Ano não confirmado",
+      "modules": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        10
+      ],
+      "purpose": "Revisar a estrutura do efeito e discutir como adaptar a ferramenta a processos diferentes.",
+      "source": "https://www.ihi.org/library/tools/cause-and-effect-diagram",
+      "limit": "Exemplos de outro setor. Use para compreender a ferramenta, sem transferir procedimentos assistenciais para offshore. Reprodução e legendas podem variar."
+    }
+  ]
+}

@@ -11,8 +11,8 @@ export async function decryptPrivateBank(privateKey,envelope,context){
   return JSON.parse(new TextDecoder().decode(clear));
  }catch{return null;}
 }
-export function loadEncryptedBank(env,envelope){
- const secret=env.ACADEMY_HAZID_BANK_PRIVATE_KEY;
+export function loadEncryptedBank(env,envelope,secretName='ACADEMY_HAZID_BANK_PRIVATE_KEY',context='qsms-004:hazid-2026-01'){
+ const secret=env[secretName];
  const old=cache.get(env);if(old?.secret===secret&&old?.envelope===envelope)return old.promise;
- const promise=decryptPrivateBank(secret,envelope,'qsms-004:hazid-2026-01');cache.set(env,{secret,envelope,promise});return promise;
+ const promise=decryptPrivateBank(secret,envelope,context);cache.set(env,{secret,envelope,promise});return promise;
 }

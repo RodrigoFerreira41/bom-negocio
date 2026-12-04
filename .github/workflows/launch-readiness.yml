@@ -2,7 +2,7 @@ name: Preparar cadastro e verificar lançamento
 on:
   push:
     branches: [main]
-    paths: [migrations/0004_identity.sql, migrations/0005_daily.sql, migrations/0006_thematic.sql, migrations/0007_thematic_assessment.sql, migrations/0008_thematic_practice.sql, migrations/0009_thematic_commerce.sql, scripts/academy/launch-ops.mjs, .github/workflows/launch-readiness.yml]
+    paths: [migrations/0004_identity.sql, migrations/0005_daily.sql, migrations/0006_thematic.sql, migrations/0007_thematic_assessment.sql, migrations/0008_thematic_practice.sql, migrations/0009_thematic_commerce.sql, migrations/0010_ishikawa_commerce.sql, scripts/academy/launch-ops.mjs, .github/workflows/launch-readiness.yml]
   workflow_dispatch:
 permissions:
   contents: read

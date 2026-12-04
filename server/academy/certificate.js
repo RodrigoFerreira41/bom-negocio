@@ -17,7 +17,7 @@ export function certificatePDF(snapshot,verificationURL){
  for(let i=0;i<8;i++)s+=line(15+i*22,595,218,390-i*18,'0.12 0.29 0.34',1);
  s+=line(242,563,812,563)+line(242,558,812,558,color.gold,.35)+line(242,28,812,28);
  s+=text(38,538,'ACADEMIA',12,'F3','0.88 0.80 0.62')+text(38,514,'QSMS',27,'F2','1 1 1');
- s+=circle(109,407,49,color.navy,color.gold)+circle(109,407,43,color.navy,'0.33 0.43 0.43')+text(68,420,'FORMAÇÃO',11,'F3','0.88 0.80 0.62')+text(snapshot.badgeLabel==='HAZID'?62:78,391,snapshot.badgeLabel||'SGI',28,'F2','1 1 1');
+ s+=circle(109,407,49,color.navy,color.gold)+circle(109,407,43,color.navy,'0.33 0.43 0.43')+text(68,420,'FORMAÇÃO',11,'F3','0.88 0.80 0.62')+text(snapshot.badgeLabel?.length>5?64:snapshot.badgeLabel==='HAZID'?62:78,391,snapshot.badgeLabel||'SGI',snapshot.badgeLabel?.length>5?16:28,'F2','1 1 1');
  s+=(snapshot.disciplines||['Qualidade','Meio ambiente','Saúde e segurança','Auditoria']).slice(0,4).map((label,i)=>text(snapshot.disciplines?28:36,312-i*27,label,snapshot.disciplines?13:17,'F2','1 1 1')).join('');
  s+=brand(260,518)+text(258,461,'CERTIFICADO',34,'F2')+text(260,436,'D E   C O N C L U S Ã O',11,'F3',color.teal)+text(260,396,'Certificamos que',12);
  let nameSize=25;while(nameSize>14&&wrap(snapshot.studentName,Math.floor(525/(nameSize*.54))).length>2)nameSize--;

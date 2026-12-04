@@ -78,6 +78,8 @@ export const scheduledCourses = [
     "scheduledDate": "2026-12-06",
     "scheduledAt": "2026-12-06T08:00:00-03:00",
     "status": "planned",
+    "readerURL": "/academia/cursos/qsms-005/previa/leitor/",
+    "academicStatus": "pilot-configured",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,

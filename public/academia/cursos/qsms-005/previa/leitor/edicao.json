@@ -1,0 +1,29 @@
+{
+  "id": "qsms-005",
+  "edition": "ishikawa-fundamentos-2026-01",
+  "status": "reading-preview",
+  "originalScheduledDate": "2026-12-06",
+  "referenceDate": "2026-12-04",
+  "modules": 10,
+  "studyPages": 150,
+  "pdfPhysicalPages": 153,
+  "cases": 30,
+  "hoursValidated": false,
+  "hoursProposed": 16,
+  "hoursDistributionProposed": {
+    "reading": 3,
+    "activities": 8,
+    "workshop": 3,
+    "assessment": 2
+  },
+  "academicConfiguration": "pilot configured, verify live availability",
+  "enrollmentEnabled": true,
+  "assessmentEnabled": true,
+  "practiceOfficialEnabled": true,
+  "paymentsEnabled": false,
+  "certificateEnabled": false,
+  "certificateOptionalFeeCents": 3000,
+  "generatedVideosRequired": false,
+  "youtubeCatalog": "youtube.json",
+  "substantiveEditorialReview": "pending independent review; repeated context and instructions are not new content"
+}

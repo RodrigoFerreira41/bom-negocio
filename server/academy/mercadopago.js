@@ -56,8 +56,9 @@ export async function verifyWebhook(request,secret,time=Date.now()){
 }
 export function cents(value){const n=Number(value);if(!Number.isFinite(n)||n<0||!Number.isSafeInteger(Math.round(n*100))||Math.abs(n*100-Math.round(n*100))>1e-7)fail(400,'Valor financeiro inválido.');return Math.round(n*100);}
 export async function acceptPayment(env,payment,intent,thematic=false){
- const tables=thematic?{intents:'academy_thematic_payment_intents',payments:'academy_thematic_provider_payments',entitlements:'academy_thematic_entitlements'}:{intents:'academy_payment_intents',payments:'academy_provider_payments',entitlements:'academy_entitlements'};
- if(thematic&&(intent.course_id!=='qsms-004'||intent.edition!=='hazid-2026-01'||intent.total_cents!==3000))fail(409,'Oferta temática inválida.');
+ const kind=thematic==='ishikawa'?'ishikawa':thematic?'hazid':'sgi';
+ const tables=kind==='ishikawa'?{intents:'academy_ishikawa_payment_intents',payments:'academy_ishikawa_provider_payments',entitlements:'academy_ishikawa_entitlements'}:thematic?{intents:'academy_thematic_payment_intents',payments:'academy_thematic_provider_payments',entitlements:'academy_thematic_entitlements'}:{intents:'academy_payment_intents',payments:'academy_provider_payments',entitlements:'academy_entitlements'};
+ if(thematic&&(intent.course_id!==(kind==='ishikawa'?'qsms-005':'qsms-004')||intent.edition!==(kind==='ishikawa'?'ishikawa-fundamentos-2026-01':'hazid-2026-01')||intent.total_cents!==3000))fail(409,'Oferta temática inválida.');
  if(String(payment.collector_id)!==env.MP_COLLECTOR_ID||payment.currency_id!=='BRL'||cents(payment.transaction_amount)!==intent.total_cents||payment.external_reference!==intent.id||payment.live_mode!==(intent.live_mode===1))fail(409,'Pagamento não corresponde ao pedido.');
  if(payment.metadata?.intent_id!==intent.id||payment.metadata?.course_id!==intent.course_id||payment.metadata?.edition!==intent.edition)fail(409,'Edição financeira divergente.');
  const prior=await statement(env,`SELECT intent_id FROM ${tables.payments} WHERE id=?`,String(payment.id)).first();if(prior&&prior.intent_id!==intent.id)fail(409,'Pagamento já vinculado a outro pedido.');
@@ -70,7 +71,7 @@ export async function acceptPayment(env,payment,intent,thematic=false){
  statement(env,`INSERT INTO ${tables.entitlements}(user_id,course_id,edition,payment_id,active) SELECT i.user_id,i.course_id,i.edition,p.id,p.active FROM ${tables.payments} p JOIN ${tables.intents} i ON i.id=p.intent_id WHERE p.id=? AND i.id=? ON CONFLICT(payment_id) DO UPDATE SET active=excluded.active`,String(payment.id),intent.id),
  statement(env,`INSERT INTO academy_enrollments(user_id,course_id,edition,status,origin,certificate_right,created_at) SELECT e.user_id,e.course_id,e.edition,'active','mercadopago',0,? FROM ${tables.entitlements} e WHERE e.payment_id=? AND e.active=1 ON CONFLICT(user_id,course_id,edition) DO NOTHING`,now(),String(payment.id)),
  statement(env,`UPDATE ${tables.intents} SET status=CASE WHEN EXISTS(SELECT 1 FROM ${tables.entitlements} e JOIN ${tables.payments} p ON p.id=e.payment_id WHERE p.intent_id=${tables.intents}.id AND e.active=1) THEN 'paid' ELSE 'review' END WHERE id=?`,intent.id)];
- if(thematic)statements.push(statement(env,`UPDATE academy_certificates SET revoked_at=?,revocation_reason='Direito financeiro HAZID cancelado ou reembolsado.' WHERE user_id=? AND course_id=? AND edition=? AND revoked_at IS NULL AND NOT EXISTS(SELECT 1 FROM academy_thematic_entitlements WHERE user_id=? AND course_id=? AND edition=? AND active=1)`,now(),intent.user_id,intent.course_id,intent.edition,intent.user_id,intent.course_id,intent.edition));
+ if(thematic)statements.push(statement(env,`UPDATE academy_certificates SET revoked_at=?,revocation_reason='Direito financeiro temático cancelado ou reembolsado.' WHERE user_id=? AND course_id=? AND edition=? AND revoked_at IS NULL AND NOT EXISTS(SELECT 1 FROM ${tables.entitlements} WHERE user_id=? AND course_id=? AND edition=? AND active=1)`,now(),intent.user_id,intent.course_id,intent.edition,intent.user_id,intent.course_id,intent.edition));
  await env.DB.batch(statements);
 }
 export async function paymentWebhook(request,env,fetcher=fetch){
@@ -80,6 +81,7 @@ export async function paymentWebhook(request,env,fetcher=fetch){
  const payment=await api(env,'/v1/payments/'+id,'GET',undefined,fetcher);if(String(payment.id)!==id)fail(409,'Identificador do pagamento divergente.');
  let intent=await statement(env,'SELECT * FROM academy_payment_intents WHERE id=?',payment.external_reference||'').first(),thematic=false;
  if(!intent&&await statement(env,"SELECT version FROM academy_schema WHERE version='0009_thematic_commerce'").first()){intent=await statement(env,'SELECT * FROM academy_thematic_payment_intents WHERE id=?',payment.external_reference||'').first();thematic=Boolean(intent);}
+ if(!intent&&await statement(env,"SELECT version FROM academy_schema WHERE version='0010_ishikawa_commerce'").first()){intent=await statement(env,'SELECT * FROM academy_ishikawa_payment_intents WHERE id=?',payment.external_reference||'').first();if(intent)thematic='ishikawa';}
  if(!intent)fail(409,'Pedido financeiro não localizado.');
  await acceptPayment(env,payment,intent,thematic);return reply({received:true});
 }

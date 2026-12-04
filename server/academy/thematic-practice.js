@@ -1,10 +1,11 @@
 import {fail,readJSON,now} from '../security.js';
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 export const practiceRubric=[['scope',20],['scenarios',20],['barriers',20],['priorities',20],['recommendations',20]];
-export function gradeThematicPractice(rubric,critical){
+export const ishikawaPracticeRubric=[['problem',20],['diagram',20],['hypotheses',20],['verification',20],['actions',20]];
+export function gradeThematicPractice(rubric,critical,courseId='qsms-004'){
  if(!rubric||typeof critical!=='boolean')fail(400,'Rubrica e indicação de falha crítica obrigatórias.');
  let grade=0;
- for(const [key,max] of practiceRubric){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios HAZID.');grade+=item.score;}
+ for(const [key,max] of (courseId==='qsms-005'?ishikawaPracticeRubric:practiceRubric)){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios desta edição.');grade+=item.score;}
  return critical?Math.min(grade,69):grade;
 }
 export async function thematicPractice(request,env,user,id,edition,action,rate,authorize){
@@ -17,7 +18,7 @@ export async function thematicPractice(request,env,user,id,edition,action,rate,a
   if(method==='GET')return {practices:(await sql(env,'SELECT id,user_id,response,created_at,grade,feedback,reviewed_at FROM academy_thematic_practices WHERE course_id=? AND edition=? ORDER BY created_at DESC LIMIT 100',id,edition).all()).results};
   if(method!=='POST')fail(405,'Método indisponível.');
   await rate(env,'thematic-review:'+user.id,30,3600);
-  const b=(await readJSON(request,16000))??{},grade=gradeThematicPractice(b.rubric,b.criticalFailure);
+  const b=(await readJSON(request,16000))??{},grade=gradeThematicPractice(b.rubric,b.criticalFailure,id);
   if(typeof b.feedback!=='string'||b.feedback.trim().length<30||b.feedback.length>4000)fail(400,'Informe feedback entre 30 e 4000 caracteres.');
   const row=await sql(env,'SELECT user_id FROM academy_thematic_practices WHERE id=? AND course_id=? AND edition=?',b.id,id,edition).first();
   if(!row)fail(404,'Entrega não localizada.');
