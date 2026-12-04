@@ -17,3 +17,11 @@ Fontes primárias consultadas: ISO/TC 176 N1289, guia histórico da abordagem de
 Verificações locais: 128 testes existentes aprovados, sintaxe comum e do leitor/prática válidas, PDF 153 páginas, imagens distintas em dez páginas de estudo e 150 SVGs distintos. IDs, arquivos locais referenciados, título final, cobertura temática proposta do YouTube e distribuição visual nos formatos conferidos. Amostra renderizada da página 3 legível. QA de interface no runner externo preparado, sem representar execução até confirmação do respectivo job.
 
 Pendências: Revisão substantiva das 150 páginas didáticas, revisão visual de todos os módulos, validação da distribuição de 8 horas, revisão audiovisual, banco privado de 50 questões, prática oficialmente avaliada, testes acadêmicos com duas contas autorizadas, integração financeira e certificado. Matrícula, avaliação oficial, cobrança e certificado permanecem indisponíveis. Conteúdo gratuito; certificado opcional futuro de R$ 30,00 somente após requisitos e pagamento confirmado. Dados, direitos e históricos dos cursos anteriores preservados.
+
+## Publicação e verificação - 04/12/2026
+
+Commit publicado: da15b74c3ae93b06cde330358b4e64a268912905. Implantação 47379169129 concluída com sucesso. Validação geral 47379169111 aprovada.
+
+QA 47379169127: PDF 153 páginas, dez fotos e 150 diagramas; testes de navegação, download, retomada de rascunhos, oficina, celular 390x844 e desktop 1440x1000 aprovados, sem erros JavaScript. Job global reprovado na conferência externa dos ativos por HTTP 403; não declarar aprovação integral.
+
+Navegador público após implantação: Leitor aberto, dez fotos distintas e 150 diagramas carregados sem imagem quebrada; navegação até o estudo 150 confirmada. URL verificada: https://www.bomnegocioia.com.br/academia/cursos/qsms-009/previa/leitor/#a150. Estado: Prévia publicada, sem liberação acadêmica ou financeira.
