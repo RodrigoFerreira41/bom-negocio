@@ -40,3 +40,18 @@ async function checkCompletion(){const r=await call('eligibility');if(!r.respons
 $('completion-check').onclick=()=>run(checkCompletion);
 $('certificate-payment').onsubmit=e=>{e.preventDefault();run(async()=>{const button=e.target.querySelector('button');button.disabled=true;try{const response=await fetch(root+'checkout',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','Idempotency-Key':certificateAttempt},body:JSON.stringify({paymentMethod:$('certificate-method').value})});const data=await response.json();if(!response.ok)return notice(data.error||'Pedido não confirmado.');const url=new URL(data.url);if(url.protocol!=='https:'||url.hostname!=='www.mercadopago.com.br')throw Error('Checkout inválido');location.assign(url.href);}finally{button.disabled=false;}});};
 $('certificate-issue').onclick=()=>run(async()=>{const r=await call('certificate','POST',{});if(!r.response.ok)return notice(r.data.error||'Emissão ainda indisponível.');const a=$('certificate-download');a.href='/api/academy/certificates/'+encodeURIComponent(r.data.id)+'.pdf';a.textContent='Baixar meu certificado HAZID';a.hidden=false;notice('Certificado registrado com código de verificação.');});
+
+// Complementary YouTube videos: official player, attribution and direct-link fallback.
+async function complementaryYouTube(){
+ const response=await fetch('youtube.json');if(!response.ok)return;
+ const data=await response.json();if(!Array.isArray(data.items))return;
+ const section=$('load-video')?.closest('section');if(!section)return;
+ const fragment=document.createDocumentFragment(),heading=document.createElement('h2'),intro=document.createElement('p');heading.textContent='Vídeos complementares do YouTube';intro.textContent='Conteúdo de terceiros para ampliar o conhecimento. Vídeos não geram nota nem substituem a apostila ou a prática. O player só é carregado após sua escolha. Reprodução, anúncios e legendas dependem do YouTube.';fragment.append(heading,intro);
+ for(const item of data.items){if(!/^[A-Za-z0-9_-]{11}$/.test(item.id))continue;const card=document.createElement('article'),title=document.createElement('h3'),credit=document.createElement('p'),goal=document.createElement('p'),limit=document.createElement('p'),button=document.createElement('button'),holder=document.createElement('div'),link=document.createElement('a');
+ title.textContent=item.title;credit.textContent=item.author+' · '+item.language+' · '+item.year+' · Módulos '+item.modules.join(', ');goal.textContent=item.purpose;limit.textContent=item.limit;button.type='button';button.textContent='Reproduzir vídeo';link.href='https://www.youtube.com/watch?v='+item.id;link.target='_blank';link.rel='noopener noreferrer';link.textContent='Assistir no YouTube';
+ button.onclick=()=>{const iframe=document.createElement('iframe');iframe.src='https://www.youtube-nocookie.com/embed/'+item.id;iframe.title=item.title+' - '+item.author;iframe.allowFullscreen=true;iframe.allow='encrypted-media; picture-in-picture';iframe.referrerPolicy='strict-origin-when-cross-origin';holder.replaceChildren(iframe);button.hidden=true;};
+ card.append(title,credit,goal,limit,button,document.createTextNode(' '),link,holder);fragment.append(card);
+ }
+ section.replaceChildren(fragment);
+}
+complementaryYouTube().catch(()=>{});

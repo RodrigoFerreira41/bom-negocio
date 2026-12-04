@@ -17,14 +17,6 @@
   "certificateEnabled": false,
   "certificateOptionalFeeCents": 3000,
   "paymentsEnabled": false,
-  "youtube": {
-    "id": "xyANahuhGs0",
-    "author": "Health and Safety Executive",
-    "language": "en",
-    "embeddingEvidence": "Player identificado na página oficial HSE; reprodução regional e legendas dependem do provedor.",
-    "sameVideoAcrossModules": true,
-    "limitation": "Vídeo introdutório com roteiro por módulo; curadoria específica complementar ainda pendente."
-  },
   "visualRevision": "hazid-visual-02",
   "uniqueStudyVisuals": 150,
   "studyDiagrams": 140,
@@ -34,7 +26,10 @@
   "officialBankDelivery": "RSA-OAEP-256+A256GCM encrypted; Worker private key",
   "paymentsImplementation": "thematic optional certificate, separate R$30 order and signed webhook",
   "commercialReleaseApproved": false,
-  "videoNarrationStatus": "provider monthly voice allowance exhausted; no audio produced",
+  "videoNarrationStatus": "cancelled-by-user",
   "productionAcademicAvailabilityConfirmed": "2026-12-04",
-  "deploymentCommit": "eb68eab4d2b2827dba2340a38b3b9008b3360626"
+  "deploymentCommit": "eb68eab4d2b2827dba2340a38b3b9008b3360626",
+  "videoPolicy": "Apenas vídeos complementares do YouTube; sem geração de vídeo ou narração.",
+  "generatedVideosRequired": false,
+  "youtubeCatalog": "youtube.json"
 }

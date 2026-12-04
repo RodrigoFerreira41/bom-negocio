@@ -25,7 +25,7 @@ Referência: 04/12/2026. Não declarar conclusão comercial antes dos requisitos
 1. Inserção segura do acesso Mercado Pago, segredo do webhook, identificação da conta recebedora e ambiente financeiro. Ausentes na verificação operacional anterior. Não enviar segredos em conversa, fonte ou logs.
 2. Nome/razão social do emissor, identificação legal e responsável pela emissão. Não inventar emissor, assinatura ou validação legal.
 3. Compra e confirmação reais, testes de pendência/expiração/reembolso e emissão final com conta autorizada. Não ativar flags de validação financeira por simples execução de testes simulados.
-4. Franquia suficiente de voz para os dez vídeos, sem contratação automática.
+4. Cancelado por instrução do usuário: geração de vídeos e narrações. Adotada curadoria de vídeos complementares do YouTube.
 5. Duas contas autorizadas e instrutor para o piloto de produção; não fabricar aprovação nem usar CPF de terceiros.
 
 ## Imagens dos demais cursos
@@ -41,3 +41,7 @@ Enquanto as dependências não forem atendidas, o piloto acadêmico pode funcion
 Commit eb68eab4d2b2827dba2340a38b3b9008b3360626. Publicação concluída com sucesso na execução 47317071624. Validação geral 47317071625 e migração/verificação operacional 47317071698 concluídas com sucesso.
 
 O navegador real confirmou no domínio público: bankReady=true, assessmentAvailable=true e practiceAvailable=true. Liberação comercial permanece falsa. O botão Concluir sem autenticação retorna Entre na sua conta, sem emitir documento ou concluir curso. Leitor preservado no estudo 150. Testes com alunos/instrutor reais e transações continuam pendentes; os 113 testes são automatizados.
+
+## Alteração audiovisual autorizada em 04/12/2026
+
+A geração de vídeos foi cancelada. Não há mais dependência de cota HeyGen ou de narração própria. Catálogo YouTube incorporado ao leitor, com três vídeos de HSE/Fundacentro, autoria, idioma, ano, objetivos, associação aos módulos e link direto. Os vídeos são complementares e não foram baixados ou republicados. Metadados e links institucionais verificados; reprodução regional e permissão de embed podem variar. Os roteiros anteriores são históricos e não representam obrigação de produção.

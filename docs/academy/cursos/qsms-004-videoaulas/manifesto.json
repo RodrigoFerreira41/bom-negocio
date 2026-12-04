@@ -4,89 +4,99 @@
     "script": "docs/academy/cursos/qsms-004-videoaulas/m01-narracao.txt",
     "characters": 3586,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 2,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m02-narracao.txt",
     "characters": 3389,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 3,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m03-narracao.txt",
     "characters": 3378,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 4,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m04-narracao.txt",
     "characters": 3349,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 5,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m05-narracao.txt",
     "characters": 3420,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 6,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m06-narracao.txt",
     "characters": 3398,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 7,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m07-narracao.txt",
     "characters": 3366,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 8,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m08-narracao.txt",
     "characters": 3414,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 9,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m09-narracao.txt",
     "characters": 3351,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   },
   {
     "module": 10,
     "script": "docs/academy/cursos/qsms-004-videoaulas/m10-narracao.txt",
     "characters": 3386,
     "voice": "Lucilene - Clear & Trustworthy",
-    "status": "script-ready",
+    "status": "cancelled-by-user-youtube-only",
     "audioProduced": false,
-    "videoProduced": false
+    "videoProduced": false,
+    "generatedVideoRequired": false
   }
 ]

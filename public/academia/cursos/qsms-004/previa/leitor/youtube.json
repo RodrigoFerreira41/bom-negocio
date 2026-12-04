@@ -1,0 +1,58 @@
+{
+  "policy": "youtube-complementary-only",
+  "generatedVideosRequired": false,
+  "verifiedMetadataDate": "2026-12-04",
+  "playbackValidation": "Dependente da disponibilidade e da permissão de incorporação do YouTube; link direto sempre oferecido.",
+  "items": [
+    {
+      "id": "xyANahuhGs0",
+      "title": "Health and safety risk assessment and management",
+      "author": "Health and Safety Executive (HSE)",
+      "language": "Inglês",
+      "year": 2020,
+      "modules": [
+        1,
+        2,
+        7
+      ],
+      "purpose": "Revisar as etapas gerais de avaliação de riscos e comparar com o registro HAZID.",
+      "source": "https://www.hse.gov.uk/simple-health-safety/risk/index.htm",
+      "limit": "Introdução geral. Não substitui uma oficina HAZID especializada."
+    },
+    {
+      "id": "kCaq0U-J2DQ",
+      "title": "Critérios e procedimentos para identificar perigos e avaliar riscos",
+      "author": "Fundacentro",
+      "language": "Português",
+      "year": 2020,
+      "modules": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8
+      ],
+      "purpose": "Relacionar identificação de perigos, participação dos trabalhadores e critérios de priorização aos casos do módulo.",
+      "source": "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2020/9/especialistas-abordam-metodos-que-auxiliam-no-desenvolvimento-do-pgr",
+      "limit": "Gravação histórica de 2020. Referências legais devem ser conferidas no texto vigente, sem tratar a gravação como atualização normativa de 2026."
+    },
+    {
+      "id": "Dd5Rm_CKUEM",
+      "title": "Plano de ação para controle de riscos ocupacionais",
+      "author": "Fundacentro",
+      "language": "Português",
+      "year": 2020,
+      "modules": [
+        4,
+        5,
+        7,
+        9,
+        10
+      ],
+      "purpose": "Transformar recomendações em ações, definir acompanhamento e avaliar eficácia das medidas propostas no HAZID.",
+      "source": "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2020/10/plano-de-acao-traz-medidas-para-controle-de-riscos-ocupacionais",
+      "limit": "Complemento sobre controle e acompanhamento. Não é instrução para executar operações offshore nem atualização integral das normas."
+    }
+  ]
+}
