@@ -1,6 +1,9 @@
 name: Verificar leitor e PDF integral HAZID
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/hazid-reading-qa.yml, scripts/academy/verify-hazid.py]
   workflow_run:
     workflows: [Publicar Academia no Worker existente]
     types: [completed]
@@ -8,7 +11,7 @@ permissions:
   contents: read
 jobs:
   verify:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:

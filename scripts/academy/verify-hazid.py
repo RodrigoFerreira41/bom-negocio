@@ -27,7 +27,7 @@ try:
   with page.expect_download() as result:page.get_by_role('link',name='Baixar apostila integral - 154 páginas').click()
   download=result.value;download.save_as(OUT/'download-integral.pdf');assert len(PdfReader(OUT/'download-integral.pdf').pages)==154
   page.locator('#finish').click();page.wait_for_function("document.getElementById('notice').textContent.includes('não há conclusão')")
-  page.goto(base+'pratica.html');page.locator('.review').nth(1).click();assert 'Coerente' in page.locator('.feedback').first.inner_text();page.locator('#scope').fill('Escopo fictício');page.locator('#save').click();page.reload();assert page.locator('#scope').input_value()=='Escopo fictício'
+  page.goto(base+'pratica.html');page.get_by_text('Exercício interativo de revisão',exact=True).first.click();page.locator('.review').nth(1).click();assert 'Coerente' in page.locator('.feedback').first.inner_text();page.locator('#scope').fill('Escopo fictício');page.locator('#save').click();page.reload();assert page.locator('#scope').input_value()=='Escopo fictício'
   page.goto(base);page.set_viewport_size({'width':1440,'height':1000});assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');page.screenshot(path=str(OUT/'desktop.png'));assert not errors,errors
   browser.close();report['localUI']={'mobile':'390x844','desktop':'1440x1000','lastPage':150,'downloadPages':154,'draftResume':True,'practiceFeedback':True,'officialConclusionBlocked':True,'pageErrors':[]}
 finally:server.shutdown()
