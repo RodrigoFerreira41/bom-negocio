@@ -54,3 +54,33 @@ test('thematic exam requires private configuration and completed module; saves o
  assert.equal(own.average,8);assert.equal(own.modules[0].attempts,2);assert.equal(own.theoryApproved,true);assert.equal(own.certificateAvailable,false);
  assert.deepEqual((await (await call('results',b)).json()).modules,[]);
 });
+
+test('HAZID and HAZOP gates, slots, reading and grades are isolated by course and edition',async()=>{
+ const {e,person}=await setup(),a=await person(),b=await person();
+ const hazid='/api/academy/thematic/qsms-004/hazid-2026-01/',hazop='/api/academy/thematic/qsms-003/hazop-2026-01/';
+ const call=(root,action,p=a,m='GET',body)=>worker.fetch(request(root+action,p,m,body),e,{});
+ assert.equal((await call(hazid,'state')).status,404);
+ e.ACADEMY_HAZOP_PILOT_ENABLED='true';assert.equal((await call(hazid,'state')).status,404);
+ e.ACADEMY_HAZID_PILOT_ENABLED='true';
+ for(const p of [a,b])await e.DB.prepare('INSERT INTO user_profiles VALUES(?,?,?,?,?,?,?,?,?)').bind(p.user.id,'e'+p.user.id,'c'+p.user.id,'test','test','test','test','test',1).run();
+ assert.equal((await call(hazid,'state',null)).status,401);
+ assert.equal((await call(hazid,'enroll',a,'POST',{})).status,200);
+ assert.equal((await call(hazop,'enroll',a,'POST',{})).status,200);
+ assert.equal((await call(hazid,'progress',a,'PUT',{page:1})).status,200);
+ assert.deepEqual((await (await call(hazop,'state')).json()).pages,[]);
+ assert.deepEqual((await (await call(hazid,'state',b)).json()).pages,[]);
+ assert.equal((await call(hazid,'exam?module=1')).status,404);
+ e.ACADEMY_HAZID_ASSESSMENT_ENABLED='true';
+ assert.equal((await call(hazid,'exam?module=1')).status,503);
+ e.ACADEMY_HAZID_BANK=JSON.stringify(Array.from({length:10},(_,m)=>Array.from({length:5},(_,i)=>({prompt:'Private HAZID '+m+' '+i,options:['x','y','z'],correct:2}))));
+ assert.equal((await call(hazid,'exam?module=1')).status,403);
+ for(let p=2;p<=150;p++)await e.DB.prepare('INSERT INTO academy_thematic_pages VALUES(?,?,?,?,?)').bind(a.user.id,'qsms-004','hazid-2026-01',p,1).run();
+ const q=await (await call(hazid,'exam?module=1')).json();assert.equal(q.questions.length,5);assert(!JSON.stringify(q).includes('correct'));
+ for(let module=1;module<=10;module++)assert.equal((await call(hazid,'exam?module='+module,a,'POST',{answers:[2,2,2,2,0]})).status,200);
+ const grades=await (await call(hazid,'results')).json();assert.equal(grades.average,8);assert.equal(grades.theoryApproved,true);assert.equal(grades.certificateAvailable,false);
+ assert.equal((await call(hazid,'results',b)).status,403);
+ assert.equal((await call(hazid,'certificate-request',a,'POST',{})).status,404);
+ assert.equal((await call('/api/academy/thematic/qsms-004/hazid-2026-02/','state')).status,404);
+ for(const id of ['qsms-001','qsms-002'])await e.DB.prepare('INSERT INTO academy_daily_progress(user_id,course_id,updated_at) VALUES(?,?,?)').bind(b.user.id,id,1).run();
+ assert.equal((await call(hazid,'enroll',b,'POST',{})).status,409);
+});

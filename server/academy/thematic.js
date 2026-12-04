@@ -1,12 +1,16 @@
 import {fail,readJSON,now,secureHeaders} from '../security.js';
 
-const courseId='qsms-003',edition='hazop-2026-01',pageCount=150;
+const editions={
+  'qsms-003':{edition:'hazop-2026-01',prefix:'ACADEMY_HAZOP',rate:'hazop'},
+  'qsms-004':{edition:'hazid-2026-01',prefix:'ACADEMY_HAZID',rate:'hazid'}
+};
+const pageCount=150;
 const json=data=>new Response(JSON.stringify(data),{headers:secureHeaders(new Headers({'Content-Type':'application/json'}),true)});
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 
-function privateBank(env){
+function privateBank(env,config){
   try{
-    const bank=JSON.parse(env.ACADEMY_HAZOP_BANK||'null');
+    const bank=JSON.parse(env[config.prefix+'_BANK']||'null');
     if(Array.isArray(bank)&&bank.length===10&&bank.every(m=>Array.isArray(m)&&m.length===5&&m.every(q=>
       typeof q?.prompt==='string'&&q.prompt.length>0&&Array.isArray(q.options)&&q.options.length===3
       &&q.options.every(x=>typeof x==='string'&&x.length>0)&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3)))return bank;
@@ -16,8 +20,9 @@ function privateBank(env){
 
 export async function thematicAPI(request,env,user,rate){
   const [,api,academy,group,id,version,action,...rest]=new URL(request.url).pathname.split('/');
-  if(api!=='api'||academy!=='academy'||group!=='thematic'||id!==courseId||version!==edition||rest.length
-    ||env.ACADEMY_HAZOP_PILOT_ENABLED!=='true')fail(404,'Edição acadêmica indisponível.');
+  const config=editions[id];
+  if(api!=='api'||academy!=='academy'||group!=='thematic'||!config||version!==config.edition||rest.length
+    ||env[config.prefix+'_PILOT_ENABLED']!=='true')fail(404,'Edição acadêmica indisponível.');
   if(!user)fail(401,'Entre na sua conta.');
   const schema=await sql(env,"SELECT version FROM academy_schema WHERE version='0006_thematic'").first();
   if(!schema)fail(503,'Edição acadêmica aguarda atualização do banco.');
@@ -26,7 +31,7 @@ export async function thematicAPI(request,env,user,rate){
   const enrollment=()=>sql(env,'SELECT enrolled_at FROM academy_thematic_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,id,version).first();
   const method=request.method;
   if(action==='enroll'&&method==='POST'){
-    await rate(env,'hazop-enroll:'+user.id,12,3600);
+    await rate(env,config.rate+'-enroll:'+user.id,12,3600);
     // A única instrução de escrita inclui a contagem para impedir corrida entre pedidos.
     await sql(env,`INSERT OR IGNORE INTO academy_thematic_enrollments(user_id,course_id,edition,enrolled_at)
       SELECT ?,?,?,? WHERE EXISTS (
@@ -41,13 +46,13 @@ export async function thematicAPI(request,env,user,rate){
   if(action==='state'&&method==='GET'){
     const enrolled=Boolean(await enrollment());
     const {results}=enrolled?await sql(env,'SELECT page FROM academy_thematic_pages WHERE user_id=? AND course_id=? AND edition=? ORDER BY page',user.id,id,version).all():{results:[]};
-    return json({enrolled,courseId:id,edition:version,pages:results.map(x=>x.page),pageCount,assessmentAvailable:enrolled&&env.ACADEMY_HAZOP_ASSESSMENT_ENABLED==='true'&&Boolean(privateBank(env))&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first()),certificateAvailable:false});
+    return json({enrolled,courseId:id,edition:version,pages:results.map(x=>x.page),pageCount,assessmentAvailable:enrolled&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true'&&Boolean(privateBank(env,config))&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first()),certificateAvailable:false});
   }
-  if(['exam','results'].includes(action)&&env.ACADEMY_HAZOP_ASSESSMENT_ENABLED==='true'){
+  if(['exam','results'].includes(action)&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true'){
     if(!await enrollment())fail(403,'Matricule-se nesta edição antes de realizar a avaliação.');
     const ready=await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first();
     if(!ready)fail(503,'Avaliação aguarda atualização do banco.');
-    const hazopBank=privateBank(env);
+    const hazopBank=privateBank(env,config);
     if(!hazopBank)fail(503,'Banco de avaliação indisponível.');
     if(action==='results'&&method==='GET'){
       const {results}=await sql(env,'SELECT module,MAX(grade) AS grade,COUNT(*) AS attempts FROM academy_thematic_attempts WHERE user_id=? AND course_id=? AND edition=? GROUP BY module ORDER BY module',user.id,id,version).all();
@@ -61,7 +66,7 @@ export async function thematicAPI(request,env,user,rate){
       const read=await sql(env,'SELECT COUNT(*) AS total FROM academy_thematic_pages WHERE user_id=? AND course_id=? AND edition=? AND page BETWEEN ? AND ?',user.id,id,version,(m-1)*15+1,m*15).first();
       if(read.total!==15)fail(403,'Conclua as leituras deste módulo.');
       if(method==='GET')return json({module:m,questions:questions.map(({prompt,options},i)=>({id:i,prompt,options}))});
-      await rate(env,'hazop-exam:'+user.id,30,3600);
+      await rate(env,config.rate+'-exam:'+user.id,30,3600);
       const {answers}=await readJSON(request,2000)??{};
       if(!Array.isArray(answers)||answers.length!==5||answers.some(x=>!Number.isInteger(x)||x<0||x>2))fail(400,'Responda às cinco questões.');
       const grade=questions.reduce((sum,q,i)=>sum+(answers[i]===q.correct?2:0),0);

@@ -1,0 +1,28 @@
+{
+  "id": "qsms-004",
+  "edition": "hazid-2026-01",
+  "status": "reading-preview",
+  "originalScheduledDate": "2026-12-05",
+  "referenceDate": "2026-12-03",
+  "hoursProposed": 20,
+  "hoursValidated": false,
+  "modules": 10,
+  "studyPages": 150,
+  "pdfPhysicalPages": 154,
+  "cases": 30,
+  "officialQuestionsPrepared": 50,
+  "enrollmentEnabled": false,
+  "assessmentEnabled": false,
+  "practiceOfficialEnabled": false,
+  "certificateEnabled": false,
+  "certificateOptionalFeeCents": 3000,
+  "paymentsEnabled": false,
+  "youtube": {
+    "id": "xyANahuhGs0",
+    "author": "Health and Safety Executive",
+    "language": "en",
+    "embeddingEvidence": "Player identificado na página oficial HSE; reprodução regional e legendas dependem do provedor.",
+    "sameVideoAcrossModules": true,
+    "limitation": "Vídeo introdutório com roteiro por módulo; curadoria específica complementar ainda pendente."
+  }
+}
