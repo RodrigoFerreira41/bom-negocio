@@ -9,7 +9,7 @@ function show(n,ask=true){if(ask&&!keepDraft())return;page=Math.max(1,Math.min(1
 function renderProgress(){const read=new Set(local.read.filter(n=>Number.isInteger(n)&&n>=1&&n<=150));$('progress').value=read.size;$('local-status').textContent=read.size+'/150 marcados neste dispositivo. Marcação local sem efeito acadêmico.';$('local-mark').textContent=read.has(page)?'Estudo já marcado localmente':'Marcar estudo neste dispositivo';if(state?.enrolled){$('mark').disabled=busy||state.pages.includes(page);$('mark').textContent=state.pages.includes(page)?'Leitura registrada no servidor':'Registrar leitura no servidor';}}
 $('draft').oninput=()=>{dirty=true;};$('save').onclick=()=>{local.drafts[page]=$('draft').value;if(store()){dirty=false;notice('Rascunho salvo neste dispositivo.');}};$('local-mark').onclick=()=>{local.read=[...new Set([...local.read,page])];store();renderProgress();};
 $('navigation').onsubmit=e=>{e.preventDefault();show(Number($('page-number').value));};$('previous').onclick=()=>show(page-1);$('next').onclick=()=>show(page+1);
-for(const a of document.querySelectorAll('nav a'))a.onclick=e=>{e.preventDefault();show(Number(a.hash.slice(2)));};
+for(const a of document.querySelectorAll('a[href^="#a"]'))a.onclick=e=>{e.preventDefault();show(Number(a.hash.slice(2)));};
 $('cancel').onclick=()=>{if(keepDraft())location.href='../';};
 addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 addEventListener('hashchange',()=>show(Number(location.hash.slice(2))||1));
