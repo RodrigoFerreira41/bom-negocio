@@ -33,3 +33,16 @@ Prévia integral/piloto acadêmico em validação, não curso comercial concluí
 
 URL prevista do leitor: https://www.bomnegocioia.com.br/academia/cursos/qsms-005/previa/leitor/
 A URL deverá ser verificada depois da implantação antes de declarar publicação confirmada.
+
+## Evidências após implantação
+
+Commit de implementação: 21d3af19738a520aace370d391eb026e8420e7a8. Publicação concluída com sucesso: execução 47328072413. Validação geral: 47328072459, sucesso. Migração/verificação operacional: 47328072262, sucesso.
+
+QA Ishikawa: execução 47328072587. A parte local passou em celular 390x844 e desktop 1440x1000, navegação até 150, download de 153 páginas, rascunho do leitor e caderno preservados, 150 diagramas SVG e dez fotos didáticas. Nenhum erro JavaScript de página. O workflow completo falhou na confirmação HTTP dos ativos públicos, que retornaram 403. Não foi tratado como aprovação integral de produção. O mesmo limite de confirmação automatizada foi registrado para o HAZID, cuja parte local continuou aprovada.
+
+Verificação adicional em navegador real no domínio público: Leitor abriu no estudo 1 e navegou ao estudo 150. Os dois cartões YouTube foram carregados. A rota pública de disponibilidade confirmou courseId=qsms-005, bankReady=true, assessmentAvailable=true e practiceAvailable=true; commercialReleaseApproved=false. Essa comprovação não equivale a testar os fluxos autenticados com alunos reais nem a realizar transações.
+
+Leitor verificado: https://www.bomnegocioia.com.br/academia/cursos/qsms-005/previa/leitor/#a1
+Estado final desta execução: Prévia integral/piloto acadêmico publicado, sem declaração de conclusão comercial. Permanecem revisão substantiva, piloto de carga horária, contas/instrutor autorizados, configuração financeira e dados do emissor, testes reais de pagamento e emissão. Nenhuma geração de vídeo pendente.
+
+PDF: 153 páginas físicas, 2.577.364 bytes. SHA-256: 957382942d66daf3c8fa6cfc91c1dcf1270f363442a68d07d12682688e863278. Banco oficial em texto aberto preservado somente em arquivo privado do proprietário; a implantação utiliza ciphertext com chave isolada.
