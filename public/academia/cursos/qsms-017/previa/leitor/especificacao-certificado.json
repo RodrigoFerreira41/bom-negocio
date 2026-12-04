@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-017",
+  "edition": "control-2026-01",
+  "title": "Carta de Controle e Controle Estatístico de Processo (CEP)",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Variação e decisão",
+      "objective": "Distinguir variação comum e sinais para investigar."
+    },
+    {
+      "id": 2,
+      "title": "Medição e sequência",
+      "objective": "Preservar ordem, método e identidade dos registros."
+    },
+    {
+      "id": 3,
+      "title": "Escolha da carta",
+      "objective": "Reconhecer dados e subgrupos compatíveis."
+    },
+    {
+      "id": 4,
+      "title": "Base inicial e fases",
+      "objective": "Separar análise inicial e acompanhamento."
+    },
+    {
+      "id": 5,
+      "title": "Individuais e amplitude móvel",
+      "objective": "Calcular a carta didática com premissas explícitas."
+    },
+    {
+      "id": 6,
+      "title": "Leitura de sinais",
+      "objective": "Interpretar a regra aplicada sem exagerar o alcance."
+    },
+    {
+      "id": 7,
+      "title": "Controle, especificação e capacidade",
+      "objective": "Separar perguntas estatísticas e critérios externos."
+    },
+    {
+      "id": 8,
+      "title": "Plano de reação",
+      "objective": "Converter sinal em investigação rastreável."
+    },
+    {
+      "id": 9,
+      "title": "Aplicações offshore em QSMS",
+      "objective": "Reconhecer limites das aplicações integradas."
+    },
+    {
+      "id": 10,
+      "title": "Oficina e relatório",
+      "objective": "Entregar dados, cálculo, interpretação e diligência."
+    }
+  ]
+}

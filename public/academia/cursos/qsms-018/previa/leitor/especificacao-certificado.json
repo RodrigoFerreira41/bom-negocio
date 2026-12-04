@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-018",
+  "edition": "affinity-2026-01",
+  "title": "Diagrama de Afinidade",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Pergunta e escopo",
+      "objective": "Delimitar a pergunta e o conjunto de ideias."
+    },
+    {
+      "id": 2,
+      "title": "Escuta e registro",
+      "objective": "Separar falas, observações e hipóteses."
+    },
+    {
+      "id": 3,
+      "title": "Cartões e identidade",
+      "objective": "Manter uma ideia rastreável por registro."
+    },
+    {
+      "id": 4,
+      "title": "Agrupamento exploratório",
+      "objective": "Construir aproximações sem impor categorias prévias."
+    },
+    {
+      "id": 5,
+      "title": "Títulos e síntese",
+      "objective": "Nomear grupos com sentido e limites."
+    },
+    {
+      "id": 6,
+      "title": "Ambiguidade e divergência",
+      "objective": "Preservar alternativas sem dupla contagem."
+    },
+    {
+      "id": 7,
+      "title": "Facilitação e fatores humanos",
+      "objective": "Conduzir participação com respeito ao contexto."
+    },
+    {
+      "id": 8,
+      "title": "Do tema à investigação",
+      "objective": "Transformar grupos em perguntas verificáveis."
+    },
+    {
+      "id": 9,
+      "title": "Aplicação integrada em QSMS",
+      "objective": "Reconhecer interfaces e limites de decisão."
+    },
+    {
+      "id": 10,
+      "title": "Oficina e entrega rastreável",
+      "objective": "Entregar um mapa revisável com diligências."
+    }
+  ]
+}

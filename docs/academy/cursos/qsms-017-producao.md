@@ -1,0 +1,13 @@
+# QSMS-017 - Carta de Controle e Controle Estatístico de Processo (CEP)
+
+Edição control-2026-01, preparada localmente em 04/12/2026. Data original de 18/12/2026 às 08h, America/Sao_Paulo, preservada. Dez módulos, 150 estudos, PDF de 153 páginas, leitor, fonte editável, trinta séries fictícias Farol de vinte observações cada, dez fotos sintéticas distintas reutilizadas do acervo autorizado e diagramas vetoriais. As séries são retomadas em cinco perspectivas, sem representar novas coletas. Repetição de contexto não equivale a conteúdo novo aprovado.
+
+Laboratório formativo: Carta de individuais com MR de dois valores, média de MR com divisor n-1, sigma estimado = MR médio / 1,128 e limites média ± 3 sigma. Apenas pontos estritamente além dos limites são destacados. Sem regras suplementares, carta MR completa, base congelada de monitoramento, inferência, capacidade ou conclusão de conformidade. Entradas ausentes, não finitas, insuficientes e sequência constante são rejeitadas. Tabela equivalente, modelo CSV, rubrica e rascunho local. Nenhuma nota oficial.
+
+Referência consultada em 04/12/2026: NIST/SEMATECH, Individuals Control Charts, https://itl.nist.gov/div898/handbook/pmc/section3/pmc322.htm. Dados, textos e exercícios autorais. Vídeo What is SPC Statistical Process Control?, Gemba Academy, https://www.youtube.com/watch?v=omsDVexPYUU, localizado por metadados públicos. Abertura pelo serviço de pesquisa falhou; disponibilidade de reprodução, legendas e incorporação pendentes. Não se declara revisão audiovisual integral.
+
+Validação local: Sintaxe do projeto e 167 testes aprovados, incluindo cinco da calculadora, com conferência contra exemplo numérico publicado pelo NIST. Cálculos e índices de sinal dos trinta casos reconciliados; 150 artigos, 153 páginas e links locais conferidos. Capa e amostra didática renderizadas e inspecionadas. Não houve validação de navegação em navegador nesta etapa. Contagem e testes estruturais não comprovam aprovação substantiva de 150 páginas ou validação das oito horas.
+
+Pendentes: Revisão pedagógica independente, revisão visual de amostras dos demais módulos, revisão audiovisual, banco restrito com cinco questões por módulo, avaliações e prática oficiais, validação das oito horas e contas acadêmicas reais. Mercado Pago não configurado. Cobrança e emissão bloqueadas. Emissor e signatário declarados: Rodrigo Santos Ferreira. Especificação de certificado não é certificado emitido.
+
+Publicação não executada. O envio anterior do QSMS-016 à branch main foi rejeitado pela revisão automática por falta de autorização explícita da publicação e do conteúdo. Nenhum novo envio foi tentado. Preservadas pendências anteriores. Próximo curso: QSMS-018 - Diagrama de Afinidade.

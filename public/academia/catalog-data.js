@@ -240,8 +240,11 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-016",
+    "readerURL": "/academia/cursos/qsms-016/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-016/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
-    "title": "Diagrama de Dispersão",
+    "title": "Diagrama de Dispersão (Scatter Plot)",
     "scheduledDate": "2026-12-17",
     "scheduledAt": "2026-12-17T08:00:00-03:00",
     "status": "planned",
@@ -252,6 +255,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-017",
+    "readerURL": "/academia/cursos/qsms-017/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-017/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Carta de Controle e Controle Estatístico de Processo (CEP)",
     "scheduledDate": "2026-12-18",
@@ -264,6 +270,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-018",
+    "readerURL": "/academia/cursos/qsms-018/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-018/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Diagrama de Afinidade",
     "scheduledDate": "2026-12-19",

@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-016",
+  "edition": "scatter-2026-01",
+  "title": "Diagrama de Dispersão (Scatter Plot)",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Pergunta e unidade observacional",
+      "objective": "Definir uma pergunta mensurável e o que representa cada ponto."
+    },
+    {
+      "id": 2,
+      "title": "Pareamento e qualidade dos registros",
+      "objective": "Preservar identidade, fonte e compatibilidade dos pares."
+    },
+    {
+      "id": 3,
+      "title": "Eixos e leitura visual",
+      "objective": "Construir gráfico legível com tabela equivalente."
+    },
+    {
+      "id": 4,
+      "title": "Direção e forma",
+      "objective": "Distinguir padrões lineares e curvilíneos."
+    },
+    {
+      "id": 5,
+      "title": "Correlação de Pearson",
+      "objective": "Calcular e interpretar associação linear descritiva."
+    },
+    {
+      "id": 6,
+      "title": "Extremos e sensibilidade",
+      "objective": "Investigar observações influentes sem exclusão oportunista."
+    },
+    {
+      "id": 7,
+      "title": "Estratos e confundimento",
+      "objective": "Analisar agrupamentos e fatores comuns."
+    },
+    {
+      "id": 8,
+      "title": "Tempo e comparabilidade",
+      "objective": "Reconhecer limitações da coleta e das comparações."
+    },
+    {
+      "id": 9,
+      "title": "Aplicação integrada em QSMS",
+      "objective": "Usar associação para formular diligências responsáveis."
+    },
+    {
+      "id": 10,
+      "title": "Oficina e comunicação crítica",
+      "objective": "Entregar um dossiê rastreável e limitado."
+    }
+  ]
+}
