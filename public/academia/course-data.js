@@ -1,7 +1,7 @@
 export const course = {
   "id": "sgi-integrado",
   "version": "sgi-2026-v2",
-  "title": "Auditor Interno Integrado SGI",
+  "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
   "status": "pilot",
   "topic": "SGI",
   "level": "Intermediário",

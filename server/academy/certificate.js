@@ -24,7 +24,7 @@ export function certificatePDF(snapshot,verificationURL){
  const name=paragraph(258,363,snapshot.studentName,525,nameSize,'F2',nameSize*1.15);s+=name.out;
  const cpfY=Math.min(311,name.y-5);s+=text(260,cpfY,'CPF: '+(snapshot.cpf||'Identificação registrada na emissão'),11);
  s+=text(260,278,'concluiu o treinamento on-line',12);
- const training=paragraph(258,250,snapshot.title,525,19,'F4',24);s+=training.out;
+ let titleSize=19;while(titleSize>11&&wrap(snapshot.title,Math.floor(525/(titleSize*.54))).length>3)titleSize--;const training=paragraph(258,250,snapshot.title,525,titleSize,'F4',titleSize*1.25);s+=training.out;
  const detailY=Math.min(190,training.y-12);s+=line(260,detailY+14,785,detailY+14,'0.74 0.78 0.77',.5);
  s+=text(260,detailY,'Carga horária: '+snapshot.hours+' horas',12,'F3')+text(260,detailY-22,'Conclusão: '+(snapshot.completionDate||snapshot.date)+'  |  Modalidade: On-line',11);
  s+=line(260,115,506,115,color.ink,.6)+line(535,115,783,115,color.ink,.6)+text(260,98,latin(snapshot.issuer).slice(0,48),11,'F3')+text(260,83,'Instituição emissora',9)+text(535,98,latin(snapshot.signatory).slice(0,48),11,'F3')+text(535,83,'Responsável pela emissão',9);
@@ -32,7 +32,7 @@ export function certificatePDF(snapshot,verificationURL){
  s+=text(38,48,'Verifique a autenticidade',10,'F1','1 1 1')+text(260,53,'Registro: '+code,8,'F1')+text(260,39,'Curso livre. Não constitui acreditação de pessoa ou certificação de sistema.',8,'F1');
  if(model)s+=text(530,540,'MODELO - SEM VALIDADE',10,'F3',color.gold);
  const contents=[s];let page=2,current=basePage('Conteúdo programático completo',page),column=0,y=436;
- current+=text(42,454,'Treinamento on-line | '+latin(snapshot.title).slice(0,90),10,'F1',color.teal);
+ current+=paragraph(42,454,'Treinamento on-line | '+snapshot.title,765,9,'F1',11,color.teal).out;
  const entries=snapshot.syllabusDetails||((snapshot.syllabus||[]).map(title=>({title,lessons:[]})));
  for(let i=0;i<entries.length;i++){
   const entry=entries[i],heading=typeof entry==='string'?entry:entry.title,lessons=typeof entry==='string'?[]:entry.lessons||[];

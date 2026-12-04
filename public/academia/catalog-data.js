@@ -1,6 +1,6 @@
 // Política comercial e planejamento. Datas previstas não liberam cursos automaticamente.
 export const academyPolicy = {
-  version: '1.13',
+  version: '1.14',
   timezone: 'America/Sao_Paulo',
   publicationTime: '08:00',
   currency: 'BRL',
@@ -26,7 +26,8 @@ export const academyPolicy = {
 export const scheduledCourses = [
   {
     "id": "qsms-001",
-    "title": "5W2H",
+    "hours": 8,
+    "title": "Plano de Ação com Sete Perguntas: O Quê, Por Quê, Onde, Quando, Quem, Como e Quanto (5W2H)",
     "scheduledDate": "2026-12-02",
     "scheduledAt": "2026-12-02T08:00:00-03:00",
     "status": "published",
@@ -39,7 +40,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-002",
-    "title": "APR / APP",
+    "hours": 8,
+    "title": "Análise Preliminar de Riscos e Análise Preliminar de Perigos (APR / APP)",
     "scheduledDate": "2026-12-03",
     "scheduledAt": "2026-12-03T08:00:00-03:00",
     "status": "published",
@@ -52,7 +54,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-003",
-    "title": "HAZOP",
+    "hours": 8,
+    "title": "Estudo de Perigos e Operabilidade (Hazard and Operability Study) - HAZOP",
     "scheduledDate": "2026-12-04",
     "scheduledAt": "2026-12-04T08:00:00-03:00",
     "status": "planned",
@@ -63,7 +66,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-004",
-    "title": "HAZID",
+    "hours": 8,
+    "title": "Identificação de Perigos (Hazard Identification) - HAZID",
     "scheduledDate": "2026-12-05",
     "scheduledAt": "2026-12-05T08:00:00-03:00",
     "status": "planned",
@@ -74,6 +78,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-005",
+    "hours": 8,
     "title": "Ishikawa - Espinha de Peixe: Fundamentos",
     "scheduledDate": "2026-12-06",
     "scheduledAt": "2026-12-06T08:00:00-03:00",
@@ -87,6 +92,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-006",
+    "hours": 8,
     "title": "Árvore dos Porquês: Estrutura e encadeamento causal",
     "scheduledDate": "2026-12-07",
     "scheduledAt": "2026-12-07T08:00:00-03:00",
@@ -103,7 +109,7 @@ export const scheduledCourses = [
     "hours": 8,
     "readerUrl": "/academia/cursos/qsms-007/previa/leitor/",
     "academicStatus": "pilot-configured",
-    "title": "8D",
+    "title": "Oito Disciplinas (Eight Disciplines Problem Solving) - 8D",
     "scheduledDate": "2026-12-08",
     "scheduledAt": "2026-12-08T08:00:00-03:00",
     "status": "planned",
@@ -114,6 +120,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-008",
+    "hours": 8,
     "title": "Árvore de Causas",
     "scheduledDate": "2026-12-09",
     "scheduledAt": "2026-12-09T08:00:00-03:00",
@@ -125,6 +132,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-009",
+    "hours": 8,
     "title": "Mapa de Processos",
     "scheduledDate": "2026-12-10",
     "scheduledAt": "2026-12-10T08:00:00-03:00",
@@ -136,6 +144,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-010",
+    "hours": 8,
     "title": "Fluxograma",
     "scheduledDate": "2026-12-11",
     "scheduledAt": "2026-12-11T08:00:00-03:00",
@@ -147,6 +156,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-011",
+    "hours": 8,
     "title": "Folha de Verificação",
     "scheduledDate": "2026-12-12",
     "scheduledAt": "2026-12-12T08:00:00-03:00",
@@ -158,6 +168,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-012",
+    "hours": 8,
     "title": "Diagrama de Ishikawa: Aplicação integrada em QSMS",
     "scheduledDate": "2026-12-13",
     "scheduledAt": "2026-12-13T08:00:00-03:00",
@@ -169,7 +180,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-013",
-    "title": "6 Ms: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição",
+    "hours": 8,
+    "title": "Seis Categorias de Análise de Causas: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição (6M)",
     "scheduledDate": "2026-12-14",
     "scheduledAt": "2026-12-14T08:00:00-03:00",
     "status": "planned",
@@ -180,6 +192,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-014",
+    "hours": 8,
     "title": "Diagrama de Pareto",
     "scheduledDate": "2026-12-15",
     "scheduledAt": "2026-12-15T08:00:00-03:00",
@@ -191,6 +204,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-015",
+    "hours": 8,
     "title": "Histograma",
     "scheduledDate": "2026-12-16",
     "scheduledAt": "2026-12-16T08:00:00-03:00",
@@ -202,6 +216,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-016",
+    "hours": 8,
     "title": "Diagrama de Dispersão",
     "scheduledDate": "2026-12-17",
     "scheduledAt": "2026-12-17T08:00:00-03:00",
@@ -213,7 +228,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-017",
-    "title": "Carta de Controle - CEP",
+    "hours": 8,
+    "title": "Carta de Controle e Controle Estatístico de Processo (CEP)",
     "scheduledDate": "2026-12-18",
     "scheduledAt": "2026-12-18T08:00:00-03:00",
     "status": "planned",
@@ -224,6 +240,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-018",
+    "hours": 8,
     "title": "Diagrama de Afinidade",
     "scheduledDate": "2026-12-19",
     "scheduledAt": "2026-12-19T08:00:00-03:00",
@@ -235,6 +252,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-019",
+    "hours": 8,
     "title": "Diagrama de Relações",
     "scheduledDate": "2026-12-20",
     "scheduledAt": "2026-12-20T08:00:00-03:00",
@@ -246,6 +264,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-020",
+    "hours": 8,
     "title": "Diagrama de Árvore",
     "scheduledDate": "2026-12-21",
     "scheduledAt": "2026-12-21T08:00:00-03:00",
@@ -257,6 +276,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-021",
+    "hours": 8,
     "title": "Diagrama de Matriz",
     "scheduledDate": "2026-12-22",
     "scheduledAt": "2026-12-22T08:00:00-03:00",
@@ -268,6 +288,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-022",
+    "hours": 8,
     "title": "Análise Matricial de Dados",
     "scheduledDate": "2026-12-23",
     "scheduledAt": "2026-12-23T08:00:00-03:00",
@@ -279,7 +300,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-023",
-    "title": "Diagrama de Processo de Decisão - PDPC",
+    "hours": 8,
+    "title": "Diagrama do Processo de Decisão (Process Decision Program Chart) - PDPC",
     "scheduledDate": "2026-12-24",
     "scheduledAt": "2026-12-24T08:00:00-03:00",
     "status": "planned",
@@ -290,6 +312,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-024",
+    "hours": 8,
     "title": "Diagrama de Setas",
     "scheduledDate": "2026-12-25",
     "scheduledAt": "2026-12-25T08:00:00-03:00",
@@ -301,7 +324,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-025",
-    "title": "Introdução ao SGQ",
+    "hours": 8,
+    "title": "Introdução ao Sistema de Gestão da Qualidade (SGQ)",
     "scheduledDate": "2026-12-26",
     "scheduledAt": "2026-12-26T08:00:00-03:00",
     "status": "planned",
@@ -312,6 +336,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-026",
+    "hours": 8,
     "title": "Introdução ao Lean",
     "scheduledDate": "2026-12-27",
     "scheduledAt": "2026-12-27T08:00:00-03:00",
@@ -323,6 +348,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-027",
+    "hours": 8,
     "title": "Introdução ao Six Sigma",
     "scheduledDate": "2026-12-28",
     "scheduledAt": "2026-12-28T08:00:00-03:00",
@@ -334,6 +360,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-028",
+    "hours": 8,
     "title": "Melhoria Contínua",
     "scheduledDate": "2026-12-29",
     "scheduledAt": "2026-12-29T08:00:00-03:00",
@@ -345,6 +372,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-029",
+    "hours": 8,
     "title": "Análise de Causa Raiz",
     "scheduledDate": "2026-12-30",
     "scheduledAt": "2026-12-30T08:00:00-03:00",
@@ -356,6 +384,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-030",
+    "hours": 8,
     "title": "5 Porquês: Aplicação e verificação de causas",
     "scheduledDate": "2026-12-31",
     "scheduledAt": "2026-12-31T08:00:00-03:00",
@@ -367,6 +396,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-031",
+    "hours": 8,
     "title": "Brainstorming / Brainwriting",
     "scheduledDate": "2027-01-01",
     "scheduledAt": "2027-01-01T08:00:00-03:00",
@@ -378,7 +408,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-032",
-    "title": "MASP",
+    "hours": 8,
+    "title": "Método de Análise e Solução de Problemas (MASP)",
     "scheduledDate": "2027-01-02",
     "scheduledAt": "2027-01-02T08:00:00-03:00",
     "status": "planned",
@@ -389,6 +420,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-033",
+    "hours": 8,
     "title": "Priorização e Risco",
     "scheduledDate": "2027-01-03",
     "scheduledAt": "2027-01-03T08:00:00-03:00",
@@ -400,7 +432,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-034",
-    "title": "Matriz GUT",
+    "hours": 8,
+    "title": "Matriz de Gravidade, Urgência e Tendência (GUT)",
     "scheduledDate": "2027-01-04",
     "scheduledAt": "2027-01-04T08:00:00-03:00",
     "status": "planned",
@@ -411,6 +444,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-035",
+    "hours": 8,
     "title": "Matriz de Riscos",
     "scheduledDate": "2027-01-05",
     "scheduledAt": "2027-01-05T08:00:00-03:00",
@@ -422,7 +456,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-036",
-    "title": "FMEA - PFMEA",
+    "hours": 8,
+    "title": "Análise dos Modos de Falha e seus Efeitos e Aplicação ao Processo (FMEA / PFMEA)",
     "scheduledDate": "2027-01-06",
     "scheduledAt": "2027-01-06T08:00:00-03:00",
     "status": "planned",
@@ -433,7 +468,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-037",
-    "title": "Matriz BCG",
+    "hours": 8,
+    "title": "Matriz de Portfólio do Boston Consulting Group (BCG)",
     "scheduledDate": "2027-01-07",
     "scheduledAt": "2027-01-07T08:00:00-03:00",
     "status": "planned",
@@ -444,7 +480,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-038",
-    "title": "Ciclo PDCA",
+    "hours": 8,
+    "title": "Ciclo Planejar, Executar, Verificar e Agir (Plan, Do, Check, Act) - PDCA",
     "scheduledDate": "2027-01-08",
     "scheduledAt": "2027-01-08T08:00:00-03:00",
     "status": "planned",
@@ -455,7 +492,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-039",
-    "title": "DMAIC",
+    "hours": 8,
+    "title": "Definir, Medir, Analisar, Melhorar e Controlar (Define, Measure, Analyze, Improve, Control) - DMAIC",
     "scheduledDate": "2027-01-09",
     "scheduledAt": "2027-01-09T08:00:00-03:00",
     "status": "planned",
@@ -466,6 +504,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-040",
+    "hours": 8,
     "title": "Relatório A3",
     "scheduledDate": "2027-01-10",
     "scheduledAt": "2027-01-10T08:00:00-03:00",
@@ -477,7 +516,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-041",
-    "title": "Mapeamento e Organização: SIPOC",
+    "hours": 8,
+    "title": "Mapeamento de Fornecedores, Entradas, Processo, Saídas e Clientes (Suppliers, Inputs, Process, Outputs, Customers) - SIPOC",
     "scheduledDate": "2027-01-11",
     "scheduledAt": "2027-01-11T08:00:00-03:00",
     "status": "planned",
@@ -488,6 +528,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-042",
+    "hours": 8,
     "title": "Diagrama de Tartaruga",
     "scheduledDate": "2027-01-12",
     "scheduledAt": "2027-01-12T08:00:00-03:00",
@@ -499,7 +540,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-043",
-    "title": "5S",
+    "hours": 8,
+    "title": "Programa dos Cinco Sensos: Utilização, Organização, Limpeza, Padronização e Disciplina (Seiri, Seiton, Seiso, Seiketsu e Shitsuke) - 5S",
     "scheduledDate": "2027-01-13",
     "scheduledAt": "2027-01-13T08:00:00-03:00",
     "status": "planned",
@@ -510,6 +552,7 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-044",
+    "hours": 8,
     "title": "Kanban",
     "scheduledDate": "2027-01-14",
     "scheduledAt": "2027-01-14T08:00:00-03:00",
@@ -521,7 +564,8 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-045",
-    "title": "QFD",
+    "hours": 8,
+    "title": "Desdobramento da Função Qualidade (Quality Function Deployment) - QFD",
     "scheduledDate": "2027-01-15",
     "scheduledAt": "2027-01-15T08:00:00-03:00",
     "status": "planned",

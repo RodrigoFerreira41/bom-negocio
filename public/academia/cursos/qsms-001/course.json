@@ -1,6 +1,6 @@
 {
   "id": "qsms-001",
-  "title": "5W2H: Plano de ação na prática",
+  "title": "Plano de Ação com Sete Perguntas: O Quê, Por Quê, Onde, Quando, Quem, Como e Quanto (5W2H)",
   "scheduledDate": "2026-12-02",
   "status": "published",
   "releaseApproved": true,
@@ -236,5 +236,6 @@
     "unlimitedAttempts": true,
     "certificateFeeCents": 3000
   },
-  "hoursValidated": null
+  "hoursValidated": null,
+  "hours": 8
 }

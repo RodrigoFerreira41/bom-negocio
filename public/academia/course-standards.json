@@ -1,0 +1,327 @@
+{
+  "version": "2026-12-04-premium",
+  "courses": {
+    "qsms-045": {
+      "title": "Desdobramento da Função Qualidade (Quality Function Deployment) - QFD",
+      "previousTitle": "QFD",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-044": {
+      "title": "Kanban",
+      "previousTitle": "Kanban",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-043": {
+      "title": "Programa dos Cinco Sensos: Utilização, Organização, Limpeza, Padronização e Disciplina (Seiri, Seiton, Seiso, Seiketsu e Shitsuke) - 5S",
+      "previousTitle": "5S",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-042": {
+      "title": "Diagrama de Tartaruga",
+      "previousTitle": "Diagrama de Tartaruga",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-041": {
+      "title": "Mapeamento de Fornecedores, Entradas, Processo, Saídas e Clientes (Suppliers, Inputs, Process, Outputs, Customers) - SIPOC",
+      "previousTitle": "Mapeamento e Organização: SIPOC",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-040": {
+      "title": "Relatório A3",
+      "previousTitle": "Relatório A3",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-039": {
+      "title": "Definir, Medir, Analisar, Melhorar e Controlar (Define, Measure, Analyze, Improve, Control) - DMAIC",
+      "previousTitle": "DMAIC",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-038": {
+      "title": "Ciclo Planejar, Executar, Verificar e Agir (Plan, Do, Check, Act) - PDCA",
+      "previousTitle": "Ciclo PDCA",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-037": {
+      "title": "Matriz de Portfólio do Boston Consulting Group (BCG)",
+      "previousTitle": "Matriz BCG",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-036": {
+      "title": "Análise dos Modos de Falha e seus Efeitos e Aplicação ao Processo (FMEA / PFMEA)",
+      "previousTitle": "FMEA - PFMEA",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-035": {
+      "title": "Matriz de Riscos",
+      "previousTitle": "Matriz de Riscos",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-034": {
+      "title": "Matriz de Gravidade, Urgência e Tendência (GUT)",
+      "previousTitle": "Matriz GUT",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-033": {
+      "title": "Priorização e Risco",
+      "previousTitle": "Priorização e Risco",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-032": {
+      "title": "Método de Análise e Solução de Problemas (MASP)",
+      "previousTitle": "MASP",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-031": {
+      "title": "Brainstorming / Brainwriting",
+      "previousTitle": "Brainstorming / Brainwriting",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-030": {
+      "title": "5 Porquês: Aplicação e verificação de causas",
+      "previousTitle": "5 Porquês: Aplicação e verificação de causas",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-029": {
+      "title": "Análise de Causa Raiz",
+      "previousTitle": "Análise de Causa Raiz",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-028": {
+      "title": "Melhoria Contínua",
+      "previousTitle": "Melhoria Contínua",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-027": {
+      "title": "Introdução ao Six Sigma",
+      "previousTitle": "Introdução ao Six Sigma",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-026": {
+      "title": "Introdução ao Lean",
+      "previousTitle": "Introdução ao Lean",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-025": {
+      "title": "Introdução ao Sistema de Gestão da Qualidade (SGQ)",
+      "previousTitle": "Introdução ao SGQ",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-024": {
+      "title": "Diagrama de Setas",
+      "previousTitle": "Diagrama de Setas",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-023": {
+      "title": "Diagrama do Processo de Decisão (Process Decision Program Chart) - PDPC",
+      "previousTitle": "Diagrama de Processo de Decisão - PDPC",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-022": {
+      "title": "Análise Matricial de Dados",
+      "previousTitle": "Análise Matricial de Dados",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-021": {
+      "title": "Diagrama de Matriz",
+      "previousTitle": "Diagrama de Matriz",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-020": {
+      "title": "Diagrama de Árvore",
+      "previousTitle": "Diagrama de Árvore",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-019": {
+      "title": "Diagrama de Relações",
+      "previousTitle": "Diagrama de Relações",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-018": {
+      "title": "Diagrama de Afinidade",
+      "previousTitle": "Diagrama de Afinidade",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-017": {
+      "title": "Carta de Controle e Controle Estatístico de Processo (CEP)",
+      "previousTitle": "Carta de Controle - CEP",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-016": {
+      "title": "Diagrama de Dispersão",
+      "previousTitle": "Diagrama de Dispersão",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-015": {
+      "title": "Histograma",
+      "previousTitle": "Histograma",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-014": {
+      "title": "Diagrama de Pareto",
+      "previousTitle": "Diagrama de Pareto",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-013": {
+      "title": "Seis Categorias de Análise de Causas: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição (6M)",
+      "previousTitle": "6 Ms: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-012": {
+      "title": "Diagrama de Ishikawa: Aplicação integrada em QSMS",
+      "previousTitle": "Diagrama de Ishikawa: Aplicação integrada em QSMS",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-011": {
+      "title": "Folha de Verificação",
+      "previousTitle": "Folha de Verificação",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-010": {
+      "title": "Fluxograma",
+      "previousTitle": "Fluxograma",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-009": {
+      "title": "Mapa de Processos",
+      "previousTitle": "Mapa de Processos",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-008": {
+      "title": "Árvore de Causas",
+      "previousTitle": "Árvore de Causas",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-007": {
+      "title": "Oito Disciplinas (Eight Disciplines Problem Solving) - 8D",
+      "previousTitle": "8D",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-006": {
+      "title": "Árvore dos Porquês: Estrutura e encadeamento causal",
+      "previousTitle": "Árvore dos Porquês: Estrutura e encadeamento causal",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-005": {
+      "title": "Ishikawa - Espinha de Peixe: Fundamentos",
+      "previousTitle": "Ishikawa - Espinha de Peixe: Fundamentos",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-004": {
+      "title": "Identificação de Perigos (Hazard Identification) - HAZID",
+      "previousTitle": "HAZID",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-003": {
+      "title": "Estudo de Perigos e Operabilidade (Hazard and Operability Study) - HAZOP",
+      "previousTitle": "HAZOP",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-002": {
+      "title": "Análise Preliminar de Riscos e Análise Preliminar de Perigos (APR / APP)",
+      "previousTitle": "APR / APP",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-001": {
+      "title": "Plano de Ação com Sete Perguntas: O Quê, Por Quê, Onde, Quando, Quem, Como e Quanto (5W2H)",
+      "previousTitle": "5W2H",
+      "hours": 8,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "sgi-integrado": {
+      "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
+      "hours": 40,
+      "visualRequired": true,
+      "youtubeRequired": true
+    }
+  },
+  "notes": "Requisitos não significam liberação comercial. Preservar históricos e certificados emitidos."
+}

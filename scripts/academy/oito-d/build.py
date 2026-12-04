@@ -12,7 +12,7 @@ from PIL import Image
 def picture(path):
  im=Image.open(path).convert("RGB");im.thumbnail((1200,800));buffer=io.BytesIO();im.save(buffer,format="JPEG",quality=78,optimize=True);buffer.seek(0);return ImageReader(buffer)
 R=Path(__file__).resolve().parents[3];O=R/'public/academia/cursos/qsms-007/previa/leitor';A=O/'assets';A.mkdir(parents=True,exist_ok=True);E=html.escape
-ID='qsms-007';ED='8d-2026-01';TITLE='8D - Solução estruturada de problemas'
+ID='qsms-007';ED='8d-2026-01';TITLE='Oito Disciplinas (Eight Disciplines Problem Solving) - 8D'
 STAGES=['Enquadrar a disciplina','Construir a decisão','Verificar por evidências','Revisar alternativas e limites','Documentar ação e aceitação']
 TASKS=[
 'Descreva o desvio, o alcance e a disciplina em foco. Separe informação fornecida e informação ausente. Explique como o caso se conecta ao D0-D8, sem pular etapas necessárias.',

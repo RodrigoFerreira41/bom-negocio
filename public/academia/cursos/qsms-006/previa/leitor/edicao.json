@@ -9,12 +9,12 @@
   "pdfPhysicalPages": 153,
   "cases": 30,
   "hoursValidated": false,
-  "hoursProposed": 18,
+  "hoursProposed": 8,
   "hoursDistributionProposed": {
-    "reading": 4,
-    "activities": 8,
-    "workshop": 4,
-    "assessment": 2
+    "reading": 3,
+    "activities": 2,
+    "workshop": 2,
+    "assessment": 1
   },
   "academicConfiguration": "pilot configured, verify live availability",
   "enrollmentEnabled": true,
@@ -25,5 +25,6 @@
   "certificateOptionalFeeCents": 3000,
   "generatedVideosRequired": false,
   "youtubeCatalog": "youtube.json",
-  "substantiveEditorialReview": "pending independent review; repeated context and instructions are not new content"
+  "substantiveEditorialReview": "pending independent review; repeated context and instructions are not new content",
+  "hours": 8
 }

@@ -4,7 +4,7 @@
   "status": "academic-pilot",
   "originalScheduledDate": "2026-12-05",
   "referenceDate": "2026-12-03",
-  "hoursProposed": 20,
+  "hoursProposed": 8,
   "hoursValidated": false,
   "modules": 10,
   "studyPages": 150,
@@ -31,5 +31,6 @@
   "deploymentCommit": "eb68eab4d2b2827dba2340a38b3b9008b3360626",
   "videoPolicy": "Apenas vídeos complementares do YouTube; sem geração de vídeo ou narração.",
   "generatedVideosRequired": false,
-  "youtubeCatalog": "youtube.json"
+  "youtubeCatalog": "youtube.json",
+  "hours": 8
 }

@@ -1,6 +1,6 @@
 {
   "id": "qsms-002",
-  "title": "APR / APP: Perigos, riscos e controles",
+  "title": "Análise Preliminar de Riscos e Análise Preliminar de Perigos (APR / APP)",
   "scheduledDate": "2026-12-03",
   "status": "published",
   "releaseApproved": true,
@@ -29,7 +29,12 @@
       "alt": "Esquema de Fonte, Exposição, Consequência",
       "visual": "Esquema didático: Fonte, Exposição, Consequência.",
       "reference": "Conteúdo autoral aplicado. Consulte as referências ao final.",
-      "wordCount": 62
+      "wordCount": 62,
+      "video": {
+        "id": "xyANahuhGs0",
+        "title": "HSE: Health and safety risk assessment and management - Fundamentos complementares, inglês, 2020",
+        "url": "https://www.youtube.com/watch?v=xyANahuhGs0"
+      }
     },
     {
       "number": 3,
@@ -246,5 +251,6 @@
       "title": "Apostila editável (HTML)",
       "url": "apostila-editavel.html"
     }
-  ]
+  ],
+  "hours": 8
 }

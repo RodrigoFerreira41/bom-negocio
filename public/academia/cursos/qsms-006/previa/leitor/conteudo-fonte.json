@@ -1,7 +1,7 @@
 {
   "id": "qsms-006",
   "edition": "porques-2026-01",
-  "title": "Árvore dos Porquês - Estrutura e encadeamento causal",
+  "title": "Árvore dos Porquês: Estrutura e encadeamento causal",
   "modules": [
     {
       "id": 1,
@@ -5505,5 +5505,6 @@
       "read": "Artigo e transcrição sobre encadeamento, observação do trabalho e profundidade variável. Exemplo original não reproduzido.",
       "scope": "Referência técnica internacional; casos e números deste curso são autorais e fictícios."
     }
-  ]
+  ],
+  "hours": 8
 }

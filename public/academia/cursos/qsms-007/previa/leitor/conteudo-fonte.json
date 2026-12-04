@@ -1,7 +1,7 @@
 {
   "id": "qsms-007",
   "edition": "8d-2026-01",
-  "title": "8D - Solução estruturada de problemas",
+  "title": "Oito Disciplinas (Eight Disciplines Problem Solving) - 8D",
   "modules": [
     {
       "id": 1,
@@ -5565,5 +5565,6 @@
       "read": "Estrutura dos registros, distinção entre causa de ocorrência e escape e acompanhamento de ações. Modelos originais não copiados.",
       "scope": "Documentação metodológica, sem exigir contratação do software."
     }
-  ]
+  ],
+  "hours": 8
 }
