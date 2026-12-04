@@ -1,0 +1,10 @@
+from pathlib import Path
+R=Path(__file__).resolve().parents[3];O=R/'public/academia/cursos/qsms-012/previa/leitor'
+p=O/'pratica.html';s=p.read_text();s=s.replace('ID da etapa | atividade | papel | entrada | saída | cliente | critério | fonte | tempo | exceção.','Hipótese ID | efeito | mecanismo | categoria | fonte | contraprova | estado | limite.').replace('ID da etapa | oportunidade | proposta | dono do processo | aprovador | versão | prazo | teste | indicador | resultado.','Hipótese ID | condição-alvo | ação | responsável | prazo | implantação | eficácia | exposição | interface QSMS | efeito adverso.')
+panel='''<section><h2>Revisão formativa do plano de verificação</h2><p>Use a hipótese H1 do caso 28. Descreva o que poderia ser consultado e o que exigiria rever sua interpretação. Não invente resultado nem inclua informação confidencial.</p><label for="verification-source">Fonte e pergunta que ela pode responder</label><textarea id="verification-source" maxlength="2000"></textarea><label for="verification-counter">Observação que enfraqueceria a hipótese</label><textarea id="verification-counter" maxlength="2000"></textarea><button id="review-plan" type="button">Verificar pendências do plano</button><p id="plan-feedback" role="status"></p></section>'''
+if 'id="review-plan"' not in s:s=s.replace('</main>',panel+'</main>')
+p.write_text(s)
+p=O/'pratica.js';s=p.read_text();s+='''
+document.getElementById('review-plan').onclick=()=>{const source=document.getElementById('verification-source').value.trim(),counter=document.getElementById('verification-counter').value.trim(),out=document.getElementById('plan-feedback');out.textContent=source.length<20||counter.length<20?'Ainda faltam descrição da fonte/pergunta e contraprova, com ao menos 20 caracteres em cada campo.':'O plano tem descrições para revisão. A veracidade e o resultado não foram avaliados; isso não confirma causa nem gera nota oficial. Compare alcance, período e configuração antes de concluir.';};
+''';p.write_text(s)
+print('Oficina integrada e revisão formativa do plano preparadas.')

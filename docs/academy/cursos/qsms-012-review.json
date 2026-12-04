@@ -1,0 +1,17 @@
+{
+  "id": "qsms-012",
+  "edition": "ishikawa-qsms-2026-01",
+  "scope": "Revisão técnica pelo produtor, sem aceite pedagógico independente",
+  "studyPages": 150,
+  "pdfPhysicalPages": 153,
+  "uniqueStudyPhotos": 10,
+  "uniqueDiagrams": 150,
+  "originalFictitiousCases": 30,
+  "hypothesesPerCase": 3,
+  "automatedUnitTests": 144,
+  "pdfSHA256": "ba13e82105949687776fcbedd688e064159cfe91fe09a81558b3abf409b3f506",
+  "realAcademicAccountsTested": false,
+  "realPaymentTested": false,
+  "independentSubstantiveAcceptance": "pending",
+  "hoursDistributionValidation": "pending"
+}

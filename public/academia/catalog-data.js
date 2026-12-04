@@ -180,8 +180,11 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-012",
+    "readerURL": "/academia/cursos/qsms-012/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-012/previa/leitor/",
+    "academicStatus": "pilot-configured",
     "hours": 8,
-    "title": "Diagrama de Ishikawa: Aplicação integrada em QSMS",
+    "title": "Diagrama de Ishikawa: Aplicação integrada em Qualidade, Segurança, Meio Ambiente e Saúde (QSMS)",
     "scheduledDate": "2026-12-13",
     "scheduledAt": "2026-12-13T08:00:00-03:00",
     "status": "planned",

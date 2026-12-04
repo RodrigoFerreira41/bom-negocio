@@ -1,0 +1,82 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-012",
+  "edition": "ishikawa-qsms-2026-01",
+  "title": "Diagrama de Ishikawa: Aplicação integrada em Qualidade, Segurança, Meio Ambiente e Saúde (QSMS)",
+  "hours": 8,
+  "modality": "On-line",
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "fields": [
+    "studentName",
+    "cpf-private-only",
+    "completionDate",
+    "verificationCode",
+    "qrCode"
+  ],
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Escopo integrado e efeitos distintos",
+      "objective": "Definir o que será explicado sem misturar resultados de QSMS."
+    },
+    {
+      "id": 2,
+      "title": "Qualidade e interfaces de entrega",
+      "objective": "Investigar desvios de resultado e de detecção sem presumir culpa."
+    },
+    {
+      "id": 3,
+      "title": "Segurança, barreiras e contexto operacional",
+      "objective": "Aprofundar condições além do gatilho ativo."
+    },
+    {
+      "id": 4,
+      "title": "Meio ambiente e trajetórias plausíveis",
+      "objective": "Relacionar fonte, caminho e receptor com limites de evidência."
+    },
+    {
+      "id": 5,
+      "title": "Saúde e condições de exposição",
+      "objective": "Distinguir sinais, exposição e diagnóstico, protegendo a informação."
+    },
+    {
+      "id": 6,
+      "title": "Fatores humanos e interfaces contratuais",
+      "objective": "Reconstruir informação e restrições sem encerrar a explicação na pessoa."
+    },
+    {
+      "id": 7,
+      "title": "Evidências, medições e contraprovas",
+      "objective": "Planejar verificações capazes de diferenciar explicações."
+    },
+    {
+      "id": 8,
+      "title": "Priorização e integração de ferramentas",
+      "objective": "Selecionar diligências sem confundir frequência e confirmação."
+    },
+    {
+      "id": 9,
+      "title": "Plano integrado e verificação de eficácia",
+      "objective": "Ligar medidas aos mecanismos e acompanhar efeitos nas interfaces."
+    },
+    {
+      "id": 10,
+      "title": "Oficina QSMS integrada Atlântico",
+      "objective": "Entregar diagrama, matriz de verificação e plano coerentes."
+    }
+  ],
+  "maximumPages": 2,
+  "publicVerificationExcludes": [
+    "cpf",
+    "email"
+  ],
+  "issuanceEnabled": false,
+  "pending": [
+    "editorial-final-acceptance",
+    "academic-official-completion",
+    "mercadopago-integration",
+    "financial-validation"
+  ]
+}

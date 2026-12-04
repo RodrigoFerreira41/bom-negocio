@@ -1,0 +1,8 @@
+'use strict';
+const ids=['event','facts','links','human','actions'],key='qsms-012:ishikawa-qsms-2026-01:practice';
+try{const d=JSON.parse(localStorage.getItem(key)||'{}');for(const id of ids)document.getElementById(id).value=typeof d[id]==='string'?d[id]:'';}catch{}
+function data(){return Object.fromEntries(ids.map(id=>[id,document.getElementById(id).value]));}
+document.getElementById('save').onclick=()=>{try{localStorage.setItem(key,JSON.stringify(data()));document.getElementById('status').textContent='Rascunho salvo neste dispositivo, sem nota oficial.';}catch{document.getElementById('status').textContent='Não foi possível salvar. Exporte sua atividade.';}};
+document.getElementById('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({course:'qsms-012',edition:'ishikawa-qsms-2026-01',officialGrade:false,...data()},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='Minha_Atividade_Ishikawa_QSMS.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+
+document.getElementById('review-plan').onclick=()=>{const source=document.getElementById('verification-source').value.trim(),counter=document.getElementById('verification-counter').value.trim(),out=document.getElementById('plan-feedback');out.textContent=source.length<20||counter.length<20?'Ainda faltam descrição da fonte/pergunta e contraprova, com ao menos 20 caracteres em cada campo.':'O plano tem descrições para revisão. A veracidade e o resultado não foram avaliados; isso não confirma causa nem gera nota oficial. Compare alcance, período e configuração antes de concluir.';};
