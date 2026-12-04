@@ -50,7 +50,7 @@ async function eligibility(env,user){
 export async function academyAPI(request,env,user,rate){
   const url=new URL(request.url),path=url.pathname.slice('/api/academy'.length),method=request.method;
   if(path.startsWith('/daily/'))return dailyAPI(request,env,user,rate);
-  if(path.startsWith('/thematic/'))return thematicAPI(request,env,user,rate);
+  if(path.startsWith('/thematic/'))return thematicAPI(request,env,user,rate,requireAdmin);
   if(path==='/subscription'&&method==='GET'){let active=false;if(user){if(user.id===env.ADMIN_USER_ID)active=true;else try{active=Boolean(await stmt(env,'SELECT user_id FROM academy_subscriptions WHERE user_id=? AND active_until>?',user.id,now()).first());}catch{}}return json({active});}
   if(path==='/sac'&&method==='GET')return json({agents:supportAgents,automated:true});
   if(path==='/sac'&&method==='POST'){await rate(env,'sac:'+request.headers.get('cf-connecting-ip'),30);const b=await readJSON(request,1000);const answer=supportAnswer(b.topic);if(!answer)fail(400,'Escolha uma área de atendimento.');return json(answer);}
