@@ -1,0 +1,57 @@
+{
+  "id": "qsms-011",
+  "edition": "checksheet-2026-01",
+  "implementationCommit": "86db26b3d3fe3ec31ff4a9554e3d4babbd72366d",
+  "deployment": {
+    "run": 47385253443,
+    "conclusion": "success"
+  },
+  "generalChecks": {
+    "run": 47385253439,
+    "conclusion": "success"
+  },
+  "siteAuthChecks": {
+    "run": 47385253436,
+    "conclusion": "success"
+  },
+  "automatedUnitTests": 140,
+  "readingQA": {
+    "run": 47385253404,
+    "localPDFAndUI": "passed",
+    "formativeCalculator": "passed",
+    "publicHTTPAssets": "failed HTTP 403",
+    "overall": "failure"
+  },
+  "publicBrowser": {
+    "bankReady": true,
+    "assessmentAvailable": true,
+    "practiceAvailable": true,
+    "commercialReleaseApproved": false,
+    "readerLastStudy": 150,
+    "photos": 10,
+    "uniquePhotos": 10,
+    "diagrams": 150,
+    "brokenImages": 0,
+    "calculatorExample": {
+      "observed": 20,
+      "affected": 4,
+      "occurrences": 6,
+      "affectedPercent": 20,
+      "occurrencesPer100Units": 30
+    },
+    "readerURL": "https://www.bomnegocioia.com.br/academia/cursos/qsms-011/previa/leitor/#a150",
+    "workshopURL": "https://www.bomnegocioia.com.br/academia/cursos/qsms-011/previa/leitor/pratica"
+  },
+  "realAcademicAccountsTested": false,
+  "realPaymentTested": false,
+  "certificateIssued": false,
+  "remaining": [
+    "substantive-independent-editorial-acceptance",
+    "hours-distribution-validation",
+    "audiovisual-review",
+    "authorized-real-academic-accounts",
+    "mercadopago-secure-configuration-and-validation",
+    "financial-certificate-integration",
+    "runner-public-HTTP-403"
+  ]
+}
