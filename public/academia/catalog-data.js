@@ -300,6 +300,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-020",
+    "readerURL": "/academia/cursos/qsms-020/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-020/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Diagrama de Árvore",
     "scheduledDate": "2026-12-21",

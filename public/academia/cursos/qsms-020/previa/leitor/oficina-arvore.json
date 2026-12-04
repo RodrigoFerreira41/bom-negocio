@@ -1,0 +1,58 @@
+[
+  {
+    "id": "TR28-1",
+    "parent": null,
+    "label": "Preparar integração de embarque",
+    "type": "Objetivo",
+    "criterion": "",
+    "owner": ""
+  },
+  {
+    "id": "TR28-2",
+    "parent": "TR28-1",
+    "label": "Organizar conteúdo",
+    "type": "Subobjetivo",
+    "criterion": "",
+    "owner": ""
+  },
+  {
+    "id": "TR28-3",
+    "parent": "TR28-1",
+    "label": "Planejar verificação",
+    "type": "Subobjetivo",
+    "criterion": "",
+    "owner": ""
+  },
+  {
+    "id": "TR28-4",
+    "parent": "TR28-2",
+    "label": "Mapear temas e fontes",
+    "type": "Entrega proposta",
+    "criterion": "Conferir aderência ao escopo, versão, fonte e justificativa por revisão competente.",
+    "owner": "Responsável técnico a confirmar"
+  },
+  {
+    "id": "TR28-5",
+    "parent": "TR28-2",
+    "label": "Preparar material acessível",
+    "type": "Entrega proposta",
+    "criterion": "Conferir aderência ao escopo, versão, fonte e justificativa por revisão competente.",
+    "owner": "Responsável técnico a confirmar"
+  },
+  {
+    "id": "TR28-6",
+    "parent": "TR28-3",
+    "label": "Definir atividade aplicada",
+    "type": "Entrega proposta",
+    "criterion": "Conferir aderência ao escopo, versão, fonte e justificativa por revisão competente.",
+    "owner": "Responsável técnico a confirmar"
+  },
+  {
+    "id": "TR28-7",
+    "parent": "TR28-3",
+    "label": "Definir rubrica e registro",
+    "type": "Entrega proposta",
+    "criterion": "Conferir aderência ao escopo, versão, fonte e justificativa por revisão competente.",
+    "owner": "Responsável técnico a confirmar"
+  }
+]

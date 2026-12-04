@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-020",
+  "edition": "tree-2026-01",
+  "title": "Diagrama de Árvore",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Objetivo e fronteira",
+      "objective": "Definir o propósito da árvore."
+    },
+    {
+      "id": 2,
+      "title": "Hierarquia e níveis",
+      "objective": "Organizar vínculos pai-filho sem ambiguidade."
+    },
+    {
+      "id": 3,
+      "title": "Necessidade e cobertura",
+      "objective": "Examinar a coerência do desdobramento."
+    },
+    {
+      "id": 4,
+      "title": "Entregas e critérios",
+      "objective": "Transformar folhas em resultados verificáveis."
+    },
+    {
+      "id": 5,
+      "title": "Responsabilidade e recursos",
+      "objective": "Planejar condições de execução."
+    },
+    {
+      "id": 6,
+      "title": "Interfaces e redundância",
+      "objective": "Evitar omissões e dupla contagem."
+    },
+    {
+      "id": 7,
+      "title": "Riscos e limites",
+      "objective": "Reconhecer o que a árvore não demonstra."
+    },
+    {
+      "id": 8,
+      "title": "Aplicações offshore em QSMS",
+      "objective": "Aplicar com respeito às interfaces."
+    },
+    {
+      "id": 9,
+      "title": "Revisão e acompanhamento",
+      "objective": "Gerenciar versões e evidências."
+    },
+    {
+      "id": 10,
+      "title": "Oficina e comunicação",
+      "objective": "Entregar uma árvore reconstruível."
+    }
+  ]
+}
