@@ -1,0 +1,66 @@
+{
+  "referenceDate": "2026-12-04",
+  "implementationCommit": "33a6b8011c9d631a4a08e3f869833c48763404dc",
+  "deployment": {
+    "run": 47382479721,
+    "conclusion": "success"
+  },
+  "generalChecks": {
+    "run": 47382480129,
+    "conclusion": "success"
+  },
+  "siteAuthChecks": {
+    "run": 47382480053,
+    "conclusion": "success"
+  },
+  "automatedUnitTests": 136,
+  "readingQA": {
+    "run": 47382479724,
+    "localPDFAndUI": "passed",
+    "publicHTTPAssets": "failed HTTP 403",
+    "overall": "failure"
+  },
+  "publicBrowser": {
+    "courses": [
+      {
+        "id": "qsms-009",
+        "edition": "mapa-processos-2026-01",
+        "bankReady": true,
+        "assessmentAvailable": true,
+        "practiceAvailable": true,
+        "commercialReleaseApproved": false
+      },
+      {
+        "id": "qsms-010",
+        "edition": "fluxograma-2026-01",
+        "bankReady": true,
+        "assessmentAvailable": true,
+        "practiceAvailable": true,
+        "commercialReleaseApproved": false
+      }
+    ],
+    "flowchartReader": {
+      "lastStudy": 150,
+      "photos": 10,
+      "uniquePhotos": 10,
+      "diagrams": 150,
+      "brokenImages": 0,
+      "url": "https://www.bomnegocioia.com.br/academia/cursos/qsms-010/previa/leitor/#a150"
+    }
+  },
+  "issuerDeclared": "Rodrigo Santos Ferreira",
+  "signatoryDeclared": "Rodrigo Santos Ferreira",
+  "mercadoPagoConfigured": false,
+  "realAccountsTested": false,
+  "realPaymentTested": false,
+  "certificateIssued": false,
+  "remaining": [
+    "substantive-independent-editorial-acceptance",
+    "8-hour-distribution-validation",
+    "full-audiovisual-review",
+    "authorized-real-academic-accounts",
+    "mercadopago-secure-configuration-and-validation",
+    "financial-certificate-integration",
+    "runner-public-HTTP-403"
+  ]
+}
