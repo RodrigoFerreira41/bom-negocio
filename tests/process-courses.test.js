@@ -4,7 +4,7 @@ import {TestD1} from './sqlite-adapter.js';
 import {thematicAPI} from '../server/academy/thematic.js';
 import {thematicPractice,gradeThematicPractice} from '../server/academy/thematic-practice.js';
 import {seal} from '../server/identity.js';
-const courses=[['qsms-012','ishikawa-qsms-2026-01','ISHIKAWA_QSMS',['effect','integration','hypotheses','evidence','actions']],['qsms-011','checksheet-2026-01','CHECKSHEET',['definition','design','data','calculation','interpretation']],['qsms-009','mapa-processos-2026-01','PROCESSMAP',['scope','interfaces','flow','measures','improvement']],['qsms-010','fluxograma-2026-01','FLOWCHART',['scope','notation','decisions','exceptions','tests']]];
+const courses=[['qsms-013','sixm-2026-01','SIXM',["effect", "classification", "interfaces", "evidence", "actions"]],['qsms-012','ishikawa-qsms-2026-01','ISHIKAWA_QSMS',['effect','integration','hypotheses','evidence','actions']],['qsms-011','checksheet-2026-01','CHECKSHEET',['definition','design','data','calculation','interpretation']],['qsms-009','mapa-processos-2026-01','PROCESSMAP',['scope','interfaces','flow','measures','improvement']],['qsms-010','fluxograma-2026-01','FLOWCHART',['scope','notation','decisions','exceptions','tests']]];
 const a={id:'process-test-a'},b={id:'process-test-b'},rate=async()=>{};
 const denied=(f,status)=>assert.rejects(f,e=>e.status===status);
 async function fixture(prefix){

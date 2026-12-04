@@ -195,6 +195,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-013",
+    "readerURL": "/academia/cursos/qsms-013/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-013/previa/leitor/",
+    "academicStatus": "pilot-configured",
     "hours": 8,
     "title": "Seis Categorias de Análise de Causas: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição (6M)",
     "scheduledDate": "2026-12-14",

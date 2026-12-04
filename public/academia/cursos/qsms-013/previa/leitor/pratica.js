@@ -1,0 +1,8 @@
+'use strict';
+const ids=['event','facts','links','human','actions'],key='qsms-013:sixm-2026-01:practice';
+try{const d=JSON.parse(localStorage.getItem(key)||'{}');for(const id of ids)document.getElementById(id).value=typeof d[id]==='string'?d[id]:'';}catch{}
+function data(){return Object.fromEntries(ids.map(id=>[id,document.getElementById(id).value]));}
+document.getElementById('save').onclick=()=>{try{localStorage.setItem(key,JSON.stringify(data()));document.getElementById('status').textContent='Rascunho salvo neste dispositivo, sem nota oficial.';}catch{document.getElementById('status').textContent='Não foi possível salvar. Exporte sua atividade.';}};
+document.getElementById('export').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({course:'qsms-013',edition:'sixm-2026-01',officialGrade:false,...data()},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='Minha_Atividade_Seis_Categorias_6M.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+
+document.getElementById('review-classification').onclick=()=>{const reason=document.getElementById('classification-reason').value.trim(),source=document.getElementById('classification-source').value.trim();document.getElementById('classification-feedback').textContent=reason.length<30||source.length<20?'Ainda faltam justificativa/interface (30 caracteres) e fonte/limite (20 caracteres).':'Descrições presentes para revisão. A classificação e a veracidade não foram avaliadas; isso não confirma causa nem gera nota oficial. Compare categorias alternativas e preserve a identidade da hipótese.';};

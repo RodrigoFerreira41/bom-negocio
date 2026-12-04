@@ -1,0 +1,82 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-013",
+  "edition": "sixm-2026-01",
+  "title": "Seis Categorias de Análise de Causas: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição (6M)",
+  "hours": 8,
+  "modality": "On-line",
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "fields": [
+    "studentName",
+    "cpf-private-only",
+    "completionDate",
+    "verificationCode",
+    "qrCode"
+  ],
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Finalidade e limites dos 6M",
+      "objective": "Usar categorias como apoio de investigação sem confundi-las com prova."
+    },
+    {
+      "id": 2,
+      "title": "Método: Organização e execução do trabalho",
+      "objective": "Distinguir procedimento, regra, fluxo e condições de aplicação."
+    },
+    {
+      "id": 3,
+      "title": "Máquina: Equipamentos e interfaces técnicas",
+      "objective": "Investigar condição, função e configuração sem atribuir falha por inventário."
+    },
+    {
+      "id": 4,
+      "title": "Mão de Obra: Pessoas e condições de desempenho",
+      "objective": "Examinar informação, recursos e contexto sem encerrar em erro humano."
+    },
+    {
+      "id": 5,
+      "title": "Material: Insumos e informação utilizada",
+      "objective": "Delimitar características, identificação e correspondência de entradas."
+    },
+    {
+      "id": 6,
+      "title": "Meio Ambiente: Condições e contexto do trabalho",
+      "objective": "Examinar condições locais sem transformar cenário em causa automática."
+    },
+    {
+      "id": 7,
+      "title": "Medição: Dados, critérios e qualidade da evidência",
+      "objective": "Investigar como resultados foram observados e interpretados."
+    },
+    {
+      "id": 8,
+      "title": "Classificações ambíguas e interfaces",
+      "objective": "Justificar escolhas e evitar dupla contagem de hipóteses."
+    },
+    {
+      "id": 9,
+      "title": "Estados, diligências e prioridade",
+      "objective": "Planejar verificações sem converter classificação em confirmação."
+    },
+    {
+      "id": 10,
+      "title": "Oficina 6M e plano de ação",
+      "objective": "Entregar classificação justificada, evidências e encaminhamentos."
+    }
+  ],
+  "maximumPages": 2,
+  "publicVerificationExcludes": [
+    "cpf",
+    "email"
+  ],
+  "issuanceEnabled": false,
+  "pending": [
+    "editorial-final-acceptance",
+    "academic-official-completion",
+    "mercadopago-integration",
+    "financial-validation"
+  ]
+}

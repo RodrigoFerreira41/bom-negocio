@@ -1,0 +1,19 @@
+{
+  "id": "qsms-013",
+  "edition": "sixm-2026-01",
+  "pdfPages": 153,
+  "instructionalStudies": 150,
+  "sourceWords": 16301,
+  "distinctOffshorePhotos": 10,
+  "distinctStudyDiagrams": 150,
+  "reusedFictitiousCases": 30,
+  "caseOrigin": "qsms-012 Atlântico, reuse declared",
+  "serverTestsPassed": 148,
+  "pdfSHA256": "f073ad745faa377b96ed128c55a60a7f5ea983c718e84211a619a6b2b0654f7a",
+  "reviewScope": "Structural checks by producer; independent substantive acceptance pending",
+  "localBrowserCheck": "Blocked: Playwright executable absent; workflow check requested",
+  "officialAccountsTested": false,
+  "paymentsValidated": false,
+  "certificateIssued": false,
+  "hoursValidation": "pending"
+}

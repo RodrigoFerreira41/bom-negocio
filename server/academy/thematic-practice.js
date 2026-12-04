@@ -1,3 +1,4 @@
+export const sixmPracticeRubric=[["effect", 20], ["classification", 20], ["interfaces", 20], ["evidence", 20], ["actions", 20]];
 import {fail,readJSON,now} from '../security.js';
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 export const practiceRubric=[['scope',20],['scenarios',20],['barriers',20],['priorities',20],['recommendations',20]];
@@ -11,7 +12,7 @@ export const ishikawaQsmsPracticeRubric=[['effect',20],['integration',20],['hypo
 export function gradeThematicPractice(rubric,critical,courseId='qsms-004'){
  if(!rubric||typeof critical!=='boolean')fail(400,'Rubrica e indicação de falha crítica obrigatórias.');
  let grade=0;
- for(const [key,max] of (courseId==='qsms-012'?ishikawaQsmsPracticeRubric:courseId==='qsms-011'?checksheetPracticeRubric:courseId==='qsms-009'?processmapPracticeRubric:courseId==='qsms-010'?flowchartPracticeRubric:courseId==='qsms-007'?eightdPracticeRubric:courseId==='qsms-006'?porquesPracticeRubric:courseId==='qsms-005'?ishikawaPracticeRubric:practiceRubric)){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios desta edição.');grade+=item.score;}
+ for(const [key,max] of (courseId==='qsms-013'?sixmPracticeRubric:courseId==='qsms-012'?ishikawaQsmsPracticeRubric:courseId==='qsms-011'?checksheetPracticeRubric:courseId==='qsms-009'?processmapPracticeRubric:courseId==='qsms-010'?flowchartPracticeRubric:courseId==='qsms-007'?eightdPracticeRubric:courseId==='qsms-006'?porquesPracticeRubric:courseId==='qsms-005'?ishikawaPracticeRubric:practiceRubric)){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios desta edição.');grade+=item.score;}
  return critical?Math.min(grade,69):grade;
 }
 export async function thematicPractice(request,env,user,id,edition,action,rate,authorize){
