@@ -1,0 +1,42 @@
+{
+  "policy": "youtube-complementary-only",
+  "generatedVideosRequired": false,
+  "verifiedMetadataDate": "2026-12-04",
+  "playbackValidation": "Origem e metadados verificados; reprodução e legendas dependem do YouTube.",
+  "items": [
+    {
+      "id": "acHG75ZQSMQ",
+      "title": "Clarifying the 5 Whys Problem-Solving Method",
+      "author": "Lean Enterprise Institute",
+      "language": "Inglês",
+      "year": 2018,
+      "modules": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8
+      ],
+      "purpose": "Revisar encadeamento e leitura inversa, reconhecendo que a profundidade pode variar.",
+      "source": "https://www.lean.org/the-lean-post/articles/five-whys-animation/",
+      "limit": "Exemplo industrial externo, sem reproduzir sua narrativa no material. A técnica não comprova causalidade por quantidade de perguntas."
+    },
+    {
+      "id": "3QOy1DyTFJY",
+      "title": "Ask Why Five Times",
+      "author": "Institute for Healthcare Improvement",
+      "language": "Inglês",
+      "year": "Ano não confirmado",
+      "modules": [
+        3,
+        6,
+        9,
+        10
+      ],
+      "purpose": "Discutir aprofundamento e diferenças de perspectiva sobre um problema.",
+      "source": "https://www.ihi.org/library/tools/5-whys-finding-root-cause",
+      "limit": "Exemplo de outro setor. Aplicar o raciocínio sem transferir procedimentos assistenciais para operações offshore."
+    }
+  ]
+}

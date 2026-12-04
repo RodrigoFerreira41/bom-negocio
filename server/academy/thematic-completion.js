@@ -4,7 +4,7 @@ import {hazid} from './hazid-config.js';
 import {mercadoPagoAPI,checkoutURL,secretReady} from './mercadopago.js';
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 export async function thematicEligibility(env,user,config=hazid){
- const prefix=config.prefix||'ACADEMY_HAZID',entitlements=config.id==='qsms-005'?'academy_ishikawa_entitlements':'academy_thematic_entitlements';
+ const prefix=config.prefix||'ACADEMY_HAZID',entitlements=config.id==='qsms-006'?'academy_porques_entitlements':config.id==='qsms-005'?'academy_ishikawa_entitlements':'academy_thematic_entitlements';
  const id=config.id,edition=config.edition,reasons=[];
  const enrolled=await sql(env,'SELECT enrolled_at FROM academy_thematic_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,id,edition).first();
  if(!enrolled)reasons.push('Matrícula do curso pendente.');
@@ -24,7 +24,7 @@ export async function thematicEligibility(env,user,config=hazid){
  return {checkoutAvailable,academicEligible,certificateEligible:reasons.length===0,reasons,theoryAverage:average,practiceGrade:practice?.grade??null,hasPaymentRight:Boolean(right)};
 }
 export async function thematicCheckout(request,env,user,state,fetcher=fetch,config=hazid){
- const prefix=config.prefix||'ACADEMY_HAZID',intents=config.id==='qsms-005'?'academy_ishikawa_payment_intents':'academy_thematic_payment_intents';
+ const prefix=config.prefix||'ACADEMY_HAZID',intents=config.id==='qsms-006'?'academy_porques_payment_intents':config.id==='qsms-005'?'academy_ishikawa_payment_intents':'academy_thematic_payment_intents';
  if(!state.academicEligible)fail(403,'Conclua os requisitos acadêmicos antes de solicitar o certificado.');
  if(state.hasPaymentRight)fail(409,'Direito de emissão já confirmado.');
  if(!secretReady(env)||env.MP_ENVIRONMENT!=='production'||env[prefix+'_PAYMENTS_ENABLED']!=='true'||env[prefix+'_PAYMENT_VALIDATED']!=='true'||env[prefix+'_RELEASE_APPROVED']!=='true'||env[prefix+'_HOURS_VALIDATED']!==String(config.hours)||env.LEGAL_READY!=='true')fail(503,'Pagamento do certificado aguarda configuração e validação financeira.');
