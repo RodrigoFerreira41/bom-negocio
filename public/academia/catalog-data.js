@@ -210,6 +210,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-014",
+    "readerURL": "/academia/cursos/qsms-014/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-014/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Diagrama de Pareto",
     "scheduledDate": "2026-12-15",

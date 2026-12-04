@@ -1,0 +1,13 @@
+import {calculatePareto} from '/academia/pareto-math.js';
+const $=id=>document.getElementById(id),ns='http://www.w3.org/2000/svg';
+$('calculate-pareto').onclick=()=>{const chart=$('pareto-chart'),out=$('pareto-table');chart.replaceChildren();out.replaceChildren();try{
+ const rows=$('pareto-input').value.trim().split(/\n/).map(line=>{const parts=line.split(';');if(parts.length!==2||!/^\d+$/.test(parts[1].trim()))throw new Error('Formato: Categoria;Contagem inteira.');return {label:parts[0],value:Number(parts[1])};});
+ const result=calculatePareto(rows,Number($('pareto-threshold').value));$('pareto-status').textContent='Total: '+result.total+' ocorrências. Primeiras '+result.cut+' categorias atingem '+result.threshold+'%. Empates: Ordem original. Não confirma causa, gravidade ou eficácia, nem gera nota oficial.';
+ const table=document.createElement('table'),head=document.createElement('tr');for(const title of ['Categoria','Ocorrências','Participação %','Acumulado %']){const th=document.createElement('th');th.textContent=title;head.append(th);}table.append(head);
+ for(const row of result.table){const tr=document.createElement('tr');for(const value of [row.label,row.value,row.percent.toFixed(1),row.cumulative.toFixed(1)]){const td=document.createElement('td');td.textContent=value;tr.append(td);}table.append(tr);}out.append(table);
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 620 280');svg.setAttribute('role','img');svg.setAttribute('aria-label','Barras de ocorrências e linha de percentual acumulado. Categorias C1 a C'+result.table.length+' correspondem à tabela ordenada.');
+ function el(tag,attrs,text){const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(text)e.textContent=text;svg.append(e);return e;}
+ el('line',{x1:50,y1:220,x2:570,y2:220,stroke:'#173c48'});el('line',{x1:50,y1:30,x2:50,y2:220,stroke:'#173c48'});el('line',{x1:570,y1:30,x2:570,y2:220,stroke:'#173c48'});
+ el('text',{x:5,y:18,'font-size':12},'n='+result.total);el('text',{x:570,y:18,'font-size':12},'100%');el('text',{x:30,y:235,'font-size':12},'0');el('text',{x:575,y:235,'font-size':12},'0%');const width=500/result.table.length,points=[];
+ result.table.forEach((row,i)=>{const x=60+i*width,h=190*row.value/result.total;el('rect',{x,y:220-h,width:width*.6,height:h,fill:'#648791'});el('text',{x,y:250,'font-size':10},'C'+(i+1));points.push((x+width*.3)+','+(220-190*row.cumulative/100));});el('polyline',{points:points.join(' '),fill:'none',stroke:'#85561d','stroke-width':2});el('text',{x:60,y:275,'font-size':11},'Barras: Ocorrências | Linha: % acumulado | Categorias: Ver tabela');chart.append(svg);
+ }catch(error){$('pareto-status').textContent=error.message;}};

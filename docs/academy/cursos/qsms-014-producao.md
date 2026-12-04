@@ -1,0 +1,7 @@
+# QSMS-014 - Diagrama de Pareto
+
+Edição pareto-2026-01, prévia de leitura produzida em 04/12/2026. Data original: 15/12/2026 às 08h, America/Sao_Paulo. Dez módulos, 150 estudos em PDF de 153 páginas. Dez fotos offshore distintas, sem repetição no corpo didático, e 150 diagramas vetoriais próprios. Reutilização declarada de 30 cenários Costa Sul do QSMS-011 com novos valores fictícios para exercícios; não são novas coletas reais.
+
+A calculadora ordena rótulos e valores conjuntamente, preserva empates e calcula participação e acumulado sem arredondamento intermediário. Valida duplicatas, ausentes, negativos, total zero e limiar. Gera gráfico e tabela acessível; sem nota oficial. Referência metodológica: ASQ, https://asq.org/quality-resources/pareto, consultada em 04/12/2026. Texto e cálculos próprios. Vídeo introdutório Gemba Academy reutilizado como apoio geral; reprodução integral não validada.
+
+152 testes automatizados passaram, incluindo quatro cenários da calculadora. Verificação sintática passou. Inspeção visual amostral do PDF realizada. Contagem física não comprova 150 páginas substantivas aprovadas nem 8 horas validadas. Revisão pedagógica independente, revisão audiovisual, banco oficial restrito de avaliações, prática oficial e contas acadêmicas reais ainda pendentes. Não há matrícula acadêmica ou prova oficial habilitada nesta prévia. Nenhuma conclusão, pagamento ou certificado foi emitido. Mercado Pago não configurado: Cobrança e emissão bloqueadas. Emissor e signatário declarados: Rodrigo Santos Ferreira.

@@ -1,0 +1,18 @@
+{
+  "id": "qsms-014",
+  "edition": "pareto-2026-01",
+  "status": "reading-preview",
+  "pdfPages": 153,
+  "studies": 150,
+  "distinctPhotos": 10,
+  "distinctDiagrams": 150,
+  "casesRetakenFrom": "qsms-011",
+  "fictionalValuesReconstructed": true,
+  "testsPassed": 152,
+  "independentReview": "pending",
+  "hoursValidated": false,
+  "officialAssessmentEnabled": false,
+  "paymentsEnabled": false,
+  "certificateEnabled": false,
+  "pdfSHA256": "32b282387c7e4c770fd630a5e9e6234d4afb5dd503c306f862946a5947f3a1dc"
+}

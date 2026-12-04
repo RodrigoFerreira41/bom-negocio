@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-014",
+  "edition": "pareto-2026-01",
+  "title": "Diagrama de Pareto",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Finalidade e limites do Pareto",
+      "objective": "Usar concentração como triagem fundamentada."
+    },
+    {
+      "id": 2,
+      "title": "Pergunta, unidade e medida",
+      "objective": "Escolher uma base comum para agregar."
+    },
+    {
+      "id": 3,
+      "title": "Categorias e qualidade dos dados",
+      "objective": "Conferir identidade e cobertura."
+    },
+    {
+      "id": 4,
+      "title": "Ordenação e empates",
+      "objective": "Construir uma ordem reproduzível."
+    },
+    {
+      "id": 5,
+      "title": "Participação e acumulado",
+      "objective": "Calcular sem arredondamento prematuro."
+    },
+    {
+      "id": 6,
+      "title": "Gráfico e leitura crítica",
+      "objective": "Vincular barras, linha e tabela."
+    },
+    {
+      "id": 7,
+      "title": "Agrupamento e estratificação",
+      "objective": "Evitar conclusões criadas pela agregação."
+    },
+    {
+      "id": 8,
+      "title": "Prioridade, gravidade e investigação",
+      "objective": "Transformar triagem em pergunta verificável."
+    },
+    {
+      "id": 9,
+      "title": "Acompanhamento e comparabilidade",
+      "objective": "Comparar resultados com bases preservadas."
+    },
+    {
+      "id": 10,
+      "title": "Oficina Pareto offshore",
+      "objective": "Entregar tabela, gráfico e decisão limitada."
+    }
+  ]
+}
