@@ -3,7 +3,7 @@
   "type": "Cenas offshore sintéticas ilustrativas, produzidas individualmente por tema com OpenAI ImageGen",
   "usage": "Banner e miniatura de curso. Sem fotos de concorrentes, sem alegação de equipe ou instalação própria. Elementos gráficos de fundo não são diagramas técnicos de ensino.",
   "count": 45,
-  "totalBytes": 5723180,
+  "totalBytes": 5864788,
   "assets": [
     {
       "id": "qsms-001",
@@ -40,10 +40,12 @@
       "title": "HAZID",
       "scheduledDate": "2026-12-05",
       "path": "/academia/imagens/qsms-004.webp",
-      "width": 1774,
-      "height": 887,
-      "bytes": 109078,
-      "sha256": "88a7413c2dea602f6c781655957f6555578c111f775e457fcd8bdf9fa9a0b1b3"
+      "width": 1672,
+      "height": 941,
+      "bytes": 250686,
+      "sha256": "b48d33c40ebf60c1926c5bde536357727d345a89e1f2dfc2696fd06fc861caf7",
+      "revision": "hazid-visual-02",
+      "note": "Cena sintética atualizada com macacões vermelhos/laranjas; anterior preservada no histórico."
     },
     {
       "id": "qsms-005",

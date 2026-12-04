@@ -81,7 +81,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-01-foto.jpg",
+      "alt": "Cena offshore fictícia: Identificar o conflito entre recebimento de cargas e circulação, antes de decidir o arranjo.",
+      "caption": "Identificar o conflito entre recebimento de cargas e circulação, antes de decidir o arranjo. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 2,
@@ -111,7 +115,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-002.svg",
+      "alt": "Caso 01, etapa 2: Carga suspensa / Perda de sustentação / Pessoa na passagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 3,
@@ -141,7 +149,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-003.svg",
+      "alt": "Caso 01, etapa 3: Carga suspensa / Perda de sustentação / Pessoa na passagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 4,
@@ -171,7 +183,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-004.svg",
+      "alt": "Caso 01, etapa 4: Carga suspensa / Perda de sustentação / Pessoa na passagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 5,
@@ -205,7 +221,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-005.svg",
+      "alt": "Caso 01, etapa 5: Carga suspensa / Perda de sustentação / Pessoa na passagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 6,
@@ -235,7 +255,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-006.svg",
+      "alt": "Caso 02, etapa 1: Bomba a movimentar / Interferência no transporte / Equipe e rota adjacente",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 7,
@@ -265,7 +289,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-007.svg",
+      "alt": "Caso 02, etapa 2: Bomba a movimentar / Interferência no transporte / Equipe e rota adjacente",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 8,
@@ -295,7 +323,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-008.svg",
+      "alt": "Caso 02, etapa 3: Bomba a movimentar / Interferência no transporte / Equipe e rota adjacente",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 9,
@@ -325,7 +357,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-009.svg",
+      "alt": "Caso 02, etapa 4: Bomba a movimentar / Interferência no transporte / Equipe e rota adjacente",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 10,
@@ -359,7 +395,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-010.svg",
+      "alt": "Caso 02, etapa 5: Bomba a movimentar / Interferência no transporte / Equipe e rota adjacente",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 11,
@@ -389,7 +429,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-011.svg",
+      "alt": "Caso 03, etapa 1: Produto químico / Gotejamento na transferência / Pessoa / drenagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 12,
@@ -419,7 +463,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-012.svg",
+      "alt": "Caso 03, etapa 2: Produto químico / Gotejamento na transferência / Pessoa / drenagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 13,
@@ -449,7 +497,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-013.svg",
+      "alt": "Caso 03, etapa 3: Produto químico / Gotejamento na transferência / Pessoa / drenagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 14,
@@ -479,7 +531,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-014.svg",
+      "alt": "Caso 03, etapa 4: Produto químico / Gotejamento na transferência / Pessoa / drenagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 15,
@@ -513,7 +569,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-015.svg",
+      "alt": "Caso 03, etapa 5: Produto químico / Gotejamento na transferência / Pessoa / drenagem",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 16,
@@ -543,7 +603,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-02-foto.jpg",
+      "alt": "Cena offshore fictícia: Revisar fontes e fronteiras do estudo antes da oficina multidisciplinar.",
+      "caption": "Revisar fontes e fronteiras do estudo antes da oficina multidisciplinar. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 17,
@@ -573,7 +637,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-017.svg",
+      "alt": "Caso 04, etapa 2: Convés sul / Interação além do limite / Passagem / fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 18,
@@ -603,7 +671,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-018.svg",
+      "alt": "Caso 04, etapa 3: Convés sul / Interação além do limite / Passagem / fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 19,
@@ -633,7 +705,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-019.svg",
+      "alt": "Caso 04, etapa 4: Convés sul / Interação além do limite / Passagem / fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 20,
@@ -667,7 +743,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-020.svg",
+      "alt": "Caso 04, etapa 5: Convés sul / Interação além do limite / Passagem / fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 21,
@@ -697,7 +777,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-021.svg",
+      "alt": "Caso 05, etapa 1: Configuração temporária / Análise de versão incompatível / Decisão de projeto",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 22,
@@ -727,7 +811,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-022.svg",
+      "alt": "Caso 05, etapa 2: Configuração temporária / Análise de versão incompatível / Decisão de projeto",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 23,
@@ -757,7 +845,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-023.svg",
+      "alt": "Caso 05, etapa 3: Configuração temporária / Análise de versão incompatível / Decisão de projeto",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 24,
@@ -787,7 +879,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-024.svg",
+      "alt": "Caso 05, etapa 4: Configuração temporária / Análise de versão incompatível / Decisão de projeto",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 25,
@@ -821,7 +917,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-025.svg",
+      "alt": "Caso 05, etapa 5: Configuração temporária / Análise de versão incompatível / Decisão de projeto",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 26,
@@ -851,7 +951,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-026.svg",
+      "alt": "Caso 06, etapa 1: Área de armazenamento / Interface omitida na oficina / Usuários do corredor",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 27,
@@ -881,7 +985,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-027.svg",
+      "alt": "Caso 06, etapa 2: Área de armazenamento / Interface omitida na oficina / Usuários do corredor",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 28,
@@ -911,7 +1019,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-028.svg",
+      "alt": "Caso 06, etapa 3: Área de armazenamento / Interface omitida na oficina / Usuários do corredor",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 29,
@@ -941,7 +1053,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-029.svg",
+      "alt": "Caso 06, etapa 4: Área de armazenamento / Interface omitida na oficina / Usuários do corredor",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 30,
@@ -975,7 +1091,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-030.svg",
+      "alt": "Caso 06, etapa 5: Área de armazenamento / Interface omitida na oficina / Usuários do corredor",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 31,
@@ -1005,7 +1125,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-03-foto.jpg",
+      "alt": "Cena offshore fictícia: Ouvir disciplinas e usuários e registrar divergências antes de concluir.",
+      "caption": "Ouvir disciplinas e usuários e registrar divergências antes de concluir. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 32,
@@ -1035,7 +1159,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-032.svg",
+      "alt": "Caso 07, etapa 2: Substâncias e atividades / Cenário não identificado / Manutenção / circulação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 33,
@@ -1065,7 +1193,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-033.svg",
+      "alt": "Caso 07, etapa 3: Substâncias e atividades / Cenário não identificado / Manutenção / circulação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 34,
@@ -1095,7 +1227,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-034.svg",
+      "alt": "Caso 07, etapa 4: Substâncias e atividades / Cenário não identificado / Manutenção / circulação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 35,
@@ -1129,7 +1265,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-035.svg",
+      "alt": "Caso 07, etapa 5: Substâncias e atividades / Cenário não identificado / Manutenção / circulação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 36,
@@ -1159,7 +1299,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-036.svg",
+      "alt": "Caso 08, etapa 1: Abastecimento no convés / Passagem durante operação / Equipe de inspeção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 37,
@@ -1189,7 +1333,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-037.svg",
+      "alt": "Caso 08, etapa 2: Abastecimento no convés / Passagem durante operação / Equipe de inspeção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 38,
@@ -1219,7 +1367,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-038.svg",
+      "alt": "Caso 08, etapa 3: Abastecimento no convés / Passagem durante operação / Equipe de inspeção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 39,
@@ -1249,7 +1401,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-039.svg",
+      "alt": "Caso 08, etapa 4: Abastecimento no convés / Passagem durante operação / Equipe de inspeção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 40,
@@ -1283,7 +1439,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-040.svg",
+      "alt": "Caso 08, etapa 5: Abastecimento no convés / Passagem durante operação / Equipe de inspeção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 41,
@@ -1313,7 +1473,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-041.svg",
+      "alt": "Caso 09, etapa 1: Movimentação de carga / Ruptura ou colisão / Pessoa / estrutura",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 42,
@@ -1343,7 +1507,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-042.svg",
+      "alt": "Caso 09, etapa 2: Movimentação de carga / Ruptura ou colisão / Pessoa / estrutura",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 43,
@@ -1373,7 +1541,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-043.svg",
+      "alt": "Caso 09, etapa 3: Movimentação de carga / Ruptura ou colisão / Pessoa / estrutura",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 44,
@@ -1403,7 +1575,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-044.svg",
+      "alt": "Caso 09, etapa 4: Movimentação de carga / Ruptura ou colisão / Pessoa / estrutura",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 45,
@@ -1437,7 +1613,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-045.svg",
+      "alt": "Caso 09, etapa 5: Movimentação de carga / Ruptura ou colisão / Pessoa / estrutura",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 46,
@@ -1467,7 +1647,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-04-foto.jpg",
+      "alt": "Cena offshore fictícia: Examinar conexão e contenção como fontes de perguntas, sem intervir em equipamento.",
+      "caption": "Examinar conexão e contenção como fontes de perguntas, sem intervir em equipamento. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 47,
@@ -1497,7 +1681,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-047.svg",
+      "alt": "Caso 10, etapa 2: Líquido inflamável / Perda de contenção / Contato / drenagem / fogo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 48,
@@ -1527,7 +1715,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-048.svg",
+      "alt": "Caso 10, etapa 3: Líquido inflamável / Perda de contenção / Contato / drenagem / fogo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 49,
@@ -1557,7 +1749,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-049.svg",
+      "alt": "Caso 10, etapa 4: Líquido inflamável / Perda de contenção / Contato / drenagem / fogo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 50,
@@ -1591,7 +1787,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-050.svg",
+      "alt": "Caso 10, etapa 5: Líquido inflamável / Perda de contenção / Contato / drenagem / fogo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 51,
@@ -1621,7 +1821,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-051.svg",
+      "alt": "Caso 11, etapa 1: Energia retida / Liberação na abertura / Equipe de manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 52,
@@ -1651,7 +1855,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-052.svg",
+      "alt": "Caso 11, etapa 2: Energia retida / Liberação na abertura / Equipe de manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 53,
@@ -1681,7 +1889,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-053.svg",
+      "alt": "Caso 11, etapa 3: Energia retida / Liberação na abertura / Equipe de manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 54,
@@ -1711,7 +1923,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-054.svg",
+      "alt": "Caso 11, etapa 4: Energia retida / Liberação na abertura / Equipe de manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 55,
@@ -1745,7 +1961,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-055.svg",
+      "alt": "Caso 11, etapa 5: Energia retida / Liberação na abertura / Equipe de manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 56,
@@ -1775,7 +1995,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-056.svg",
+      "alt": "Caso 12, etapa 1: Inventário de processo / Incêndio com escalada / Módulo / rota de fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 57,
@@ -1805,7 +2029,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-057.svg",
+      "alt": "Caso 12, etapa 2: Inventário de processo / Incêndio com escalada / Módulo / rota de fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 58,
@@ -1835,7 +2063,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-058.svg",
+      "alt": "Caso 12, etapa 3: Inventário de processo / Incêndio com escalada / Módulo / rota de fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 59,
@@ -1865,7 +2097,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-059.svg",
+      "alt": "Caso 12, etapa 4: Inventário de processo / Incêndio com escalada / Módulo / rota de fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 60,
@@ -1899,7 +2135,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-060.svg",
+      "alt": "Caso 12, etapa 5: Inventário de processo / Incêndio com escalada / Módulo / rota de fuga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 61,
@@ -1929,7 +2169,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-05-foto.jpg",
+      "alt": "Cena offshore fictícia: Reconhecer interfaces entre plataforma, embarcação de apoio e área de circulação.",
+      "caption": "Reconhecer interfaces entre plataforma, embarcação de apoio e área de circulação. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 62,
@@ -1959,7 +2203,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-062.svg",
+      "alt": "Caso 13, etapa 2: Carga em movimento / Queda ou colisão no trajeto / Ronda / oficina",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 63,
@@ -1989,7 +2237,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-063.svg",
+      "alt": "Caso 13, etapa 3: Carga em movimento / Queda ou colisão no trajeto / Ronda / oficina",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 64,
@@ -2019,7 +2271,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-064.svg",
+      "alt": "Caso 13, etapa 4: Carga em movimento / Queda ou colisão no trajeto / Ronda / oficina",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 65,
@@ -2053,7 +2309,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-065.svg",
+      "alt": "Caso 13, etapa 5: Carga em movimento / Queda ou colisão no trajeto / Ronda / oficina",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 66,
@@ -2083,7 +2343,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-066.svg",
+      "alt": "Caso 14, etapa 1: Interface marítima / Perda de comunicação / Plataforma e embarcação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 67,
@@ -2113,7 +2377,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-067.svg",
+      "alt": "Caso 14, etapa 2: Interface marítima / Perda de comunicação / Plataforma e embarcação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 68,
@@ -2143,7 +2411,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-068.svg",
+      "alt": "Caso 14, etapa 3: Interface marítima / Perda de comunicação / Plataforma e embarcação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 69,
@@ -2173,7 +2445,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-069.svg",
+      "alt": "Caso 14, etapa 4: Interface marítima / Perda de comunicação / Plataforma e embarcação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 70,
@@ -2207,7 +2483,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-070.svg",
+      "alt": "Caso 14, etapa 5: Interface marítima / Perda de comunicação / Plataforma e embarcação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 71,
@@ -2237,7 +2517,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-071.svg",
+      "alt": "Caso 15, etapa 1: Rota com mudança de nível / Queda / congestionamento / Usuário com limitação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 72,
@@ -2267,7 +2551,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-072.svg",
+      "alt": "Caso 15, etapa 2: Rota com mudança de nível / Queda / congestionamento / Usuário com limitação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 73,
@@ -2297,7 +2585,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-073.svg",
+      "alt": "Caso 15, etapa 3: Rota com mudança de nível / Queda / congestionamento / Usuário com limitação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 74,
@@ -2327,7 +2619,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-074.svg",
+      "alt": "Caso 15, etapa 4: Rota com mudança de nível / Queda / congestionamento / Usuário com limitação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 75,
@@ -2361,7 +2657,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-075.svg",
+      "alt": "Caso 15, etapa 5: Rota com mudança de nível / Queda / congestionamento / Usuário com limitação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 76,
@@ -2391,7 +2691,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-06-foto.jpg",
+      "alt": "Cena offshore fictícia: Identificar substâncias, exposição e controles; a cena não representa avaliação ocupacional concluída.",
+      "caption": "Identificar substâncias, exposição e controles; a cena não representa avaliação ocupacional concluída. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 77,
@@ -2421,7 +2725,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-077.svg",
+      "alt": "Caso 16, etapa 2: Solvente em limpeza / Exposição repetida / Pessoa / saúde ocupacional",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 78,
@@ -2451,7 +2759,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-078.svg",
+      "alt": "Caso 16, etapa 3: Solvente em limpeza / Exposição repetida / Pessoa / saúde ocupacional",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 79,
@@ -2481,7 +2793,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-079.svg",
+      "alt": "Caso 16, etapa 4: Solvente em limpeza / Exposição repetida / Pessoa / saúde ocupacional",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 80,
@@ -2515,7 +2831,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-080.svg",
+      "alt": "Caso 16, etapa 5: Solvente em limpeza / Exposição repetida / Pessoa / saúde ocupacional",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 81,
@@ -2545,7 +2865,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-081.svg",
+      "alt": "Caso 17, etapa 1: Fonte sonora / Exposição / aviso não ouvido / Audição / comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 82,
@@ -2575,7 +2899,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-082.svg",
+      "alt": "Caso 17, etapa 2: Fonte sonora / Exposição / aviso não ouvido / Audição / comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 83,
@@ -2605,7 +2933,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-083.svg",
+      "alt": "Caso 17, etapa 3: Fonte sonora / Exposição / aviso não ouvido / Audição / comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 84,
@@ -2635,7 +2967,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-084.svg",
+      "alt": "Caso 17, etapa 4: Fonte sonora / Exposição / aviso não ouvido / Audição / comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 85,
@@ -2669,7 +3005,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-085.svg",
+      "alt": "Caso 17, etapa 5: Fonte sonora / Exposição / aviso não ouvido / Audição / comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 86,
@@ -2699,7 +3039,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-086.svg",
+      "alt": "Caso 18, etapa 1: Demandas concorrentes / Interrupção de tarefa crítica / Equipe e decisão",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 87,
@@ -2729,7 +3073,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-087.svg",
+      "alt": "Caso 18, etapa 2: Demandas concorrentes / Interrupção de tarefa crítica / Equipe e decisão",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 88,
@@ -2759,7 +3107,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-088.svg",
+      "alt": "Caso 18, etapa 3: Demandas concorrentes / Interrupção de tarefa crítica / Equipe e decisão",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 89,
@@ -2789,7 +3141,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-089.svg",
+      "alt": "Caso 18, etapa 4: Demandas concorrentes / Interrupção de tarefa crítica / Equipe e decisão",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 90,
@@ -2823,7 +3179,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-090.svg",
+      "alt": "Caso 18, etapa 5: Demandas concorrentes / Interrupção de tarefa crítica / Equipe e decisão",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 91,
@@ -2853,7 +3213,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-07-foto.jpg",
+      "alt": "Cena offshore fictícia: Examinar função e disponibilidade da detecção, sem inferir desempenho pela aparência.",
+      "caption": "Examinar função e disponibilidade da detecção, sem inferir desempenho pela aparência. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 92,
@@ -2883,7 +3247,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-092.svg",
+      "alt": "Caso 19, etapa 2: Conexão de processo / Perda de contenção / Área e pessoas",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 93,
@@ -2913,7 +3281,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-093.svg",
+      "alt": "Caso 19, etapa 3: Conexão de processo / Perda de contenção / Área e pessoas",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 94,
@@ -2943,7 +3315,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-094.svg",
+      "alt": "Caso 19, etapa 4: Conexão de processo / Perda de contenção / Área e pessoas",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 95,
@@ -2977,7 +3353,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-095.svg",
+      "alt": "Caso 19, etapa 5: Conexão de processo / Perda de contenção / Área e pessoas",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 96,
@@ -3007,7 +3387,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-096.svg",
+      "alt": "Caso 20, etapa 1: Painel compartilhado / Perda conjunta de recursos / Detecção e comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 97,
@@ -3037,7 +3421,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-097.svg",
+      "alt": "Caso 20, etapa 2: Painel compartilhado / Perda conjunta de recursos / Detecção e comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 98,
@@ -3067,7 +3455,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-098.svg",
+      "alt": "Caso 20, etapa 3: Painel compartilhado / Perda conjunta de recursos / Detecção e comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 99,
@@ -3097,7 +3489,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-099.svg",
+      "alt": "Caso 20, etapa 4: Painel compartilhado / Perda conjunta de recursos / Detecção e comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 100,
@@ -3131,7 +3527,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-100.svg",
+      "alt": "Caso 20, etapa 5: Painel compartilhado / Perda conjunta de recursos / Detecção e comunicação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 101,
@@ -3161,7 +3561,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-101.svg",
+      "alt": "Caso 21, etapa 1: Julgamento ordinal / Priorização sem justificativa / Decisão sobre cenário",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 102,
@@ -3191,7 +3595,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-102.svg",
+      "alt": "Caso 21, etapa 2: Julgamento ordinal / Priorização sem justificativa / Decisão sobre cenário",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 103,
@@ -3221,7 +3629,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-103.svg",
+      "alt": "Caso 21, etapa 3: Julgamento ordinal / Priorização sem justificativa / Decisão sobre cenário",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 104,
@@ -3251,7 +3663,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-104.svg",
+      "alt": "Caso 21, etapa 4: Julgamento ordinal / Priorização sem justificativa / Decisão sobre cenário",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 105,
@@ -3285,7 +3701,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-105.svg",
+      "alt": "Caso 21, etapa 5: Julgamento ordinal / Priorização sem justificativa / Decisão sobre cenário",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 106,
@@ -3315,7 +3735,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-08-foto.jpg",
+      "alt": "Cena offshore fictícia: Coordenar atividades e interfaces antes do início dos serviços.",
+      "caption": "Coordenar atividades e interfaces antes do início dos serviços. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 107,
@@ -3345,7 +3769,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-107.svg",
+      "alt": "Caso 22, etapa 2: Pintura e fonte térmica / Interação em SIMOPS / Duas equipes / área comum",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 108,
@@ -3375,7 +3803,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-108.svg",
+      "alt": "Caso 22, etapa 3: Pintura e fonte térmica / Interação em SIMOPS / Duas equipes / área comum",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 109,
@@ -3405,7 +3837,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-109.svg",
+      "alt": "Caso 22, etapa 4: Pintura e fonte térmica / Interação em SIMOPS / Duas equipes / área comum",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 110,
@@ -3439,7 +3875,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-110.svg",
+      "alt": "Caso 22, etapa 5: Pintura e fonte térmica / Interação em SIMOPS / Duas equipes / área comum",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 111,
@@ -3469,7 +3909,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-111.svg",
+      "alt": "Caso 23, etapa 1: Linha temporária / Configuração não comunicada / Turnos / manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 112,
@@ -3499,7 +3943,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-112.svg",
+      "alt": "Caso 23, etapa 2: Linha temporária / Configuração não comunicada / Turnos / manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 113,
@@ -3529,7 +3977,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-113.svg",
+      "alt": "Caso 23, etapa 3: Linha temporária / Configuração não comunicada / Turnos / manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 114,
@@ -3559,7 +4011,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-114.svg",
+      "alt": "Caso 23, etapa 4: Linha temporária / Configuração não comunicada / Turnos / manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 115,
@@ -3593,7 +4049,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-115.svg",
+      "alt": "Caso 23, etapa 5: Linha temporária / Configuração não comunicada / Turnos / manutenção",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 116,
@@ -3623,7 +4083,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-116.svg",
+      "alt": "Caso 24, etapa 1: Estado de transição / Energia / inventário residual / Equipe de retirada",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 117,
@@ -3653,7 +4117,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-117.svg",
+      "alt": "Caso 24, etapa 2: Estado de transição / Energia / inventário residual / Equipe de retirada",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 118,
@@ -3683,7 +4151,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-118.svg",
+      "alt": "Caso 24, etapa 3: Estado de transição / Energia / inventário residual / Equipe de retirada",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 119,
@@ -3713,7 +4185,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-119.svg",
+      "alt": "Caso 24, etapa 4: Estado de transição / Energia / inventário residual / Equipe de retirada",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 120,
@@ -3747,7 +4223,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-120.svg",
+      "alt": "Caso 24, etapa 5: Estado de transição / Energia / inventário residual / Equipe de retirada",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 121,
@@ -3777,7 +4257,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-09-foto.jpg",
+      "alt": "Cena offshore fictícia: Relacionar observação, registro e evidência à aceitação da recomendação.",
+      "caption": "Relacionar observação, registro e evidência à aceitação da recomendação. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 122,
@@ -3807,7 +4291,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-122.svg",
+      "alt": "Caso 25, etapa 2: Conflito de rota / Ação sem entrega definida / Decisão de arranjo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 123,
@@ -3837,7 +4325,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-123.svg",
+      "alt": "Caso 25, etapa 3: Conflito de rota / Ação sem entrega definida / Decisão de arranjo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 124,
@@ -3867,7 +4359,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-124.svg",
+      "alt": "Caso 25, etapa 4: Conflito de rota / Ação sem entrega definida / Decisão de arranjo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 125,
@@ -3901,7 +4397,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-125.svg",
+      "alt": "Caso 25, etapa 5: Conflito de rota / Ação sem entrega definida / Decisão de arranjo",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 126,
@@ -3931,7 +4431,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-126.svg",
+      "alt": "Caso 26, etapa 1: Registro sem revisões / Decisão não reconstruível / Projeto / acompanhamento",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 127,
@@ -3961,7 +4465,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-127.svg",
+      "alt": "Caso 26, etapa 2: Registro sem revisões / Decisão não reconstruível / Projeto / acompanhamento",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 128,
@@ -3991,7 +4499,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-128.svg",
+      "alt": "Caso 26, etapa 3: Registro sem revisões / Decisão não reconstruível / Projeto / acompanhamento",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 129,
@@ -4021,7 +4533,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-129.svg",
+      "alt": "Caso 26, etapa 4: Registro sem revisões / Decisão não reconstruível / Projeto / acompanhamento",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 130,
@@ -4055,7 +4571,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-130.svg",
+      "alt": "Caso 26, etapa 5: Registro sem revisões / Decisão não reconstruível / Projeto / acompanhamento",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 131,
@@ -4085,7 +4605,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-131.svg",
+      "alt": "Caso 27, etapa 1: Barreira adquirida / Segregação sem eficácia / Pedestres na carga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 132,
@@ -4115,7 +4639,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-132.svg",
+      "alt": "Caso 27, etapa 2: Barreira adquirida / Segregação sem eficácia / Pedestres na carga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 133,
@@ -4145,7 +4673,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-133.svg",
+      "alt": "Caso 27, etapa 3: Barreira adquirida / Segregação sem eficácia / Pedestres na carga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 134,
@@ -4175,7 +4707,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-134.svg",
+      "alt": "Caso 27, etapa 4: Barreira adquirida / Segregação sem eficácia / Pedestres na carga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 135,
@@ -4209,7 +4745,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-135.svg",
+      "alt": "Caso 27, etapa 5: Barreira adquirida / Segregação sem eficácia / Pedestres na carga",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 136,
@@ -4239,7 +4779,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/modulo-10-foto.jpg",
+      "alt": "Cena offshore fictícia: Conduzir uma oficina integrada de comparação de arranjos e defesa da decisão.",
+      "caption": "Conduzir uma oficina integrada de comparação de arranjos e defesa da decisão. Imagem sintética ilustrativa, não é registro de ocorrência.",
+      "imageType": "illustrative-photograph"
     },
     {
       "number": 137,
@@ -4269,7 +4813,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-137.svg",
+      "alt": "Caso 28, etapa 2: Arranjos A e B / Transferência de exposição / Convés / oficina / ar",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 138,
@@ -4299,7 +4847,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-138.svg",
+      "alt": "Caso 28, etapa 3: Arranjos A e B / Transferência de exposição / Convés / oficina / ar",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 139,
@@ -4329,7 +4881,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-139.svg",
+      "alt": "Caso 28, etapa 4: Arranjos A e B / Transferência de exposição / Convés / oficina / ar",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 140,
@@ -4363,7 +4919,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-140.svg",
+      "alt": "Caso 28, etapa 5: Arranjos A e B / Transferência de exposição / Convés / oficina / ar",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 141,
@@ -4393,7 +4953,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-141.svg",
+      "alt": "Caso 29, etapa 1: Informação não confirmada / Aprovação além da evidência / Marco de implantação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 142,
@@ -4423,7 +4987,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-142.svg",
+      "alt": "Caso 29, etapa 2: Informação não confirmada / Aprovação além da evidência / Marco de implantação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 143,
@@ -4453,7 +5021,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-143.svg",
+      "alt": "Caso 29, etapa 3: Informação não confirmada / Aprovação além da evidência / Marco de implantação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 144,
@@ -4483,7 +5055,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-144.svg",
+      "alt": "Caso 29, etapa 4: Informação não confirmada / Aprovação além da evidência / Marco de implantação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 145,
@@ -4517,7 +5093,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-145.svg",
+      "alt": "Caso 29, etapa 5: Informação não confirmada / Aprovação além da evidência / Marco de implantação",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 146,
@@ -4547,7 +5127,11 @@
           "Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese."
         ]
       ],
-      "checkpoint": "Fonte, evento e receptor"
+      "checkpoint": "Fonte, evento e receptor",
+      "image": "assets/estudo-146.svg",
+      "alt": "Caso 30, etapa 1: Linhas e lacunas do HAZID / Conclusão sem cobertura / Qualidade da entrega",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 147,
@@ -4577,7 +5161,11 @@
           "Escolha duas informações solicitadas no texto. Para cada uma, explique qual conclusão ela pode alterar e qual fonte tem capacidade de responder à pergunta."
         ]
       ],
-      "checkpoint": "Origem, alcance e lacuna"
+      "checkpoint": "Origem, alcance e lacuna",
+      "image": "assets/estudo-147.svg",
+      "alt": "Caso 30, etapa 2: Linhas e lacunas do HAZID / Conclusão sem cobertura / Qualidade da entrega",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 148,
@@ -4607,7 +5195,11 @@
           "Selecione uma medida discutida. Indique em qual parte da sequência ela atua, do que depende e que evidência permitiria atribuir crédito à sua função."
         ]
       ],
-      "checkpoint": "Função, disponibilidade e dependência"
+      "checkpoint": "Função, disponibilidade e dependência",
+      "image": "assets/estudo-148.svg",
+      "alt": "Caso 30, etapa 3: Linhas e lacunas do HAZID / Conclusão sem cobertura / Qualidade da entrega",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 149,
@@ -4637,7 +5229,11 @@
           "Redija uma recomendação ligada à lacuna central. Identifique função responsável, evidência esperada, critério de aceitação e marco de decisão, sem inventar aprovação."
         ]
       ],
-      "checkpoint": "Entrega, responsável e aceitação"
+      "checkpoint": "Entrega, responsável e aceitação",
+      "image": "assets/estudo-149.svg",
+      "alt": "Caso 30, etapa 4: Linhas e lacunas do HAZID / Conclusão sem cobertura / Qualidade da entrega",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     },
     {
       "number": 150,
@@ -4671,7 +5267,11 @@
           "Responda ao desafio antes de consultar o comentário. Revise sua proposta e indique uma conclusão que os dados do caso ainda não permitem afirmar."
         ]
       ],
-      "checkpoint": "Justificativa e limite da conclusão"
+      "checkpoint": "Justificativa e limite da conclusão",
+      "image": "assets/estudo-150.svg",
+      "alt": "Caso 30, etapa 5: Linhas e lacunas do HAZID / Conclusão sem cobertura / Qualidade da entrega",
+      "caption": "Esquema autoral específico deste estudo. Cenário fictício; não é projeto nem instrução operacional.",
+      "imageType": "authorial-diagram"
     }
   ],
   "sources": [
@@ -4741,5 +5341,16 @@
       "license": "OGL v3 salvo exceções; vídeo em player oficial.",
       "consulted": "2026-12-03"
     }
-  ]
+  ],
+  "visualRevision": "hazid-visual-02",
+  "imageCredits": {
+    "policy": "Fotografias sintéticas ilustrativas; profissionais com macacões vermelhos/laranjas e EPIs visíveis. Diagramas autorais. Nenhuma imagem atesta conformidade ou ocorrência real.",
+    "manifest": "assets/creditos-imagens.json",
+    "uniqueStudyVisuals": 150,
+    "studyPhotographs": 10,
+    "studyDiagrams": 140,
+    "coverPhotographs": 1,
+    "newPhotographs": 7,
+    "reusedProjectPhotographs": 4
+  }
 }

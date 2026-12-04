@@ -19,6 +19,9 @@ try:
   executable=shutil.which('google-chrome') or shutil.which('google-chrome-stable')
   browser=p.chromium.launch(headless=True,**({'executable_path':executable} if executable else {}));page=browser.new_page(viewport={'width':390,'height':844});errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   page.goto(base);assert page.locator('article:not([hidden])').count()==1
+  visuals=page.locator('article img').evaluate_all('(images)=>images.map(i=>i.getAttribute("src"))');assert len(visuals)==150 and len(set(visuals))==150
+  assert len([v for v in visuals if v.endswith(".jpg")])==10
+  report['uniqueStudyVisuals']=150;report['studyPhotos']=10;report['studyDiagrams']=140
   page.locator('a[href="#a150"]').first.click();assert page.locator('article:not([hidden])').get_attribute('id')=='a150';assert not page.locator('#next').is_enabled()
   page.locator('#previous').click();assert page.locator('article:not([hidden])').get_attribute('id')=='a149'
   page.locator('#draft').fill('Rascunho fictício QA');page.locator('#save').click();page.reload();assert page.locator('#draft').input_value()=='Rascunho fictício QA';assert page.locator('#page-number').input_value()=='149'

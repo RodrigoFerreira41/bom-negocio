@@ -24,5 +24,10 @@
     "embeddingEvidence": "Player identificado na página oficial HSE; reprodução regional e legendas dependem do provedor.",
     "sameVideoAcrossModules": true,
     "limitation": "Vídeo introdutório com roteiro por módulo; curadoria específica complementar ainda pendente."
-  }
+  },
+  "visualRevision": "hazid-visual-02",
+  "uniqueStudyVisuals": 150,
+  "studyDiagrams": 140,
+  "photographs": 11,
+  "imageManifest": "assets/creditos-imagens.json"
 }
