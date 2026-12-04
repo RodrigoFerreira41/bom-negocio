@@ -24,3 +24,12 @@ Exemplos são autorais e fictícios. Não reproduzem investigações de clientes
 123 testes Node aprovados, incluindo isolamento acadêmico, rubrica própria, bloqueios comerciais e revogação de certificado em reembolso simulado. Revisão visual de amostras do PDF realizada. QA de interface será registrado pelo workflow; navegador Playwright não instalado no executor local. Nenhum pagamento real, cadastro real, aprovação de instrutor ou emissão oficial foi simulado como realização de produção.
 
 Piloto acadêmico habilitado na configuração. Liberação comercial permanece bloqueada. Pendências: Revisão editorial independente, validação de 18 horas, identificação legal e assinatura do emissor, configuração financeira do Mercado Pago e teste real de ponta a ponta com contas autorizadas. Não declarar curso totalmente concluído enquanto estas etapas permanecerem abertas.
+
+
+## Recibos de publicação - 04/12/2026
+
+Commit de implementação: 5b65421008f59356922e68edf78556890c4abaa5. Publicação no Worker: Run 47332841155, concluída com sucesso. Migração aditiva 0011 confirmada pelo run 47332841116. CI: 123 testes aprovados.
+
+QA run 47332841310: Navegação até 150, desktop 1440x1000, celular 390x844, PDF baixado com 153 páginas, 150 SVG distintos, dez fotografias e persistência dos rascunhos aprovados. Sem erros JavaScript. Conferência HTTP dos arquivos públicos pelo runner permaneceu reprovada por 403, sem alteração ou contorno dos controles.
+
+Após publicação, leitor aberto no navegador público e navegação até #a150 confirmada. Endpoint availability observado: bankReady=true, assessmentAvailable=true, practiceAvailable=true, commercialReleaseApproved=false. Este recibo confirma publicação e disponibilidade técnica, sem afirmar validação oficial acadêmica, pagamento real ou revisão editorial independente.
