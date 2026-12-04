@@ -3,10 +3,11 @@ const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 export const practiceRubric=[['scope',20],['scenarios',20],['barriers',20],['priorities',20],['recommendations',20]];
 export const ishikawaPracticeRubric=[['problem',20],['diagram',20],['hypotheses',20],['verification',20],['actions',20]];
 export const porquesPracticeRubric=[['event',20],['chain',20],['evidence',20],['branches',20],['actions',20]];
+export const eightdPracticeRubric=[['problem',20],['containment',20],['causes',20],['actions',20],['prevention',20]];
 export function gradeThematicPractice(rubric,critical,courseId='qsms-004'){
  if(!rubric||typeof critical!=='boolean')fail(400,'Rubrica e indicação de falha crítica obrigatórias.');
  let grade=0;
- for(const [key,max] of (courseId==='qsms-006'?porquesPracticeRubric:courseId==='qsms-005'?ishikawaPracticeRubric:practiceRubric)){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios desta edição.');grade+=item.score;}
+ for(const [key,max] of (courseId==='qsms-007'?eightdPracticeRubric:courseId==='qsms-006'?porquesPracticeRubric:courseId==='qsms-005'?ishikawaPracticeRubric:practiceRubric)){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios desta edição.');grade+=item.score;}
  return critical?Math.min(grade,69):grade;
 }
 export async function thematicPractice(request,env,user,id,edition,action,rate,authorize){

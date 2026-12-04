@@ -1,0 +1,30 @@
+{
+  "policy": "youtube-complementary-only",
+  "generatedVideosRequired": false,
+  "verifiedMetadataDate": "2026-12-04",
+  "playbackValidation": "Origem e metadados verificados; reprodução e legendas dependem do YouTube.",
+  "items": [
+    {
+      "id": "vgPLsKqAZQc",
+      "title": "What Is 8D Problem Solving?",
+      "author": "Gemba Academy",
+      "language": "Inglês",
+      "year": 2024,
+      "modules": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "purpose": "Visão geral complementar das disciplinas e da preparação D0.",
+      "source": "https://www.youtube.com/watch?v=vgPLsKqAZQc",
+      "limit": "Vídeo introdutório público. Não exige contratar o curso externo nem substitui o conteúdo autoral, as atividades ou a avaliação."
+    }
+  ]
+}

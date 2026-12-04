@@ -100,6 +100,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-007",
+    "hours": 8,
+    "readerUrl": "/academia/cursos/qsms-007/previa/leitor/",
+    "academicStatus": "pilot-configured",
     "title": "8D",
     "scheduledDate": "2026-12-08",
     "scheduledAt": "2026-12-08T08:00:00-03:00",

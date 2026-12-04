@@ -176,7 +176,7 @@ export async function academyAPI(request,env,user,rate){
     const id=path.slice('/certificates/'.length).replace(/\.pdf$/,'');const row=await stmt(env,'SELECT * FROM academy_certificates WHERE id=? AND user_id=?',id,user.id).first();if(!row||row.revoked_at)fail(404,'Certificado não disponível.');
     const origin=env.ACADEMY_PUBLIC_ORIGIN;if(!/^https:\/\/(www\.)?bomnegocioia\.com\.br$/.test(origin||''))fail(503,'Origem de verificação não configurada.');
     const s=JSON.parse(row.snapshot_json.startsWith('sealed:')?await unseal(env,row.snapshot_json.slice(7)):row.snapshot_json),pdf=certificatePDF(s,origin+'/academia/verificar.html?codigo='+row.code);
-    return new Response(pdf,{headers:secureHeaders(new Headers({'Content-Type':'application/pdf','Content-Disposition':'attachment; filename="'+(row.course_id==='qsms-006'?'certificado-porques':row.course_id==='qsms-005'?'certificado-ishikawa':row.course_id==='qsms-004'?'certificado-hazid':'certificado-sgi')+'.pdf"'}),true)});
+    return new Response(pdf,{headers:secureHeaders(new Headers({'Content-Type':'application/pdf','Content-Disposition':'attachment; filename="'+(row.course_id==='qsms-007'?'certificado-8d':row.course_id==='qsms-006'?'certificado-porques':row.course_id==='qsms-005'?'certificado-ishikawa':row.course_id==='qsms-004'?'certificado-hazid':'certificado-sgi')+'.pdf"'}),true)});
   }
   await enrollment(env,user);
   if(path==='/dashboard'&&method==='GET')return json({...await learningState(env,user),eligibility:await eligibility(env,user)});
