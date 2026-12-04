@@ -1,0 +1,28 @@
+name: Preparar bancos restritos de processos e fluxogramas
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/process-courses-private-bank.yml, scripts/academy/provision-mapa-processos-bank.mjs, scripts/academy/provision-fluxograma-bank.mjs]
+permissions:
+  contents: read
+concurrency:
+  group: bom-negocio-worker-publication
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Preparar chave sem divulgar respostas ou credenciais
+        run: |
+          node scripts/academy/provision-mapa-processos-bank.mjs
+          node scripts/academy/provision-fluxograma-bank.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
