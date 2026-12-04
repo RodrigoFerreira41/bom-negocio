@@ -18,4 +18,13 @@ Vídeo complementar público do YouTube: What Is 8D Problem Solving?, Gemba Acad
 
 128 testes automatizados aprovados, incluindo os cursos anteriores e cinco testes específicos 8D. Revisão visual de amostras, 153 páginas e fotos incorporadas nos 150 estudos verificados. Automação de interface confirma navegação, rascunhos e download; verificação pública pode registrar o bloqueio HTTP 403 já observado em outros cursos, sem contornar proteções.
 
-Estado: Piloto em implantação, não curso comercial concluído. Pendências: Revisão substantiva independente, validação do percurso de 8h, contas autorizadas com envio/correção real, identificação legal/emissor, configuração e validação real do Mercado Pago e emissão de certificado. Testes simulados não representam pagamentos ou emissão reais.
+Estado: Piloto publicado, não curso comercial concluído. Pendências: Revisão substantiva independente, validação do percurso de 8h, contas autorizadas com envio/correção real, identificação legal/emissor, configuração e validação real do Mercado Pago e emissão de certificado. Testes simulados não representam pagamentos ou emissão reais.
+
+
+## Recibos - 04/12/2026
+
+Commit de implementação: b72fc26b9247115705cd92b521c3749d8b7a3e08. Publicação no Worker confirmada: Run 47341486688, sucesso. Migração 0012 confirmada pelo run 47341486795. Chave exclusiva provisionada pelo run 47340835968. Nenhum segredo privado ou gabarito legível foi publicado.
+
+QA run 47341486621: PDF 153 páginas, imagens offshore nas 150 páginas de estudo, 150 diagramas distintos, 150 inserções fotográficas no HTML, navegação até 150, rascunhos persistidos e download verificados; celular 390x844 e desktop 1440x1000 sem erros JavaScript. A etapa integral permanece reprovada porque o runner recebeu HTTP 403 na conferência pública dos arquivos. Não foi contornado o controle.
+
+Leitor aberto no navegador público após implantação, imagens e legendas observadas e navegação até #a150 confirmada. Endpoint availability observado: bankReady=true, assessmentAvailable=true, practiceAvailable=true, commercialReleaseApproved=false. Disponibilidade técnica não substitui revisão editorial nem execução acadêmica real com contas autorizadas.
