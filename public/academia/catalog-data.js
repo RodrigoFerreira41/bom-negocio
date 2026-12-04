@@ -120,6 +120,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-008",
+    "readerURL": "/academia/cursos/qsms-008/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-008/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Árvore de Causas",
     "scheduledDate": "2026-12-09",
