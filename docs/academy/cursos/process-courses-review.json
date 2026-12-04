@@ -1,0 +1,35 @@
+{
+  "referenceDate": "2026-12-04",
+  "scope": "Revisão técnica e estrutural pelo produtor, não revisão pedagógica independente",
+  "automatedTests": 136,
+  "realStudentAccountsTested": false,
+  "realPaymentTested": false,
+  "courses": [
+    {
+      "id": "qsms-009",
+      "edition": "mapa-processos-2026-01",
+      "pdfPages": 153,
+      "studyPages": 150,
+      "uniqueStudyPhotos": 10,
+      "uniqueDiagrams": 150,
+      "sourceCases": 30,
+      "pdfSHA256": "5a04629f05ad5ee393143b2b332914fd4ba58199600548323fa2feb08d8bc404",
+      "editorialIndependentAcceptance": "pending",
+      "substantivePageAcceptance": "pending",
+      "hoursDistributionValidation": "pending"
+    },
+    {
+      "id": "qsms-010",
+      "edition": "fluxograma-2026-01",
+      "pdfPages": 153,
+      "studyPages": 150,
+      "uniqueStudyPhotos": 10,
+      "uniqueDiagrams": 150,
+      "sourceCases": 30,
+      "pdfSHA256": "e846909fec1b2e2885082bafebf70589e479f0532e221e575a97d3e00ca8bada",
+      "editorialIndependentAcceptance": "pending",
+      "substantivePageAcceptance": "pending",
+      "hoursDistributionValidation": "pending"
+    }
+  ]
+}

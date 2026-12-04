@@ -1,0 +1,82 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-009",
+  "edition": "mapa-processos-2026-01",
+  "title": "Mapa de Processos",
+  "hours": 8,
+  "modality": "On-line",
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "fields": [
+    "studentName",
+    "cpf-private-only",
+    "completionDate",
+    "verificationCode",
+    "qrCode"
+  ],
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Processos, resultados e fronteiras",
+      "objective": "Delimitar uma transformação e seus destinatários."
+    },
+    {
+      "id": 2,
+      "title": "Arquitetura e interação entre processos",
+      "objective": "Construir uma visão integrada sem copiar o organograma."
+    },
+    {
+      "id": 3,
+      "title": "SIPOC e requisitos das interfaces",
+      "objective": "Definir fornecedores, entradas, transformação, saídas e clientes."
+    },
+    {
+      "id": 4,
+      "title": "Fluxograma e decisões verificáveis",
+      "objective": "Representar sequência, bifurcações e retornos."
+    },
+    {
+      "id": 5,
+      "title": "Raias, papéis e transferências",
+      "objective": "Identificar quem executa e quem recebe cada entrega."
+    },
+    {
+      "id": 6,
+      "title": "Recursos, controles e evidências QSMS",
+      "objective": "Relacionar o fluxo a condições de execução e rastreabilidade."
+    },
+    {
+      "id": 7,
+      "title": "Medição, espera e retrabalho",
+      "objective": "Calcular indicadores coerentes com a fronteira do processo."
+    },
+    {
+      "id": 8,
+      "title": "Estado atual e oportunidades de melhoria",
+      "objective": "Representar o trabalho observado e priorizar propostas."
+    },
+    {
+      "id": 9,
+      "title": "Governança, revisão e implantação",
+      "objective": "Manter versões e verificar o efeito das mudanças."
+    },
+    {
+      "id": 10,
+      "title": "Oficina de mobilização offshore",
+      "objective": "Entregar um mapa integrado com critérios e indicadores."
+    }
+  ],
+  "maximumPages": 2,
+  "publicVerificationExcludes": [
+    "cpf",
+    "email"
+  ],
+  "issuanceEnabled": false,
+  "pending": [
+    "editorial-final-acceptance",
+    "academic-official-completion",
+    "mercadopago-integration",
+    "financial-validation"
+  ]
+}

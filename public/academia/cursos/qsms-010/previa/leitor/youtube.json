@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "vBtGO9pXfrQ",
+      "title": "Flowchart tutorial",
+      "author": "Lucid Software",
+      "year": "Não confirmado",
+      "language": "Inglês",
+      "modules": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
+      ],
+      "purpose": "Introdução à construção e revisão de fluxogramas. Nos módulos de teste e governança, usar como apoio à legibilidade e aos caminhos; não substitui critérios específicos.",
+      "url": "https://www.youtube.com/watch?v=vBtGO9pXfrQ",
+      "limit": "Título e vínculo temático consultados em 04/12/2026. Ano, legendas, reprodução integral e incorporação não confirmados. Conteúdo de terceiros; não exige contratar a ferramenta apresentada."
+    },
+    {
+      "id": "llRcKfSa3N0",
+      "title": "Swimlane diagram tutorial: How to build your own with Lucidchart",
+      "author": "Lucidchart",
+      "year": "Não confirmado",
+      "language": "Inglês",
+      "modules": [
+        6
+      ],
+      "purpose": "Apoio ao uso de raias e transferências entre papéis.",
+      "url": "https://www.youtube.com/watch?v=llRcKfSa3N0",
+      "limit": "Título e vínculo temático consultados em 04/12/2026. Ano, legendas, reprodução integral e incorporação não confirmados. Conteúdo de terceiros; não exige contratar a ferramenta apresentada."
+    }
+  ],
+  "coverageReview": "Proposta de cobertura temática; revisão audiovisual integral pendente."
+}

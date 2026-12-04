@@ -1,3 +1,5 @@
+import processmapEnvelope from './processmap-bank.encrypted.js';
+import flowchartEnvelope from './flowchart-bank.encrypted.js';
 import eightdEnvelope from './eightd-bank.encrypted.js';
 import {eightd} from './eightd-config.js';
 import porquesEnvelope from './porques-bank.encrypted.js';
@@ -11,6 +13,8 @@ import {thematicPractice} from './thematic-practice.js';
 import {fail,readJSON,now,secureHeaders} from '../security.js';
 
 const editions={
+  'qsms-009':{edition:'mapa-processos-2026-01',prefix:'ACADEMY_PROCESSMAP',rate:'processmap'},
+  'qsms-010':{edition:'fluxograma-2026-01',prefix:'ACADEMY_FLOWCHART',rate:'flowchart'},
   'qsms-003':{edition:'hazop-2026-01',prefix:'ACADEMY_HAZOP',rate:'hazop'},
   'qsms-004':{edition:'hazid-2026-01',prefix:'ACADEMY_HAZID',rate:'hazid'},
   'qsms-005':{edition:'ishikawa-fundamentos-2026-01',prefix:'ACADEMY_ISHIKAWA',rate:'ishikawa'},
@@ -23,7 +27,7 @@ const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 
 async function privateBank(env,config){
   try{
-    const bank=JSON.parse(env[config.prefix+'_BANK']||'null')||(config.prefix==='ACADEMY_HAZID'?await loadEncryptedBank(env,hazidEnvelope):config.prefix==='ACADEMY_ISHIKAWA'?await loadEncryptedBank(env,ishikawaEnvelope,'ACADEMY_ISHIKAWA_BANK_PRIVATE_KEY','qsms-005:ishikawa-fundamentos-2026-01'):config.prefix==='ACADEMY_PORQUES'?await loadEncryptedBank(env,porquesEnvelope,'ACADEMY_PORQUES_BANK_PRIVATE_KEY','qsms-006:porques-2026-01'):config.prefix==='ACADEMY_EIGHTD'?await loadEncryptedBank(env,eightdEnvelope,'ACADEMY_EIGHTD_BANK_PRIVATE_KEY','qsms-007:8d-2026-01'):null);
+    const bank=JSON.parse(env[config.prefix+'_BANK']||'null')||(config.prefix==='ACADEMY_PROCESSMAP'?await loadEncryptedBank(env,processmapEnvelope,'ACADEMY_PROCESSMAP_BANK_PRIVATE_KEY','qsms-009:mapa-processos-2026-01'):config.prefix==='ACADEMY_FLOWCHART'?await loadEncryptedBank(env,flowchartEnvelope,'ACADEMY_FLOWCHART_BANK_PRIVATE_KEY','qsms-010:fluxograma-2026-01'):config.prefix==='ACADEMY_HAZID'?await loadEncryptedBank(env,hazidEnvelope):config.prefix==='ACADEMY_ISHIKAWA'?await loadEncryptedBank(env,ishikawaEnvelope,'ACADEMY_ISHIKAWA_BANK_PRIVATE_KEY','qsms-005:ishikawa-fundamentos-2026-01'):config.prefix==='ACADEMY_PORQUES'?await loadEncryptedBank(env,porquesEnvelope,'ACADEMY_PORQUES_BANK_PRIVATE_KEY','qsms-006:porques-2026-01'):config.prefix==='ACADEMY_EIGHTD'?await loadEncryptedBank(env,eightdEnvelope,'ACADEMY_EIGHTD_BANK_PRIVATE_KEY','qsms-007:8d-2026-01'):null);
     if(Array.isArray(bank)&&bank.length===10&&bank.every(m=>Array.isArray(m)&&m.length===5&&m.every(q=>
       typeof q?.prompt==='string'&&q.prompt.length>0&&Array.isArray(q.options)&&q.options.length===3
       &&q.options.every(x=>typeof x==='string'&&x.length>0)&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3)))return bank;
@@ -49,6 +53,18 @@ export async function thematicAPI(request,env,user,rate,authorize){
   if(['practice','review-practice'].includes(action)){
     if(env[config.prefix+'_PRACTICE_ENABLED']!=='true')fail(404,'Prática oficial ainda indisponível.');
     return json(await thematicPractice(request,env,user,id,version,action,rate,authorize));
+  }
+  if(['qsms-009','qsms-010'].includes(id)&&['eligibility','checkout','certificate'].includes(action)){
+    if(action!=='eligibility'||request.method!=='GET')fail(503,'Emissão e pagamento pendentes de integração e validação financeira.');
+    const enrolled=Boolean(await sql(env,'SELECT enrolled_at FROM academy_thematic_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,id,version).first());
+    const read=await sql(env,'SELECT COUNT(*) AS total FROM academy_thematic_pages WHERE user_id=? AND course_id=? AND edition=?',user.id,id,version).first();
+    const rows=(await sql(env,'SELECT module,MAX(grade) AS grade FROM academy_thematic_attempts WHERE user_id=? AND course_id=? AND edition=? GROUP BY module',user.id,id,version).all()).results;
+    const average=rows.length===10?rows.reduce((sum,row)=>sum+row.grade,0)/10:null;
+    const practice=await sql(env,'SELECT grade,critical_failure,reviewed_at FROM academy_thematic_practices WHERE user_id=? AND course_id=? AND edition=? ORDER BY created_at DESC,id DESC LIMIT 1',user.id,id,version).first();
+    const reasons=[];if(!enrolled)reasons.push('Matrícula pendente.');if(read.total!==150)reasons.push('Leituras pendentes.');if(average===null||average<7)reasons.push('Aprovação teórica pendente.');if(!practice?.reviewed_at||practice.grade===null||practice.grade<70||practice.critical_failure)reasons.push('Aprovação prática pendente.');
+    const academicEligible=reasons.length===0;
+    reasons.push('Certificado pendente de revisão final da edição, integração e validação do Mercado Pago.');
+    return json({academicEligible,checkoutAvailable:false,certificateEligible:false,reasons,theoryAverage:average,practiceGrade:practice?.grade??null,hasPaymentRight:false});
   }
   if(['qsms-004','qsms-005','qsms-006','qsms-007'].includes(id)&&['eligibility','checkout','certificate'].includes(action)){
     const course=id==='qsms-007'?eightd:id==='qsms-006'?porques:id==='qsms-005'?ishikawa:undefined,requiredSchema=id==='qsms-007'?'0012_eightd_commerce':id==='qsms-006'?'0011_porques_commerce':id==='qsms-005'?'0010_ishikawa_commerce':'0009_thematic_commerce';

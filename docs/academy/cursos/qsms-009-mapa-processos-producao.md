@@ -25,3 +25,13 @@ Commit publicado: da15b74c3ae93b06cde330358b4e64a268912905. Implantação 473791
 QA 47379169127: PDF 153 páginas, dez fotos e 150 diagramas; testes de navegação, download, retomada de rascunhos, oficina, celular 390x844 e desktop 1440x1000 aprovados, sem erros JavaScript. Job global reprovado na conferência externa dos ativos por HTTP 403; não declarar aprovação integral.
 
 Navegador público após implantação: Leitor aberto, dez fotos distintas e 150 diagramas carregados sem imagem quebrada; navegação até o estudo 150 confirmada. URL verificada: https://www.bomnegocioia.com.br/academia/cursos/qsms-009/previa/leitor/#a150. Estado: Prévia publicada, sem liberação acadêmica ou financeira.
+
+## Pendências técnicas tratadas - 04/12/2026
+
+Banco de 50 questões, cinco por módulo, preparado e salvo de forma restrita ao proprietário; no repositório somente envelope cifrado com contexto e chave privada exclusivos. Prova e notas integradas ao servidor, condicionadas à leitura; prática com rubrica própria de escopo, interfaces, fluxo, medidas e melhoria. Correção disponível a instrutor/administrador autorizado e protegida contra autoavaliação. Novo estado: Piloto acadêmico configurado, sujeito à verificação pública de disponibilidade.
+
+136 testes automatizados aprovados, incluindo oito novos cenários para os cursos 009/010: Duas contas fictícias isoladas, prova antes/depois da leitura, edição inválida, rubrica por curso, bloqueio de autoavaliação, conclusão acadêmica e bloqueio financeiro. Não foram criadas ou avaliadas contas reais de alunos. Especificação do certificado preparada com título completo e nome informado pelo proprietário: Rodrigo Santos Ferreira, emissor e signatário. Não há certificado emitido.
+
+Revisão técnica/estrutural dos 150 estudos registrada em process-courses-review.json; não equivale a aceite pedagógico independente de 150 páginas substantivas. Permanecem pendentes o aceite substantivo, a validação do percurso de 8h e a revisão audiovisual integral. O proprietário confirmou Mercado Pago não configurado; cobrança e emissão real seguem bloqueadas. Preparação da integração descrita em mercado-pago-configuracao-pendente.md. Não foi marcado aceite jurídico nem teste financeiro real.
+
+Reprodução da edição: build.py, finalize.py e scripts/academy/academic-reader.py, nessa ordem. O último passo conecta os controles do piloto ao servidor sem liberar certificado.

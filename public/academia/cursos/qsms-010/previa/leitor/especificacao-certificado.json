@@ -1,0 +1,82 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-010",
+  "edition": "fluxograma-2026-01",
+  "title": "Fluxograma",
+  "hours": 8,
+  "modality": "On-line",
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "fields": [
+    "studentName",
+    "cpf-private-only",
+    "completionDate",
+    "verificationCode",
+    "qrCode"
+  ],
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Finalidade, escopo e nível do fluxo",
+      "objective": "Definir pergunta, início e término do desenho."
+    },
+    {
+      "id": 2,
+      "title": "Símbolos e legenda",
+      "objective": "Usar formas com significado explícito e consistente."
+    },
+    {
+      "id": 3,
+      "title": "Sequência e conectores",
+      "objective": "Representar passagens sem saltos e cruzamentos ambíguos."
+    },
+    {
+      "id": 4,
+      "title": "Decisões, critérios e caminhos",
+      "objective": "Definir perguntas e saídas verificáveis."
+    },
+    {
+      "id": 5,
+      "title": "Retornos, exceções e encerramentos",
+      "objective": "Tratar devolução, cancelamento e falha com rastreabilidade."
+    },
+    {
+      "id": 6,
+      "title": "Raias, papéis e interfaces",
+      "objective": "Organizar responsabilidades sem atribuir alçadas indevidas."
+    },
+    {
+      "id": 7,
+      "title": "Registros, controles e segurança da informação",
+      "objective": "Relacionar etapas a critérios e evidências adequados."
+    },
+    {
+      "id": 8,
+      "title": "Verificação por cenários e evidências",
+      "objective": "Testar cobertura dos caminhos e registrar limitações."
+    },
+    {
+      "id": 9,
+      "title": "Melhoria, medição e controle de versões",
+      "objective": "Redesenhar o fluxo com critérios de aceite e acompanhamento."
+    },
+    {
+      "id": 10,
+      "title": "Oficina de fluxo documental offshore",
+      "objective": "Entregar fluxo com critérios, exceções e testes."
+    }
+  ],
+  "maximumPages": 2,
+  "publicVerificationExcludes": [
+    "cpf",
+    "email"
+  ],
+  "issuanceEnabled": false,
+  "pending": [
+    "editorial-final-acceptance",
+    "academic-official-completion",
+    "mercadopago-integration",
+    "financial-validation"
+  ]
+}

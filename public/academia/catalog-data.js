@@ -137,7 +137,7 @@ export const scheduledCourses = [
     "id": "qsms-009",
     "readerURL": "/academia/cursos/qsms-009/previa/leitor/",
     "readerUrl": "/academia/cursos/qsms-009/previa/leitor/",
-    "academicStatus": "reading-preview",
+    "academicStatus": "pilot-configured",
     "hours": 8,
     "title": "Mapa de Processos",
     "scheduledDate": "2026-12-10",
@@ -150,6 +150,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-010",
+    "readerURL": "/academia/cursos/qsms-010/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-010/previa/leitor/",
+    "academicStatus": "pilot-configured",
     "hours": 8,
     "title": "Fluxograma",
     "scheduledDate": "2026-12-11",

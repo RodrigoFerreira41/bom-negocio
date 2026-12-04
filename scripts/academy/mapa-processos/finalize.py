@@ -48,7 +48,7 @@ p=R/'public/academia/catalog-data.js';s=p.read_text();a=s.index('"id": "qsms-009
 if '"readerURL"' not in block:block=block.replace('"id": "qsms-009",','"id": "qsms-009",\n    "readerURL": "/academia/cursos/qsms-009/previa/leitor/",\n    "readerUrl": "/academia/cursos/qsms-009/previa/leitor/",\n    "academicStatus": "reading-preview",')
 s=s[:a]+block+s[b:];p.write_text(s)
 # Build all third-party players only on the student's explicit click.
-s=(O/'index.html').read_text();a=s.index('<section class="callout"><h2>Vídeo complementar');b=s.index('</section>',a)+10
+s=(O/'index.html').read_text();a=re.search(r'<section class="callout"><h2>Vídeos? complementar(?:es)?',s).start();b=s.index('</section>',a)+10
 section='<section class="callout"><h2>Vídeos complementares do YouTube</h2><p>Conteúdo de terceiros, opcional. Reprodução, anúncios e legendas dependem do YouTube. Não é necessário contratar as ferramentas apresentadas. Revisão audiovisual integral e incorporação ainda pendentes.</p>'
 for i,v in enumerate(videos):
  section+='<div><h3>'+v['title']+'</h3><p>'+v['author']+' - '+v['language']+' - Módulos '+', '.join(map(str,v['modules']))+'. '+v['purpose']+'</p><button id="'+('load-video' if i==0 else 'load-video-'+str(i))+'" type="button">Carregar player do YouTube</button><div id="'+('video' if i==0 else 'video-'+str(i))+'"></div><p><a target="_blank" rel="noopener" href="'+v['url']+'">Assistir no YouTube</a></p></div>'
