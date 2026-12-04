@@ -35,3 +35,9 @@ Reutilizar o acervo autorizado conforme o tema. Manter padrão visual, EPIs e le
 ## Continuidade
 
 Enquanto as dependências não forem atendidas, o piloto acadêmico pode funcionar, mas pagamento e emissão comercial devem permanecer bloqueados. Publicação de código não equivale à validação de transações reais.
+
+## Comprovação após implantação
+
+Commit eb68eab4d2b2827dba2340a38b3b9008b3360626. Publicação concluída com sucesso na execução 47317071624. Validação geral 47317071625 e migração/verificação operacional 47317071698 concluídas com sucesso.
+
+O navegador real confirmou no domínio público: bankReady=true, assessmentAvailable=true e practiceAvailable=true. Liberação comercial permanece falsa. O botão Concluir sem autenticação retorna Entre na sua conta, sem emitir documento ou concluir curso. Leitor preservado no estudo 150. Testes com alunos/instrutor reais e transações continuam pendentes; os 113 testes são automatizados.

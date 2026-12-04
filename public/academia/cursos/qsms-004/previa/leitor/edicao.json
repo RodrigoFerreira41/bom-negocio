@@ -1,7 +1,7 @@
 {
   "id": "qsms-004",
   "edition": "hazid-2026-01",
-  "status": "reading-preview",
+  "status": "academic-pilot",
   "originalScheduledDate": "2026-12-05",
   "referenceDate": "2026-12-03",
   "hoursProposed": 20,
@@ -11,9 +11,9 @@
   "pdfPhysicalPages": 154,
   "cases": 30,
   "officialQuestionsPrepared": 50,
-  "enrollmentEnabled": false,
-  "assessmentEnabled": false,
-  "practiceOfficialEnabled": false,
+  "enrollmentEnabled": true,
+  "assessmentEnabled": true,
+  "practiceOfficialEnabled": true,
   "certificateEnabled": false,
   "certificateOptionalFeeCents": 3000,
   "paymentsEnabled": false,
@@ -34,5 +34,7 @@
   "officialBankDelivery": "RSA-OAEP-256+A256GCM encrypted; Worker private key",
   "paymentsImplementation": "thematic optional certificate, separate R$30 order and signed webhook",
   "commercialReleaseApproved": false,
-  "videoNarrationStatus": "provider monthly voice allowance exhausted; no audio produced"
+  "videoNarrationStatus": "provider monthly voice allowance exhausted; no audio produced",
+  "productionAcademicAvailabilityConfirmed": "2026-12-04",
+  "deploymentCommit": "eb68eab4d2b2827dba2340a38b3b9008b3360626"
 }
