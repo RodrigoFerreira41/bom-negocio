@@ -29,5 +29,10 @@
   "uniqueStudyVisuals": 150,
   "studyDiagrams": 140,
   "photographs": 11,
-  "imageManifest": "assets/creditos-imagens.json"
+  "imageManifest": "assets/creditos-imagens.json",
+  "academicImplementation": "enrollment-exams-practice-completion",
+  "officialBankDelivery": "RSA-OAEP-256+A256GCM encrypted; Worker private key",
+  "paymentsImplementation": "thematic optional certificate, separate R$30 order and signed webhook",
+  "commercialReleaseApproved": false,
+  "videoNarrationStatus": "provider monthly voice allowance exhausted; no audio produced"
 }

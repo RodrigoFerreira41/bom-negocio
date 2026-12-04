@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 4. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Liberação em conexão de transferência: Construir o cenário
+
+Construir cenários de liberação, ignição, escalada e falha de isolamento e encaminhar aprofundamentos técnicos.
+
+O sistema fictício Delta transfere líquido inflamável de um recipiente para um tanque. A mangueira e a conexão estão no convés; há passagem adjacente e ponto de drenagem. A oficina não dispõe de vazão nem composição confirmadas.
+
+Uma perda de contenção pode ocorrer na conexão durante transferência e produzir poça ou dispersão. Ignição exige fonte e condições compatíveis; não é consequência inevitável de toda liberação. Pessoas podem sofrer contato, inalação ou efeitos térmicos, e o líquido pode alcançar drenagem. Separe esses caminhos e registre quais dados controlam extensão, duração e receptores.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Pressão aprisionada em intervenção: Construir o cenário
+
+Construir cenários de liberação, ignição, escalada e falha de isolamento e encaminhar aprofundamentos técnicos.
+
+No módulo fictício Prisma, uma linha será aberta para manutenção. O desenho indica uma válvula de retenção e um trecho sem ponto de drenagem claramente identificado. A equipe afirma que a bomba desligada elimina a energia.
+
+Desligar a bomba remove uma fonte ativa, mas não demonstra ausência de energia retida. Pressão pode permanecer em trecho bloqueado ou ser alimentada por conexão não considerada. O evento é liberação durante abertura, com possíveis efeitos sobre pessoas e equipamentos. O cenário deve relacionar fronteira de isolamento, estado da linha e intervenção, sem ensinar uma sequência operacional genérica.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Escalada entre módulos: Construir o cenário
+
+Construir cenários de liberação, ignição, escalada e falha de isolamento e encaminhar aprofundamentos técnicos.
+
+O FPSO fictício Atlas tem armazenamento de materiais próximo a equipamento de processo. A revisão de arranjo não demonstra resistência ao fogo dos elementos próximos nem efeito sobre rota de fuga. Há um detector indicado no desenho.
+
+Um cenário inicial pode afetar sistemas adjacentes e ampliar consequências. A escalada pode envolver exposição térmica, dano a suportes ou perda de acesso, dependendo das condições. Diferencie evento inicial e falha secundária. A presença de detector não impede, por si só, propagação. O estudo deve perguntar como o arranjo altera caminhos de dano e funções necessárias à resposta.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

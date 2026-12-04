@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 1. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+O convés não é uma lista de equipamentos: Construir o cenário
+
+Distinguir perigo, evento, consequência e risco, escolher o alcance da técnica e reconhecer limites de uma análise preliminar.
+
+A unidade fictícia Horizonte planeja instalar um abrigo de ferramentas junto a uma passagem. O croqui A mantém a passagem no raio de movimentação de materiais. O croqui B reduz esse cruzamento, mas aproxima a circulação da porta da oficina. Não existe desenho executivo aprovado.
+
+O objeto suspenso constitui a fonte de energia, sua queda representa um evento e atingir uma pessoa é uma consequência. A localização do abrigo modifica quem pode estar exposto. Descrever apenas “guindaste” não identifica a trajetória do dano. O cenário deve mencionar recebimento de materiais, passagem ocupada e perda de sustentação. HAZID compara alternativas e aponta estudos necessários, sem dimensionar o guindaste.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Uma tarefa, duas perguntas: Construir o cenário
+
+Distinguir perigo, evento, consequência e risco, escolher o alcance da técnica e reconhecer limites de uma análise preliminar.
+
+Na base fictícia Enseada, uma bomba será transferida para outro galpão. A equipe quer usar o HAZID do novo arranjo como autorização para içamento. O estudo de projeto ainda não inclui acessórios nem condições da tarefa de movimentação.
+
+O HAZID pode reconhecer proximidade de pessoas, interferência entre rotas e energia de cargas. A análise da tarefa precisa detalhar a execução conforme procedimentos e competências aplicáveis. HAZOP, por sua vez, examina desvios da intenção de um sistema definido. As ferramentas se complementam. Não há equivalência automática entre um levantamento preliminar, uma análise detalhada de processo e uma autorização operacional.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Ausência de acidente não demonstra ausência de perigo: Construir o cenário
+
+Distinguir perigo, evento, consequência e risco, escolher o alcance da técnica e reconhecer limites de uma análise preliminar.
+
+A plataforma fictícia Boreal registra três anos sem ocorrência com afastamento. Uma equipe sugere excluir da oficina o trecho de transferência de químicos, embora existam relatos de gotejamento sem lesão. O inventário químico está em revisão.
+
+O histórico sem afastamento informa um resultado observado, não a inexistência de fontes de dano. Um gotejamento pode representar perda de contenção com exposição possível. A gravidade depende das propriedades do produto, quantidade, via de contato e contexto. Não atribua automaticamente o pior resultado nem descarte o cenário porque ninguém se lesionou. Construa a hipótese com limites explícitos.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 5. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Carga suspensa e passagem compartilhada: Construir o cenário
+
+Examinar cargas, interfaces com embarcações e transferências de pessoas, considerando exposição e condições externas.
+
+No convés fictício Vento Sul, a área de recebimento fica entre oficina e almoxarifado. A ronda de inspeção pode cruzar o trajeto da carga. O plano de circulação ainda utiliza a configuração anterior do convés.
+
+A energia potencial da carga e o movimento formam fontes de dano. Queda, oscilação e colisão representam eventos diferentes. A pessoa exposta pode ser alguém que apenas cruza a área, sem fazer parte da movimentação. Relacione trajeto e estado operacional para não limitar o cenário aos integrantes da equipe de carga. O HAZID identifica o conflito espacial e organizacional.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Interface com embarcação de apoio: Construir o cenário
+
+Examinar cargas, interfaces com embarcações e transferências de pessoas, considerando exposição e condições externas.
+
+A unidade fictícia Estrela receberá materiais de uma embarcação. O estudo de convés não considerou a interação entre posição relativa, movimento, comunicação e possível interrupção da operação. Os procedimentos dos dois lados têm revisões diferentes.
+
+Uma interface marítima combina sistemas que podem ser adequados isoladamente e incompatíveis em conjunto. Movimento relativo, perda de comunicação ou mudança de condição podem alterar exposição e capacidade de resposta. O HAZID precisa incluir responsabilidades de ambos os lados e estados de interrupção. Não presume que o procedimento da plataforma controle sozinho as condições da embarcação.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Transferência de pessoas e acessibilidade: Construir o cenário
+
+Examinar cargas, interfaces com embarcações e transferências de pessoas, considerando exposição e condições externas.
+
+A plataforma fictícia Mar Claro avalia nova posição de acesso. A rota proposta apresenta mudança de nível e cruza área de espera de materiais. O estudo não inclui pessoa com mobilidade temporariamente reduzida nem cenário de evacuação.
+
+A análise deve considerar usuários e estados diferentes da circulação usual. Mudança de nível, congestionamento e interface com materiais podem modificar possibilidade de queda, atraso ou dificuldade de acesso. Uma pessoa com limitação temporária não pode ser presumida apta a usar qualquer rota. HAZID identifica requisitos e encaminha avaliação, sem estabelecer aptidão médica ou técnica de transferência.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

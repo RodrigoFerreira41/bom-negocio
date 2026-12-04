@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 7. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Prevenção, mitigação e recuperação: Construir o cenário
+
+Distinguir prevenção e mitigação, examinar dependências e classificar cenários com critérios didáticos explícitos.
+
+No sistema fictício Rubi, foram listados inspeção de conexão, detecção de vazamento, contenção e plano de emergência como “quatro prevenções”. Não há descrição das funções nem de como cada medida atua.
+
+Prevenção reduz possibilidade do evento; mitigação reduz consequências após sua ocorrência; recuperação procura restabelecer condições e limitar efeitos posteriores. A fronteira depende do evento definido. Detecção pode participar de prevenção de escalada, mas ocorre após uma liberação já iniciada. Definir o evento central evita atribuir a todas as medidas a mesma função ou duplo crédito indevido.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Falha comum entre barreiras: Construir o cenário
+
+Distinguir prevenção e mitigação, examinar dependências e classificar cenários com critérios didáticos explícitos.
+
+Na instalação fictícia Âmbar, dois detectores e um sistema de comunicação dependem do mesmo painel elétrico. O HAZID atribuiu crédito independente aos três recursos sem considerar perda do painel por um evento local.
+
+Independência exige examinar dependências de energia, localização, sensores, lógica, manutenção e pessoas. Recursos diferentes no desenho podem falhar por uma mesma causa. A perda do painel pode remover detecção e comunicação simultaneamente. O cenário deve explicar a condição comum e o efeito sobre resposta. Não se pode inferir independência apenas por quantidade ou nomes distintos.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Matriz didática e limites da pontuação: Construir o cenário
+
+Distinguir prevenção e mitigação, examinar dependências e classificar cenários com critérios didáticos explícitos.
+
+A oficina fictícia Jade adota, somente para exercício, probabilidade ordinal P de 1 a 3 e gravidade G de 1 a 3. O produto P×G define prioridade: 1-2 menor, 3-4 intermediária e 6-9 maior. As categorias não autorizam operação.
+
+Escalas ordinais organizam julgamento e não representam frequências ou magnitudes físicas proporcionais. P2 não significa exatamente o dobro de P1. Use definições consistentes e explique a escolha. Neste exercício, P1 significa circunstância excepcional sustentada por evidência; P2, cenário plausível com lacunas; P3, condição recorrente observada. Essas definições não são uma norma nem uma matriz corporativa.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

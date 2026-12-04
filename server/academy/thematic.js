@@ -1,3 +1,6 @@
+import {thematicEligibility,thematicCheckout,thematicCertificate} from './thematic-completion.js';
+import hazidEnvelope from './hazid-bank.encrypted.js';
+import {loadEncryptedBank} from './private-bank.js';
 import {thematicPractice} from './thematic-practice.js';
 import {fail,readJSON,now,secureHeaders} from '../security.js';
 
@@ -9,9 +12,9 @@ const pageCount=150;
 const json=data=>new Response(JSON.stringify(data),{headers:secureHeaders(new Headers({'Content-Type':'application/json'}),true)});
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 
-function privateBank(env,config){
+async function privateBank(env,config){
   try{
-    const bank=JSON.parse(env[config.prefix+'_BANK']||'null');
+    const bank=JSON.parse(env[config.prefix+'_BANK']||'null')||(config.prefix==='ACADEMY_HAZID'?await loadEncryptedBank(env,hazidEnvelope):null);
     if(Array.isArray(bank)&&bank.length===10&&bank.every(m=>Array.isArray(m)&&m.length===5&&m.every(q=>
       typeof q?.prompt==='string'&&q.prompt.length>0&&Array.isArray(q.options)&&q.options.length===3
       &&q.options.every(x=>typeof x==='string'&&x.length>0)&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3)))return bank;
@@ -24,12 +27,27 @@ export async function thematicAPI(request,env,user,rate,authorize){
   const config=editions[id];
   if(api!=='api'||academy!=='academy'||group!=='thematic'||!config||version!==config.edition||rest.length
     ||env[config.prefix+'_PILOT_ENABLED']!=='true')fail(404,'Edição acadêmica indisponível.');
+  if(action==='availability'&&request.method==='GET'){
+    await rate(env,config.rate+'-availability:'+(request.headers.get('cf-connecting-ip')||'public'),60,60);
+    const academic=Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first());
+    const bankReady=Boolean(await privateBank(env,config));
+    const practiceSchema=Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0008_thematic_practice'").first());
+    return json({courseId:id,edition:version,bankReady,assessmentAvailable:academic&&bankReady&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true',practiceAvailable:practiceSchema&&env[config.prefix+'_PRACTICE_ENABLED']==='true',commercialReleaseApproved:env[config.prefix+'_RELEASE_APPROVED']==='true'});
+  }
   if(!user)fail(401,'Entre na sua conta.');
   const schema=await sql(env,"SELECT version FROM academy_schema WHERE version='0006_thematic'").first();
   if(!schema)fail(503,'Edição acadêmica aguarda atualização do banco.');
   if(['practice','review-practice'].includes(action)){
     if(env[config.prefix+'_PRACTICE_ENABLED']!=='true')fail(404,'Prática oficial ainda indisponível.');
     return json(await thematicPractice(request,env,user,id,version,action,rate,authorize));
+  }
+  if(id==='qsms-004'&&['eligibility','checkout','certificate'].includes(action)){
+    if(!await sql(env,"SELECT version FROM academy_schema WHERE version='0009_thematic_commerce'").first())fail(503,'Conclusão HAZID aguarda atualização do banco.');
+    const state=await thematicEligibility(env,user);
+    if(action==='eligibility'&&request.method==='GET')return json(state);
+    if(request.method==='POST'&&action==='checkout'){await rate(env,'hazid-checkout:'+user.id,5,3600);return json(await thematicCheckout(request,env,user,state));}
+    if(request.method==='POST'&&action==='certificate'){await rate(env,'hazid-certificate:'+user.id,5,3600);return json(await thematicCertificate(env,user,state));}
+    fail(405,'Método indisponível.');
   }
   const profile=await sql(env,'SELECT user_id FROM user_profiles WHERE user_id=?',user.id).first();
   if(!profile)fail(403,'Complete o cadastro acadêmico com CPF para participar.');
@@ -51,13 +69,13 @@ export async function thematicAPI(request,env,user,rate,authorize){
   if(action==='state'&&method==='GET'){
     const enrolled=Boolean(await enrollment());
     const {results}=enrolled?await sql(env,'SELECT page FROM academy_thematic_pages WHERE user_id=? AND course_id=? AND edition=? ORDER BY page',user.id,id,version).all():{results:[]};
-    return json({enrolled,courseId:id,edition:version,pages:results.map(x=>x.page),pageCount,assessmentAvailable:enrolled&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true'&&Boolean(privateBank(env,config))&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first()),practiceAvailable:enrolled&&env[config.prefix+'_PRACTICE_ENABLED']==='true'&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0008_thematic_practice'").first()),certificateAvailable:false});
+    return json({enrolled,courseId:id,edition:version,pages:results.map(x=>x.page),pageCount,assessmentAvailable:enrolled&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true'&&Boolean(await privateBank(env,config))&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first()),practiceAvailable:enrolled&&env[config.prefix+'_PRACTICE_ENABLED']==='true'&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0008_thematic_practice'").first()),certificateAvailable:false});
   }
   if(['exam','results'].includes(action)&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true'){
     if(!await enrollment())fail(403,'Matricule-se nesta edição antes de realizar a avaliação.');
     const ready=await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first();
     if(!ready)fail(503,'Avaliação aguarda atualização do banco.');
-    const hazopBank=privateBank(env,config);
+    const hazopBank=await privateBank(env,config);
     if(!hazopBank)fail(503,'Banco de avaliação indisponível.');
     if(action==='results'&&method==='GET'){
       const {results}=await sql(env,'SELECT module,MAX(grade) AS grade,COUNT(*) AS attempts FROM academy_thematic_attempts WHERE user_id=? AND course_id=? AND edition=? GROUP BY module ORDER BY module',user.id,id,version).all();

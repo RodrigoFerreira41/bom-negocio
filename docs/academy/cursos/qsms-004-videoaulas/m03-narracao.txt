@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 3. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Categorias de perigos como estímulo: Construir o cenário
+
+Facilitar participação, usar categorias de perigos e registrar divergências sem converter consenso em evidência.
+
+No módulo fictício Safira, a equipe registra somente incêndio e queda. O escopo inclui armazenamento químico, drenagem, circulação e acesso de manutenção. Uma lista antiga contém perigos de uma unidade diferente.
+
+Categorias ajudam a lembrar fontes químicas, mecânicas, elétricas, ambientais, ergonômicas e organizacionais. Elas funcionam como estímulo, não como quota de linhas. Um mesmo cenário pode atravessar categorias. Copiar a lista da outra unidade pode introduzir perigos inexistentes e omitir interfaces locais. A pergunta útil relaciona fonte, estado operacional e pessoas ou receptores potencialmente atingidos.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Divergência entre operação e projeto: Construir o cenário
+
+Facilitar participação, usar categorias de perigos e registrar divergências sem converter consenso em evidência.
+
+No convés fictício Leste, projeto afirma que a passagem lateral permanece vazia durante abastecimento. Operação relata uso eventual por inspeção. Não há observação contemporânea nem registro consolidado de horários.
+
+Uma divergência é informação sobre incerteza e condições de trabalho. Votar não determina qual descrição corresponde ao uso real. Formule o cenário condicional: se a inspeção atravessar a área durante abastecimento, uma liberação poderá atingir a pessoa em passagem. O registro precisa preservar as versões, o estado considerado e a exposição possível até que a evidência permita concluir.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Registro de cenários sem duplicação: Construir o cenário
+
+Facilitar participação, usar categorias de perigos e registrar divergências sem converter consenso em evidência.
+
+Na oficina fictícia Coral, três linhas dizem “queda de carga”. Uma trata ruptura do acessório, outra trata colisão da carga e a terceira repete a primeira com palavras diferentes. Os receptores e medidas propostas variam.
+
+O título do perigo não é suficiente para decidir se linhas são duplicadas. Compare mecanismo iniciador, evento, pessoas expostas e função dos controles. Ruptura e colisão podem requerer verificações distintas. Duas descrições equivalentes da mesma ruptura podem ser consolidadas, preservando referências e recomendações. O objetivo é permitir decisões claras, sem inflar nem apagar diferenças relevantes.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 9. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Recomendação com critério de aceitação: Construir o cenário
+
+Transformar lacunas em entregas verificáveis e preservar decisão, revisão e evidência de encerramento.
+
+No relatório fictício Topázio, uma linha termina em “melhorar a segurança da rota”. A pendência foi atribuída a “todos”, sem prazo, entregável ou critério de verificação. O projeto precisa decidir sobre a posição do abrigo.
+
+Uma recomendação útil liga o cenário à entrega que reduz a incerteza ou modifica a condição. Descrever intenção não demonstra resultado. A ação pode solicitar comparar arranjos e comprovar rota fora da interface de carga, conforme critérios técnicos aplicáveis. Não presuma que treinamento resolverá um conflito espacial. O registro precisa permitir verificar o que mudou e por quê.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Relatório que permite reconstruir a decisão: Construir o cenário
+
+Transformar lacunas em entregas verificáveis e preservar decisão, revisão e evidência de encerramento.
+
+A oficina fictícia Ametista gerou uma planilha final sem participantes, referências ou versão dos desenhos. Duas recomendações foram removidas na consolidação. O relatório apresenta conclusão “risco controlado” sem explicar condições.
+
+Um relatório rastreável mostra objetivo, escopo, método, equipe, dados, premissas, cenários e decisões. A planilha é parte do conjunto, não necessariamente o estudo inteiro. A conclusão deve declarar limites e condições. Remover recomendações sem histórico impede entender o raciocínio e verificar responsabilidades. Uma conclusão genérica não substitui demonstração dos controles e tratamento de pendências.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Encerramento e verificação de eficácia: Construir o cenário
+
+Transformar lacunas em entregas verificáveis e preservar decisão, revisão e evidência de encerramento.
+
+A base fictícia Cristal comprou barreiras para separar pedestres. A recomendação foi encerrada com a nota fiscal. Durante a mudança de turno, a rota continua cruzando a área de cargas. Não há verificação da configuração instalada.
+
+Conclusão de compra, instalação e eficácia são marcos diferentes. O cenário original envolve encontro entre pessoas e carga; comprar barreiras não demonstra que esse encontro foi eliminado ou reduzido como previsto. Uma medida pode estar instalada e continuar ineficaz se a rota não serve aos usuários. A verificação deve retornar à função requerida pelo cenário.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

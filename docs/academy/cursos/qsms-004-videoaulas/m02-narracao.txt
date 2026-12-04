@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 2. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Fronteiras espaciais e temporais: Construir o cenário
+
+Definir fronteiras, equipe, documentos, premissas e critérios de suficiência para uma oficina rastreável.
+
+No FPSO fictício Aurora, a oficina será dedicada ao convés sul durante recebimento noturno. O terminal do navio de apoio e o corredor de fuga são interfaces. O processamento interno permanece fora do recorte, mas suas descargas podem afetar a área.
+
+Uma fronteira define o que será analisado e quais interações precisam ser recebidas de outros estudos. Excluir um equipamento não permite ignorar seus efeitos no recorte. A condição noturna modifica iluminação, presença de equipes e recursos. Registre estados de operação, manutenção e emergência que serão considerados. A frase “convés sul” sozinha não identifica duração, pessoas ou condição do sistema.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Documentos com revisões diferentes: Construir o cenário
+
+Definir fronteiras, equipe, documentos, premissas e critérios de suficiência para uma oficina rastreável.
+
+O arranjo do módulo fictício M-2 está na revisão C. O diagrama de processo disponível é B. A lista de substâncias não inclui um produto adicionado por modificação temporária. A oficina está marcada para o dia seguinte.
+
+Uma análise coerente depende de informações compatíveis com o objeto estudado. Revisões diferentes não são automaticamente incorretas, mas precisam ter a compatibilidade confirmada. A modificação temporária pode alterar perigo químico, material e emergência. Separar documento recebido, revisão de referência e situação de validação permite saber quais conclusões continuam utilizáveis quando o projeto muda.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Composição da equipe: Construir o cenário
+
+Definir fronteiras, equipe, documentos, premissas e critérios de suficiência para uma oficina rastreável.
+
+A unidade fictícia Farol pretende avaliar uma nova área de armazenamento. Estão convidados projeto e QSMS. Operação, manutenção, logística e representante dos usuários do corredor não receberam convite. A sessão tem duas horas previstas.
+
+A equipe precisa reunir conhecimentos do objeto e das interfaces, além de capacidade de aplicar a técnica. Um grupo numeroso pode continuar incompleto se todos dominam a mesma disciplina. A ausência de operação reduz a visão sobre uso real e estados transitórios. O facilitador organiza a discussão, o relator preserva o registro e os participantes examinam cenários de sua competência.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

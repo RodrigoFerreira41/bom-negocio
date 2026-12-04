@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 8. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+SIMOPS entre pintura e trabalho a quente: Construir o cenário
+
+Identificar conflitos entre atividades, alterações temporárias e riscos de comissionamento e descomissionamento.
+
+No convés fictício Turquesa, programação prevê pintura e trabalho a quente em áreas adjacentes. Cada atividade tem sua análise, mas não existe revisão conjunta de materiais, ventilação, fontes de ignição ou comunicação de alterações.
+
+Atividades simultâneas podem criar um cenário que não aparece em nenhuma análise isolada. A presença de materiais ou vapores associados à pintura pode interagir com fontes de ignição do outro serviço, dependendo do produto e arranjo. A oficina precisa construir o cenário combinado e identificar receptores e estados. Não basta verificar que cada tarefa possui formulário assinado.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Modificação temporária e retorno ao estado original: Construir o cenário
+
+Identificar conflitos entre atividades, alterações temporárias e riscos de comissionamento e descomissionamento.
+
+A unidade fictícia Granada instalou uma linha temporária para contornar indisponibilidade de equipamento. O prazo inicial terminou, o desenho permanente não foi alterado e a equipe de turno seguinte desconhece a condição temporária.
+
+Temporário descreve duração pretendida, não reduz automaticamente o risco. A linha pode alterar fronteiras, fluxo, materiais, manutenção e resposta. A análise deve considerar instalação, uso, prorrogação, remoção e retorno ao estado original. Uma condição temporária mantida por meses pode ficar invisível aos documentos e criar divergência entre trabalho real e sistema de informação.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Comissionamento e descomissionamento: Construir o cenário
+
+Identificar conflitos entre atividades, alterações temporárias e riscos de comissionamento e descomissionamento.
+
+O projeto fictício Opala prevê testes com recursos temporários antes de operação e remoção de equipamentos ao fim da campanha. O HAZID original considerou apenas produção estabilizada. Inventários residuais e energias temporárias não foram discutidos.
+
+Estados transitórios podem apresentar conexões, pessoas e fontes de energia diferentes da operação normal. Comissionamento pode envolver testes e sistemas parcialmente disponíveis. Descomissionamento pode incluir resíduos, energia retida e mudanças de integridade. O HAZID identifica esses estados e suas interfaces, sem substituir planos especializados ou procedimentos de execução.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

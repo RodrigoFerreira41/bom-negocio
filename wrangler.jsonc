@@ -24,6 +24,9 @@
     "MAX_AI_CALLS_PER_DAY": "20",
     "MAX_OUTPUT_TOKENS": "512",
     "ACADEMY_PILOT_ENABLED": "true",
+    "ACADEMY_HAZID_PILOT_ENABLED": "true",
+    "ACADEMY_HAZID_ASSESSMENT_ENABLED": "true",
+    "ACADEMY_HAZID_PRACTICE_ENABLED": "true",
     "ACADEMY_PUBLIC_ORIGIN": "https://bomnegocioia.com.br",
     "AUTH_PROFILE_REQUIRED": "true"
   }

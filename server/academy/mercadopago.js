@@ -55,19 +55,22 @@ export async function verifyWebhook(request,secret,time=Date.now()){
  return id;
 }
 export function cents(value){const n=Number(value);if(!Number.isFinite(n)||n<0||!Number.isSafeInteger(Math.round(n*100))||Math.abs(n*100-Math.round(n*100))>1e-7)fail(400,'Valor financeiro inválido.');return Math.round(n*100);}
-export async function acceptPayment(env,payment,intent){
+export async function acceptPayment(env,payment,intent,thematic=false){
+ const tables=thematic?{intents:'academy_thematic_payment_intents',payments:'academy_thematic_provider_payments',entitlements:'academy_thematic_entitlements'}:{intents:'academy_payment_intents',payments:'academy_provider_payments',entitlements:'academy_entitlements'};
+ if(thematic&&(intent.course_id!=='qsms-004'||intent.edition!=='hazid-2026-01'||intent.total_cents!==3000))fail(409,'Oferta temática inválida.');
  if(String(payment.collector_id)!==env.MP_COLLECTOR_ID||payment.currency_id!=='BRL'||cents(payment.transaction_amount)!==intent.total_cents||payment.external_reference!==intent.id||payment.live_mode!==(intent.live_mode===1))fail(409,'Pagamento não corresponde ao pedido.');
  if(payment.metadata?.intent_id!==intent.id||payment.metadata?.course_id!==intent.course_id||payment.metadata?.edition!==intent.edition)fail(409,'Edição financeira divergente.');
- const prior=await statement(env,'SELECT intent_id FROM academy_provider_payments WHERE id=?',String(payment.id)).first();if(prior&&prior.intent_id!==intent.id)fail(409,'Pagamento já vinculado a outro pedido.');
+ const prior=await statement(env,`SELECT intent_id FROM ${tables.payments} WHERE id=?`,String(payment.id)).first();if(prior&&prior.intent_id!==intent.id)fail(409,'Pagamento já vinculado a outro pedido.');
  const updated=Date.parse(payment.date_last_updated);if(!Number.isFinite(updated)||!/^\d{1,30}$/.test(String(payment.id)))fail(409,'Identificação financeira inválida.');
  const states=['approved','pending','in_process','authorized','in_mediation','rejected','cancelled','refunded','charged_back'];if(!states.includes(payment.status))fail(409,'Estado financeiro não reconhecido.');
  const active=intent.live_mode===1&&payment.status==='approved'&&payment.captured===true&&cents(payment.transaction_amount_refunded||0)===0;
  const terminal=['refunded','charged_back','cancelled'].includes(payment.status)||cents(payment.transaction_amount_refunded||0)>0;
  // A terminal observation cannot be reversed by an old or replayed approval.
- const statements=[statement(env,`INSERT INTO academy_provider_payments(id,intent_id,status,active,terminal,provider_updated_at) VALUES(?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET status=excluded.status,active=excluded.active,terminal=excluded.terminal,provider_updated_at=excluded.provider_updated_at WHERE excluded.intent_id=academy_provider_payments.intent_id AND (excluded.provider_updated_at>academy_provider_payments.provider_updated_at OR (excluded.provider_updated_at=academy_provider_payments.provider_updated_at AND excluded.terminal=1)) AND academy_provider_payments.terminal=0`,String(payment.id),intent.id,payment.status,active?1:0,terminal?1:0,updated),
- statement(env,`INSERT INTO academy_entitlements(user_id,course_id,edition,payment_id,active) SELECT i.user_id,i.course_id,i.edition,p.id,p.active FROM academy_provider_payments p JOIN academy_payment_intents i ON i.id=p.intent_id WHERE p.id=? AND i.id=? ON CONFLICT(payment_id) DO UPDATE SET active=excluded.active`,String(payment.id),intent.id),
- statement(env,`INSERT INTO academy_enrollments(user_id,course_id,edition,status,origin,certificate_right,created_at) SELECT e.user_id,e.course_id,e.edition,'active','mercadopago',0,? FROM academy_entitlements e WHERE e.payment_id=? AND e.active=1 ON CONFLICT(user_id,course_id,edition) DO NOTHING`,now(),String(payment.id)),
- statement(env,`UPDATE academy_payment_intents SET status=CASE WHEN EXISTS(SELECT 1 FROM academy_entitlements e JOIN academy_provider_payments p ON p.id=e.payment_id WHERE p.intent_id=academy_payment_intents.id AND e.active=1) THEN 'paid' ELSE 'review' END WHERE id=?`,intent.id)];
+ const statements=[statement(env,`INSERT INTO ${tables.payments}(id,intent_id,status,active,terminal,provider_updated_at) VALUES(?,?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET status=excluded.status,active=excluded.active,terminal=excluded.terminal,provider_updated_at=excluded.provider_updated_at WHERE excluded.intent_id=${tables.payments}.intent_id AND (excluded.provider_updated_at>${tables.payments}.provider_updated_at OR (excluded.provider_updated_at=${tables.payments}.provider_updated_at AND excluded.terminal=1)) AND ${tables.payments}.terminal=0`,String(payment.id),intent.id,payment.status,active?1:0,terminal?1:0,updated),
+ statement(env,`INSERT INTO ${tables.entitlements}(user_id,course_id,edition,payment_id,active) SELECT i.user_id,i.course_id,i.edition,p.id,p.active FROM ${tables.payments} p JOIN ${tables.intents} i ON i.id=p.intent_id WHERE p.id=? AND i.id=? ON CONFLICT(payment_id) DO UPDATE SET active=excluded.active`,String(payment.id),intent.id),
+ statement(env,`INSERT INTO academy_enrollments(user_id,course_id,edition,status,origin,certificate_right,created_at) SELECT e.user_id,e.course_id,e.edition,'active','mercadopago',0,? FROM ${tables.entitlements} e WHERE e.payment_id=? AND e.active=1 ON CONFLICT(user_id,course_id,edition) DO NOTHING`,now(),String(payment.id)),
+ statement(env,`UPDATE ${tables.intents} SET status=CASE WHEN EXISTS(SELECT 1 FROM ${tables.entitlements} e JOIN ${tables.payments} p ON p.id=e.payment_id WHERE p.intent_id=${tables.intents}.id AND e.active=1) THEN 'paid' ELSE 'review' END WHERE id=?`,intent.id)];
+ if(thematic)statements.push(statement(env,`UPDATE academy_certificates SET revoked_at=?,revocation_reason='Direito financeiro HAZID cancelado ou reembolsado.' WHERE user_id=? AND course_id=? AND edition=? AND revoked_at IS NULL AND NOT EXISTS(SELECT 1 FROM academy_thematic_entitlements WHERE user_id=? AND course_id=? AND edition=? AND active=1)`,now(),intent.user_id,intent.course_id,intent.edition,intent.user_id,intent.course_id,intent.edition));
  await env.DB.batch(statements);
 }
 export async function paymentWebhook(request,env,fetcher=fetch){
@@ -75,7 +78,11 @@ export async function paymentWebhook(request,env,fetcher=fetch){
  const id=await verifyWebhook(request,env.MP_WEBHOOK_SECRET),body=await readJSON(request,16384);
  if(body.type!=='payment'||String(body.data?.id)!==id)fail(400,'Evento financeiro não suportado.');
  const payment=await api(env,'/v1/payments/'+id,'GET',undefined,fetcher);if(String(payment.id)!==id)fail(409,'Identificador do pagamento divergente.');
- const intent=await statement(env,'SELECT * FROM academy_payment_intents WHERE id=?',payment.external_reference||'').first();if(!intent)fail(409,'Pedido financeiro não localizado.');
- await acceptPayment(env,payment,intent);return reply({received:true});
+ let intent=await statement(env,'SELECT * FROM academy_payment_intents WHERE id=?',payment.external_reference||'').first(),thematic=false;
+ if(!intent&&await statement(env,"SELECT version FROM academy_schema WHERE version='0009_thematic_commerce'").first()){intent=await statement(env,'SELECT * FROM academy_thematic_payment_intents WHERE id=?',payment.external_reference||'').first();thematic=Boolean(intent);}
+ if(!intent)fail(409,'Pedido financeiro não localizado.');
+ await acceptPayment(env,payment,intent,thematic);return reply({received:true});
 }
 export async function hasPaymentRight(env,userId,courseId,edition){try{return !!await statement(env,'SELECT 1 AS ok FROM academy_entitlements WHERE user_id=? AND course_id=? AND edition=? AND active=1',userId,courseId,edition).first();}catch{return false;}}
+
+export {api as mercadoPagoAPI,checkoutURL,secretReady};

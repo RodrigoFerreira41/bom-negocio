@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 6. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Exposição química além do acidente agudo: Construir o cenário
+
+Incluir exposições crônicas, ergonomia e organização do trabalho, distinguindo identificação de medição especializada.
+
+Na oficina fictícia Nascente, utiliza-se solvente em limpeza recorrente. A oficina HAZID discutiu somente derramamento e incêndio. Não existem dados recentes de frequência, duração ou ventilação nas condições reais de uso.
+
+Um produto pode causar dano por um evento agudo e também por exposição repetida. A identificação inclui vias de contato, forma de uso e grupos expostos. O nome comercial não demonstra composição ou intensidade de exposição. HAZID pode reconhecer a necessidade de avaliação ocupacional e de controles, sem substituir medição, caracterização técnica ou vigilância de saúde quando necessárias.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Ruído e comunicação crítica: Construir o cenário
+
+Incluir exposições crônicas, ergonomia e organização do trabalho, distinguindo identificação de medição especializada.
+
+No convés fictício Brisa, um novo equipamento aumenta a dificuldade de ouvir avisos durante recebimento. Não houve avaliação de exposição ao ruído na configuração proposta. A equipe sugere somente distribuir protetores auriculares.
+
+O ruído pode ter efeitos sobre audição e também sobre comunicação e percepção de sinais. Esses caminhos exigem análises relacionadas, mas não idênticas. A proteção auditiva pode reduzir exposição do usuário e, dependendo da solução, modificar comunicação. Não determine adequação pela impressão de “barulho alto”. O HAZID precisa reconhecer receptores, duração e funções de aviso afetadas.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Fadiga, pressão de prazo e desenho do trabalho: Construir o cenário
+
+Incluir exposições crônicas, ergonomia e organização do trabalho, distinguindo identificação de medição especializada.
+
+A unidade fictícia Serena concentra recebimento e manutenção no fim do turno. A equipe relata interrupções frequentes e retrabalho. A gestão atribui os desvios a “falta de atenção”, sem examinar programação ou recursos.
+
+Fatores organizacionais influenciam as condições em que decisões e ações ocorrem. A identificação deve examinar carga, horários, interrupções, interfaces e recursos. “Falta de atenção” não explica o mecanismo nem identifica medida eficaz. Um HAZID pode reconhecer condições que favorecem falhas e recomendar avaliação, sem diagnosticar fadiga ou presumir comportamento de uma pessoa específica.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.

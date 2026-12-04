@@ -1,29 +1,37 @@
 # HAZID - fechamento operacional
 
-Referência: 04/12/2026. Curso ainda em validação, sem alegação de conclusão comercial.
+Referência: 04/12/2026. Não declarar conclusão comercial antes dos requisitos abaixo.
 
-## Evidências desta revisão
+## Implementação desta revisão
 
-- Leitor público abriu em navegador real no domínio www.bomnegocioia.com.br. Navegação do estudo 1 ao 150 confirmada. O HTTP 403 persiste nas consultas de servidor; não caracteriza indisponibilidade universal. Nenhuma proteção foi desativada.
-- Fluxo implementado: entrega oficial de prática após 150 leituras, uma entrega pendente por aluno/curso/edição, consulta privada de nota e feedback, revisão por instrutor/administrador com autorização reforçada já existente, impedimento de autoavaliação e de sobrescrita de revisão.
-- Rubrica HAZID: Escopo/fontes, cenários, barreiras, prioridades/incertezas e recomendações/acompanhamento, 20 pontos cada. Falha crítica limita nota a 69. Referência: 70/100 para aprovação prática.
-- Migração 0008 é aditiva. Habilitação exige a configuração ACADEMY_HAZID_PRACTICE_ENABLED e o piloto existentes, sem ativação automática por publicação.
-- Painel administrativo inclui entregas HAZID quando disponíveis. O aluno consulta as próprias entregas pelo leitor.
-- Verificação operacional ampliada para informar presença do banco privado e configurações HAZID, sem imprimir segredos.
+- Provas: 50 questões distintas em dez módulos, validadas estruturalmente. Distribuição de respostas entre as três posições: 17/17/16. Banco entregue como envelope RSA-OAEP/SHA-256 + AES-256-GCM. A chave privada foi provisionada somente no ambiente protegido do Worker. O repositório contém apenas ciphertext.
+- Matrícula, provas e prática: configurações acadêmicas HAZID ativadas no manifesto. Leituras e notas continuam isoladas por conta, curso e edição. Cadastro público ainda depende da identificação legal do operador existente no sistema.
+- Disponibilidade pública: endpoint acadêmico fornece somente indicadores de configuração/descriptografia, sem enunciados, alternativas, respostas ou dados de alunos. A confirmação do banco depende do retorno dessa rota após implantação.
+- Prática: entrega após 150 leituras, uma entrega pendente por conta/edição e correção por instrutor com MFA. Rubrica de cinco dimensões e bloqueio de autoavaliação e alteração de correção anterior.
+- Certificado: elegibilidade específica HAZID, teoria com média mínima 7, prática mínima 70/100 sem falha crítica, identificação do aluno cifrada, emissão idempotente, QR/código verificável, programa de dez módulos e identidade HAZID. Carga de 20 horas exige validação explícita, não inferida do número de páginas.
+- Checkout: pedido próprio de R$30 para certificado opcional. Curso gratuito. Preserva pedidos SGI de R$499. Pix, cartão à vista e boleto configuráveis. Webhook assinado confirma recebedor, valor, moeda, edição e captura. Pendência não concede direito; reembolso/estorno revoga direito e certificado temático. Eventos antigos não restauram direitos terminais. Testes usam provedor simulado; não representam compra real.
+- 113 testes passaram na execução local, incluindo criptografia, prática, elegibilidade, cobrança temática, idempotência e reembolso.
 
-## Pendências materiais que impedem declarar conclusão
+## Revisão editorial e audiovisual
 
-1. Revisão substantiva independente e piloto pedagógico de carga horária ainda não comprovados.
-2. Dez vídeos específicos não entregues. Um vídeo geral com dez roteiros não equivale a dez videoaulas. Preservar a voz já definida, sem substituir silenciosamente.
-3. Banco de 50 questões existe em arquivo restrito, mas instalação/habilitação e duas contas reais ainda dependem de configuração segura do ambiente. Não publicar gabarito em GitHub ou assets.
-4. Prática oficial: código e testes não equivalem a migração/habilitação ou avaliação real de entrega por instrutor.
-5. Checkout SGI atual e tabela academy_payment_intents exigem R$ 499,00. Não reutilizar para cobrar R$ 30,00 do certificado HAZID. Implementar oferta financeira própria com testes de Pix/cartão/boleto, pendência, expiração e reembolso antes de habilitar cobrança temática.
-6. Certificado HAZID: falta integração com elegibilidade específica, prática aprovada e direito financeiro confirmado. Emissor, responsável e carga horária precisam de validação real. Modelo PDF não equivale a emissão oficial.
+- Mantidos 150 estudos, dez módulos, casos fictícios e os visuais existentes. Não houve redução do material.
+- Dez roteiros de narração por módulo preparados a partir do conteúdo existente, para três casos por aula. São roteiros complementares, não vídeos produzidos nem substitutos das atividades do leitor.
+- Voz Lucilene confirmada no catálogo ativo do HeyGen. A solicitação de narração foi recusada com HTTP 402 por franquia mensal de voz insuficiente. Nenhum áudio foi produzido. Não houve compra, mudança de voz ou nova tentativa automática.
+- Conta informa três vagas de vídeo, distintas da franquia de voz. Não confundir disponibilidade de vídeo com narração gratuita suficiente.
+- Revisão substantiva independente e piloto de carga horária ainda não comprovados. Verificação estrutural/editorial não substitui esses requisitos.
 
-## Reuso de imagens
+## Dependências externas
 
-Usar o acervo existente autorizado nos demais cursos por pertinência ao conteúdo. Preservar padrão visual e EPIs, legendas e origem. Não repetir a mesma fotografia em todas as páginas nem apresentar imagens sintéticas como evidência real. Não afirmar 300 arquivos salvos sem inventário verificável.
+1. Inserção segura do acesso Mercado Pago, segredo do webhook, identificação da conta recebedora e ambiente financeiro. Ausentes na verificação operacional anterior. Não enviar segredos em conversa, fonte ou logs.
+2. Nome/razão social do emissor, identificação legal e responsável pela emissão. Não inventar emissor, assinatura ou validação legal.
+3. Compra e confirmação reais, testes de pendência/expiração/reembolso e emissão final com conta autorizada. Não ativar flags de validação financeira por simples execução de testes simulados.
+4. Franquia suficiente de voz para os dez vídeos, sem contratação automática.
+5. Duas contas autorizadas e instrutor para o piloto de produção; não fabricar aprovação nem usar CPF de terceiros.
 
-## Critério final
+## Imagens dos demais cursos
 
-Somente declarar concluído após produção completa, publicação confirmada e testes reais acadêmicos, financeiros e de certificado, com evidências. Credenciais e resultados de avaliação não podem ser inventados para fechar a lista.
+Reutilizar o acervo autorizado conforme o tema. Manter padrão visual, EPIs e legenda de imagem sintética. Não apresentar ilustração como evidência real nem alegar 300 arquivos persistidos sem inventário.
+
+## Continuidade
+
+Enquanto as dependências não forem atendidas, o piloto acadêmico pode funcionar, mas pagamento e emissão comercial devem permanecer bloqueados. Publicação de código não equivale à validação de transações reais.

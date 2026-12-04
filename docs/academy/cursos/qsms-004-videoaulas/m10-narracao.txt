@@ -1,0 +1,33 @@
+Academia QSMS. Curso de HAZID offshore. Módulo 10. Esta aula utiliza situações fictícias para exercitar a identificação estruturada de perigos. Não é uma autorização para executar operações.
+
+Oficina integrada: Convés Mar Aberto: Construir o cenário
+
+Integrar cenários, justificar prioridades, defender uma decisão condicionada e avaliar qualidade da análise.
+
+O FPSO fictício Mar Aberto compara arranjos A e B. A recebe carga junto à passagem principal. B desloca recebimento para perto da oficina e da tomada de ar. Há transferência química, ronda noturna e manutenção planejada. Os inventários ainda não estão completos.
+
+Construa cenários para queda ou colisão de carga, perda de contenção química e conflito de circulação. Identifique quando a tomada de ar pode ser receptor ou interface, sem presumir dispersão. O arranjo B pode reduzir um encontro e criar outro. Use as mesmas premissas nos dois arranjos para evitar preferir uma alternativa por ter sido analisada com menos rigor.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Defesa técnica diante de incerteza: Construir o cenário
+
+Integrar cenários, justificar prioridades, defender uma decisão condicionada e avaliar qualidade da análise.
+
+A diretoria fictícia de Mar Aberto quer uma resposta “sim ou não” no mesmo dia. Falta confirmar o produto transferido e a função da tomada de ar. O cronograma de projeto permite estudar uma alternativa de arranjo sem iniciar instalação.
+
+Uma recomendação técnica pode ser decisiva e ainda condicional. Separe o que os dados permitem concluir do que permanece impedido. É possível recomendar aprofundar uma alternativa sem aprovar sua implantação. Pressão de prazo não converte lacuna em evidência. A comunicação deve ligar incerteza, consequência e próximo passo, evitando linguagem vaga que pareça aprovação irrestrita.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Prática final e revisão por pares: Construir o cenário
+
+Integrar cenários, justificar prioridades, defender uma decisão condicionada e avaliar qualidade da análise.
+
+Duas equipes fictícias analisaram Mar Aberto. A equipe Um produziu vinte linhas repetidas e nenhuma fonte. A equipe Dois produziu seis cenários, registrou três lacunas e propôs comparação adicional. Ambas pedem conclusão imediata.
+
+Quantidade de linhas não mede cobertura ou qualidade. A revisão compara escopo, mecanismos, interfaces, fontes, medidas e decisões. Seis cenários podem ser insuficientes ou adequados conforme cobertura; vinte podem conter informação útil apesar de repetição. O avaliador deve examinar conteúdo e limites, sem premiar volume ou aparência. A prática final exige defender o que foi incluído e excluído.
+
+Separe a fonte de dano, o evento e a consequência. Cite a condição que precisa existir para a sequência descrita. Diferencie informação fornecida de hipótese.
+
+Agora pause a reprodução e faça as atividades do módulo no leitor. Registre o que é fato, o que é hipótese e o que ainda precisa ser confirmado. Compare sua resposta com os comentários e mantenha os limites da análise explícitos. A conclusão depende das leituras, da avaliação teórica e da prática final avaliada pelo instrutor.
