@@ -1,0 +1,40 @@
+{
+  "id": "qsms-013",
+  "edition": "sixm-2026-01",
+  "commit": "2ddca920fa58cb071b98bb3639f653fcacd5fdd5",
+  "deployment": {
+    "run": 47416886770,
+    "conclusion": "success"
+  },
+  "serverTests": {
+    "passed": 148
+  },
+  "readerQA": {
+    "run": 47417043306,
+    "conclusion": "failure",
+    "localUI": "passed: mobile/desktop, navigation, download, drafts, classification feedback",
+    "externalAssets": "HTTP 403; hashes not confirmed"
+  },
+  "browserVerification": {
+    "availability": "Edição acadêmica indisponível during deployment",
+    "reader": "ERR_HTTP_RESPONSE_CODE_FAILURE; public verification not completed"
+  },
+  "pdfPages": 153,
+  "instructionalStudies": 150,
+  "photos": 10,
+  "distinctDiagrams": 150,
+  "privateQuestions": 50,
+  "reusedCases": 30,
+  "officialAccountsTested": false,
+  "paymentsValidated": false,
+  "certificateIssued": false,
+  "pending": [
+    "Independent substantive/pedagogical review",
+    "Validate 8 hours",
+    "Real academic accounts",
+    "Full audiovisual review",
+    "Public domain asset verification",
+    "Mercado Pago integration and financial validation",
+    "Certificate issuance validation"
+  ]
+}
