@@ -285,6 +285,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-019",
+    "readerURL": "/academia/cursos/qsms-019/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-019/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Diagrama de Relações",
     "scheduledDate": "2026-12-20",

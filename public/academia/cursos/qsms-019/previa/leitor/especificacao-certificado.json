@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-019",
+  "edition": "relations-2026-01",
+  "title": "Diagrama de Relações",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Escopo e problema",
+      "objective": "Delimitar o que será relacionado."
+    },
+    {
+      "id": 2,
+      "title": "Fatores e identidade",
+      "objective": "Definir fatores claros e rastreáveis."
+    },
+    {
+      "id": 3,
+      "title": "Direção e mecanismo",
+      "objective": "Justificar cada relação proposta."
+    },
+    {
+      "id": 4,
+      "title": "Evidência e contraprova",
+      "objective": "Separar desenho e confirmação."
+    },
+    {
+      "id": 5,
+      "title": "Contagens de entrada e saída",
+      "objective": "Conferir conectividade sem inferir causalidade."
+    },
+    {
+      "id": 6,
+      "title": "Ciclos e limites",
+      "objective": "Reconhecer dependências e retroalimentação."
+    },
+    {
+      "id": 7,
+      "title": "Facilitação e divergência",
+      "objective": "Preservar perspectivas e incerteza."
+    },
+    {
+      "id": 8,
+      "title": "Aplicação em QSMS",
+      "objective": "Analisar interfaces sem extrapolar."
+    },
+    {
+      "id": 9,
+      "title": "Diligências e plano de ação",
+      "objective": "Converter lacunas em verificação."
+    },
+    {
+      "id": 10,
+      "title": "Oficina e comunicação",
+      "objective": "Entregar mapa e tabela equivalentes."
+    }
+  ]
+}
