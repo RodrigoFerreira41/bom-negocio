@@ -1,0 +1,18 @@
+{
+  "id": "qsms-015",
+  "edition": "histogram-2026-01",
+  "status": "reading-preview",
+  "pdfPages": 153,
+  "studies": 150,
+  "distinctPhotos": 10,
+  "distinctDiagrams": 150,
+  "fictitiousCases": 30,
+  "observationsPerCase": 20,
+  "testsPassed": 157,
+  "independentSubstantiveReview": "pending",
+  "hoursValidated": false,
+  "officialAssessmentEnabled": false,
+  "paymentsEnabled": false,
+  "certificateEnabled": false,
+  "pdfSHA256": "b393e3adaa4d9f4e453b63a1d123ec9576bc44a88b215f1635bf373cd1eecbbb"
+}

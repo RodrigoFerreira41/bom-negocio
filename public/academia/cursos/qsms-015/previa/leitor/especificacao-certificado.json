@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-015",
+  "edition": "histogram-2026-01",
+  "title": "Histograma",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "O que o histograma descreve",
+      "objective": "Delimitar variável e alcance."
+    },
+    {
+      "id": 2,
+      "title": "Medição, unidade e registro",
+      "objective": "Preparar valores rastreáveis."
+    },
+    {
+      "id": 3,
+      "title": "Amplitude e limites das classes",
+      "objective": "Escolher cobertura completa."
+    },
+    {
+      "id": 4,
+      "title": "Fronteiras e reconciliação",
+      "objective": "Contar cada observação uma vez."
+    },
+    {
+      "id": 5,
+      "title": "Frequência absoluta e relativa",
+      "objective": "Explicitar o denominador."
+    },
+    {
+      "id": 6,
+      "title": "Construção e acessibilidade",
+      "objective": "Ler barras em escala numérica."
+    },
+    {
+      "id": 7,
+      "title": "Forma, centro e dispersão",
+      "objective": "Descrever sem diagnosticar."
+    },
+    {
+      "id": 8,
+      "title": "Sensibilidade e mistura de dados",
+      "objective": "Comparar representações compatíveis."
+    },
+    {
+      "id": 9,
+      "title": "Tempo, risco e decisão",
+      "objective": "Separar distribuição de trajetória."
+    },
+    {
+      "id": 10,
+      "title": "Oficina de medições offshore",
+      "objective": "Entregar dados, classes e interpretação."
+    }
+  ]
+}

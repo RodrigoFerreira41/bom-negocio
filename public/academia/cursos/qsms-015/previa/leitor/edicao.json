@@ -1,0 +1,30 @@
+{
+  "id": "qsms-015",
+  "edition": "histogram-2026-01",
+  "status": "reading-preview",
+  "originalScheduledDate": "2026-12-16",
+  "referenceDate": "2026-12-04",
+  "modules": 10,
+  "studyPages": 150,
+  "pdfPhysicalPages": 153,
+  "cases": 30,
+  "hoursValidated": false,
+  "hours": 8,
+  "hoursProposed": 8,
+  "hoursDistributionProposed": {
+    "reading": 3,
+    "activities": 2,
+    "workshop": 2,
+    "assessment": 1
+  },
+  "academicConfiguration": "not configured; reading only",
+  "enrollmentEnabled": false,
+  "assessmentEnabled": false,
+  "practiceOfficialEnabled": false,
+  "paymentsEnabled": false,
+  "certificateEnabled": false,
+  "certificateOptionalFeeCents": 3000,
+  "generatedVideosRequired": false,
+  "youtubeCatalog": "youtube.json",
+  "substantiveEditorialReview": "pending independent review; repeated context and instructions are not new content"
+}

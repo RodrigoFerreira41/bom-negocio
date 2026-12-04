@@ -1,0 +1,14 @@
+import {calculateHistogram} from '/academia/histogram-math.js';
+const $=id=>document.getElementById(id),ns='http://www.w3.org/2000/svg',fmt=v=>Number(v.toFixed(6)).toLocaleString('pt-BR',{maximumFractionDigits:6});
+$('calculate-histogram').onclick=()=>{const chart=$('histogram-chart'),out=$('histogram-table');chart.replaceChildren();out.replaceChildren();try{
+ const raw=$('histogram-values').value.trim();if(!raw)throw new Error('Informe ao menos uma observação.');const unit=$('histogram-unit').value.trim();if(!unit)throw new Error('Informe a unidade comum.');
+ const r=calculateHistogram(raw.split(/[\s;]+/),{lower:$('histogram-lower').value,upper:$('histogram-upper').value,bins:Number($('histogram-bins').value)});
+ $('histogram-status').textContent='Total: '+r.n+' observações. Soma das frequências: '+r.rows.reduce((a,b)=>a+b.count,0)+'. Largura: '+fmt(r.width)+' '+unit+'. Média: '+fmt(r.mean)+', mediana: '+fmt(r.median)+' '+unit+'. Limites de exibição, sem nota oficial.';
+ const table=document.createElement('table'),head=document.createElement('tr');for(const title of ['Intervalo ('+unit+')','Frequência','Percentual']){const th=document.createElement('th');th.textContent=title;head.append(th);}table.append(head);
+ for(const row of r.rows){const tr=document.createElement('tr');for(const value of ['['+fmt(row.lower)+', '+fmt(row.upper)+(row.last?']':')'),row.count,row.percent.toFixed(1)+'%']){const td=document.createElement('td');td.textContent=value;tr.append(td);}table.append(tr);}out.append(table);
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 620 280');svg.setAttribute('role','img');svg.setAttribute('aria-label','Histograma com classes adjacentes e de mesma largura. Eixo horizontal: '+unit+'. Eixo vertical: Frequência. Tabela equivalente abaixo.');
+ function el(tag,attrs,text){const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(text!==undefined)e.textContent=text;svg.append(e);return e;}
+ const max=Math.max(...r.rows.map(x=>x.count)),w=500/r.bins;
+ el('line',{x1:60,y1:30,x2:60,y2:220,stroke:'#173c48'});el('line',{x1:60,y1:220,x2:560,y2:220,stroke:'#173c48'});el('text',{x:5,y:18,'font-size':12},'Frequência');el('text',{x:30,y:35,'font-size':12},String(max));el('text',{x:30,y:224,'font-size':12},'0');
+ r.rows.forEach((row,i)=>{const x=60+i*w,h=190*row.count/max;el('rect',{x,y:220-h,width:w,height:h,fill:'#b3c9cd',stroke:'#173c48'});el('text',{x:x+w/2-4,y:215-h,'font-size':10},String(row.count));el('text',{x:x+2,y:245,'font-size':10},fmt(row.lower));});el('text',{x:550,y:245,'font-size':10},fmt(r.upper));el('text',{x:60,y:275,'font-size':11},'Unidade: '+unit+' | Mesma largura | Fronteiras: Ver tabela');chart.append(svg);
+ }catch(error){$('histogram-status').textContent=error.message;}};

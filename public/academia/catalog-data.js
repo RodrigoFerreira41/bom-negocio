@@ -225,6 +225,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-015",
+    "readerURL": "/academia/cursos/qsms-015/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-015/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Histograma",
     "scheduledDate": "2026-12-16",
