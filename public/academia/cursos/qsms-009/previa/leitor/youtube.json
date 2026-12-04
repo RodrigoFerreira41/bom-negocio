@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "IWzDlKSfN00",
+      "title": "Process mapping tutorial: How to build better workflows with Lucidchart",
+      "author": "Lucidchart",
+      "year": "Não confirmado",
+      "language": "Inglês",
+      "modules": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "purpose": "Apoia a construção e leitura de mapas: Fronteiras e decomposição (1-2), visão de alto nível (3), fluxo (4), pontos de controle (6), revisão e oficina (9-10). Não substitui os estudos específicos de cada módulo.",
+      "url": "https://www.youtube.com/watch?v=IWzDlKSfN00",
+      "limit": "Título e vínculo temático consultados em 04/12/2026. Ano, legendas, reprodução integral e incorporação não confirmados. Conteúdo de terceiros; não exige contratar a ferramenta apresentada."
+    },
+    {
+      "id": "llRcKfSa3N0",
+      "title": "Swimlane diagram tutorial: How to build your own with Lucidchart",
+      "author": "Lucidchart",
+      "year": "Não confirmado",
+      "language": "Inglês",
+      "modules": [
+        5
+      ],
+      "purpose": "Apoia a representação por raias e a leitura das transferências entre papéis.",
+      "url": "https://www.youtube.com/watch?v=llRcKfSa3N0",
+      "limit": "Título e vínculo temático consultados em 04/12/2026. Ano, legendas, reprodução integral e incorporação não confirmados. Conteúdo de terceiros; não exige contratar a ferramenta apresentada."
+    },
+    {
+      "id": "O--ZVqQvaA8",
+      "title": "Introduction to Value Stream Mapping",
+      "author": "Lean Enterprise Institute",
+      "year": "Não confirmado",
+      "language": "Inglês",
+      "modules": [
+        7,
+        8
+      ],
+      "purpose": "Aprofunda a leitura de tempos e fluxos e a distinção entre estado atual e futuro; introdução, sem equivaler todo fluxograma a um mapa de fluxo de valor.",
+      "url": "https://www.youtube.com/watch?v=O--ZVqQvaA8",
+      "limit": "Título e vínculo temático consultados em 04/12/2026. Ano, legendas, reprodução integral e incorporação não confirmados. Conteúdo de terceiros; não exige contratar a ferramenta apresentada."
+    }
+  ],
+  "coverageReview": "Proposta de cobertura temática; revisão audiovisual integral pendente."
+}

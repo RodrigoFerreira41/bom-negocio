@@ -135,6 +135,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-009",
+    "readerURL": "/academia/cursos/qsms-009/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-009/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Mapa de Processos",
     "scheduledDate": "2026-12-10",
