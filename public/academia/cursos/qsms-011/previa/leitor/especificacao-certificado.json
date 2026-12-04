@@ -1,0 +1,82 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-011",
+  "edition": "checksheet-2026-01",
+  "title": "Folha de Verificação (Check Sheet)",
+  "hours": 8,
+  "modality": "On-line",
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "fields": [
+    "studentName",
+    "cpf-private-only",
+    "completionDate",
+    "verificationCode",
+    "qrCode"
+  ],
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Finalidade e escolha da folha",
+      "objective": "Distinguir coleta estruturada de simples confirmação de tarefas."
+    },
+    {
+      "id": 2,
+      "title": "Definições operacionais e categorias",
+      "objective": "Tornar os critérios de classificação compreensíveis e verificáveis."
+    },
+    {
+      "id": 3,
+      "title": "Plano de coleta e exposição",
+      "objective": "Definir população, período, amostra e oportunidade."
+    },
+    {
+      "id": 4,
+      "title": "Desenho da folha e registro no momento",
+      "objective": "Construir campos claros e minimizar transcrição."
+    },
+    {
+      "id": 5,
+      "title": "Qualidade, rastreabilidade e divergências",
+      "objective": "Conservar dados originais e tratar inconsistências."
+    },
+    {
+      "id": 6,
+      "title": "Estratificação e comparação de grupos",
+      "objective": "Separar dados sem confundir exposição e explicação."
+    },
+    {
+      "id": 7,
+      "title": "Frequência, proporção e taxa",
+      "objective": "Calcular medidas com numerador e denominador compatíveis."
+    },
+    {
+      "id": 8,
+      "title": "Representação gráfica e priorização",
+      "objective": "Apresentar frequências sem fabricar relações causais."
+    },
+    {
+      "id": 9,
+      "title": "Ações, acompanhamento e controle de versão",
+      "objective": "Relacionar dados a decisões sem declarar eficácia sem evidência."
+    },
+    {
+      "id": 10,
+      "title": "Oficina de coleta offshore",
+      "objective": "Entregar folha, dicionário de dados, cálculo e limites."
+    }
+  ],
+  "maximumPages": 2,
+  "publicVerificationExcludes": [
+    "cpf",
+    "email"
+  ],
+  "issuanceEnabled": false,
+  "pending": [
+    "editorial-final-acceptance",
+    "academic-official-completion",
+    "mercadopago-integration",
+    "financial-validation"
+  ]
+}

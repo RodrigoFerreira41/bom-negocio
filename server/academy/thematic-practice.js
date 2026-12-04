@@ -6,10 +6,11 @@ export const porquesPracticeRubric=[['event',20],['chain',20],['evidence',20],['
 export const eightdPracticeRubric=[['problem',20],['containment',20],['causes',20],['actions',20],['prevention',20]];
 export const processmapPracticeRubric=[['scope',20],['interfaces',20],['flow',20],['measures',20],['improvement',20]];
 export const flowchartPracticeRubric=[['scope',20],['notation',20],['decisions',20],['exceptions',20],['tests',20]];
+export const checksheetPracticeRubric=[['definition',20],['design',20],['data',20],['calculation',20],['interpretation',20]];
 export function gradeThematicPractice(rubric,critical,courseId='qsms-004'){
  if(!rubric||typeof critical!=='boolean')fail(400,'Rubrica e indicação de falha crítica obrigatórias.');
  let grade=0;
- for(const [key,max] of (courseId==='qsms-009'?processmapPracticeRubric:courseId==='qsms-010'?flowchartPracticeRubric:courseId==='qsms-007'?eightdPracticeRubric:courseId==='qsms-006'?porquesPracticeRubric:courseId==='qsms-005'?ishikawaPracticeRubric:practiceRubric)){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios desta edição.');grade+=item.score;}
+ for(const [key,max] of (courseId==='qsms-011'?checksheetPracticeRubric:courseId==='qsms-009'?processmapPracticeRubric:courseId==='qsms-010'?flowchartPracticeRubric:courseId==='qsms-007'?eightdPracticeRubric:courseId==='qsms-006'?porquesPracticeRubric:courseId==='qsms-005'?ishikawaPracticeRubric:practiceRubric)){const item=rubric[key];if(!item||![0,max/2,max].includes(item.score)||typeof item.reason!=='string'||item.reason.trim().length<15||item.reason.length>2000)fail(400,'Preencha nota e justificativa dos cinco critérios desta edição.');grade+=item.score;}
  return critical?Math.min(grade,69):grade;
 }
 export async function thematicPractice(request,env,user,id,edition,action,rate,authorize){

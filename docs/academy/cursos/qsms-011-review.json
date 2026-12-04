@@ -1,0 +1,17 @@
+{
+  "id": "qsms-011",
+  "edition": "checksheet-2026-01",
+  "scope": "Revisão técnica pelo produtor; sem aceite pedagógico independente",
+  "pdfPhysicalPages": 153,
+  "studyPages": 150,
+  "uniqueStudyPhotos": 10,
+  "uniqueDiagrams": 150,
+  "fictitiousCases": 30,
+  "calculationConsistency": "passed for all 30 datasets",
+  "automatedUnitTests": 140,
+  "pdfSHA256": "fddc60165f549750a7768d0a9f5dea73a27ca0c07c72bfe9d81f394b2dacc75e",
+  "realAccountTest": false,
+  "realPaymentTest": false,
+  "substantiveIndependentAcceptance": "pending",
+  "hoursDistributionValidation": "pending"
+}

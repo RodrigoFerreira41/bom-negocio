@@ -165,8 +165,11 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-011",
+    "readerURL": "/academia/cursos/qsms-011/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-011/previa/leitor/",
+    "academicStatus": "pilot-configured",
     "hours": 8,
-    "title": "Folha de Verificação",
+    "title": "Folha de Verificação (Check Sheet)",
     "scheduledDate": "2026-12-12",
     "scheduledAt": "2026-12-12T08:00:00-03:00",
     "status": "planned",
