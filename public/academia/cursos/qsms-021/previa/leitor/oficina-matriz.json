@@ -1,0 +1,123 @@
+{
+  "id": 28,
+  "module": 10,
+  "title": "Interface 28",
+  "rows": [
+    {
+      "id": "MX28-L1",
+      "label": "Identidade do método"
+    },
+    {
+      "id": "MX28-L2",
+      "label": "Fonte do critério"
+    },
+    {
+      "id": "MX28-L3",
+      "label": "Rastreio da revisão"
+    },
+    {
+      "id": "MX28-L4",
+      "label": "Responsável pela conferência"
+    }
+  ],
+  "cols": [
+    {
+      "id": "MX28-C1",
+      "label": "Dossiê proposto"
+    },
+    {
+      "id": "MX28-C2",
+      "label": "Registro complementar"
+    },
+    {
+      "id": "MX28-C3",
+      "label": "Diligência prevista"
+    }
+  ],
+  "cells": [
+    {
+      "row": "MX28-L1",
+      "col": "MX28-C1",
+      "state": "P",
+      "reason": "Vínculo didático a justificar e verificar.",
+      "source": "Exercício fictício, sem evidência real"
+    },
+    {
+      "row": "MX28-L1",
+      "col": "MX28-C2",
+      "state": "?",
+      "reason": "",
+      "source": ""
+    },
+    {
+      "row": "MX28-L1",
+      "col": "MX28-C3",
+      "state": "A",
+      "reason": "Ausência declarada apenas no cenário fictício.",
+      "source": "Exercício fictício, sem evidência real"
+    },
+    {
+      "row": "MX28-L2",
+      "col": "MX28-C1",
+      "state": "?",
+      "reason": "",
+      "source": ""
+    },
+    {
+      "row": "MX28-L2",
+      "col": "MX28-C2",
+      "state": "P",
+      "reason": "Vínculo didático a justificar e verificar.",
+      "source": "Exercício fictício, sem evidência real"
+    },
+    {
+      "row": "MX28-L2",
+      "col": "MX28-C3",
+      "state": "?",
+      "reason": "",
+      "source": ""
+    },
+    {
+      "row": "MX28-L3",
+      "col": "MX28-C1",
+      "state": "P",
+      "reason": "Vínculo didático a justificar e verificar.",
+      "source": "Exercício fictício, sem evidência real"
+    },
+    {
+      "row": "MX28-L3",
+      "col": "MX28-C2",
+      "state": "A",
+      "reason": "Ausência declarada apenas no cenário fictício.",
+      "source": "Exercício fictício, sem evidência real"
+    },
+    {
+      "row": "MX28-L3",
+      "col": "MX28-C3",
+      "state": "?",
+      "reason": "",
+      "source": ""
+    },
+    {
+      "row": "MX28-L4",
+      "col": "MX28-C1",
+      "state": "?",
+      "reason": "",
+      "source": ""
+    },
+    {
+      "row": "MX28-L4",
+      "col": "MX28-C2",
+      "state": "P",
+      "reason": "Vínculo didático a justificar e verificar.",
+      "source": "Exercício fictício, sem evidência real"
+    },
+    {
+      "row": "MX28-L4",
+      "col": "MX28-C3",
+      "state": "A",
+      "reason": "Ausência declarada apenas no cenário fictício.",
+      "source": "Exercício fictício, sem evidência real"
+    }
+  ]
+}

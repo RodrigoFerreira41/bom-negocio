@@ -315,6 +315,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-021",
+    "readerURL": "/academia/cursos/qsms-021/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-021/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Diagrama de Matriz",
     "scheduledDate": "2026-12-22",

@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-021",
+  "edition": "matrix-2026-01",
+  "title": "Diagrama de Matriz",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Pergunta e escopo",
+      "objective": "Definir os conjuntos e a finalidade."
+    },
+    {
+      "id": 2,
+      "title": "Identidade dos eixos",
+      "objective": "Preservar linhas, colunas e fontes."
+    },
+    {
+      "id": 3,
+      "title": "Formas e finalidade",
+      "objective": "Reconhecer diferentes arranjos sem misturá-los."
+    },
+    {
+      "id": 4,
+      "title": "Legenda e estados",
+      "objective": "Distinguir desconhecimento e ausência declarada."
+    },
+    {
+      "id": 5,
+      "title": "Justificativa e evidência",
+      "objective": "Explicar o significado de cada cruzamento."
+    },
+    {
+      "id": 6,
+      "title": "Leitura de linhas e colunas",
+      "objective": "Interpretar concentração e lacunas com limites."
+    },
+    {
+      "id": 7,
+      "title": "Ambiguidade e revisão",
+      "objective": "Preservar alternativas e versões."
+    },
+    {
+      "id": 8,
+      "title": "Aplicações offshore em QSMS",
+      "objective": "Aplicar sem extrapolar os registros."
+    },
+    {
+      "id": 9,
+      "title": "Diligências e decisão",
+      "objective": "Transformar lacunas em perguntas verificáveis."
+    },
+    {
+      "id": 10,
+      "title": "Oficina e comunicação",
+      "objective": "Entregar matriz e registro equivalentes."
+    }
+  ]
+}

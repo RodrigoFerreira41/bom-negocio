@@ -304,3 +304,21 @@ Aplicação atual: Dez módulos, 150 estudos físicos e trinta oficinas Rumo ret
 Referência conceitual consultada: ASQ, What is a Tree Diagram? Vídeo complementar sobre desdobramento de objetivo localizado em metadados públicos do YouTube. Registrar autoria, idioma, reprodução integral, legendas e incorporação como pendentes quando não confirmados. Texto, casos e exercícios autorais.
 
 Preservar revisão pedagógica, audiovisual, validação das oito horas, banco restrito com cinco questões por módulo, avaliações e prática oficiais e contas reais como pendências. Emissor e signatário: Rodrigo Santos Ferreira. Mercado Pago não configurado, cobrança e emissão bloqueadas. Publicar como prévia de leitura e registrar separadamente implantação, testes locais e conferência pública, sem declarar conclusão comercial.
+
+Registro QSMS-020: Commit 0846a32055fc7c69aba854b69d9455ac864d9a10, árvore 6a8b5649798502332bb0a3193237a1a85ee63eb6 conferida idêntica ao conteúdo local. 177 testes locais aprovados, incluindo cinco próprios da hierarquia. Conferência no navegador público: Leitor abriu, navegação ao estudo 150 funcionou, laboratório carregou sete itens e reconciliou seis vínculos, três níveis e quatro folhas. Salvamento local retornou confirmação. Retomada após recarga, exportação JSON, download de PDF, celular e todos os demais fluxos não foram validados nesta etapa. Manter os bloqueios acadêmicos e financeiros e as revisões pendentes.
+
+Publicação QSMS-020 confirmada: Workflows 47435632104 (validação) e 47435632040 (implantação) concluídos com sucesso. Estado: Prévia de leitura publicada e conferida parcialmente no navegador. Nenhuma liberação financeira ou acadêmica oficial decorre dessa implantação.
+
+## 28. Diagrama de Matriz
+
+QSMS-021: Diagrama de Matriz. Preservar ID, título e data original de 22/12/2026 às 08h, America/Sao_Paulo. Produção antecipada em 04/12/2026. Carga proposta de oito horas sujeita à validação. Próximo curso: QSMS-022 - Análise Matricial de Dados.
+
+Definir pergunta, conjuntos, IDs e significado das células. Esta edição usa matriz L qualitativa com quatro linhas e três colunas. Não confundir com matriz de risco, priorização ponderada, RACI, análise estatística ou comprovação causal. Relacionar itens de escopos compatíveis e preservar fontes e versões dos eixos.
+
+Legenda: P = Relação proposta, A = Ausência declarada no cenário, ? = Não examinada. Não converter ? em zero ou ausência, nem somar códigos como pesos. Cada célula examinada exige justificativa e fonte necessária ou diligência. Ausência declarada requer fundamento e fronteira. Consenso, cor, posição ou número de marcas não comprovam causa, atendimento, gravidade ou eficácia.
+
+Laboratório: IDs de eixos únicos, doze cruzamentos únicos e completos, estados válidos, sem célula fora dos eixos. Manter identidade ao reordenar. Reconciliar contagens P/A/? sem ranking. Salvamento exige justificativa e fonte das células examinadas; exportação preserva lacunas para continuidade do rascunho. Editor e tabela equivalente, salvamento local e exportação JSON são formativos e não geram nota ou certificado.
+
+Aplicação: Dez módulos, 150 estudos e trinta oficinas Interface retomando três conjuntos-base sob perspectivas distintas. Não são trinta coletas independentes. Dez fotos sintéticas distintas, diagramas pertinentes e repetição de quadro declarada para continuidade dos casos. Contagem física não comprova 150 páginas substantivas aprovadas.
+
+Referência consultada: ASQ, What is a Matrix Diagram? Vídeo introdutório localizado por metadados públicos, com autoria, reprodução integral, idioma, legendas e incorporação pendentes quando não confirmados. Preservar revisão pedagógica e audiovisual, banco restrito com cinco questões por módulo, avaliações e prática oficiais, validação das oito horas e contas reais como pendências. Emissor e signatário: Rodrigo Santos Ferreira. Mercado Pago não configurado, cobrança e emissão bloqueadas. Registrar implantação e testes públicos separadamente, sem declaração de conclusão comercial.
