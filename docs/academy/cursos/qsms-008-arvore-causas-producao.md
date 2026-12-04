@@ -19,3 +19,11 @@ Verificações locais: Sintaxe dos arquivos comuns aprovada; 128 testes existent
 Pendências: Revisão substantiva e visual de todos os módulos, validação do percurso de 8h, complemento audiovisual, banco oficial privado de 50 questões, avaliação oficial da prática, habilitação acadêmica com testes de segregação e duas contas autorizadas, integração financeira e certificado. Matrícula, provas e certificado permanecem indisponíveis nesta edição; não foram alteradas flags globais ou dados de alunos. Conteúdo gratuito, certificado opcional futuro de R$ 30,00 após requisitos e pagamento confirmado.
 
 Revisão visual em 04/12/2026: Retirada a repetição da mesma foto por quinze páginas consecutivas. Fotografias aparecem uma única vez por módulo; todas as demais páginas conservam seus recursos visuais didáticos. Alteração local, sem publicação no site.
+
+## Publicação verificada - 04/12/2026
+
+Publicação autorizada expressamente pelo proprietário nesta conversa. Commit público: 77547995c4c80e29e733bab17635cf45d1245411. Workflow de implantação 47377027574 concluído com sucesso. Validação geral 47377027726 aprovada.
+
+QA 47377027687: PDF 153 páginas, 10 fotos, 150 diagramas, navegação até 150, download integral, rascunhos, prática formativa, celular 390x844 e desktop 1440x1000 aprovados, sem erros JavaScript. Resultado global do job: Falha na conferência externa por HTTP 403 dos ativos; não registrar aprovação integral.
+
+Verificação no navegador público após implantação: Leitor aberto, imagens carregadas sem falhas; DOM confirmou 10 fotos distintas e 150 diagramas; navegação até #a150 confirmada. URL: https://www.bomnegocioia.com.br/academia/cursos/qsms-008/previa/leitor/#a150. Estado: Prévia de leitura publicada; demais pendências acadêmicas, editoriais e financeiras preservadas.
