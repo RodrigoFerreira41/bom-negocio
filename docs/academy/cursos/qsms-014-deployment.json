@@ -1,0 +1,44 @@
+{
+  "id": "qsms-014",
+  "edition": "pareto-2026-01",
+  "status": "reading-preview",
+  "commit": "f6520656c6563c0af3f0281f8953e0b85a933d8c",
+  "deployment": {
+    "run": 47422620142,
+    "conclusion": "success"
+  },
+  "testsPassed": 152,
+  "readerQA": {
+    "run": 47422620004,
+    "overall": "failure",
+    "localUI": "passed: mobile/desktop, navigation150, PDF153 download, drafts, calculator",
+    "publicHashCheck": "HTTP 403; not confirmed"
+  },
+  "browser": {
+    "reader150Verified": true,
+    "photos": 10,
+    "uniquePhotos": 10,
+    "diagrams": 150,
+    "brokenImages": 0,
+    "calculator": {
+      "total": 28,
+      "threshold": 80,
+      "cut": 3,
+      "cumulativeAtCut": 85.7
+    },
+    "url": "https://www.bomnegocioia.com.br/academia/cursos/qsms-014/previa/leitor/pratica"
+  },
+  "officialAssessmentEnabled": false,
+  "paymentEnabled": false,
+  "certificateIssued": false,
+  "pending": [
+    "independent substantive/pedagogical review",
+    "8-hour validation",
+    "full audiovisual review",
+    "private official assessment bank and academic integration",
+    "real academic accounts",
+    "public hash verification",
+    "Mercado Pago configuration and validation",
+    "certificate validation"
+  ]
+}
