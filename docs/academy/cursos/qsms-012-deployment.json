@@ -1,0 +1,49 @@
+{
+  "id": "qsms-012",
+  "edition": "ishikawa-qsms-2026-01",
+  "implementationCommit": "e9d2a139101269caf0d76f559cf1903bc12cb160",
+  "deployment": {
+    "run": 47388314152,
+    "conclusion": "success"
+  },
+  "generalChecks": {
+    "run": 47388314214,
+    "conclusion": "success"
+  },
+  "siteAuthChecks": {
+    "run": 47388314138,
+    "conclusion": "success"
+  },
+  "automatedUnitTests": 144,
+  "readingQA": {
+    "run": 47388314128,
+    "localPDFAndUI": "passed",
+    "formativeVerificationPlan": "passed",
+    "publicHTTPAssets": "failed HTTP 403",
+    "overall": "failure"
+  },
+  "publicBrowser": {
+    "bankReady": true,
+    "assessmentAvailable": true,
+    "practiceAvailable": true,
+    "commercialReleaseApproved": false,
+    "readerLastStudy": 150,
+    "photos": 10,
+    "uniquePhotos": 10,
+    "diagrams": 150,
+    "brokenImages": 0,
+    "readerURL": "https://www.bomnegocioia.com.br/academia/cursos/qsms-012/previa/leitor/#a150"
+  },
+  "realAcademicAccountsTested": false,
+  "realPaymentTested": false,
+  "certificateIssued": false,
+  "remaining": [
+    "substantive-independent-editorial-acceptance",
+    "hours-distribution-validation",
+    "audiovisual-review",
+    "authorized-real-academic-accounts",
+    "mercadopago-secure-configuration-and-validation",
+    "financial-certificate-integration",
+    "runner-public-HTTP-403"
+  ]
+}
