@@ -6,6 +6,10 @@ export const academyPolicy = {
   currency: 'BRL',
   paymentsEnabled: false,
   optionalCertificatePriceCents: 3000,
+  auditorLifetimeAccess: true,
+  monthlyAllowanceBasis: 'completed_and_approved_during_term',
+  firstFreeCourseExcluded: true,
+  earnedCertificateSurvivesExpiry: true,
   scheduledStatus: 'Programado · Em produção',
   plannedAccess: 'Primeiro curso temático por CPF com certificado gratuito após conclusão integral e nota ≥ 7,0. Outros temáticos: certificado opcional de R$ 30,00, após aprovação, pagamento e prazo de arrependimento. Matrícula e emissão em preparação.',
   auditAccess: 'Auditor Interno SGI: R$ 499,00, com certificado incluído após aprovação. As leituras atuais são demonstração e piloto.',
@@ -18,7 +22,7 @@ export const academyPolicy = {
   ].map(plan => ({
     ...plan, blocked: true, status: 'blocked', billingInterval: 'one_time',
     benefits: plan.auditorIncluded ? ['Auditor Interno SGI'] : [],
-    certificateAllowance: plan.accessMonths===1?30:null, courseLimit: plan.accessMonths===1?30:null, maxInstallments: plan.accessMonths===6?6:plan.accessMonths===12?12:1, purchaseEnabled: false,
+    certificateAllowance: plan.accessMonths===1?30:null, courseLimit: plan.accessMonths===1?30:null, maxInstallments: plan.accessMonths===6?6:plan.accessMonths===12?12:1, installmentInterestPayer: 'buyer', purchaseEnabled: false,
     automaticRenewal: false, upfrontPayment: true, paymentMethod: 'credit_card'
   })),
   bundle: {status: 'draft', priceCents: null, coverage: null, purchaseEnabled: false}
