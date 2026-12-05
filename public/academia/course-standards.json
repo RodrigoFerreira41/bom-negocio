@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04-premium",
+  "version": "2026-12-05-premium",
   "courses": {
     "qsms-045": {
       "title": "Desdobramento da Função Qualidade (Quality Function Deployment) - QFD",
@@ -205,7 +205,7 @@
       "youtubeRequired": true
     },
     "qsms-016": {
-      "title": "Diagrama de Dispersão",
+      "title": "Diagrama de Dispersão (Scatter Plot)",
       "previousTitle": "Diagrama de Dispersão",
       "hours": 8,
       "visualRequired": true,
@@ -233,14 +233,14 @@
       "youtubeRequired": true
     },
     "qsms-012": {
-      "title": "Diagrama de Ishikawa: Aplicação integrada em QSMS",
+      "title": "Diagrama de Ishikawa: Aplicação integrada em Qualidade, Segurança, Meio Ambiente e Saúde (QSMS)",
       "previousTitle": "Diagrama de Ishikawa: Aplicação integrada em QSMS",
       "hours": 8,
       "visualRequired": true,
       "youtubeRequired": true
     },
     "qsms-011": {
-      "title": "Folha de Verificação",
+      "title": "Folha de Verificação (Check Sheet)",
       "previousTitle": "Folha de Verificação",
       "hours": 8,
       "visualRequired": true,
