@@ -1,3 +1,4 @@
+import {TERMS,PRIVACY} from '../public/academia/legal.js';
 // Verificação pública sem cookies, tokens ou dados de usuários.
 import {appendFile} from 'node:fs/promises';
 import {pathToFileURL} from 'node:url';
@@ -12,11 +13,11 @@ export async function checkPublicSite(origin,fetcher=fetch){
   if(response.url&&!ORIGINS.includes(new URL(response.url).origin))throw new Error('Redirecionamento para outro domínio.');
   let data;try{data=await response.json();}catch{throw new Error(origin+': resposta de status inválida.');}
   if(data.version!=='0.3.0'||data.authEnabled!==true)throw new Error(origin+': aguardando implantação com banco e autenticação.');
-  if(data.paymentsEnabled!==false||data.registrationEnabled!==false||!Array.isArray(data.providers)||data.providers.some(p=>p.billing!=='free'||!Object.hasOwn(FREE_MODELS,p.id)||FREE_MODELS[p.id]!==p.model))throw new Error(origin+': a situação dos recursos difere da ativação restrita prevista.');
+  if(data.paymentsEnabled!==false||typeof data.registrationEnabled!=='boolean'||(data.registrationEnabled&&(data.academyTermsVersion!==TERMS||data.academyPrivacyVersion!==PRIVACY||!data.operator?.name||!data.operator?.contact))||!Array.isArray(data.providers)||data.providers.some(p=>p.billing!=='free'||!Object.hasOwn(FREE_MODELS,p.id)||FREE_MODELS[p.id]!==p.model))throw new Error(origin+': a situação dos recursos difere da ativação restrita prevista.');
   const privateResponse=await fetcher(origin+'/api/state',{headers:{Accept:'application/json'},redirect:'follow',signal:AbortSignal.timeout(10000)});
   await privateResponse.body?.cancel();
   if(privateResponse.status!==401)throw new Error(origin+': a proteção do espaço da conta não foi confirmada (HTTP '+privateResponse.status+').');
-  return {origin,version:data.version,authEnabled:true,privateDataProtected:true,registrationEnabled:false,providers:data.providers.length,paymentsEnabled:false};
+  return {origin,version:data.version,authEnabled:true,privateDataProtected:true,registrationEnabled:data.registrationEnabled,providers:data.providers.length,paymentsEnabled:false};
 }
 async function main(){
   let first;
@@ -27,7 +28,7 @@ async function main(){
   const second=await checkPublicSite(ORIGINS[1]);
   const lines=['## Site e infraestrutura verificados','',
     ...[first,second].map(result=>'- '+result.origin+': HTTPS, versão '+result.version+', autenticação disponível e dados privados protegidos.'),
-    '- Cadastro público: desligado.',
+    '- Cadastro público: '+(first.registrationEnabled?'gratuito disponível, sem habilitar vendas.':'desligado.'),
     '- Modelos de IA gratuitos ativos: '+first.providers+'.',
     '- Pagamentos: desligados.',
     '',

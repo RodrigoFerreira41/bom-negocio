@@ -15,3 +15,4 @@ test('public health refuses unexpected origins and unplanned paid features',asyn
  await assert.rejects(checkPublicSite('https://example.invalid'),/Origem/);
  await assert.rejects(checkPublicSite(origin,async()=>Response.json({...status,providers:[{id:'paid'}]})),/recursos/);
 });
+test('reviewed free registration is healthy without enabling commerce',async()=>{const {TERMS,PRIVACY}=await import('../public/academia/legal.js');const free={...status,registrationEnabled:true,academyTermsVersion:TERMS,academyPrivacyVersion:PRIVACY,operator:{name:'Operador fictício',contact:'test@example.invalid'}};const result=await checkPublicSite(origin,async url=>url.endsWith('/status')?Response.json(free):new Response('{}',{status:401}));assert.equal(result.registrationEnabled,true);await assert.rejects(checkPublicSite(origin,async()=>Response.json({...free,academyPrivacyVersion:'obsolete'})),/recursos/);});

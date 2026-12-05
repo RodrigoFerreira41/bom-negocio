@@ -10,7 +10,7 @@ export async function registrationSmoke(token,fetcher=fetch){
  let accountId=null,username=null,cookie=null;
  const site=async(path,body)=>{
   const response=await fetcher(ORIGIN+'/api'+path,{method:body?'POST':'GET',headers:{Origin:ORIGIN,'Content-Type':'application/json',...(cookie?{Cookie:cookie}:{})},...(body?{body:JSON.stringify(body)}:{}),redirect:'error',signal:AbortSignal.timeout(15000)});
-  const data=await response.json();return {status:response.status,data,cookie:response.headers.get('set-cookie')};
+  let data;try{data=await response.json();}catch{throw Error('Resposta pública inválida: '+path+' HTTP '+response.status+'.');}return {status:response.status,data,cookie:response.headers.get('set-cookie')};
  };
  const cf=async(path,body)=>{
   const response=await fetcher('https://api.cloudflare.com/client/v4/accounts/'+ACCOUNT+'/'+path,{method:body?'POST':'GET',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{}),redirect:'error',signal:AbortSignal.timeout(15000)});
@@ -24,7 +24,7 @@ export async function registrationSmoke(token,fetcher=fetch){
   if(status.data.paymentsEnabled!==false)throw Error('A liberação gratuita alterou o estado comercial esperado.');
   const signup=await site('/auth/signup',{fullName:'Conta Técnica Temporária',cpf:'11144477735',email,password,acceptTerms:true,acceptPrivacy:true,termsVersion:status.data.academyTermsVersion,privacyVersion:status.data.academyPrivacyVersion});
   if(signup.status===409)return {registrationAvailable:true,signupTested:false,reason:'CPF fictício de teste já existe. Nenhum registro existente foi alterado.'};
-  if(signup.status!==201||!signup.data.accountId)throw Error('Cadastro temporário não confirmou a criação.');
+  if(signup.status!==201||!signup.data.accountId)throw Error('Cadastro temporário não confirmou a criação: HTTP '+signup.status+'.');
   accountId=signup.data.accountId;username='aluno-'+accountId;
   const login=await site('/auth/login',{username:email,password});
   if(login.status!==200||login.data.user?.id!==accountId||login.data.user?.admin!==false||!login.cookie?.includes('HttpOnly'))throw Error('Autenticação da conta temporária não foi validada.');
@@ -41,5 +41,5 @@ export async function registrationSmoke(token,fetcher=fetch){
  }
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
- try{const result=await registrationSmoke(process.env.CLOUDFLARE_API_TOKEN);const report='## Cadastro público - Teste operacional\n'+JSON.stringify(result,null,2)+'\n';console.log(report);if(process.env.GITHUB_STEP_SUMMARY)await appendFile(process.env.GITHUB_STEP_SUMMARY,report);}catch{console.error('O teste operacional de cadastro não foi concluído. Confira a implantação e a limpeza da conta temporária. Nenhuma credencial é publicada.');process.exitCode=1;}
+ try{const result=await registrationSmoke(process.env.CLOUDFLARE_API_TOKEN);const report='## Cadastro público - Teste operacional\n'+JSON.stringify(result,null,2)+'\n';console.log(report);if(process.env.GITHUB_STEP_SUMMARY)await appendFile(process.env.GITHUB_STEP_SUMMARY,report);}catch(error){console.error(error.name==='Error'?error.message:'O teste operacional não foi concluído. Confira a implantação e a limpeza da conta temporária.');process.exitCode=1;}
 }
