@@ -1,0 +1,59 @@
+{
+  "imageOccurrences": 10,
+  "imageModuleCaptions": [
+    "Pergunta e matriz de dados: Contexto offshore para aplicação didática.",
+    "Coleta e qualidade: Contexto offshore para aplicação didática.",
+    "Centro e dispersão: Contexto offshore para aplicação didática.",
+    "Padronização: Contexto offshore para aplicação didática.",
+    "Correlação e redundância: Contexto offshore para aplicação didática.",
+    "Componentes principais: Contexto offshore para aplicação didática.",
+    "Escores e interpretação: Contexto offshore para aplicação didática.",
+    "Sensibilidade e limites: Contexto offshore para aplicação didática.",
+    "Aplicações em QSMS: Contexto offshore para aplicação didática.",
+    "Oficina e relatório: Contexto offshore para aplicação didática."
+  ],
+  "diagrams": "150 diagramas vetoriais autorais gerados a partir dos dados de cada estudo. Contagens e fórmulas autorais, com dados fictícios e critérios declarados.",
+  "photographs": [
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-01-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-02-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-05-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-06-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-07-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-03-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-09-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-04-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-08-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    },
+    {
+      "path": "/academia/cursos/qsms-004/previa/leitor/assets/modulo-10-foto.jpg",
+      "origin": "Acervo sintético aprovado da Academia; reuso entre cursos."
+    }
+  ],
+  "synthetic": true
+}

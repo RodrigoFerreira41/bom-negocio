@@ -1,0 +1,64 @@
+{
+  "documentType": "certificate-layout-specification",
+  "notIssued": true,
+  "id": "qsms-022",
+  "edition": "data-matrix-2026-01",
+  "title": "Análise Matricial de Dados",
+  "hoursProposed": 8,
+  "hoursValidated": false,
+  "issuer": "Rodrigo Santos Ferreira",
+  "signatory": "Rodrigo Santos Ferreira",
+  "issuanceEnabled": false,
+  "syllabus": [
+    {
+      "id": 1,
+      "title": "Pergunta e matriz de dados",
+      "objective": "Distinguir observações, variáveis e finalidade."
+    },
+    {
+      "id": 2,
+      "title": "Coleta e qualidade",
+      "objective": "Preservar origem e compatibilidade."
+    },
+    {
+      "id": 3,
+      "title": "Centro e dispersão",
+      "objective": "Calcular resumos por variável."
+    },
+    {
+      "id": 4,
+      "title": "Padronização",
+      "objective": "Comparar escalas com transformação declarada."
+    },
+    {
+      "id": 5,
+      "title": "Correlação e redundância",
+      "objective": "Ler relações entre colunas sem causalidade."
+    },
+    {
+      "id": 6,
+      "title": "Componentes principais",
+      "objective": "Compreender a redução linear de dimensão."
+    },
+    {
+      "id": 7,
+      "title": "Escores e interpretação",
+      "objective": "Relacionar combinação e observação."
+    },
+    {
+      "id": 8,
+      "title": "Sensibilidade e limites",
+      "objective": "Investigar escolhas que alteram o resumo."
+    },
+    {
+      "id": 9,
+      "title": "Aplicações em QSMS",
+      "objective": "Usar exploração sem extrapolar."
+    },
+    {
+      "id": 10,
+      "title": "Oficina e relatório",
+      "objective": "Entregar cálculo reconstruível e limitado."
+    }
+  ]
+}

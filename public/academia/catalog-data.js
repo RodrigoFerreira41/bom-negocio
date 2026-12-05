@@ -330,6 +330,9 @@ export const scheduledCourses = [
   },
   {
     "id": "qsms-022",
+    "readerURL": "/academia/cursos/qsms-022/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-022/previa/leitor/",
+    "academicStatus": "reading-preview",
     "hours": 8,
     "title": "Análise Matricial de Dados",
     "scheduledDate": "2026-12-23",
