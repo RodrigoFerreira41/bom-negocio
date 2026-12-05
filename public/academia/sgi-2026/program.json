@@ -1,6 +1,6 @@
 {
-  "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
-  "plannedPages": 270,
+  "title": "Auditor Interno de Sistemas de Gestão Integrados - Qualidade, Meio Ambiente e Saúde e Segurança do Trabalho",
+  "plannedPages": 300,
   "modules": [
     {
       "id": 1,
@@ -481,5 +481,8 @@
   ],
   "status": "Apostila autoral em revisão. Textos normativos integrais de 2026 ainda não fornecidos.",
   "version": "sgi-premium-270-v4",
-  "preservedOriginalLessons": 42
+  "preservedOriginalLessons": 42,
+  "plannedModules": 30,
+  "hoursProposed": 40,
+  "productionNotice": "Meta: 30 módulos e 300 páginas de conteúdo. Prévia parcial em produção; materiais existentes preservados."
 }

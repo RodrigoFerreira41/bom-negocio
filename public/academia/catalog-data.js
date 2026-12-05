@@ -1,13 +1,13 @@
 // Política comercial e planejamento. Datas previstas não liberam cursos automaticamente.
 export const academyPolicy = {
-  version: '1.14',
+  version: '2026-12-05',
   timezone: 'America/Sao_Paulo',
   publicationTime: '08:00',
   currency: 'BRL',
   paymentsEnabled: false,
   optionalCertificatePriceCents: 3000,
   scheduledStatus: 'Programado · Em produção',
-  plannedAccess: 'Conteúdo e avaliações gratuitos após publicação. Certificado opcional por R$ 30,00 após aprovação e pagamento confirmado.',
+  plannedAccess: 'Primeiro curso temático por CPF com certificado gratuito após conclusão integral e nota ≥ 7,0. Outros temáticos: certificado opcional de R$ 30,00, após aprovação, pagamento e prazo de arrependimento. Matrícula e emissão em preparação.',
   auditAccess: 'Auditor Interno SGI: R$ 499,00, com certificado incluído após aprovação. As leituras atuais são demonstração e piloto.',
   loyaltyMonthlyPriceCents: null,
   billingInterval: 'one_time',
@@ -18,7 +18,7 @@ export const academyPolicy = {
   ].map(plan => ({
     ...plan, blocked: true, status: 'blocked', billingInterval: 'one_time',
     benefits: plan.auditorIncluded ? ['Auditor Interno SGI'] : [],
-    certificateAllowance: null, purchaseEnabled: false,
+    certificateAllowance: plan.accessMonths===1?30:null, courseLimit: plan.accessMonths===1?30:null, maxInstallments: plan.accessMonths===6?6:plan.accessMonths===12?12:1, purchaseEnabled: false,
     automaticRenewal: false, upfrontPayment: true, paymentMethod: 'credit_card'
   })),
   bundle: {status: 'draft', priceCents: null, coverage: null, purchaseEnabled: false}

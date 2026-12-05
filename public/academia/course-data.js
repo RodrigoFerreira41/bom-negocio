@@ -1,7 +1,7 @@
 export const course = {
   "id": "sgi-integrado",
   "version": "sgi-2026-v2",
-  "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
+  "title": "Auditor Interno de Sistemas de Gestão Integrados - Qualidade, Meio Ambiente e Saúde e Segurança do Trabalho",
   "status": "pilot",
   "topic": "SGI",
   "level": "Intermediário",
@@ -684,7 +684,7 @@ export const course = {
   "complement": {
     "id": "revisao-45001",
     "title": "O que vem na revisão da ISO 45001",
-    "text": "A referência publicada consultada é ISO 45001:2018 e sua emenda de 2024. Há revisão em desenvolvimento. Rascunhos não são ensinados como requisitos definitivos. Não se anuncia prazo de transição sem documento oficial específico.",
+    "text": "No Brasil, a referência é ABNT NBR ISO 45001:2024 com Emenda 1:2025. A referência internacional é ISO 45001:2018 com Amd 1:2024. Há revisão em desenvolvimento. Rascunhos não são ensinados como requisitos definitivos. Não se anuncia prazo de transição sem documento oficial específico.",
     "source": "https://www.iso.org/standard/45001",
     "checkedAt": "2026-12-01",
     "required": false
