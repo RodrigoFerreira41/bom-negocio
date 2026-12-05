@@ -1,0 +1,140 @@
+{
+  "title": "Diagrama do Processo de Decisão (Process Decision Program Chart) - PDPC",
+  "edition": "pdpc-preview-2026-01",
+  "status": "partial-reading-preview",
+  "notice": "Prévia parcial: Dez fichas introdutórias e oficina formativa. Não substitui a apostila integral prevista de 150 páginas substantivas. Carga total planejada do curso: 8 horas, sem atribuir oito horas a esta prévia. Sem matrícula, prova oficial ou certificado nesta atividade.",
+  "lessons": [
+    {
+      "title": "Definir a decisão antes de desenhar",
+      "concept": "O exercício começa com a preparação de um kit de inspeção, seu envio e o recebimento pela unidade fictícia Horizonte. O objetivo não deve se limitar a preencher um diagrama: Deve tornar explícito o que precisa ser combinado para que as interfaces compreendam o plano. Quantidade, prazo e critérios não fornecidos permanecem como lacunas, sem números inventados.",
+      "case": "A frase “garantir toda a operação sem atrasos” mistura uma intenção ampla com uma garantia impossível de demonstrar. Uma formulação melhor para o exercício é “planejar a entrega do kit identificado, com janela e recebimento a confirmar”. A confirmação ainda não realizada precisa aparecer no plano.",
+      "activity": "Reescreva o objetivo em uma frase. Liste três informações necessárias antes de propor o envio. Delimite o que esta atividade didática não pode autorizar.",
+      "visual": [
+        "Objetivo delimitado",
+        "Critérios a confirmar",
+        "Interfaces envolvidas",
+        "Decisão pendente"
+      ]
+    },
+    {
+      "title": "Separar atividade e tarefa",
+      "concept": "Preparar o kit, planejar a expedição e preparar o recebimento são atividades do caso. Conferir identificação e conteúdo é uma tarefa da preparação. Uma tarefa deve ser compreensível para quem vai discutir seus possíveis problemas. Termos como “resolver tudo” dificultam reconhecer dependências e responsabilidades.",
+      "case": "Não transforme o exercício em uma lista de movimentos operacionais. A granularidade deve permitir discutir o planejamento sem prescrever execução em campo. Caso uma tarefa abranja duas interfaces com critérios diferentes, decomponha-a e preserve a ligação com a atividade de origem.",
+      "activity": "Associe cada tarefa a uma atividade. Justifique onde termina a preparação e onde começa a interface de expedição. Identifique uma dependência entre as duas.",
+      "visual": [
+        "Preparar o kit",
+        "Conferir identificação",
+        "Verificar conteúdo",
+        "Registrar pendências"
+      ]
+    },
+    {
+      "title": "Explicitar pressupostos",
+      "concept": "No caso fictício, a equipe pode presumir que a janela logística ficará disponível. Essa expectativa precisa ser examinada: Quem confirma, em qual momento e por qual canal? A existência de uma data no planejamento não demonstra disponibilidade da interface. O mesmo vale para o local de recebimento e os recursos necessários.",
+      "case": "Uma base de hipótese registra por que uma dificuldade merece discussão, mas não autentica um fato. “Dependência externa prevista no exercício” é uma base didática. “A logística confirmou” exigiria uma referência específica que o cenário não fornece. Preserve essa diferença.",
+      "activity": "Escreva dois pressupostos e indique a informação que poderia confirmá-los ou exigir revisão. Não atribua probabilidade numérica sem dados.",
+      "visual": [
+        "Janela prevista",
+        "Confirmação necessária",
+        "Fonte a consultar",
+        "Revisão do plano"
+      ]
+    },
+    {
+      "title": "Descrever problemas específicos",
+      "concept": "Um problema possível precisa ajudar a elaborar uma resposta. “Pode dar errado” não distingue a condição que deve ser examinada. No kit, uma identificação ilegível é diferente de um item ausente: As perguntas, as verificações e as respostas podem ser diferentes. Crie dois cenários se a discussão exigir caminhos próprios.",
+      "case": "Problema possível não é ocorrência confirmada. Ao escrever “um item pode estar sem identificação legível”, o aluno mantém o caráter prospectivo. Não converta a hipótese em acusação de falha da equipe nem presuma desatenção. Considere condições da informação e da interface.",
+      "activity": "Transforme a frase “erro no kit” em duas hipóteses distintas. Vincule cada hipótese a uma tarefa e descreva uma informação que falta.",
+      "visual": [
+        "Conferir o kit",
+        "Identificação ilegível",
+        "Item ausente",
+        "Respostas diferentes"
+      ]
+    },
+    {
+      "title": "Examinar efeitos e dependências",
+      "concept": "A indisponibilidade de uma janela pode exigir revisar a sequência de expedição e o combinado de recebimento. Isso não permite concluir automaticamente que haverá dano, perda de produção ou exposição ocupacional. Tais efeitos precisam de contexto que não está disponível no exercício.",
+      "case": "Uma resposta pode resolver uma interface e criar dificuldade em outra. Reprogramar sem combinar o recebimento apenas desloca a lacuna. Discuta quem precisa participar da revisão e como preservar a informação entre as funções envolvidas. A interface é parte do raciocínio, não um detalhe do desenho.",
+      "activity": "Para a hipótese de janela indisponível, identifique duas interfaces afetadas. Explique qual conclusão não pode ser obtida com os dados fornecidos.",
+      "visual": [
+        "Janela indisponível",
+        "Revisar expedição",
+        "Combinar recebimento",
+        "Preservar limites"
+      ]
+    },
+    {
+      "title": "Distinguir prevenção e contingência",
+      "concept": "Uma resposta preventiva procura atuar antes do problema discutido. Uma contingência organiza a reação quando determinada condição de acionamento ocorre. No caso, conferir a identificação antes da expedição é uma proposta preventiva. Consultar as interfaces para reprogramar após a confirmação de indisponibilidade é uma proposta de contingência.",
+      "case": "Um mesmo plano pode conter respostas de ambos os tipos, com vínculos claros. Não chame toda resposta de barreira já existente. Se o cenário informa apenas uma proposta, mantenha esse estado. A oficina usa finalidade declarada para orientar a revisão, sem comprovar implantação.",
+      "activity": "Elabore uma prevenção e uma contingência para o mesmo problema. Escreva o gatilho da contingência sem criar limite técnico ou condição operacional não fornecida.",
+      "visual": [
+        "Hipótese do cenário",
+        "Prevenir antes",
+        "Detectar condição",
+        "Responder ao gatilho"
+      ]
+    },
+    {
+      "title": "Avaliar a viabilidade sem forçar aprovação",
+      "concept": "A oficina oferece três estados: Não determinada, praticável proposto e não praticável proposto. São classificações da atividade, não aprovações técnicas. Uma resposta cujo recurso, prazo ou interface ainda não foi examinado pode permanecer não determinada. Não preencher a lacuna com uma preferência.",
+      "case": "Imagine a proposta de adquirir outro kit imediatamente. O cenário não informa estoque, custo, prazo de compra ou autorização. Portanto, a viabilidade não está demonstrada. Uma justificativa útil indica o que falta verificar e qual função precisa ser consultada. A falta de informação não equivale a impossibilidade.",
+      "activity": "Compare revisar a identificação com substituir todo o kit. Registre informações necessárias e mantenha o estado adequado para cada alternativa.",
+      "visual": [
+        "Resposta proposta",
+        "Tempo e recurso",
+        "Limites e interfaces",
+        "Viabilidade declarada"
+      ]
+    },
+    {
+      "title": "Escrever gatilhos e funções responsáveis",
+      "concept": "“Quando necessário” é insuficiente para compreender uma contingência. No exercício, um gatilho pode ser o recebimento de confirmação da indisponibilidade pela interface logística fictícia. A informação é diferente de uma impressão informal. Registre quem precisa receber e avaliar a confirmação.",
+      "case": "Use funções propostas, sem nomes reais ou dados pessoais. Atribuir uma função na oficina não comprova que ela aceitou a responsabilidade. O combinado depende das pessoas competentes e das regras reais aplicáveis. A proposta deve mostrar a necessidade desse alinhamento.",
+      "activity": "Para o cenário P02, escreva gatilho, função proposta e comunicação de retorno. Explique o que ainda precisa ser combinado.",
+      "visual": [
+        "Condição observável",
+        "Função a consultar",
+        "Resposta combinada",
+        "Comunicação de retorno"
+      ]
+    },
+    {
+      "title": "Verificar sem confundir execução e efeito",
+      "concept": "Uma anotação “feito” não informa qual evidência foi examinada. Para uma proposta de revisão da identificação, um critério didático pode exigir confrontar a lista do kit e o registro de conferência. Isso continua sendo um critério proposto, porque a oficina não executa nem autentica uma inspeção.",
+      "case": "A implantação da resposta e seu efeito sobre o plano são perguntas diferentes. Registrar que houve uma reunião não demonstra que as interfaces passaram a compreender a sequência revisada. Proponha como a equipe examinaria a informação resultante e quais lacunas impediriam o fechamento.",
+      "activity": "Escreva um critério de verificação e uma condição que exigiria reabrir a análise. Separe evidência de ação realizada de evidência de resultado.",
+      "visual": [
+        "Proposta registrada",
+        "Execução a verificar",
+        "Resultado a examinar",
+        "Revisão necessária"
+      ]
+    },
+    {
+      "title": "Consolidar e revisar a entrega",
+      "concept": "A entrega do exercício deve permitir que outra pessoa compreenda o objetivo, as tarefas, os problemas possíveis, as respostas e as pendências. Preserve os IDs para relacionar as perspectivas do mesmo cenário. Dois registros com o mesmo problema e respostas diferentes são alternativas, não duas ocorrências reais.",
+      "case": "A conferência automática encontra campos ausentes e vínculos declarados incompletos. Ela não julga a suficiência do estudo. Revise o conteúdo com a rubrica, exporte o cenário inicial junto do rascunho e registre os limites. A versão salva no dispositivo pode ser perdida se os dados do navegador forem apagados.",
+      "activity": "Complete três cenários. Exporte o JSON, compare-o com o caso inicial e indique duas decisões que continuam pendentes de revisão. Esta entrega não gera nota oficial.",
+      "visual": [
+        "Cenário inicial",
+        "Rascunho justificado",
+        "Conferência formativa",
+        "Entrega com pendências"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "ASQ - Process Decision Program Chart",
+      "url": "https://asq.org/quality-resources/process-decision-program-chart",
+      "consulted": "2026-12-05"
+    },
+    {
+      "title": "AHRQ - Process Decision Program Chart",
+      "url": "https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/process-decision-program-chart",
+      "consulted": "2026-12-05"
+    }
+  ]
+}
