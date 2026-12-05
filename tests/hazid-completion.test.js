@@ -23,3 +23,17 @@ test('wrong price, receiver or edition cannot grant thematic rights',async()=>{c
 test('checkout is gated, server-priced at R$30, supports each intended method and is idempotent',async()=>{const env=await fixture();await academic(env);const request=method=>new Request('https://example.invalid/',{method:'POST',headers:{'Content-Type':'application/json','Idempotency-Key':crypto.randomUUID()},body:JSON.stringify({paymentMethod:method})});await denied(async()=>thematicCheckout(request('pix'),env,user,await thematicEligibility(env,user)),503);flags(env);for(const method of ['pix','credit_card','boleto']){let called=0;const fetcher=async(url,opts)=>{called++;assert.equal(url,'https://api.mercadopago.com/checkout/preferences');const body=JSON.parse(opts.body);assert.equal(body.items[0].unit_price,30);assert.equal(body.metadata.course_id,cid);const allowed=method==='pix'?'bank_transfer':method==='boleto'?'ticket':'credit_card';assert(!body.payment_methods.excluded_payment_types.some(x=>x.id===allowed));return Response.json({collector_id:123,id:crypto.randomUUID(),init_point:'https://www.mercadopago.com.br/checkout/test'});};const req=request(method),state=await thematicEligibility(env,user);const result=await thematicCheckout(req.clone(),env,user,state,fetcher);assert.equal(result.url,'https://www.mercadopago.com.br/checkout/test');await thematicCheckout(req.clone(),env,user,state,fetcher);assert.equal(called,1);}});
 
 test('fresh thematic payment grants access but cannot issue a certificate even with a forged eligible state',async()=>{const env=await fixture();await academic(env);flags(env);const intent=await order(env);const paid={...payment(),date_last_updated:new Date().toISOString()};await acceptPayment(env,paid,intent,true);const state=await thematicEligibility(env,user);assert.equal(state.academicEligible,true);assert.equal(state.hasPaymentRight,true);assert.equal(state.certificateEligible,false);assert(state.certificateReleaseAt>Math.floor(Date.now()/1000));await denied(()=>thematicCertificate(env,user,{certificateEligible:true,reasons:[]}),403);assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM academy_certificates').first()).n,0);});
+
+test('one free thematic certificate per CPF is immediate only after full approval and release',async()=>{
+ const env=await fixture();env.ACADEMY_FREE_CERTIFICATE_ENABLED='true';
+ assert.equal((await thematicEligibility(env,user)).certificateEligible,false);
+ assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM academy_free_certificates').first()).n,0);
+ await academic(env);flags(env);
+ const state=await thematicEligibility(env,user);assert.equal(state.hasFreeRight,true);assert.equal(state.hasPaymentRight,false);assert.equal(state.checkoutAvailable,false);assert.equal(state.certificateEligible,true);assert.equal(state.certificateReleaseAt,null);
+ const cert=await thematicCertificate(env,user,state);assert.equal((await thematicCertificate(env,user,state)).id,cert.id);
+ const {freeCertificateRight}=await import('../server/academy/free-certificate.js');
+ assert.equal(await freeCertificateRight(env,user,'qsms-005','ishikawa-fundamentos-2026-01'),null);
+ assert.equal(await freeCertificateRight(env,user,'sgi','sgi-2026-01'),null);
+ assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM academy_free_certificates').first()).n,1);
+ assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM academy_thematic_payment_intents').first()).n,0);
+});

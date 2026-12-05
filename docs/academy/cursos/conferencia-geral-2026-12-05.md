@@ -28,7 +28,7 @@ Correções: Títulos de Folha de Verificação, Ishikawa integrado e Dispersão
 | QSMS-020 | Consistentes, 8h | Existe | 1 | Presente |
 | QSMS-021 | Consistentes, 8h | Existe | 1 | Presente |
 | QSMS-022 | Consistentes, 8h | Existe | 1 | Presente |
-| QSMS-023 | Consistentes, 8h | Existe | 0 | Ausente |
+| QSMS-023 | Consistentes, 8h | Existe | 1 | Ausente |
 | QSMS-024 | Consistentes, 8h | Existe | 0 | Ausente |
 | QSMS-025 | Consistentes, 8h | Existe | 0 | Ausente |
 | QSMS-026 | Consistentes, 8h | Existe | 0 | Ausente |

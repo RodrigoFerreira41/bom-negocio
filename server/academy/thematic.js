@@ -87,15 +87,8 @@ export async function thematicAPI(request,env,user,rate,authorize){
   const method=request.method;
   if(action==='enroll'&&method==='POST'){
     await rate(env,config.rate+'-enroll:'+user.id,12,3600);
-    // A única instrução de escrita inclui a contagem para impedir corrida entre pedidos.
-    await sql(env,`INSERT OR IGNORE INTO academy_thematic_enrollments(user_id,course_id,edition,enrolled_at)
-      SELECT ?,?,?,? WHERE EXISTS (
-        SELECT 1 FROM academy_thematic_enrollments WHERE user_id=? AND course_id=?
-      ) OR (SELECT COUNT(*) FROM (
-        SELECT course_id FROM academy_thematic_enrollments WHERE user_id=?
-        UNION SELECT course_id FROM academy_daily_progress WHERE user_id=? AND course_id IN ('qsms-001','qsms-002')
-      )) < 2`,user.id,id,version,now(),user.id,id,user.id,user.id).run();
-    if(!await enrollment())fail(409,'Limite de dois cursos temáticos gratuitos.');
+    // Estudo gratuito não consome a gratuidade de um certificado por CPF.
+    await sql(env,'INSERT OR IGNORE INTO academy_thematic_enrollments(user_id,course_id,edition,enrolled_at) VALUES(?,?,?,?)',user.id,id,version,now()).run();
     return json({enrolled:true,courseId:id,edition:version});
   }
   if(action==='state'&&method==='GET'){

@@ -17,6 +17,7 @@
     }
   ],
   "vars": {
+    "ACADEMY_FREE_CERTIFICATE_ENABLED": "true",
     "ADMIN_USER_ID": "2a327df9-c5a8-46b4-8bea-b840d09dc248",
     "AI_ACCESS_MODE": "free-only",
     "AI_ENABLED": "true",

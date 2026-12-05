@@ -1,3 +1,4 @@
+import {freeCertificateRight} from './free-certificate.js';
 import {paidCertificateWindow} from './certificate-window.js';
 import {fail,readJSON,now,token} from '../security.js';
 import {studentIdentity,seal} from '../identity.js';
@@ -18,18 +19,20 @@ export async function thematicEligibility(env,user,config=hazid){
  if(!practice?.reviewed_at||practice.grade===null||practice.grade<70||practice.critical_failure)reasons.push('Aprovação prática do curso pendente.');
  const academicEligible=reasons.length===0;
  const right=await sql(env,`SELECT 1 AS ok FROM ${entitlements} WHERE user_id=? AND course_id=? AND edition=? AND active=1`,user.id,id,edition).first();
- if(!right)reasons.push('Pagamento do certificado deste curso ainda não confirmado.');
+ const freeRight=!right&&await freeCertificateRight(env,user,id,edition);
+ if(!right&&!freeRight)reasons.push('Pagamento do certificado deste curso ainda não confirmado.');
  const paymentFamily=config.id==='qsms-007'?'eightd':config.id==='qsms-006'?'porques':config.id==='qsms-005'?'ishikawa':'hazid';
  const window=right?await paidCertificateWindow(env,user.id,id,edition,paymentFamily):null;
  if(window&&!window.ready)reasons.push(window.reason);
  if(env[prefix+'_RELEASE_APPROVED']!=='true'||env[prefix+'_HOURS_VALIDATED']!==String(config.hours)||env.LEGAL_READY!=='true')reasons.push('Validação final da edição pendente.');
  if(![env.ACADEMY_ISSUER_NAME,env.ACADEMY_SIGNATORY_NAME].every(x=>typeof x==='string'&&x.trim().length>=3&&x.length<=120))reasons.push('Emissor e responsável pela emissão pendentes.');
- const checkoutAvailable=academicEligible&&!right&&secretReady(env)&&env.MP_ENVIRONMENT==='production'&&env[prefix+'_PAYMENTS_ENABLED']==='true'&&env[prefix+'_PAYMENT_VALIDATED']==='true'&&env[prefix+'_RELEASE_APPROVED']==='true'&&env[prefix+'_HOURS_VALIDATED']===String(config.hours)&&env.LEGAL_READY==='true';
- return {checkoutAvailable,academicEligible,certificateEligible:reasons.length===0,reasons,theoryAverage:average,practiceGrade:practice?.grade??null,hasPaymentRight:Boolean(right),certificateReleaseAt:window?.releaseAt??null};
+ const checkoutAvailable=academicEligible&&!right&&!freeRight&&secretReady(env)&&env.MP_ENVIRONMENT==='production'&&env[prefix+'_PAYMENTS_ENABLED']==='true'&&env[prefix+'_PAYMENT_VALIDATED']==='true'&&env[prefix+'_RELEASE_APPROVED']==='true'&&env[prefix+'_HOURS_VALIDATED']===String(config.hours)&&env.LEGAL_READY==='true';
+ return {checkoutAvailable,academicEligible,certificateEligible:reasons.length===0,reasons,theoryAverage:average,practiceGrade:practice?.grade??null,hasPaymentRight:Boolean(right),hasFreeRight:Boolean(freeRight),certificateReleaseAt:window?.releaseAt??null};
 }
 export async function thematicCheckout(request,env,user,state,fetcher=fetch,config=hazid){
  const prefix=config.prefix||'ACADEMY_HAZID',intents=config.id==='qsms-007'?'academy_eightd_payment_intents':config.id==='qsms-006'?'academy_porques_payment_intents':config.id==='qsms-005'?'academy_ishikawa_payment_intents':'academy_thematic_payment_intents';
  if(!state.academicEligible)fail(403,'Conclua os requisitos acadêmicos antes de solicitar o certificado.');
+ if(await freeCertificateRight(env,user,config.id,config.edition))fail(409,'O certificado deste curso pode usar sua gratuidade por CPF. Solicite a emissão sem pagamento.');
  if(state.hasPaymentRight)fail(409,'Direito de emissão já confirmado.');
  if(!secretReady(env)||env.MP_ENVIRONMENT!=='production'||env[prefix+'_PAYMENTS_ENABLED']!=='true'||env[prefix+'_PAYMENT_VALIDATED']!=='true'||env[prefix+'_RELEASE_APPROVED']!=='true'||env[prefix+'_HOURS_VALIDATED']!==String(config.hours)||env.LEGAL_READY!=='true')fail(503,'Pagamento do certificado aguarda configuração e validação financeira.');
  const b=(await readJSON(request,2000))??{},method=b.paymentMethod,key=request.headers.get('Idempotency-Key')||'';
@@ -50,7 +53,20 @@ export async function thematicCertificate(env,user,state,config=hazid){
  const identity=await studentIdentity(env,user);if(!identity)fail(403,'Complete seus dados de identificação antes da emissão.');
  const date=new Date().toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),id=crypto.randomUUID();
  const snapshot={studentName:identity.name,cpf:identity.cpf,title:config.title,edition:config.edition,hours:config.hours,date,completionDate:date,modality:'On-line',badgeLabel:config.badgeLabel||'HAZID',disciplines:config.disciplines||['Identificação de perigos','Cenários e barreiras','Análise de riscos','Prática offshore'],issuer:env.ACADEMY_ISSUER_NAME,signatory:env.ACADEMY_SIGNATORY_NAME,syllabus:config.modules.map(m=>m.title),syllabusDetails:config.modules.map(m=>({title:m.title,lessons:[m.objective]})),code:token()};
- await sql(env,'INSERT INTO academy_certificates(id,code,user_id,course_id,edition,snapshot_json,issued_at) VALUES(?,?,?,?,?,?,?) ON CONFLICT(user_id,course_id,edition) DO NOTHING',id,snapshot.code,user.id,config.id,config.edition,'sealed:'+await seal(env,JSON.stringify(snapshot)),now()).run();
+ const freeRight=state.hasFreeRight?await freeCertificateRight(env,user,config.id,config.edition):null;
+ if(state.hasFreeRight&&!freeRight)fail(409,'A gratuidade já foi utilizada. Atualize a situação do certificado.');
+ const sealed='sealed:'+await seal(env,JSON.stringify(snapshot));
+ if(freeRight){
+  // D1 executa o lote em transação: requisições concorrentes não emitem dois cursos grátis.
+  await env.DB.batch([
+   sql(env,'INSERT OR IGNORE INTO academy_free_certificates(cpf_hash,user_id,course_id,edition,granted_at) VALUES(?,?,?,?,?)',freeRight.cpfHash,user.id,config.id,config.edition,now()),
+   sql(env,`INSERT INTO academy_certificates(id,code,user_id,course_id,edition,snapshot_json,issued_at)
+    SELECT ?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM academy_free_certificates WHERE cpf_hash=? AND user_id=? AND course_id=? AND edition=?)
+    ON CONFLICT(user_id,course_id,edition) DO NOTHING`,id,snapshot.code,user.id,config.id,config.edition,sealed,now(),freeRight.cpfHash,user.id,config.id,config.edition)
+  ]);
+ }else{
+ await sql(env,'INSERT INTO academy_certificates(id,code,user_id,course_id,edition,snapshot_json,issued_at) VALUES(?,?,?,?,?,?,?) ON CONFLICT(user_id,course_id,edition) DO NOTHING',id,snapshot.code,user.id,config.id,config.edition,sealed,now()).run();
+ }
  const row=await sql(env,'SELECT id FROM academy_certificates WHERE user_id=? AND course_id=? AND edition=? AND revoked_at IS NULL',user.id,config.id,config.edition).first();
  if(!row)fail(409,'Certificado indisponível. Consulte a instituição.');return {id:row.id,url:'/api/academy/certificates/'+row.id+'.pdf'};
 }

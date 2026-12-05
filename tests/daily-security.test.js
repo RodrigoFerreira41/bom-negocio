@@ -7,7 +7,7 @@ test('subscriber simulator and complete SGI manuscripts cannot be read anonymous
 
 test('APR progress, attempts and certificate requests remain separate from 5W2H',async()=>{const {e,person}=await setup(),a=await person();const base='/api/academy/daily/';for(let page=1;page<=16;page++)await worker.fetch(request(base+'qsms-002/progress',a,'PUT',{page}),e,{});const result=await worker.fetch(request(base+'qsms-002/exam',a,'POST',{answers:[1,2,0,1,2]}),e,{});assert.equal((await result.json()).grade,100);const untouched=await worker.fetch(request(base+'qsms-001/state',a),e,{});const s=await untouched.json();assert.deepEqual(s.pages,[]);assert.equal(s.bestGrade,null);assert.equal(s.attempts,0);assert.equal(s.certificateRequested,false);assert.equal((await worker.fetch(request(base+'qsms-001/certificate-request',a,'POST',{}),e,{})).status,403);});
 
-test('HAZOP pilot preserves legacy slots, isolates progress and keeps assessment and certificate off',async()=>{
+test('HAZOP pilot preserves legacy progress, isolates progress and keeps assessment and certificate off',async()=>{
  const {e,person}=await setup(),a=await person(),b=await person();
  const root='/api/academy/thematic/qsms-003/hazop-2026-01/';
  const call=(action,p,m='GET',body)=>worker.fetch(request(root+action,p,m,body),e,{});
@@ -18,7 +18,7 @@ test('HAZOP pilot preserves legacy slots, isolates progress and keeps assessment
  for(const p of [a,b])await e.DB.prepare(`INSERT INTO user_profiles(user_id,email_hash,cpf_hash,full_name_cipher,email_cipher,cpf_cipher,terms_version,privacy_version,accepted_at)
   VALUES(?,?,?,?,?,?,?,?,?)`).bind(p.user.id,'email-'+p.user.id,'cpf-'+p.user.id,'test','test','test','test','test',1).run();
  for(const id of ['qsms-001','qsms-002'])await e.DB.prepare('INSERT INTO academy_daily_progress(user_id,course_id,updated_at) VALUES(?,?,?)').bind(b.user.id,id,1).run();
- assert.equal((await call('enroll',b,'POST',{})).status,409);
+ assert.equal((await call('enroll',b,'POST',{})).status,200);
  assert.equal((await call('progress',a,'PUT',{page:1})).status,403);
  assert.equal((await call('enroll',a,'POST',{})).status,200);
  assert.equal((await call('enroll',a,'POST',{})).status,200);
@@ -82,5 +82,5 @@ test('HAZID and HAZOP gates, slots, reading and grades are isolated by course an
  assert.equal((await call(hazid,'certificate-request',a,'POST',{})).status,404);
  assert.equal((await call('/api/academy/thematic/qsms-004/hazid-2026-02/','state')).status,404);
  for(const id of ['qsms-001','qsms-002'])await e.DB.prepare('INSERT INTO academy_daily_progress(user_id,course_id,updated_at) VALUES(?,?,?)').bind(b.user.id,id,1).run();
- assert.equal((await call(hazid,'enroll',b,'POST',{})).status,409);
+ assert.equal((await call(hazid,'enroll',b,'POST',{})).status,200);
 });
