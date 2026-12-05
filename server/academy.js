@@ -1,3 +1,4 @@
+import {paidCertificateWindow} from './academy/certificate-window.js';
 import {thematicAPI} from './academy/thematic.js';
 import {dailyAPI} from './academy/daily.js';
 import {supportAgents,supportAnswer} from './academy/sac.js';
@@ -42,10 +43,11 @@ async function eligibility(env,user){
   const completed=requiredLessons.filter(l=>state.progress.some(p=>p.lesson_id===l.id&&p.completed===1)).length;
   const delivered=course.modules.filter(m=>state.activities.some(a=>a.module_id===m.id&&a.response.length>=m.activity.minimumCharacters)).length;
   const reasons=[];if(completed!==requiredLessons.length)reasons.push('Aulas obrigatórias pendentes.');if(delivered!==course.modules.length)reasons.push('Atividades obrigatórias pendentes.');if(theory?.grade==null||theory.grade<70)reasons.push('Aprovação teórica pendente.');if(practice?.grade==null||practice.grade<70||practice.critical_failure)reasons.push('Aprovação prática pendente.');
-  const academic=reasons.length===0;if(!e.certificate_right&&!await hasPaymentRight(env,user.id,courseId,edition))reasons.push('Direito comercial de emissão ainda não confirmado.');
+  const academic=reasons.length===0;const paid=await hasPaymentRight(env,user.id,courseId,edition);if(!e.certificate_right&&!paid)reasons.push('Direito comercial de emissão ainda não confirmado.');
+  const window=paid?await paidCertificateWindow(env,user.id,courseId,edition):null;if(window&&!window.ready)reasons.push(window.reason);
   if(env.ACADEMY_RELEASE_APPROVED!=='true'||env.ACADEMY_HOURS_VALIDATED!=='40')reasons.push('Validação técnica, pedagógica e da carga horária pendente.');
   if(!env.ACADEMY_ISSUER_NAME||!env.ACADEMY_SIGNATORY_NAME)reasons.push('Identificação do emissor e responsável pendente.');
-  return {completed,totalLessons:requiredLessons.length,activities:delivered,totalActivities:course.modules.length,theoryGrade:theory?.grade??null,practiceGrade:practice?.grade??null,academicEligible:academic,certificateEligible:reasons.length===0,reasons};
+  return {completed,totalLessons:requiredLessons.length,activities:delivered,totalActivities:course.modules.length,theoryGrade:theory?.grade??null,practiceGrade:practice?.grade??null,academicEligible:academic,certificateEligible:reasons.length===0,certificateReleaseAt:window?.releaseAt??null,reasons};
 }
 export async function academyAPI(request,env,user,rate){
   const url=new URL(request.url),path=url.pathname.slice('/api/academy'.length),method=request.method;

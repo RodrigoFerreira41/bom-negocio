@@ -1,3 +1,4 @@
+import {paidCertificateWindow} from './certificate-window.js';
 import {fail,readJSON,now,token} from '../security.js';
 import {studentIdentity,seal} from '../identity.js';
 import {hazid} from './hazid-config.js';
@@ -18,10 +19,13 @@ export async function thematicEligibility(env,user,config=hazid){
  const academicEligible=reasons.length===0;
  const right=await sql(env,`SELECT 1 AS ok FROM ${entitlements} WHERE user_id=? AND course_id=? AND edition=? AND active=1`,user.id,id,edition).first();
  if(!right)reasons.push('Pagamento do certificado deste curso ainda não confirmado.');
+ const paymentFamily=config.id==='qsms-007'?'eightd':config.id==='qsms-006'?'porques':config.id==='qsms-005'?'ishikawa':'hazid';
+ const window=right?await paidCertificateWindow(env,user.id,id,edition,paymentFamily):null;
+ if(window&&!window.ready)reasons.push(window.reason);
  if(env[prefix+'_RELEASE_APPROVED']!=='true'||env[prefix+'_HOURS_VALIDATED']!==String(config.hours)||env.LEGAL_READY!=='true')reasons.push('Validação final da edição pendente.');
  if(![env.ACADEMY_ISSUER_NAME,env.ACADEMY_SIGNATORY_NAME].every(x=>typeof x==='string'&&x.trim().length>=3&&x.length<=120))reasons.push('Emissor e responsável pela emissão pendentes.');
  const checkoutAvailable=academicEligible&&!right&&secretReady(env)&&env.MP_ENVIRONMENT==='production'&&env[prefix+'_PAYMENTS_ENABLED']==='true'&&env[prefix+'_PAYMENT_VALIDATED']==='true'&&env[prefix+'_RELEASE_APPROVED']==='true'&&env[prefix+'_HOURS_VALIDATED']===String(config.hours)&&env.LEGAL_READY==='true';
- return {checkoutAvailable,academicEligible,certificateEligible:reasons.length===0,reasons,theoryAverage:average,practiceGrade:practice?.grade??null,hasPaymentRight:Boolean(right)};
+ return {checkoutAvailable,academicEligible,certificateEligible:reasons.length===0,reasons,theoryAverage:average,practiceGrade:practice?.grade??null,hasPaymentRight:Boolean(right),certificateReleaseAt:window?.releaseAt??null};
 }
 export async function thematicCheckout(request,env,user,state,fetcher=fetch,config=hazid){
  const prefix=config.prefix||'ACADEMY_HAZID',intents=config.id==='qsms-007'?'academy_eightd_payment_intents':config.id==='qsms-006'?'academy_porques_payment_intents':config.id==='qsms-005'?'academy_ishikawa_payment_intents':'academy_thematic_payment_intents';
@@ -41,6 +45,7 @@ export async function thematicCheckout(request,env,user,state,fetcher=fetch,conf
  await sql(env,`UPDATE ${intents} SET preference_id=?,checkout_url=?,status='pending' WHERE id=? AND status='creating'`,preference.id,url,id).run();return {id,url};
 }
 export async function thematicCertificate(env,user,state,config=hazid){
+ state=await thematicEligibility(env,user,config);
  if(!state.certificateEligible)fail(403,state.reasons.join(' '));
  const identity=await studentIdentity(env,user);if(!identity)fail(403,'Complete seus dados de identificação antes da emissão.');
  const date=new Date().toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),id=crypto.randomUUID();
