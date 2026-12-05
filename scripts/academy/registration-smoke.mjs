@@ -35,8 +35,8 @@ export async function registrationSmoke(token,fetcher=fetch){
   return {registrationAvailable:true,signupTested:true,emailLoginTested:true,studentRoleTested:true,certificateIsolationTested:true,paymentsPerformed:false,certificatesIssued:false};
  }finally{
   if(accountId){
-   const cleaned=await cf('d1/database/'+DATABASE+'/query',{sql:'DELETE FROM users WHERE id=? AND username=?',params:[accountId,username]});
-   if(!cleaned?.[0]?.success||cleaned[0].meta?.changes!==1)throw Error('A limpeza da conta temporária precisa de conferência. Nenhuma outra conta foi alvo do teste.');
+   const cleaned=await cf('d1/database/'+DATABASE+'/query',{sql:'DELETE FROM users WHERE id=? AND username=? RETURNING id',params:[accountId,username]});
+   if(!cleaned?.[0]?.success||cleaned[0].results?.length!==1||cleaned[0].results?.[0]?.id!==accountId)throw Error('A limpeza da conta temporária precisa de conferência. Nenhuma outra conta foi alvo do teste.');
   }
  }
 }

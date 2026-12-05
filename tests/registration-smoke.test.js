@@ -2,7 +2,7 @@ import test from 'node:test';import assert from 'node:assert/strict';
 import {registrationSmoke} from '../scripts/academy/registration-smoke.mjs';
 function fixture({duplicate=false,loginFailure=false,meFailure=false}={}){const calls=[];const fetcher=async(url,options)=>{calls.push({url,options});
  if(url.endsWith('/settings'))return Response.json({success:true,result:{bindings:[{type:'d1',name:'DB',id:'6db37485-7144-4e5a-98a0-b99b4b659b5b'}]}});
- if(url.endsWith('/query')){assert.deepEqual(JSON.parse(options.body).params,['test-id','aluno-test-id']);return Response.json({success:true,result:[{success:true,meta:{changes:1}}]});}
+ if(url.endsWith('/query')){assert.deepEqual(JSON.parse(options.body).params,['test-id','aluno-test-id']);return Response.json({success:true,result:[{success:true,meta:{changes:2},results:[{id:'test-id'}]}]});}
  if(url.endsWith('/status'))return Response.json({registrationEnabled:true,paymentsEnabled:false,academyTermsVersion:'v',academyPrivacyVersion:'v'});
  if(url.endsWith('/signup'))return duplicate?Response.json({error:'duplicate'},{status:409}):Response.json({accountId:'test-id'},{status:201});
  if(url.endsWith('/login'))return loginFailure?Response.json({error:'login'},{status:503}):Response.json({user:{id:'test-id',admin:false}},{headers:{'set-cookie':'session=test; HttpOnly; Secure'}});
