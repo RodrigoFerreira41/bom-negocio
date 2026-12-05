@@ -1,374 +1,347 @@
 {
-  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
   "pages": [
     {
-      "number": 259,
-      "module": 17,
-      "title": "Fixação — Questões 1 e 2",
-      "subtitle": "Fixação e consulta",
-      "body": "1. Integrar um sistema significa eliminar particularidades? A) Sim, um único critério substitui todos. B) Não, processos podem ser comuns e critérios específicos continuam aplicáveis. C) Sim, se a direção aprovar.\n2. O tipo de auditoria depende principalmente de quê? A) Da relação entre as partes e da finalidade. B) Do tamanho da empresa. C) Da duração da entrevista.",
-      "tip": "Responda antes de consultar o gabarito.",
-      "reference": "Exercício didático de aprendizagem.",
-      "visual": "Esquema didático: Pergunta 1, Escolha fundamentada, Pergunta 2.",
-      "alt": "Fixação — Questões 1 e 2 - Pergunta 1, Escolha fundamentada, Pergunta 2",
-      "kind": "quiz",
-      "labels": [
-        "Pergunta 1",
-        "Escolha fundamentada",
-        "Pergunta 2"
-      ],
-      "questionIds": [
-        0,
-        1
-      ],
-      "wordCount": 77,
-      "image": "premium/tecnico-189.svg",
-      "video": {
-        "id": "a83aaXlp-cE",
-        "title": "Remote auditing for internal audits - BSI Group, inglês, 2020. Referência metodológica histórica, não revisão normativa de 2026.",
-        "url": "https://www.youtube.com/watch?v=a83aaXlp-cE"
-      }
-    },
-    {
-      "number": 260,
-      "module": 17,
-      "title": "Fixação — Questões 3 e 4",
-      "subtitle": "Fixação e consulta",
-      "body": "3. Qual abordagem distingue expectativa de obrigação? A) Tratar todas como obrigatórias. B) Ignorar expectativas externas. C) Verificar pertinência, aplicabilidade e compromissos aceitos.\n4. Uma lista de presença prova competência? A) Sempre. B) Não, isoladamente. C) Apenas quando digital.",
-      "tip": "Responda antes de consultar o gabarito.",
-      "reference": "Exercício didático de aprendizagem.",
-      "visual": "Esquema didático: Pergunta 3, Escolha fundamentada, Pergunta 4.",
-      "alt": "Fixação — Questões 3 e 4 - Pergunta 3, Escolha fundamentada, Pergunta 4",
-      "kind": "quiz",
-      "labels": [
-        "Pergunta 3",
-        "Escolha fundamentada",
-        "Pergunta 4"
-      ],
-      "questionIds": [
-        2,
-        3
-      ],
-      "wordCount": 57,
-      "image": "premium/tecnico-190.svg"
-    },
-    {
-      "number": 261,
-      "module": 17,
-      "title": "Fixação — Questões 5 e 6",
-      "subtitle": "Fixação e consulta",
-      "body": "5. Uma licença válida comprova atendimento a todas as condições? A) Sim. B) Somente se impressa. C) Não; as condições aplicáveis precisam ser avaliadas.\n6. Qual trilha apoia a análise de mudança? A) Efeitos, responsabilidades e controles pertinentes. B) Somente custo da compra. C) Apenas a data da alteração.",
-      "tip": "Responda antes de consultar o gabarito.",
-      "reference": "Exercício didático de aprendizagem.",
-      "visual": "Esquema didático: Pergunta 5, Escolha fundamentada, Pergunta 6.",
-      "alt": "Fixação — Questões 5 e 6 - Pergunta 5, Escolha fundamentada, Pergunta 6",
-      "kind": "quiz",
-      "labels": [
-        "Pergunta 5",
-        "Escolha fundamentada",
-        "Pergunta 6"
-      ],
-      "questionIds": [
-        4,
-        5
-      ],
-      "wordCount": 67,
-      "image": "premium/tecnico-191.svg"
-    },
-    {
-      "number": 262,
-      "module": 17,
-      "title": "Fixação — Questões 7 e 8",
-      "subtitle": "Fixação e consulta",
-      "body": "7. O que sustenta uma constatação? A) Opinião e experiência pessoal. B) Critério, evidência e conclusão coerente. C) Número de pessoas entrevistadas.\n8. Uma entrevista sem confirmação permite o quê? A) Concluir automaticamente conformidade. B) Encerrar a auditoria. C) Iniciar uma trilha e buscar outras evidências pertinentes.",
-      "tip": "Responda antes de consultar o gabarito.",
-      "reference": "Exercício didático de aprendizagem.",
-      "visual": "Esquema didático: Pergunta 7, Escolha fundamentada, Pergunta 8.",
-      "alt": "Fixação — Questões 7 e 8 - Pergunta 7, Escolha fundamentada, Pergunta 8",
-      "kind": "quiz",
-      "labels": [
-        "Pergunta 7",
-        "Escolha fundamentada",
-        "Pergunta 8"
-      ],
-      "questionIds": [
-        6,
-        7
-      ],
-      "wordCount": 65,
-      "image": "premium/tecnico-192.svg"
-    },
-    {
-      "number": 263,
-      "module": 17,
-      "title": "Fixação — Questões 9 e 10",
-      "subtitle": "Fixação e consulta",
-      "body": "9. Qual cuidado é essencial na amostragem? A) Reconhecer seus limites. B) Garantir ausência absoluta de falhas. C) Examinar somente o registro mais recente.\n10. Como tratar uma limitação remota? A) Ignorá-la. B) Registrar seu efeito e avaliar complementação. C) Transformá-la sempre em não conformidade.",
-      "tip": "Responda antes de consultar o gabarito.",
-      "reference": "Exercício didático de aprendizagem.",
-      "visual": "Esquema didático: Pergunta 9, Escolha fundamentada, Pergunta 10.",
-      "alt": "Fixação — Questões 9 e 10 - Pergunta 9, Escolha fundamentada, Pergunta 10",
-      "kind": "quiz",
-      "labels": [
-        "Pergunta 9",
-        "Escolha fundamentada",
-        "Pergunta 10"
-      ],
-      "questionIds": [
-        8,
-        9
-      ],
-      "wordCount": 63,
-      "image": "premium/tecnico-193.svg"
-    },
-    {
-      "number": 264,
-      "module": 17,
-      "title": "Fixação — Questões 11 e 12",
-      "subtitle": "Fixação e consulta",
-      "body": "11. A orientação do DIS é automaticamente critério vigente? A) Sim. B) Sim, se estiver no sumário. C) Não; proposta e requisito aplicável devem ser separados.\n12. Concluir uma ação demonstra eficácia? A) Não, é preciso verificar o resultado pertinente. B) Sempre. C) Somente com assinatura da direção.",
-      "tip": "Responda antes de consultar o gabarito.",
-      "reference": "Exercício didático de aprendizagem.",
-      "visual": "Esquema didático: Pergunta 11, Escolha fundamentada, Pergunta 12.",
-      "alt": "Fixação — Questões 11 e 12 - Pergunta 11, Escolha fundamentada, Pergunta 12",
-      "kind": "quiz",
-      "labels": [
-        "Pergunta 11",
-        "Escolha fundamentada",
-        "Pergunta 12"
-      ],
-      "questionIds": [
-        10,
-        11
-      ],
-      "wordCount": 66,
-      "image": "premium/tecnico-194.svg"
-    },
-    {
-      "number": 265,
-      "module": 17,
-      "title": "Gabarito — Questões 1 a 4",
-      "subtitle": "Fixação e consulta",
-      "body": "1. B: A integração compartilha rotinas e preserva particularidades pertinentes.\n2. A: Primeira, segunda e terceira parte distinguem relações e finalidades.\n3. C: Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado.\n4. B: Participação e capacidade demonstrada são evidências diferentes.",
-      "tip": "Revise o raciocínio, não apenas a letra.",
-      "reference": "Gabarito didático, sem certificação automática.",
-      "visual": "Esquema didático: Resposta, Justificativa, Revisão.",
-      "alt": "Gabarito — Questões 1 a 4 - Resposta, Justificativa, Revisão",
-      "kind": "answers",
-      "labels": [
-        "Resposta",
-        "Justificativa",
-        "Revisão"
-      ],
-      "wordCount": 61,
-      "image": "premium/tecnico-195.svg"
-    },
-    {
-      "number": 266,
-      "module": 17,
-      "title": "Gabarito — Questões 5 a 8",
-      "subtitle": "Fixação e consulta",
-      "body": "5. C: Licenciamento e avaliação do atendimento não são equivalentes.\n6. A: A análise deve considerar os efeitos sobre resultados e controles aplicáveis.\n7. B: A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável.\n8. C: Relatos devem ser avaliados em contexto e conforme sua verificabilidade.",
-      "tip": "Revise o raciocínio, não apenas a letra.",
-      "reference": "Gabarito didático, sem certificação automática.",
-      "visual": "Esquema didático: Resposta, Justificativa, Revisão.",
-      "alt": "Gabarito — Questões 5 a 8 - Resposta, Justificativa, Revisão",
-      "kind": "answers",
-      "labels": [
-        "Resposta",
-        "Justificativa",
-        "Revisão"
-      ],
-      "wordCount": 66,
-      "image": "premium/tecnico-196.svg"
-    },
-    {
-      "number": 267,
-      "module": 17,
-      "title": "Gabarito — Questões 9 a 12",
-      "subtitle": "Fixação e consulta",
-      "body": "9. A: Amostragem não elimina a incerteza e precisa ser coerente com o objetivo.\n10. B: Falta de acesso pode limitar a conclusão e exigir outro método.\n11. C: ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável.\n12. A: Implementação e efeito da ação são etapas diferentes de verificação.",
-      "tip": "Revise o raciocínio, não apenas a letra.",
-      "reference": "Gabarito didático, sem certificação automática.",
-      "visual": "Esquema didático: Resposta, Justificativa, Revisão.",
-      "alt": "Gabarito — Questões 9 a 12 - Resposta, Justificativa, Revisão",
-      "kind": "answers",
-      "labels": [
-        "Resposta",
-        "Justificativa",
-        "Revisão"
-      ],
-      "wordCount": 73,
-      "image": "premium/tecnico-197.svg"
-    },
-    {
-      "number": 268,
-      "module": 17,
-      "title": "Checklist — Antes e durante",
-      "subtitle": "Fixação e consulta",
-      "body": "Confirme objetivo, escopo, critérios, equipe, competência, independência e viabilidade. Organize trilhas por processo. Prepare entrevistas com gestores e trabalhadores pertinentes. Durante a execução, relacione registros, observações e relatos. Proteja informações e registre limitações.",
-      "tip": "A lista apoia a investigação, mas não substitui julgamento fundamentado.",
-      "reference": "4; 5; 6 — Base de auditoria de 2018.",
-      "visual": "Esquema didático: Preparação, Investigação, Rastreabilidade.",
-      "alt": "Checklist — Antes e durante - Preparação, Investigação, Rastreabilidade",
-      "kind": "reading",
-      "labels": [
-        "Preparação",
-        "Investigação",
-        "Rastreabilidade"
-      ],
-      "wordCount": 57,
-      "image": "premium/tecnico-198.svg"
-    },
-    {
-      "number": 269,
-      "module": 17,
-      "title": "Checklist — Ao concluir",
-      "subtitle": "Fixação e consulta",
-      "body": "Revise critério, evidência, conclusão e limites. Diferencie constatação, hipótese de causa e recomendação. Comunique resultados e organize acompanhamento. Para concluir a formação comercial, serão necessários requisitos acadêmicos e financeiros efetivamente implementados; esta apostila não comprova essa validação.",
-      "tip": "Não encerre eficácia apenas porque tarefas foram concluídas.",
-      "reference": "6.4 a 6.7 — Base de auditoria de 2018.",
-      "visual": "Esquema didático: Constatação, Comunicação, Acompanhamento.",
-      "alt": "Checklist — Ao concluir - Constatação, Comunicação, Acompanhamento",
-      "kind": "reading",
-      "labels": [
-        "Constatação",
-        "Comunicação",
-        "Acompanhamento"
-      ],
-      "wordCount": 59,
-      "image": "premium/tecnico-199.svg"
-    },
-    {
-      "number": 270,
-      "module": 17,
-      "title": "Glossário essencial",
-      "subtitle": "Fixação e consulta",
-      "body": "Critério: Referência usada na avaliação. Evidência: Informação verificável pertinente ao critério. Constatação: Resultado da comparação. Escopo: Limites e abrangência. Amostra: Parte selecionada do conjunto. Correção: Tratamento da condição identificada. Ação corretiva: Tratamento das causas para evitar recorrência. Eficácia: Alcance do resultado pretendido. DIS: Projeto em consulta, sujeito a alterações.",
-      "tip": "Use os termos para esclarecer a análise, não para tornar o relato mais difícil.",
-      "reference": "3 — Base terminológica da diretriz de 2018.",
-      "visual": "Esquema didático: Termo, Significado, Aplicação.",
-      "alt": "Glossário essencial - Termo, Significado, Aplicação",
-      "kind": "reading",
-      "labels": [
-        "Termo",
-        "Significado",
-        "Aplicação"
-      ],
+      "title": "Auditor Interno de SGI",
+      "subtitle": "Qualidade, Meio Ambiente e SST",
+      "body": "Neste módulo, você reconhecerá como processos de qualidade, meio ambiente e SST podem ser examinados de forma integrada. Aprenderá a distinguir requisito de orientação, identificar o tipo de auditoria e verificar a edição do documento usado como critério. A formação está organizada em seis módulos. Este manuscrito reúne 158 páginas em dez módulos, para revisão técnica antes da liberação comercial.",
+      "tip": "Antes de usar uma norma, confirme sua edição, seu status e a disponibilidade do texto aplicável.",
+      "image": "01-reuniao-offshore.jpg",
+      "alt": "Equipe offshore reunida, com macacões vermelhos ou laranjas e EPIs",
+      "visual": "Fotografia ilustrativa de reunião pré-tarefa.",
+      "reference": "Objetivos didáticos do módulo.",
+      "number": 161,
       "wordCount": 76,
-      "image": "premium/tecnico-200.svg"
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-161",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 76
+    },
+    {
+      "title": "O que significa integrar?",
+      "subtitle": "Um processo, diferentes resultados",
+      "body": "Uma aquisição pode afetar a conformidade do serviço, a geração de resíduos e a exposição ocupacional. O SGI permite coordenar responsabilidades, comunicação e controles. Integrar não significa apagar diferenças entre disciplinas. Ao seguir uma compra, o auditor pode aproveitar a mesma entrevista e os mesmos registros, mas precisa verificar quais critérios de qualidade, ambiente e SST realmente se aplicam.",
+      "tip": "Use uma trilha comum de investigação e mantenha rastreabilidade dos critérios de cada disciplina.",
+      "image": "premium/tecnico-092.svg",
+      "alt": "Qualidade, meio ambiente e SST convergem para processos compartilhados",
+      "visual": "Esquema de convergência das três disciplinas.",
+      "reference": "3.2 — Base de auditoria combinada na edição 2018; atualização 2026: Texto integral em revisão técnica.",
+      "number": 162,
+      "wordCount": 73,
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-162",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 73
+    },
+    {
+      "title": "Estrutura comum, aplicação específica",
+      "subtitle": "Como percorrer as cláusulas 4 a 10",
+      "body": "Contexto, liderança, planejamento, apoio, operação, avaliação de desempenho e melhoria organizam a leitura das normas de gestão. Essa organização facilita montar uma trilha integrada, mas não torna todas as exigências equivalentes. Em cada processo, identifique o resultado pretendido e a particularidade de cada disciplina. A correspondência detalhada das edições 2026 exige o texto completo: Texto integral em revisão técnica.",
+      "tip": "Não use a semelhança dos títulos como prova de que um único controle atende a todas as normas.",
+      "image": "premium/tecnico-093.svg",
+      "alt": "Sete blocos da estrutura de gestão numerados de quatro a dez",
+      "visual": "Mapa vertical das cláusulas 4 a 10.",
+      "reference": "4 a 10 — Estrutura verificada na edição 2018 de SST; correspondência final 2026 pendente.",
+      "number": 163,
+      "wordCount": 77,
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-163",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 77
+    },
+    {
+      "title": "Qual documento pode sustentar a conclusão?",
+      "subtitle": "Edição, status e disponibilidade",
+      "body": "As edições ISO 9001:2026, ISO 14001:2026 e ISO 19011:2026 são referências do programa; seus textos finais não estão disponíveis nos anexos: Texto integral em revisão técnica. O arquivo ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar] é uma amostra de 15 páginas. Ele permite examinar somente o conteúdo recebido. Datas, transição e diferenças ainda não comprovadas não serão tratadas como requisitos confirmados.",
+      "tip": "Uma capa ou um sumário não substitui a leitura do requisito. Separe propostas de revisão dos critérios vigentes.",
+      "image": "premium/tecnico-094.svg",
+      "alt": "Quadro com quatro referências e situação dos respectivos anexos",
+      "visual": "Painel de controle das fontes recebidas.",
+      "reference": "Identificação dos arquivos; cláusulas ausentes: Texto integral em revisão técnica.",
+      "number": 164,
+      "wordCount": 79,
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-164",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 79
+    },
+    {
+      "title": "Requisito de gestão e diretriz de auditoria",
+      "subtitle": "Critério não é a mesma coisa que método",
+      "body": "A obrigação de realizar auditorias internas deve ser verificada no requisito aplicável da norma de gestão. A norma de auditoria orienta como organizar e conduzir o trabalho. Uma recomendação metodológica não se transforma automaticamente em obrigação para o auditado. Quando um método é adotado em procedimento interno ou contrato, esse compromisso também pode integrar o critério aplicável. A redação da edição 2026 permanece Texto integral em revisão técnica.",
+      "tip": "Ao redigir uma constatação, identifique a origem da obrigação. Não atribua à diretriz uma exigência que ela não estabelece.",
+      "image": "premium/tecnico-095.svg",
+      "alt": "Dois campos distinguem critério de atendimento e orientação metodológica",
+      "visual": "Quadro comparativo entre requisito e diretriz.",
+      "reference": "9.2 — Base da edição 2018 de SST; 1 — Escopo da diretriz de auditoria de 2018.",
+      "number": 165,
+      "wordCount": 87,
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-165",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 87
+    },
+    {
+      "title": "Auditoria combinada e integrada",
+      "subtitle": "Coletar em conjunto, concluir com rastreabilidade",
+      "body": "Uma auditoria pode examinar, em conjunto, sistemas de diferentes disciplinas. Quando esses sistemas fazem parte de um SGI, a investigação acompanha processos e interfaces compartilhados. Uma evidência pode ser útil a mais de um critério, desde que essa relação seja demonstrada. Auditoria conjunta é outro conceito: Envolve mais de uma organização auditora. Não confunda integração dos sistemas com composição da equipe.",
+      "tip": "Registre a qual critério cada evidência responde; não replique a mesma conclusão nas três disciplinas sem verificar sua aplicabilidade.",
+      "image": "premium/tecnico-096.svg",
+      "alt": "Três trilhas ligam critérios, evidências e conclusões próprias",
+      "visual": "Trilhas paralelas de uma auditoria combinada.",
+      "reference": "3.2 e 3.3 — Base da diretriz de auditoria de 2018; edição 2026: Texto integral em revisão técnica.",
+      "number": 166,
+      "wordCount": 80,
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-166",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 80
+    },
+    {
+      "title": "Quem audita e para qual finalidade?",
+      "subtitle": "Auditorias de 1ª, 2ª e 3ª parte",
+      "body": "Na auditoria de primeira parte, a própria organização, ou alguém em seu nome, avalia seu sistema. Na segunda parte, um cliente ou outra parte interessada pode examinar um fornecedor. Na terceira parte, uma organização independente conduz a avaliação, por exemplo para certificação. Uma auditoria interna não emite certificação do sistema. O tipo de auditoria depende da relação entre as partes, e não somente do vínculo empregatício do auditor.",
+      "tip": "Confirme a finalidade e quem representa quem antes de definir o tipo de auditoria.",
+      "image": "premium/tecnico-097.svg",
+      "alt": "Três cartões mostram auditoria própria, de cliente e independente",
+      "visual": "Mapa das relações entre as partes.",
+      "reference": "3.1 — Base da diretriz de auditoria de 2018; alterações de 2026: Texto integral em revisão técnica.",
+      "number": 167,
+      "wordCount": 82,
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-167",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 82
+    },
+    {
+      "title": "Antes de concluir, investigue",
+      "subtitle": "Aplicação em um processo offshore fictício",
+      "body": "A Atlântica Serviços compra um produto de limpeza. O fornecedor declara conformidade com a especificação, mas resíduos e exposição ocupacional não foram avaliados. Antes de concluir, quais critérios você confirmaria? Quais registros, entrevistas e observações verificaria?",
+      "tip": "Separe o fato observado, a informação que falta e a conclusão que a evidência realmente permite sustentar.",
+      "image": "08-verificacao-offshore.jpg",
+      "alt": "Profissionais offshore conferem registros e equipamento com macacões vermelhos e laranjas e EPIs",
+      "visual": "Fotografia ilustrativa de verificação de registros.",
+      "reference": "Exercício didático sem nota e sem classificação normativa antecipada.",
+      "activity": true,
+      "number": 168,
+      "wordCount": 53,
+      "module": 17,
+      "kind": "reading",
+      "legacyModule": 12,
+      "learningPageId": "sgi-reading-168",
+      "moduleTitle": "Contexto e referências do SGI",
+      "contentWordCount": 53
     }
   ],
-  "plannedPages": 270,
-  "publishedModules": 17,
-  "totalModules": 17,
+  "plannedPages": 300,
+  "publishedModules": 30,
+  "totalModules": 30,
   "modules": [
     {
       "id": 1,
-      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "title": "Qualidade - Referência, interpretação e casos",
       "start": 1,
-      "end": 19,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 12,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/9001",
       "syllabus": [
         "Interpretação: ISO 9001:2026",
         "4 · Contexto",
+        "Aplicação: 4 · Contexto",
         "5 · Liderança",
+        "Aplicação: 5 · Liderança",
         "6 · Planejamento",
+        "Aplicação: 6 · Planejamento",
         "7 · Apoio",
+        "Aplicação: 7 · Apoio",
         "8 · Operação",
-        "9 · Avaliação de desempenho",
+        "Aplicação: 8 · Operação",
+        "9 · Avaliação de desempenho"
+      ],
+      "legacyModule": 1
+    },
+    {
+      "id": 2,
+      "title": "Qualidade - Aplicações e evidências",
+      "start": 13,
+      "end": 19,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/9001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de desempenho",
         "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 9001:2015 × ISO 9001:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 1
     },
     {
-      "id": 2,
-      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "id": 3,
+      "title": "Meio ambiente - Referência, interpretação e casos",
       "start": 20,
-      "end": 38,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 31,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/14001",
       "syllabus": [
         "Interpretação: ISO 14001:2026",
         "4 · Contexto",
+        "Aplicação: 4 · Contexto",
         "5 · Liderança",
+        "Aplicação: 5 · Liderança",
         "6 · Aspectos e obrigações",
+        "Aplicação: 6 · Aspectos e obrigações",
         "7 · Apoio",
+        "Aplicação: 7 · Apoio",
         "8 · Operação e emergência",
-        "9 · Avaliação de conformidade",
+        "Aplicação: 8 · Operação e emergência",
+        "9 · Avaliação de conformidade"
+      ],
+      "legacyModule": 2
+    },
+    {
+      "id": 4,
+      "title": "Meio ambiente - Aplicações e evidências",
+      "start": 32,
+      "end": 38,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/14001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de conformidade",
         "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 14001:2015 × ISO 14001:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 2
     },
     {
-      "id": 3,
-      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "id": 5,
+      "title": "SST - ABNT NBR ISO 45001:2024 e Emenda 1:2025",
       "start": 39,
-      "end": 57,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 50,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/45001",
       "syllabus": [
-        "Interpretação: ISO/DIS 45001:2026",
+        "Interpretação: ABNT NBR ISO 45001:2024 + Emenda 1:2025",
         "4 · Contexto de SST",
+        "Aplicação: 4 · Contexto de SST",
         "5 · Consulta e participação",
+        "Aplicação: 5 · Consulta e participação",
         "6 · Perigos e riscos",
+        "Aplicação: 6 · Perigos e riscos",
         "7 · Competência e apoio",
+        "Aplicação: 7 · Competência e apoio",
         "8 · Controles operacionais",
-        "9 · Avaliação e acompanhamento",
-        "10 · Incidentes e melhoria",
-        "Caso integrado: Critério e evidência",
-        "Comparação: ISO 45001:2018 × ISO/DIS 45001:2026",
-        "Comentário do instrutor e gabarito",
-        "Fixação e aprofundamento"
-      ]
+        "Aplicação: 8 · Controles operacionais",
+        "9 · Avaliação e acompanhamento"
+      ],
+      "legacyModule": 3
     },
     {
-      "id": 4,
-      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "id": 6,
+      "title": "SST - Aplicações e evidências",
+      "start": 51,
+      "end": 57,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/45001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação e acompanhamento",
+        "10 · Incidentes e melhoria",
+        "Aplicação: 10 · Incidentes e melhoria",
+        "Caso integrado: Critério e evidência",
+        "Edição internacional e adoção brasileira de SST",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ],
+      "legacyModule": 3
+    },
+    {
+      "id": 7,
+      "title": "Auditoria - Diretrizes e planejamento",
       "start": 58,
-      "end": 76,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 69,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/19011",
       "syllabus": [
         "Interpretação: ISO 19011:2026",
         "4 · Princípios de auditoria",
+        "Aplicação: 4 · Princípios de auditoria",
         "5 · Programa de auditoria",
+        "Aplicação: 5 · Programa de auditoria",
         "6 · Início e preparação",
+        "Aplicação: 6 · Início e preparação",
         "6 · Coleta de evidências",
+        "Aplicação: 6 · Coleta de evidências",
         "6 · Constatações e conclusões",
-        "6 · Auditoria remota",
+        "Aplicação: 6 · Constatações e conclusões",
+        "6 · Auditoria remota"
+      ],
+      "legacyModule": 4
+    },
+    {
+      "id": 8,
+      "title": "Auditoria - Aplicações das diretrizes",
+      "start": 70,
+      "end": 76,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/19011",
+      "syllabus": [
+        "Aplicação: 6 · Auditoria remota",
         "7 · Competência do auditor",
+        "Aplicação: 7 · Competência do auditor",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 19011:2018 × ISO 19011:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 4
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "Fundamentos, estrutura harmonizada e integração",
       "start": 77,
       "end": 86,
       "pages": 10,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m1",
       "syllabus": [
         "Um sistema que funciona",
+        "Aplicação: Um sistema que funciona",
         "Processos e PDCA",
+        "Aplicação: Processos e PDCA",
         "Contexto e partes interessadas",
+        "Aplicação: Contexto e partes interessadas",
         "Integração sem perda de especificidade",
-        "Risco, resultado e evidência"
+        "Aplicação: Integração sem perda de especificidade",
+        "Risco, resultado e evidência",
+        "Aplicação: Risco, resultado e evidência"
       ],
       "activity": {
         "title": "Manutenção integrada de uma bomba",
@@ -384,23 +357,30 @@
           "evidência"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 5
     },
     {
-      "id": 6,
-      "title": "Qualidade: Interpretação aplicada",
+      "id": 10,
+      "title": "Qualidade - Interpretação aplicada",
       "start": 87,
       "end": 98,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m2",
       "syllabus": [
         "Compromisso e liderança",
+        "Aplicação: Compromisso e liderança",
         "Requisitos do cliente",
+        "Aplicação: Requisitos do cliente",
         "Planejamento e operação",
+        "Aplicação: Planejamento e operação",
         "Fornecedores e medição",
+        "Aplicação: Fornecedores e medição",
         "Liberação e saída não conforme",
-        "Desempenho e melhoria"
+        "Aplicação: Liberação e saída não conforme",
+        "Desempenho e melhoria",
+        "Aplicação: Desempenho e melhoria"
       ],
       "activity": {
         "title": "OS-104: Decisão de liberação",
@@ -413,23 +393,30 @@
           "rastreabilidade e limitação"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 6
     },
     {
-      "id": 7,
-      "title": "Meio ambiente: Interpretação aplicada",
+      "id": 11,
+      "title": "Meio ambiente - Interpretação aplicada",
       "start": 99,
       "end": 110,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m3",
       "syllabus": [
         "Aspectos e impactos",
+        "Aplicação: Aspectos e impactos",
         "Significância e ciclo de vida",
+        "Aplicação: Significância e ciclo de vida",
         "Obrigações aplicáveis",
+        "Aplicação: Obrigações aplicáveis",
         "Controle operacional",
+        "Aplicação: Controle operacional",
         "Emergências e mudanças",
-        "Desempenho ambiental"
+        "Aplicação: Emergências e mudanças",
+        "Desempenho ambiental",
+        "Aplicação: Desempenho ambiental"
       ],
       "activity": {
         "title": "OBS-02: Armazenamento de óleo usado",
@@ -443,23 +430,30 @@
           "controle e evidência"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 7
     },
     {
-      "id": 8,
-      "title": "Saúde e segurança do trabalho",
+      "id": 12,
+      "title": "Saúde e segurança do trabalho - Interpretação aplicada",
       "start": 111,
       "end": 122,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m4",
       "syllabus": [
         "Pessoas e participação",
+        "Aplicação: Pessoas e participação",
         "Perigos e riscos",
+        "Aplicação: Perigos e riscos",
         "Hierarquia de controles",
+        "Aplicação: Hierarquia de controles",
         "Mudanças, terceiros e aquisições",
+        "Aplicação: Mudanças, terceiros e aquisições",
         "Incidentes e emergências",
-        "Saúde, desempenho e confidencialidade"
+        "Aplicação: Incidentes e emergências",
+        "Saúde, desempenho e confidencialidade",
+        "Aplicação: Saúde, desempenho e confidencialidade"
       ],
       "activity": {
         "title": "EB-17: Verificação antes da tarefa",
@@ -472,27 +466,28 @@
           "verificação e autorização"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 8
     },
     {
-      "id": 9,
-      "title": "Técnicas de auditoria: Planejamento e execução",
+      "id": 13,
+      "title": "Técnicas de auditoria - Planejamento",
       "start": 123,
-      "end": 142,
-      "pages": 20,
-      "status": "Módulo original preservado na íntegra",
+      "end": 132,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m5",
       "syllabus": [
         "Programa versus plano",
+        "Aplicação: Programa versus plano",
         "Escopo e critérios",
+        "Aplicação: Escopo e critérios",
         "Equipe e imparcialidade",
+        "Aplicação: Equipe e imparcialidade",
         "Amostragem e riscos da auditoria",
+        "Aplicação: Amostragem e riscos da auditoria",
         "Remota e híbrida",
-        "Abertura",
-        "Entrevista útil",
-        "Trilhas e triangulação",
-        "Constatação bem escrita",
-        "Conformidade e oportunidades"
+        "Aplicação: Remota e híbrida"
       ],
       "activity": {
         "title": "Um dia de auditoria na oficina",
@@ -507,22 +502,64 @@
           "método e limitações"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 9
     },
     {
-      "id": 10,
+      "id": 14,
+      "title": "Técnicas de auditoria - Execução",
+      "start": 133,
+      "end": 142,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m5",
+      "syllabus": [
+        "Abertura",
+        "Aplicação: Abertura",
+        "Entrevista útil",
+        "Aplicação: Entrevista útil",
+        "Trilhas e triangulação",
+        "Aplicação: Trilhas e triangulação",
+        "Constatação bem escrita",
+        "Aplicação: Constatação bem escrita",
+        "Conformidade e oportunidades",
+        "Aplicação: Conformidade e oportunidades"
+      ],
+      "activity": {
+        "title": "Um dia de auditoria na oficina",
+        "instructions": "Monte agenda com horário, processo, critério, amostra, interlocutor e riscos da auditoria.",
+        "fields": [
+          "Objetivo",
+          "escopo",
+          "critério",
+          "amostra",
+          "agenda",
+          "equipe",
+          "método e limitações"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 9
+    },
+    {
+      "id": 15,
       "title": "Constatações, causas e relatório",
       "start": 143,
       "end": 152,
       "pages": 10,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m6",
       "syllabus": [
         "Encerramento e relatório",
+        "Aplicação: Encerramento e relatório",
         "Correção e ação corretiva",
+        "Aplicação: Correção e ação corretiva",
         "Análise de causas",
+        "Aplicação: Análise de causas",
         "Plano de ação",
-        "Eficácia"
+        "Aplicação: Plano de ação",
+        "Eficácia",
+        "Aplicação: Eficácia"
       ],
       "activity": {
         "title": "Da constatação à eficácia",
@@ -538,21 +575,26 @@
           "prazo e eficácia"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 10
     },
     {
-      "id": 11,
-      "title": "Laboratório integrado e avaliação",
+      "id": 16,
+      "title": "Laboratório integrado e avaliação formativa",
       "start": 153,
       "end": 160,
       "pages": 8,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m7",
       "syllabus": [
         "Preparação do laboratório",
+        "Aplicação: Preparação do laboratório",
         "Execução simulada",
+        "Aplicação: Execução simulada",
         "Entregas e defesa",
-        "Revisão do exercício"
+        "Aplicação: Entregas e defesa",
+        "Revisão do exercício",
+        "Aplicação: Revisão do exercício"
       ],
       "activity": {
         "title": "Atlântica Serviços Integrados",
@@ -567,15 +609,16 @@
           "relatório e acompanhamento"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 11
     },
     {
-      "id": 12,
-      "title": "Contexto e referências",
+      "id": 17,
+      "title": "Contexto e referências do SGI",
       "start": 161,
       "end": 168,
       "pages": 8,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Auditor Interno de SGI",
         "O que significa integrar?",
@@ -585,15 +628,16 @@
         "Auditoria combinada e integrada",
         "Quem audita e para qual finalidade?",
         "Antes de concluir, investigue"
-      ]
+      ],
+      "legacyModule": 12
     },
     {
-      "id": 13,
-      "title": "Interpretação integrada",
+      "id": 18,
+      "title": "Integração - Contexto, liderança e planejamento",
       "start": 169,
-      "end": 206,
-      "pages": 38,
-      "status": "Manuscrito para revisão normativa",
+      "end": 178,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Contexto",
         "Partes interessadas",
@@ -604,7 +648,18 @@
         "Papéis e autoridades",
         "Consulta e participação",
         "Riscos e oportunidades",
-        "Aspectos e impactos ambientais",
+        "Aspectos e impactos ambientais"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 19,
+      "title": "Integração - Apoio, competência e informação",
+      "start": 179,
+      "end": 188,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Obrigações de conformidade",
         "Perigos e riscos de SST",
         "Planejamento das ações",
@@ -614,7 +669,18 @@
         "Competência",
         "Conscientização",
         "Comunicação",
-        "Informação documentada",
+        "Informação documentada"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 20,
+      "title": "Integração - Operação e controles",
+      "start": 189,
+      "end": 198,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Planejamento operacional",
         "Requisitos de produtos e serviços",
         "Projeto e desenvolvimento",
@@ -624,7 +690,18 @@
         "Ciclo de vida e controle ambiental",
         "Preparação para emergências",
         "Hierarquia e controle de perigos",
-        "Contratadas e temas da revisão",
+        "Contratadas e temas da revisão"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 21,
+      "title": "Integração - Avaliação de desempenho e melhoria",
+      "start": 199,
+      "end": 206,
+      "pages": 8,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Monitoramento e medição",
         "Satisfação do cliente",
         "Avaliação de conformidade ambiental",
@@ -633,15 +710,16 @@
         "Não conformidade e ação corretiva",
         "Incidentes e investigação",
         "Melhoria contínua"
-      ]
+      ],
+      "legacyModule": 13
     },
     {
-      "id": 14,
-      "title": "Comparação entre edições",
+      "id": 22,
+      "title": "Comparação de edições - Método e limites",
       "start": 207,
-      "end": 224,
-      "pages": 18,
-      "status": "Manuscrito para revisão normativa",
+      "end": 215,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "ISO 9001 — Termos e referências",
         "ISO 9001 — Cultura e ética",
@@ -651,7 +729,18 @@
         "ISO 14001 — Avaliação de atendimento",
         "ISO 14001 — Estrutura da melhoria",
         "Análise crítica — ISO 14001",
-        "ISO/DIS 45001 — Saúde e retorno",
+        "ISO/DIS 45001 — Saúde e retorno"
+      ],
+      "legacyModule": 14
+    },
+    {
+      "id": 23,
+      "title": "Comparação de edições - Aplicações e cautelas",
+      "start": 216,
+      "end": 224,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "ISO/DIS 45001 — Mudanças e fornecimentos",
         "ISO/DIS 45001 — Incidentes e melhoria",
         "Análise crítica — ISO/DIS 45001",
@@ -661,15 +750,16 @@
         "Análise crítica — ISO 19011",
         "O que pode ser feito agora",
         "O que precisa aguardar confirmação"
-      ]
+      ],
+      "legacyModule": 14
     },
     {
-      "id": 15,
-      "title": "Auditoria na prática",
+      "id": 24,
+      "title": "Auditoria na prática - Preparação e coleta",
       "start": 225,
-      "end": 246,
-      "pages": 22,
-      "status": "Manuscrito para revisão normativa",
+      "end": 235,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Princípios que sustentam a auditoria",
         "Ética e confidencialidade na condução",
@@ -681,7 +771,18 @@
         "Iniciar a auditoria",
         "Preparar a auditoria",
         "Montar o plano integrado",
-        "Lista de verificação combinada",
+        "Lista de verificação combinada"
+      ],
+      "legacyModule": 15
+    },
+    {
+      "id": 25,
+      "title": "Auditoria na prática - Julgamento e comunicação",
+      "start": 236,
+      "end": 246,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Reunião de abertura",
         "Entrevistas com gestores e trabalhadores",
         "Coleta e verificação de evidências",
@@ -693,15 +794,16 @@
         "Verificar evidências digitais",
         "Conduzir entrevistas a distância",
         "Decidir sobre limitações remotas"
-      ]
+      ],
+      "legacyModule": 15
     },
     {
-      "id": 16,
-      "title": "Estudos de caso",
+      "id": 26,
+      "title": "Estudos de caso integrados",
       "start": 247,
       "end": 258,
       "pages": 12,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Caso 1 — Riscos e oportunidades no SGI",
         "Caso 1 — Registros e entrevista",
@@ -715,15 +817,16 @@
         "Caso 4 — Contratada e participação",
         "Caso 4 — Registros e entrevista",
         "Caso 4 — Gabarito comentado"
-      ]
+      ],
+      "legacyModule": 16
     },
     {
-      "id": 17,
-      "title": "Fixação e consulta",
+      "id": 27,
+      "title": "Fixação e consulta técnica",
       "start": 259,
       "end": 270,
       "pages": 12,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Fixação — Questões 1 e 2",
         "Fixação — Questões 3 e 4",
@@ -737,7 +840,71 @@
         "Checklist — Antes e durante",
         "Checklist — Ao concluir",
         "Glossário essencial"
-      ]
+      ],
+      "legacyModule": 17
+    },
+    {
+      "id": 28,
+      "title": "Laboratório integrado - Da contratação ao acompanhamento",
+      "start": 271,
+      "end": 280,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Contrato, fronteiras e objetivo da auditoria",
+        "Converter riscos em prioridades de auditoria",
+        "Matriz de critérios por trilha integrada",
+        "Amostragem orientada por mudanças e turnos",
+        "Rastrear uma entrega de ponta a ponta",
+        "Entrevistar sem induzir a resposta",
+        "Confrontar informação contraditória",
+        "Redigir uma constatação verificável",
+        "Reunião de encerramento e divergências",
+        "Acompanhar ação e verificar eficácia"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 29,
+      "title": "Auditoria digital, evidências e proteção de dados",
+      "start": 281,
+      "end": 290,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Viabilidade da auditoria remota",
+        "Minimização dos dados na auditoria",
+        "Compartilhar evidências com acesso controlado",
+        "Distinguir original, cópia e versão vigente",
+        "Rastreabilidade e integridade de arquivos",
+        "Gravação, fotografia e consentimento contextual",
+        "Interromper com segurança diante de exposição",
+        "Usar IA como apoio sem substituir evidência",
+        "Relatar limites do método digital",
+        "Fechar a sala virtual e o ciclo documental"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 30,
+      "title": "Dossiê final, avaliação e desenvolvimento do auditor",
+      "start": 291,
+      "end": 300,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Dossiê integrado da campanha fictícia",
+        "Planejar a resposta ao dossiê",
+        "Julgar conformidade sem extrapolar",
+        "Construir a análise de causas",
+        "Priorizar ações coerentes com o problema",
+        "Relatório executivo e rastreabilidade técnica",
+        "Rubrica de avaliação da prática",
+        "Devolutiva, revisão e nova tentativa",
+        "Consolidar uma conclusão de auditoria integrada",
+        "Plano de desenvolvimento do auditor"
+      ],
+      "source": "https://www.iso.org/standard/19011"
     }
   ],
   "quiz": [
@@ -862,8 +1029,11 @@
       "why": "Implementação e efeito da ação são etapas diferentes de verificação."
     }
   ],
-  "status": "Apostila autoral em revisão. Textos normativos integrais de 2026 ainda não fornecidos.",
+  "status": "300 páginas autorais e 30 módulos. Conferência normativa integral e liberação acadêmica pendentes.",
   "releaseApproved": false,
-  "version": "sgi-premium-270-v4",
-  "preservedOriginalLessons": 42
+  "version": "sgi-authorial-300-v5",
+  "preservedOriginalLessons": 42,
+  "editorialComplete": true,
+  "hoursProposed": 40,
+  "productionNotice": "Leitura editorial completa; não equivale a validação da edição acadêmica ou emissão automática."
 }

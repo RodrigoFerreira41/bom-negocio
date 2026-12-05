@@ -1,0 +1,272 @@
+[
+  {
+    "title": "Contrato, fronteiras e objetivo da auditoria",
+    "body": "Uma auditoria integrada precisa de um objetivo verificável. Avaliar a integração de uma campanha de manutenção é diferente de examinar toda a organização. Defina instalação, período, processos, turnos, contratadas e exclusões justificadas. Identifique quem solicita, quem recebe o relatório e qual decisão dependerá dele. O escopo de uma auditoria não altera o escopo do sistema de gestão. Antes de iniciar, confronte contrato, mapas de processo e responsabilidades, evitando prometer conclusão sobre áreas sem acesso ou competência disponível.",
+    "caseText": "Caso fictício: A Atlântico contrata auditoria de uma parada de 12 dias. O pedido cobre manutenção, resíduos e trabalho em altura. O plano apresentado verifica apenas documentos do escritório. A equipe deve incluir as interfaces com operação e contratadas ou registrar expressamente a limitação antes de aceitar o serviço.",
+    "questions": ["Que decisão o relatório deverá apoiar?", "Quais interfaces essenciais ficaram fora do plano?"],
+    "evidence": ["Contrato e escopo aceitos", "Cronograma da parada", "Mapa de interfaces"],
+    "tip": "Entregável: Escreva objetivo, fronteiras e limites em um parágrafo que possa ser confirmado pelo cliente.",
+    "labels": ["Parada: 12 dias", "3 interfaces críticas", "Escopo acordado"]
+  },
+  {
+    "title": "Converter riscos em prioridades de auditoria",
+    "body": "O programa deve considerar importância dos processos, mudanças e resultados anteriores. Distribuir o mesmo tempo para todas as áreas pode deixar uma interface crítica sem exame. Liste os fatores usados para priorizar, explicite a escala e registre as razões das decisões. A prioridade de auditoria não equivale à avaliação operacional de risco nem autoriza reduzir controles. Use consequências, frequência de alterações e incerteza das informações para selecionar trilhas. Ajuste a prioridade se surgirem evidências de alcance maior que o inicialmente considerado.",
+    "caseText": "Caso fictício: Três frentes recebem pontuações didáticas de consequência, mudança e histórico, de 1 a 3. Içamento recebe 3+3+2=8, pintura recebe 2+2+2=6 e almoxarifado recebe 1+1+2=4. O resultado orienta o plano, mas a equipe deve explicar a escala e verificar se alguma obrigação torna uma área obrigatória independentemente da soma.",
+    "questions": ["Qual informação poderia alterar a prioridade?", "Como justificar a distribuição do tempo?"],
+    "evidence": ["Critérios de priorização", "Mudanças recentes", "Resultados anteriores"],
+    "tip": "Não apresente a soma do exemplo como fórmula exigida pelas normas. É uma técnica didática de planejamento.",
+    "labels": ["Içamento: 8", "Pintura: 6", "Almoxarifado: 4"]
+  },
+  {
+    "title": "Matriz de critérios por trilha integrada",
+    "body": "Um mesmo processo pode produzir evidências úteis às três disciplinas, mas cada conclusão precisa do seu critério. Organize uma matriz com processo, requisito aplicável, fonte, evidência esperada e responsável pela confirmação. Diferencie norma de sistema, obrigação legal, especificação contratual e procedimento interno. Uma regra interna mais exigente não deve ser atribuída automaticamente à ISO. Registre edição e revisão dos documentos consultados. Se o texto normativo não estiver disponível, marque a interpretação pendente em vez de criar numeração ou obrigação a partir de memória.",
+    "caseText": "Caso fictício: Na troca de um filtro, a qualidade examina identificação e aceitação do componente, o meio ambiente examina segregação e destinação do usado e SST examina isolamento de energias e exposição. A entrevista pode ser conjunta, mas a equipe registra separadamente o vínculo entre cada evidência e o critério realmente aplicável.",
+    "questions": ["Qual é a fonte de cada critério?", "Qual conclusão precisaria ser separada por disciplina?"],
+    "evidence": ["Ordem de manutenção", "Critério de aceitação", "Procedimento e controle operacional"],
+    "tip": "Entregável: Monte três linhas de matriz para uma atividade real, sem copiar texto normativo protegido.",
+    "labels": ["Componente aceito", "Resíduo destinado", "Energia isolada"]
+  },
+  {
+    "title": "Amostragem orientada por mudanças e turnos",
+    "body": "Defina a população antes de selecionar registros. Uma amostra escolhida apenas entre documentos fáceis de localizar pode ocultar turnos, contratadas ou condições relevantes. Registre período, unidade amostral, método, tamanho e limites. Em seleção por julgamento, explique os fatores utilizados e não atribua confiança estatística inexistente. Avalie ampliar a amostra quando houver repetição, inconsistência ou alteração recente. A ausência de falha na amostra não demonstra conformidade universal. A conclusão deve refletir o que foi examinado e a confiança permitida pelas evidências.",
+    "caseText": "Caso fictício: Há 120 ordens no período. A equipe seleciona 12, incluindo quatro noturnas, três de contratadas e cinco após mudança de procedimento. Esses grupos podem se sobrepor. Duas ordens usam revisão superada. O próximo passo é investigar o mecanismo de distribuição e ampliar a amostra pertinente, sem simplesmente afirmar uma taxa de falhas de toda a população.",
+    "questions": ["Que viés existe na seleção?", "O que justificaria ampliar a amostra?"],
+    "evidence": ["Relação das 120 ordens", "Amostra identificada", "Justificativa do método"],
+    "tip": "Não use percentuais de uma amostra por julgamento como estimativa estatística da população.",
+    "labels": ["População: 120", "Amostra: 12", "Desvios: Investigar"]
+  },
+  {
+    "title": "Rastrear uma entrega de ponta a ponta",
+    "body": "Escolha uma entrega e acompanhe a sequência entre requisito, planejamento, execução, verificação e aceite. A trilha vertical revela se as informações foram preservadas nas transferências. Combine-a com trilhas horizontais sobre recursos, competência e controle documental. Evite transformar o checklist em entrevista desconectada da atividade. Registre identificadores suficientes para localizar a evidência, preservando informações confidenciais. Quando houver descontinuidade, esclareça se a informação foi perdida, alterada ou nunca estabelecida. Um campo vazio pode demandar investigação, mas o requisito determina a consequência da ausência.",
+    "caseText": "Caso fictício: Uma ordem exige torque definido em especificação. O planejamento copia apenas o prazo, a execução usa instrução genérica e o recebimento verifica somente assinatura. A trilha revela uma perda de requisito entre contrato e planejamento. A conclusão deve identificar essa transferência e a evidência que demonstra o descumprimento.",
+    "questions": ["Em qual transferência o requisito se perdeu?", "Qual documento demonstra o critério de aceitação?"],
+    "evidence": ["Especificação contratual", "Ordem planejada", "Registro de liberação"],
+    "tip": "Desenhe a sequência da entrega e marque a evidência obtida em cada interface.",
+    "labels": ["Requisito", "Execução", "Aceitação"]
+  },
+  {
+    "title": "Entrevistar sem induzir a resposta",
+    "body": "Inicie com perguntas abertas sobre a tarefa e avance para exemplos concretos. Peça que a pessoa mostre como executa, localiza critérios e reage a alterações. Evite perguntas que anunciam a resposta desejada ou presumem culpa. Considere linguagem, experiência, fadiga e condições da entrevista. Confirme entendimento com uma síntese e ofereça oportunidade de correção. A entrevista é evidência, mas deve ser confrontada com observação e registros quando necessário. Divergências pedem investigação contextual e não autorizam classificar a pessoa como desonesta sem base.",
+    "caseText": "Caso fictício: Em vez de perguntar se todos sempre seguem o procedimento, o auditor solicita a descrição da última troca de turno e pede um exemplo de mudança comunicada. O operador mostra uma mensagem com instrução diferente da revisão vigente. A equipe verifica data, emissor, alcance e orientação recebida antes de concluir sobre controle documental.",
+    "questions": ["Como reformular uma pergunta que induz resposta?", "Que fonte pode confirmar a orientação recebida?"],
+    "evidence": ["Relato contextualizado", "Mensagem identificada", "Revisão aplicável"],
+    "tip": "Separe a compreensão local da decisão sobre conformidade. Investigue o sistema que tornou a ação razoável naquele momento.",
+    "labels": ["Pergunta aberta", "Exemplo concreto", "Confirmação cruzada"]
+  },
+  {
+    "title": "Confrontar informação contraditória",
+    "body": "Quando entrevista, registro e observação divergem, preserve as três fontes e verifique sua comparabilidade. Datas, versões, locais e condições diferentes podem explicar parte da diferença. Solicite esclarecimentos e fontes adicionais, mantendo rastreabilidade. Não escolha automaticamente a versão mais favorável ao cliente ou ao auditor. Se a informação essencial continuar inacessível, registre a limitação e o efeito na conclusão. Diferencie evidência de ausência e ausência de evidência, especialmente quando o critério não exige um registro específico.",
+    "caseText": "Caso fictício: O painel informa 100% de inspeções, o supervisor relata atraso e três equipamentos não têm registro do período. A equipe confirma se o painel conta inspeções planejadas ou realizadas e se os equipamentos pertencem à população correta. Só então avalia se existe erro de indicador, falha de execução ou diferença de escopo.",
+    "questions": ["As três fontes tratam do mesmo período?", "Qual informação falta para concluir?"],
+    "evidence": ["Regra de cálculo do painel", "Registros por equipamento", "Plano do período"],
+    "tip": "Uma conclusão confiável explica como a divergência foi esclarecida ou qual limite permaneceu.",
+    "labels": ["Painel: 100%", "Relato: Atraso", "Registros: Conferir"]
+  },
+  {
+    "title": "Redigir uma constatação verificável",
+    "body": "A constatação relaciona critério aplicável, evidência objetiva e diferença observada. Informe o que foi examinado, período, identificação e alcance, evitando exposição de pessoas sem necessidade. Uma redação genérica dificulta compreensão e tratamento. Não confunda exigência do sistema com solução preferida pelo auditor. A classificação deve seguir o procedimento acordado e a gravidade demonstrada. Quando evidências não sustentarem descumprimento, registre a observação ou a necessidade de complemento de maneira distinta, sem transformar uma hipótese em não conformidade.",
+    "caseText": "Caso fictício: A ordem OM-047 foi liberada em 14/11 sem o ensaio previsto no critério de aceitação CA-08, revisão 2. O campo de ensaio está vazio e o responsável confirma que não foi executado. A redação usa esses identificadores e a obrigação aplicável, em vez de afirmar apenas que a manutenção é desorganizada.",
+    "questions": ["Que parte da redação é opinião?", "Qual evidência demonstra a diferença em relação ao critério?"],
+    "evidence": ["OM-047", "CA-08 revisão 2", "Confirmação da execução"],
+    "tip": "Entregável: Redija a constatação sem citar nome de trabalhador nem prescrever a ferramenta corretiva.",
+    "labels": ["Critério", "Evidência", "Diferença demonstrada"]
+  },
+  {
+    "title": "Reunião de encerramento e divergências",
+    "body": "Apresente objetivo, escopo, métodos, limites e conclusão antes de discutir cada constatação. Confirme que a equipe auditada compreendeu evidências e critérios. Registre divergências não resolvidas e o procedimento para tratá-las. Não negocie a exclusão de evidência válida para facilitar aceitação, nem mantenha uma redação incorreta por autoridade. Explique acompanhamento, responsáveis e prazos acordados, distinguindo compromisso de ação e aprovação de eficácia. Uma reunião de encerramento não deve introduzir surpresa evitável que poderia ter sido esclarecida durante a auditoria.",
+    "caseText": "Caso fictício: O gestor contesta uma constatação porque o documento usado como critério estava revogado. A equipe verifica a data de vigência e corrige a base quando procedente. Outra divergência decorre de interpretação e permanece registrada com as duas posições, evidências e encaminhamento para decisão conforme o procedimento definido.",
+    "questions": ["A divergência altera a evidência ou o critério?", "Quem decide e como fica o registro?"],
+    "evidence": ["Lista final de constatações", "Registro de divergência", "Ata de encerramento"],
+    "tip": "Escutar uma contestação bem fundamentada é parte do rigor da auditoria, não perda de independência.",
+    "labels": ["Apresentar fatos", "Registrar divergências", "Acordar acompanhamento"]
+  },
+  {
+    "title": "Acompanhar ação e verificar eficácia",
+    "body": "Diferencie correção, análise das causas, ação corretiva e verificação de eficácia. Fechar uma pendência administrativa não demonstra que a causa foi tratada. Defina o resultado esperado, o período de observação e a fonte de verificação, considerando risco e repetição. Avalie se a ação foi implementada no alcance necessário e se surgiram efeitos indesejados. Um indicador sem exposição suficiente pode gerar confiança prematura. Registre a conclusão e a justificativa, preservando rastreabilidade entre a constatação e as evidências de acompanhamento.",
+    "caseText": "Caso fictício: Após perda de requisito no planejamento, a empresa altera a interface entre contrato e ordem, testa cinco novas ordens e verifica se os critérios foram preservados até a liberação. Só treinar a equipe ou publicar um formulário não bastaria para demonstrar o funcionamento da nova transferência.",
+    "questions": ["Qual resultado demonstrará eficácia?", "O período de observação foi suficiente?"],
+    "evidence": ["Análise de causas", "Teste da interface", "Ordens após a mudança"],
+    "tip": "Feche a constatação com base no efeito comprovado e registre limites quando a exposição ainda for insuficiente.",
+    "labels": ["Correção", "Causa e ação", "Efeito verificado"]
+  },
+  {
+    "title": "Viabilidade da auditoria remota",
+    "body": "A escolha do método remoto deve considerar objetivo, acesso, confiabilidade das evidências e riscos de confidencialidade. Nem toda observação presencial pode ser substituída por uma câmera. Faça teste de conexão, confirme os participantes e estabeleça alternativas para falha. Defina quais processos exigem observação no local ou complementação posterior. Registre os limites acordados e reavalie a viabilidade se as condições mudarem. A conveniência tecnológica não deve determinar uma conclusão mais ampla que a evidência permite.",
+    "caseText": "Caso fictício: A câmera transmite a área de armazenamento, mas não permite ler identificação nem observar condição atrás dos recipientes. A equipe solicita imagens adicionais contextualizadas e programa verificação local do trecho que permanece inacessível. O relatório não declara inspeção integral da área com base na imagem parcial.",
+    "questions": ["Qual objetivo não pode ser atendido remotamente?", "Como registrar a complementação necessária?"],
+    "evidence": ["Teste de viabilidade", "Plano alternativo", "Registro dos limites"],
+    "tip": "A disponibilidade de vídeo não equivale à suficiência da observação.",
+    "labels": ["Objetivo", "Acesso confiável", "Método viável"]
+  },
+  {
+    "title": "Minimização dos dados na auditoria",
+    "body": "Solicite apenas os dados necessários ao objetivo. Antes de copiar um registro, verifique se é suficiente examinar campos pertinentes ou receber uma versão com dados suprimidos. Separe conteúdo técnico de identificadores pessoais. Dados de saúde exigem cuidado especial e fundamento apropriado, não uma autorização genérica do auditor. Combine canal, destinatários, controle de acesso e descarte com os responsáveis. A necessidade de evidência não transforma a equipe de auditoria em destinatária irrestrita dos arquivos da organização.",
+    "caseText": "Caso fictício: Para verificar a gestão de treinamentos, a equipe pede planilha com função, curso, validade e resultado da avaliação, sem copiar CPF, endereço ou prontuário. Se for necessário confirmar uma pessoa específica, a verificação pode ocorrer no sistema sob supervisão, com registro mínimo do procedimento e da evidência obtida.",
+    "questions": ["Que campo pode ser removido sem perder evidência?", "Quem precisa receber a cópia?"],
+    "evidence": ["Lista minimizada", "Finalidade registrada", "Permissões acordadas"],
+    "tip": "Não cole evidências reais de alunos, trabalhadores ou clientes em ferramentas públicas de IA.",
+    "labels": ["Finalidade", "Mínimo necessário", "Acesso limitado"]
+  },
+  {
+    "title": "Compartilhar evidências com acesso controlado",
+    "body": "Use um repositório acordado com permissões por função, evitando links públicos e envio indiscriminado por mensagens. Defina responsáveis por conceder e remover acesso. Confirme se o link exige autenticação e se a versão disponibilizada é a pretendida. Quando houver necessidade de exportação, mantenha identificação de revisão e destino. O registro da evidência deve permitir rastreabilidade sem multiplicar cópias. Ao término, revise acessos temporários e trate a conservação conforme finalidade, contrato e obrigações aplicáveis.",
+    "caseText": "Caso fictício: Uma pasta de auditoria foi configurada para qualquer pessoa com o link. A equipe interrompe o compartilhamento, informa o responsável e solicita acesso autenticado apenas aos participantes. Registra quais arquivos podem ter sido expostos e encaminha a avaliação ao responsável por segurança e privacidade.",
+    "questions": ["Quem mantém o acesso depois do encerramento?", "Como verificar se o link exige autenticação?"],
+    "evidence": ["Lista de permissões", "Revisão do arquivo", "Registro de remoção de acesso"],
+    "tip": "O envio do link não comprova que a configuração de acesso é restrita. Verifique a configuração.",
+    "labels": ["Autenticação", "Permissão por função", "Revogação do acesso"]
+  },
+  {
+    "title": "Distinguir original, cópia e versão vigente",
+    "body": "Um arquivo com logotipo ou assinatura não é automaticamente autêntico, vigente ou aplicável. Verifique origem, aprovação, revisão, data e relação com a atividade. Quando apropriado, confronte a cópia com o repositório oficial e com o responsável pelo processo. Um resumo digital pode omitir anexos ou condições importantes. Preserve o identificador consultado e diferencie documento controlado de evidência histórica. Não altere o arquivo original durante a auditoria nem acrescente anotações de forma que pareçam parte do documento emitido.",
+    "caseText": "Caso fictício: O auditor recebe uma instrução por mensagem, revisão 5, enquanto o sistema oficial apresenta revisão 6 vigente antes da execução. A equipe verifica qual versão chegou ao operador e a partir de quando a substituição deveria ocorrer. O fato permite investigar distribuição, não atribuir automaticamente responsabilidade individual.",
+    "questions": ["Qual fonte confirma a vigência?", "O arquivo inclui todos os anexos necessários?"],
+    "evidence": ["Repositório oficial", "Histórico de revisão", "Comunicação de mudança"],
+    "tip": "Registre a versão efetivamente usada na atividade, além da versão encontrada no dia da auditoria.",
+    "labels": ["Origem", "Revisão", "Aplicabilidade"]
+  },
+  {
+    "title": "Rastreabilidade e integridade de arquivos",
+    "body": "A integridade digital deve ser analisada conforme o uso pretendido. Um hash pode ajudar a verificar que a cópia não mudou, mas não comprova que o conteúdo era verdadeiro quando criado. Metadados e históricos são indícios que precisam de contexto. Registre origem, data de recebimento e transformações necessárias, como ocultação de dados. Preserve o vínculo entre original e versão de trabalho. Não trate uma captura de tela isolada como prova completa de uma transação sem verificar os registros de origem disponíveis.",
+    "caseText": "Caso fictício: A equipe recebe um relatório em PDF e uma planilha de resultados. A soma apresentada diverge. Calcula-se a conferência sobre uma cópia identificada, mantendo o original e registrando a fórmula utilizada. A divergência é levada ao responsável para esclarecimento antes de concluir sobre manipulação.",
+    "questions": ["O hash prova a veracidade dos dados?", "Que registro permite reproduzir a conferência?"],
+    "evidence": ["Arquivo de origem", "Cópia identificada", "Memória de conferência"],
+    "tip": "Diferencie preservação do arquivo, rastreabilidade do tratamento e confiabilidade do conteúdo.",
+    "labels": ["Origem registrada", "Cópia preservada", "Conferência reproduzível"]
+  },
+  {
+    "title": "Gravação, fotografia e consentimento contextual",
+    "body": "Antes de gravar uma reunião ou fotografar a operação, confirme necessidade, autorização pertinente e regras do local. Considere pessoas, telas e documentos que podem ser capturados incidentalmente. A concordância para participar de uma auditoria não autoriza qualquer uso futuro da imagem. Defina finalidade, acesso e conservação e ofereça método alternativo quando possível. Se a gravação não for necessária, registre a evidência por anotação técnica suficiente. Respeite limitações operacionais, confidencialidade e condições de segurança para uso de equipamentos.",
+    "caseText": "Caso fictício: Uma fotografia do quadro de planejamento mostraria nomes, telefones e dados de terceiros. A equipe solicita uma cópia com esses campos ocultos ou registra apenas a informação técnica necessária. A restrição não deve ser tratada como falta de cooperação quando outra evidência equivalente estiver disponível.",
+    "questions": ["A imagem é necessária ao objetivo?", "Como evitar capturar dados não pertinentes?"],
+    "evidence": ["Autorização aplicável", "Registro minimizado", "Regra do local"],
+    "tip": "Explique a finalidade antes da captura e mantenha a opção de outra fonte de evidência quando viável.",
+    "labels": ["Necessidade", "Autorização", "Uso delimitado"]
+  },
+  {
+    "title": "Interromper com segurança diante de exposição",
+    "body": "Se uma informação confidencial for compartilhada indevidamente durante a auditoria, limite a continuidade da exposição e informe o responsável designado. Preserve o que for necessário para entender o ocorrido sem ampliar o vazamento. A equipe de auditoria não deve investigar livremente todos os arquivos expostos nem decidir sozinha sobre comunicações legais. Registre horário, meio, categorias aparentes e providências imediatas. Encaminhe a avaliação de impacto e as decisões aos responsáveis por segurança, privacidade e gestão do contrato.",
+    "caseText": "Caso fictício: Durante compartilhamento de tela aparece uma planilha de saúde ocupacional não prevista. O auditor solicita interromper a exibição e retomar apenas os dados necessários. Registra a ocorrência sem copiar os diagnósticos e aciona o contato responsável para avaliação e orientação sobre conservação ou exclusão das cópias existentes.",
+    "questions": ["Qual providência limita a exposição agora?", "Quem deve avaliar a necessidade de comunicação?"],
+    "evidence": ["Registro mínimo do ocorrido", "Responsável comunicado", "Providências documentadas"],
+    "tip": "A resposta inicial deve reduzir a exposição e preservar a coordenação, sem espalhar o conteúdo no próprio relato.",
+    "labels": ["Limitar exposição", "Informar responsável", "Avaliar e acompanhar"]
+  },
+  {
+    "title": "Usar IA como apoio sem substituir evidência",
+    "body": "Ferramentas de IA podem ajudar a organizar perguntas e revisar clareza, mas suas respostas precisam de verificação. Não atribua uma cláusula a uma norma com base no texto gerado. Use dados fictícios ou autorizados e evite inserir segredos, dados pessoais ou documentos protegidos sem fundamento e controle apropriados. Registre quando a ferramenta tiver influenciado um produto relevante da auditoria e mantenha revisão humana. A responsabilidade pela seleção de critérios, avaliação de evidências e conclusão permanece com a equipe competente.",
+    "caseText": "Caso fictício: Um assistente gera referência a uma subseção inexistente e conclui pela não conformidade. O auditor consulta a edição licenciada, identifica o erro e descarta a referência. A redação final usa apenas o critério confirmado e a evidência examinada, mantendo a sugestão automática fora do relatório como fato.",
+    "questions": ["Como confirmar a referência sugerida?", "Que dado deve ser substituído por exemplo fictício?"],
+    "evidence": ["Critério confirmado", "Revisão humana", "Controle dos dados inseridos"],
+    "tip": "IA pode sugerir uma pergunta. Não pode criar a evidência que sustenta a resposta.",
+    "labels": ["Sugestão", "Verificação", "Decisão humana"]
+  },
+  {
+    "title": "Relatar limites do método digital",
+    "body": "O relatório deve permitir ao destinatário compreender o que foi possível verificar e o que permaneceu limitado. Identifique períodos sem conexão, áreas fora da câmera, registros inacessíveis e dependência de informações fornecidas por terceiros. Explique como esses limites afetam a confiança e a abrangência da conclusão. Diferencie limitação de método de evidência de descumprimento. Combine prazo e responsável para eventual complementação, sem apresentar uma auditoria parcial como cobertura integral por mera conveniência contratual.",
+    "caseText": "Caso fictício: A equipe verifica documentos de emergência e entrevista brigadistas, mas não consegue observar o acesso ao equipamento no local. O relatório registra as fontes examinadas e a observação pendente. A conclusão sobre preparação documental não é ampliada para afirmar prontidão operacional completa.",
+    "questions": ["Que conclusão o limite impede?", "Qual complemento poderá reduzir a incerteza?"],
+    "evidence": ["Plano e método utilizados", "Limitações registradas", "Ação de complementação"],
+    "tip": "Uma limitação explícita protege a utilidade do relatório e evita confiança maior que a evidência permite.",
+    "labels": ["Método usado", "Limite observado", "Conclusão proporcional"]
+  },
+  {
+    "title": "Fechar a sala virtual e o ciclo documental",
+    "body": "Ao encerrar a auditoria, confirme a entrega dos documentos acordados, restrinja acessos temporários e revise as cópias mantidas pela equipe. A conservação deve seguir finalidade, contrato e obrigações aplicáveis, e não uma regra genérica de guardar tudo. Preserve rastreabilidade das versões entregues e registre descarte ou devolução quando previsto. Confirme que links de trabalho não permaneceram públicos. O encerramento documental complementa o relatório e reduz riscos posteriores de uso indevido de arquivos, mensagens e credenciais compartilhadas.",
+    "caseText": "Caso fictício: Cinco auditores acessaram uma pasta temporária. O responsável retira quatro permissões após a entrega e mantém apenas a função definida para acompanhamento, com prazo de revisão. A equipe registra quais documentos compõem o arquivo final e elimina duplicatas de trabalho conforme a regra acordada.",
+    "questions": ["Qual acesso ainda é necessário?", "Que documento define a conservação das cópias?"],
+    "evidence": ["Termo de entrega", "Permissões revisadas", "Registro de conservação e descarte"],
+    "tip": "Não confunda histórico necessário com acúmulo indefinido de todas as cópias de trabalho.",
+    "labels": ["Entrega confirmada", "Acessos revisados", "Arquivo delimitado"]
+  },
+  {
+    "title": "Dossiê integrado da campanha fictícia",
+    "body": "O laboratório final reúne informações que devem ser examinadas como conjunto, sem inventar dados para preencher lacunas. Identifique quais registros sustentam cada fato e quais hipóteses precisam de confirmação. Classifique a origem de cada informação: observação, entrevista, documento ou cálculo. Use a disciplina de evidência antes de formular conclusões. A atividade testa a capacidade de integrar processos e preservar particularidades de qualidade, meio ambiente e SST. A existência de um material didático não demonstra que uma auditoria real ocorreu.",
+    "caseText": "Dossiê fictício: A Atlântico realiza manutenção em três bombas. Uma ordem não tem ensaio final, um recipiente de resíduo está sem identificação e uma contratada relata não receber a revisão de isolamento. O supervisor afirma que todos os controles foram cumpridos. Esses fatos são pontos de partida para investigação, não três não conformidades automáticas.",
+    "questions": ["Qual fato depende de confirmação adicional?", "Qual interface conecta os três temas?"],
+    "evidence": ["Ordens B-01 a B-03", "Registro ambiental", "Relato da contratada"],
+    "tip": "Comece pela lista de fatos documentados. Mantenha hipóteses e solicitações de complemento separadas.",
+    "labels": ["3 bombas", "3 sinais", "Critérios a confirmar"]
+  },
+  {
+    "title": "Planejar a resposta ao dossiê",
+    "body": "Transforme os sinais do dossiê em um plano de investigação. Para cada tema, indique critério a consultar, perguntas, fontes adicionais e limites. Organize a sequência para seguir o processo sem duplicar entrevistas desnecessárias. Atribua responsabilidades segundo competência da equipe e estabeleça o tratamento de informação confidencial. A proposta deve permitir confirmar ou refutar a hipótese inicial. Não escolha uma classificação antes de conhecer a obrigação aplicável e a evidência suficiente.",
+    "caseText": "Plano fictício: A trilha da bomba B-02 começa no critério de aceite e segue até a autorização de liberação. A trilha do resíduo verifica se há identificação alternativa válida e qual condição é exigida. A trilha da contratada confronta revisão, data de vigência e orientação efetivamente recebida, sem supor culpa pelo relato isolado.",
+    "questions": ["Qual hipótese pode ser refutada?", "Quem possui competência para cada trilha?"],
+    "evidence": ["Matriz de investigação", "Critérios disponíveis", "Distribuição da equipe"],
+    "tip": "Entregável: Um plano curto com três trilhas, duas fontes por trilha e uma limitação relevante.",
+    "labels": ["Critério", "Fonte adicional", "Conclusão ainda aberta"]
+  },
+  {
+    "title": "Julgar conformidade sem extrapolar",
+    "body": "A conclusão deve acompanhar a extensão da evidência. Conformidade de um registro não comprova que todo o processo funciona, e um desvio localizado não demonstra necessariamente falha sistêmica. Examine repetição, alcance, mecanismo e consequências antes de definir a abrangência. Considere evidências que contrariem a hipótese inicial. Registre por que uma conclusão é sustentada e quais informações permanecem fora do alcance. Use o procedimento de classificação adotado, evitando inventar categorias universais ou regras de certificação para uma auditoria interna.",
+    "caseText": "Complemento fictício: O ensaio da B-02 existe em sistema e está vinculado à ordem, mas não foi anexado à cópia impressa. Se o critério aceitar esse vínculo, o campo vazio não demonstra por si só ausência do ensaio. A equipe deve verificar execução, resultado e autorização antes de manter a hipótese inicial.",
+    "questions": ["Qual evidência modifica a hipótese?", "O critério exige o anexo impresso?"],
+    "evidence": ["Resultado rastreável", "Critério de registro", "Autorização de liberação"],
+    "tip": "Uma boa investigação também reconhece quando a suspeita inicial não se confirma.",
+    "labels": ["Hipótese inicial", "Nova evidência", "Conclusão revisada"]
+  },
+  {
+    "title": "Construir a análise de causas",
+    "body": "Após confirmar um desvio, investigue as condições que permitiram sua ocorrência e permanência. Evite encerrar a análise em desatenção ou falta de treinamento sem demonstrar o mecanismo. Examine informação disponível, recursos, interfaces, decisões e barreiras. Diferencie fatores ativos de condições organizacionais. Uma cadeia causal deve ser sustentada por fatos e admitir mais de um ramo. A solução deve atuar sobre causas controláveis pertinentes ao problema, e sua eficácia exige verificação posterior.",
+    "caseText": "Caso fictício: A revisão do isolamento foi enviada a um e-mail de contrato já encerrado. O cadastro de contatos não tinha responsável pela atualização e não havia confirmação de recebimento. A ação precisa tratar essa transferência e seu controle. Repetir treinamento da contratada não corrige, sozinho, o mecanismo de comunicação identificado.",
+    "questions": ["Que evidência sustenta cada ligação causal?", "Qual barreira deveria ter detectado a falha?"],
+    "evidence": ["Histórico da comunicação", "Gestão dos contatos", "Controle de recebimento"],
+    "tip": "Entregável: Um encadeamento causal com fatos, mecanismo e ponto de intervenção verificável.",
+    "labels": ["Contato desatualizado", "Envio sem confirmação", "Revisão não recebida"]
+  },
+  {
+    "title": "Priorizar ações coerentes com o problema",
+    "body": "A escolha das ações considera causa, risco, alcance e possibilidade de verificar resultado. Diferencie contenção imediata de solução duradoura. Em SST, considere a hierarquia de controles aplicável; em qualidade e ambiente, assegure o vínculo com o resultado e as obrigações pertinentes. Defina responsável, recurso, prazo e critério de sucesso. Não prescreva uma tecnologia específica apenas por preferência pessoal. O plano deve permitir à organização demonstrar implementação e efeito, sem confundir cumprimento do prazo com eficácia.",
+    "caseText": "Caso fictício: Como contenção, a revisão correta é entregue às frentes afetadas e o recebimento é confirmado. Como ação estrutural, a empresa define atualização de contatos a cada mobilização e bloqueia envio quando a confirmação fica pendente. O teste usa novas mobilizações para verificar se a informação chega ao destinatário certo.",
+    "questions": ["Qual ação atua sobre a causa?", "Como será observado o resultado?"],
+    "evidence": ["Plano com responsáveis", "Controle implementado", "Critério de sucesso"],
+    "tip": "Não use uma lista extensa de ações para ocultar a ausência de vínculo com as causas demonstradas.",
+    "labels": ["Conter", "Tratar a causa", "Testar o resultado"]
+  },
+  {
+    "title": "Relatório executivo e rastreabilidade técnica",
+    "body": "O relatório executivo apresenta objetivo, escopo, conclusão, limitações e assuntos relevantes para decisão. O anexo técnico mantém a rastreabilidade de critérios, evidências e constatações. Use linguagem clara e evite transformar número de não conformidades em ranking de pessoas ou indicador isolado de maturidade. Diferencie fatos confirmados, pendências de investigação e oportunidades de melhoria. Preserve dados pessoais e segredos operacionais que não sejam necessários à finalidade do relatório.",
+    "caseText": "Caso fictício: O relatório conclui que a transferência de revisões para contratadas não foi assegurada na mobilização examinada. Informa a amostra, o critério e o limite temporal. A versão executiva destaca a decisão necessária sobre a interface, enquanto o anexo permite localizar os registros sem divulgar e-mails pessoais no resumo.",
+    "questions": ["Qual decisão o resumo facilita?", "Qual evidência pertence apenas ao anexo restrito?"],
+    "evidence": ["Resumo executivo", "Anexo rastreável", "Lista de distribuição"],
+    "tip": "Entregável: Uma conclusão em até cinco linhas e um anexo com a trilha completa da evidência.",
+    "labels": ["Decisão", "Conclusão sustentada", "Anexo rastreável"]
+  },
+  {
+    "title": "Rubrica de avaliação da prática",
+    "body": "Uma rubrica torna o julgamento da prática compreensível e reproduzível. Defina dimensões, evidências esperadas e critérios antes da entrega. Avalie escopo, seleção de critérios, qualidade da evidência, coerência das constatações e proposta de acompanhamento. A pontuação deve corresponder ao desempenho demonstrado, com justificativa. Não aprove uma resposta apenas por extensão ou reprodução do gabarito. Falhas críticas precisam de definição prévia e revisão competente, sem regras ocultas criadas depois da tentativa.",
+    "caseText": "Rubrica didática: Cinco dimensões podem valer até 20 pontos cada. Uma resposta identifica bem o escopo, mas inventa evidência para sustentar uma conclusão. A justificativa deve mostrar por que isso compromete o julgamento. Este exercício não concede nota oficial, não altera a base acadêmica do aluno e não habilita certificado automaticamente.",
+    "questions": ["Qual trecho demonstra a competência avaliada?", "Como justificar a pontuação sem avaliar a pessoa?"],
+    "evidence": ["Rubrica publicada", "Entrega identificada", "Justificativa por dimensão"],
+    "tip": "O revisor deve ser autorizado, competente e diferente do autor da entrega. A avaliação oficial continua no fluxo protegido.",
+    "labels": ["5 dimensões", "Até 100 pontos", "Justificativa obrigatória"]
+  },
+  {
+    "title": "Devolutiva, revisão e nova tentativa",
+    "body": "O feedback deve indicar qual competência foi demonstrada, qual lacuna permanece e como melhorar a próxima entrega. Use exemplos do próprio trabalho e evite julgamentos sobre capacidade pessoal. A nova tentativa deve permitir demonstrar aprendizagem sem apagar o histórico anterior. Quando houver contestação, siga o procedimento publicado e preserve as versões analisadas. A revisão de nota exige evidência e justificativa, não uma alteração para atingir a média por conveniência.",
+    "caseText": "Caso fictício: O aluno descreve uma constatação sem critério. O revisor aponta a lacuna e solicita confirmar a fonte, reformular a diferença e manter apenas evidências fornecidas no dossiê. Na nova tentativa, compara-se a competência demonstrada com a mesma rubrica, registrando a versão e a justificativa da avaliação.",
+    "questions": ["Qual orientação é acionável?", "Como preservar o histórico da revisão?"],
+    "evidence": ["Feedback por dimensão", "Versões da entrega", "Registro da revisão"],
+    "tip": "Entregável: Redija um feedback técnico com reconhecimento do que foi demonstrado, lacuna e próximo passo.",
+    "labels": ["Evidência da entrega", "Feedback específico", "Nova demonstração"]
+  },
+  {
+    "title": "Consolidar uma conclusão de auditoria integrada",
+    "body": "Uma conclusão integrada considera os objetivos e os resultados das trilhas, preservando diferenças entre disciplinas. Relacione funcionamento dos processos, interfaces e capacidade de alcançar resultados pretendidos ao alcance efetivamente examinado. Não some constatações para produzir um índice sem significado definido. Explique limitações e assuntos que exigem acompanhamento. A conclusão não deve confundir o treinamento de auditor com acreditação, certificação de sistema ou autorização profissional concedida por terceiros.",
+    "caseText": "Caso fictício: As trilhas mostram transferência consistente de requisitos de produto, mas falhas de atualização nas interfaces ambiental e de SST de uma contratada. A conclusão reconhece os pontos demonstrados e delimita a fragilidade comum de comunicação, sem afirmar que todo o SGI é ineficaz com base em uma única frente de trabalho.",
+    "questions": ["Qual padrão é sustentado pelas trilhas?", "Que limite impede generalizar o resultado?"],
+    "evidence": ["Síntese por objetivo", "Resultados por disciplina", "Limitações e acompanhamento"],
+    "tip": "Entregável: Escreva a conclusão integrada e uma ressalva explícita de alcance.",
+    "labels": ["Resultados das trilhas", "Interfaces", "Conclusão delimitada"]
+  },
+  {
+    "title": "Plano de desenvolvimento do auditor",
+    "body": "A conclusão do curso é uma etapa do desenvolvimento, não prova universal de competência para qualquer auditoria. Registre conhecimentos demonstrados, experiências necessárias e limites de atuação. Planeje observação acompanhada, participação em equipe, estudo das normas licenciadas e avaliação de desempenho. Atualize o plano quando escopo, tecnologia ou referências mudarem. A carga de 40 horas é uma proposta pedagógica do curso e deve corresponder a leituras, atividades e prática, sem ser confundida com tempo automaticamente medido pelo número de páginas.",
+    "caseText": "Plano fictício: O participante domina trilhas documentais de qualidade, mas precisa de experiência em avaliação ambiental. Define participação acompanhada em duas auditorias pertinentes e revisão por profissional competente. O registro final distingue certificado de curso, experiência prática e evidências futuras de competência, sem prometer habilitação externa automática.",
+    "questions": ["Qual limite de competência deve ser declarado?", "Como demonstrar evolução no próximo ciclo?"],
+    "evidence": ["Autoavaliação fundamentada", "Plano de experiência", "Revisão por competência"],
+    "tip": "Mantenha o estudo das edições aplicáveis e a prática supervisionada no plano. O certificado não substitui a avaliação de competência.",
+    "labels": ["Conhecimento", "Experiência", "Avaliação contínua"]
+  }
+]

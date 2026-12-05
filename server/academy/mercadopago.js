@@ -71,7 +71,12 @@ export async function acceptPayment(env,payment,intent,thematic=false){
  statement(env,`INSERT INTO ${tables.entitlements}(user_id,course_id,edition,payment_id,active) SELECT i.user_id,i.course_id,i.edition,p.id,p.active FROM ${tables.payments} p JOIN ${tables.intents} i ON i.id=p.intent_id WHERE p.id=? AND i.id=? ON CONFLICT(payment_id) DO UPDATE SET active=excluded.active`,String(payment.id),intent.id),
  statement(env,`INSERT INTO academy_enrollments(user_id,course_id,edition,status,origin,certificate_right,created_at) SELECT e.user_id,e.course_id,e.edition,'active','mercadopago',0,? FROM ${tables.entitlements} e WHERE e.payment_id=? AND e.active=1 ON CONFLICT(user_id,course_id,edition) DO NOTHING`,now(),String(payment.id)),
  statement(env,`UPDATE ${tables.intents} SET status=CASE WHEN EXISTS(SELECT 1 FROM ${tables.entitlements} e JOIN ${tables.payments} p ON p.id=e.payment_id WHERE p.intent_id=${tables.intents}.id AND e.active=1) THEN 'paid' ELSE 'review' END WHERE id=?`,intent.id)];
- if(thematic)statements.push(statement(env,`UPDATE academy_certificates SET revoked_at=?,revocation_reason='Direito financeiro temático cancelado ou reembolsado.' WHERE user_id=? AND course_id=? AND edition=? AND revoked_at IS NULL AND NOT EXISTS(SELECT 1 FROM ${tables.entitlements} WHERE user_id=? AND course_id=? AND edition=? AND active=1)`,now(),intent.user_id,intent.course_id,intent.edition,intent.user_id,intent.course_id,intent.edition));
+ // Um reembolso não elimina direitos independentes (gratuidade ou concessão anterior).
+ const freeSchema=thematic&&await statement(env,"SELECT version FROM academy_schema WHERE version='0013_free_certificate'").first();
+ const independent=thematic
+  ?(freeSchema?"AND NOT EXISTS(SELECT 1 FROM academy_free_certificates f WHERE f.user_id=academy_certificates.user_id AND f.course_id=academy_certificates.course_id AND f.edition=academy_certificates.edition)":"")
+  :"AND NOT EXISTS(SELECT 1 FROM academy_enrollments e WHERE e.user_id=academy_certificates.user_id AND e.course_id=academy_certificates.course_id AND e.edition=academy_certificates.edition AND e.certificate_right=1)";
+ statements.push(statement(env,`UPDATE academy_certificates SET revoked_at=?,revocation_reason='Direito financeiro cancelado ou reembolsado.' WHERE user_id=? AND course_id=? AND edition=? AND revoked_at IS NULL AND NOT EXISTS(SELECT 1 FROM ${tables.entitlements} WHERE user_id=? AND course_id=? AND edition=? AND active=1) AND EXISTS(SELECT 1 FROM ${tables.payments} WHERE intent_id=? AND terminal=1) ${independent}`,now(),intent.user_id,intent.course_id,intent.edition,intent.user_id,intent.course_id,intent.edition,intent.id));
  await env.DB.batch(statements);
 }
 export async function paymentWebhook(request,env,fetcher=fetch){

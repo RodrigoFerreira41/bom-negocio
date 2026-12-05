@@ -1,4 +1,4 @@
-import {registerProfile,findEmailUser,requestReset,resetPassword,TERMS as ACADEMY_TERMS_VERSION,PRIVACY as ACADEMY_PRIVACY_VERSION} from './identity.js';
+import {registerProfile,findEmailUser,requestReset,resetPassword,mailReady,TERMS as ACADEMY_TERMS_VERSION,PRIVACY as ACADEMY_PRIVACY_VERSION} from './identity.js';
 import {paymentWebhook} from './academy/mercadopago.js';
 import {academyAPI} from './academy.js';
 import {ownerSetupStatus,createPrivateOwner} from './owner-setup.js';
@@ -8,7 +8,8 @@ import {publicProviders,chooseProvider,invokeProvider,resolveProviderModel,valid
 
 const TERMS_VERSION='2026-11-29-preview';
 const authReady=env=>Boolean(env.DB && typeof env.AUTH_PEPPER==='string' && env.AUTH_PEPPER.length>=32);
-const registrationReady=env=>authReady(env)&&env.AUTH_REGISTRATION_ENABLED==='true'&&env.LEGAL_READY==='true'&&Boolean(env.OPERATOR_NAME&&env.OPERATOR_CONTACT);
+// Conta gratuita tem revisão própria, sem liberar contratos pagos ou certificados.
+const registrationReady=env=>authReady(env)&&env.AUTH_REGISTRATION_ENABLED==='true'&&(env.LEGAL_READY==='true'||(env.ACADEMY_REGISTRATION_TERMS_VERSION===ACADEMY_TERMS_VERSION&&env.ACADEMY_REGISTRATION_PRIVACY_VERSION===ACADEMY_PRIVACY_VERSION))&&Boolean(env.OPERATOR_NAME&&env.OPERATOR_CONTACT);
 const admin=(user,env)=>Boolean(env.ADMIN_USER_ID&&user.id===env.ADMIN_USER_ID);
 const reply=(data,status=200,cookie)=>{const headers=secureHeaders(new Headers({'Content-Type':'application/json; charset=utf-8'}),true);if(cookie)headers.set('Set-Cookie',cookie);return new Response(JSON.stringify(data),{status,headers});};
 const statement=(env,sql,...args)=>env.DB.prepare(sql).bind(...args);
@@ -35,7 +36,7 @@ export async function api(request,env,ctx={},upstream=fetch){
     const site=request.headers.get('sec-fetch-site');if(site&&site!=='same-origin'&&site!=='none')fail(403,'Solicitação externa bloqueada.');
   }
   if(path.startsWith('/api/academy/'))return academyAPI(request,env,authReady(env)?await sessionUser(request,env):null,rate);
-  if(path==='/api/status'&&method==='GET')return reply({version:'0.3.0',authEnabled:authReady(env),registrationEnabled:registrationReady(env),providers:authReady(env)?publicProviders(env):[],paymentsEnabled:false,termsVersion:TERMS_VERSION,academyTermsVersion:ACADEMY_TERMS_VERSION,academyPrivacyVersion:ACADEMY_PRIVACY_VERSION,operator:env.OPERATOR_NAME&&env.OPERATOR_CONTACT?{name:env.OPERATOR_NAME,contact:env.OPERATOR_CONTACT}:null});
+  if(path==='/api/status'&&method==='GET')return reply({version:'0.3.0',authEnabled:authReady(env),registrationEnabled:registrationReady(env),passwordResetAvailable:mailReady(env),providers:authReady(env)?publicProviders(env):[],paymentsEnabled:false,termsVersion:TERMS_VERSION,academyTermsVersion:ACADEMY_TERMS_VERSION,academyPrivacyVersion:ACADEMY_PRIVACY_VERSION,operator:env.OPERATOR_NAME&&env.OPERATOR_CONTACT?{name:env.OPERATOR_NAME,contact:env.OPERATOR_CONTACT}:null});
   if(!authReady(env))fail(503,'Contas indisponíveis: banco de dados e configuração segura ainda não foram ativados.');
   if(path==='/api/setup/status'&&method==='GET')return reply(await ownerSetupStatus(env));
   if(path==='/api/setup/owner'&&method==='POST'){

@@ -17,6 +17,10 @@
     }
   ],
   "vars": {
+    "MAIL_FROM": "acesso@bomnegocioia.com.br",
+    "AUTH_REGISTRATION_ENABLED": "true",
+    "ACADEMY_REGISTRATION_TERMS_VERSION": "2026-12-05-r4",
+    "ACADEMY_REGISTRATION_PRIVACY_VERSION": "2026-12-05-r4",
     "ACADEMY_FREE_CERTIFICATE_ENABLED": "true",
     "ADMIN_USER_ID": "2a327df9-c5a8-46b4-8bea-b840d09dc248",
     "AI_ACCESS_MODE": "free-only",

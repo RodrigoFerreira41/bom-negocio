@@ -61,3 +61,5 @@ test('Pix and credit-card choices do not change the server price and exclude the
  assert.equal(preference.items[0].unit_price,499);assert.equal(preference.payment_methods.installments,1);assert(preference.payment_methods.excluded_payment_types.some(t=>t.id===(method==='pix'?'credit_card':'bank_transfer')));
  }
 });
+
+test('SGI refund revokes a payment-only certificate but preserves independently granted prior rights',async()=>{for(const independent of [false,true]){const {env,intent,payment}=await fixture();await acceptPayment(env,payment,intent);if(independent)await env.DB.prepare('UPDATE academy_enrollments SET certificate_right=1').run();await env.DB.prepare('INSERT INTO academy_certificates(id,code,user_id,course_id,edition,snapshot_json,issued_at) VALUES(?,?,?,?,?,?,1)').bind('cert','code','u',course.id,course.version,'{}').run();await acceptPayment(env,{...payment,status:'refunded',transaction_amount_refunded:499,date_last_updated:'2026-12-03T12:00:00Z'},intent);const cert=await env.DB.prepare('SELECT revoked_at FROM academy_certificates').first();assert.equal(Boolean(cert.revoked_at),!independent);}});

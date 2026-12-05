@@ -11,6 +11,8 @@ on:
       - server/academy/**
       - server/worker.js
       - server/identity.js
+      - scripts/academy/sgi-final/**
+      - scripts/academy/build-sgi-premium.py
       - wrangler.jsonc
       - package.json
       - package-lock.json
@@ -37,9 +39,30 @@ jobs:
         run: |
           npm run check
           npm test
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Gerar e conferir o material completo publicado
+        run: |
+          python -m pip install --disable-pip-version-check -r scripts/academy/sgi-final/requirements.txt
+          python scripts/academy/sgi-final/complete.py
+          python scripts/academy/build-sgi-premium.py
+          python scripts/academy/sgi-final/verify.py
+      - uses: actions/upload-artifact@v6
+        with:
+          name: auditor-sgi-300-paginas
+          retention-days: 90
+          path: |
+            public/academia/sgi-2026/curso-completo-revisao.pdf
+            public/academia/sgi-2026/modulo*-revisao.pdf
+            docs/academy/revisoes/auditor-300-validacao.json
       - name: Publicar sem trocar conta, domínio ou credenciais existentes
         run: npx --yes wrangler@4.170.0 deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: 674ea8423e96cfd337cf4c242263789c
           WRANGLER_SEND_METRICS: 'false'
+      - name: Testar cadastro e login públicos sem conta permanente
+        run: node scripts/academy/registration-smoke.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

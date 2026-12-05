@@ -1,5 +1,7 @@
 # Certificados, cadastro e materiais - 05/12/2026
 
+Atualização posterior: Ver [Revisão de cadastro e Auditor](revisoes/2026-12-05-cadastro-auditor.md). Cadastro gratuito com liberação própria, material editorial do Auditor ampliado para 30 módulos/300 páginas e proteção adicional de certificados após reembolso. O envio transacional depende da conta do operador. A lista abaixo registra o estado anterior e não substitui a revisão posterior.
+
 ## Correções desta revisão
 
 - Removido limite antigo de duas matrículas temáticas. Estudo gratuito não consome certificado gratuito.

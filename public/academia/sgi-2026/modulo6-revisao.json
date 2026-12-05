@@ -1,386 +1,359 @@
 {
-  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
   "pages": [
     {
-      "title": "Compromisso e liderança",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "A política e os objetivos precisam orientar decisões. Investigue como prioridades chegam à operação, quem decide quando qualidade e prazo entram em conflito e quais recursos sustentam o processo. A assinatura da política é uma evidência possível, mas não demonstra sozinha a atuação da liderança. Cultura e responsabilização devem ser discutidas com exemplos observáveis, sem inventar obrigações documentais.",
-      "caseText": "Caso fictício: Diante de um teste fora do limite, a gerência adia a entrega e disponibiliza recursos para análise. Essa decisão é uma evidência possível de compromisso.",
-      "auditQuestion": "Que registros e entrevistas ajudariam a compreender a decisão da liderança nesse episódio?",
-      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
-      "reference": "Aula autoral original m2-a01 preservada integralmente.",
-      "visual": "Esquema didático de investigação e decisão.",
-      "alt": "Compromisso e liderança - esquema didático técnico",
-      "image": "premium/original-m2-a01.svg",
+      "number": 51,
+      "module": 6,
+      "title": "Aplicação: 9 · Avaliação e acompanhamento",
+      "subtitle": "ABNT NBR ISO 45001:2024 + Emenda 1:2025 - Saúde e segurança do trabalho",
+      "body": "Ausência de acidente não demonstra eficácia de todas as barreiras. Examine medidas preventivas, confiabilidade dos dados e aprendizado com desvios. Indicadores devem ser compreendidos em sua finalidade e limitações. Não transforme uma oscilação isolada em conclusão sobre todo o sistema sem examinar o contexto.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Como a eficácia das barreiras é acompanhada?",
+        "Que limitação existe nos dados?",
+        "Qual decisão se seguiu à análise?"
+      ],
+      "evidence": [
+        "Inspeções de controles",
+        "Definição dos indicadores",
+        "Decisões de acompanhamento"
+      ],
+      "caseText": "",
+      "reference": "ABNT NBR ISO 45001:2024 + Emenda 1:2025. Base internacional: ISO 45001:2018/Amd 1:2024. [CONFIRMAR NA NORMA COMPLETA] a redação por subseção.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre 9 · Avaliação e acompanhamento",
+      "image": "premium/aplicacao-051.svg",
       "kind": "case",
-      "originLessonId": "m2-a01",
+      "wordCount": 56,
+      "appliedTo": "50",
+      "legacyModule": 3,
+      "learningPageId": "sgi-reading-051",
+      "legacyDraftReference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "moduleTitle": "SST - Aplicações e evidências",
+      "contentWordCount": 83
+    },
+    {
+      "number": 52,
+      "module": 6,
+      "title": "10 · Incidentes e melhoria",
+      "subtitle": "ABNT NBR ISO 45001:2024 + Emenda 1:2025 - Saúde e segurança do trabalho",
+      "body": "Pela base publicada, estude incidentes, não conformidades e ações corretivas. Caso: a investigação termina em “falta de atenção”. Pergunte quais condições influenciaram a atividade, quais barreiras falharam e se ações modificaram essas condições. Não conclua retirada de requisitos apenas por alteração proposta do título.",
+      "tip": "Analise o trabalho e suas condições; não encerre a investigação em rótulo de comportamento.",
+      "reference": "ABNT NBR ISO 45001:2024 + Emenda 1:2025. Base internacional: ISO 45001:2018/Amd 1:2024. [CONFIRMAR NA NORMA COMPLETA] a redação por subseção.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "10 · Incidentes e melhoria",
+      "image": "premium/tecnico-032.svg",
       "wordCount": 58,
-      "originalTextPreserved": true,
-      "number": 87,
-      "module": 6,
-      "video": {
-        "id": "a83aaXlp-cE",
-        "title": "Remote auditing for internal audits - BSI Group, inglês, 2020. Referência metodológica histórica, não revisão normativa de 2026.",
-        "url": "https://www.youtube.com/watch?v=a83aaXlp-cE"
-      }
+      "kind": "reading",
+      "legacyModule": 3,
+      "learningPageId": "sgi-reading-052",
+      "legacyDraftReference": "Roteiro baseado em ISO 45001:2018. [RASCUNHO DIS – pode mudar]. A edição publicada continua sendo a ISO 45001:2018.",
+      "moduleTitle": "SST - Aplicações e evidências",
+      "contentWordCount": 58
     },
     {
-      "number": 88,
+      "number": 53,
       "module": 6,
-      "title": "Aplicação: Compromisso e liderança",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
+      "title": "Aplicação: 10 · Incidentes e melhoria",
+      "subtitle": "ABNT NBR ISO 45001:2024 + Emenda 1:2025 - Saúde e segurança do trabalho",
+      "body": "Uma investigação encerrada em falta de atenção precisa ser examinada pelas evidências e pelo critério aplicável. Investigue como o trabalho era executado, quais condições influenciaram decisões e por que barreiras não produziram o efeito esperado. O deslocamento proposto da palavra incidente no DIS não demonstra sua retirada do sistema.",
       "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
       "questions": [
-        "Que registros e entrevistas ajudariam a compreender a decisão da liderança nesse episódio?"
+        "Que condições influenciaram o trabalho?",
+        "Quais barreiras foram analisadas?",
+        "Que mudança teve eficácia verificada?"
       ],
       "evidence": [
-        "Pedido",
-        "critério de aceitação",
-        "resultado",
-        "autorização",
-        "rastreabilidade e limitação"
+        "Registros da investigação",
+        "Condições de trabalho",
+        "Verificação de eficácia"
       ],
-      "caseText": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
-      "reference": "Aplicação autoral a partir da formação original.",
+      "caseText": "",
+      "reference": "ABNT NBR ISO 45001:2024 + Emenda 1:2025. Base internacional: ISO 45001:2018/Amd 1:2024. [CONFIRMAR NA NORMA COMPLETA] a redação por subseção.",
       "visual": "Trilha de pergunta, verificação e conclusão.",
-      "alt": "Aplicação prática sobre Compromisso e liderança",
-      "image": "premium/aplicacao-088.svg",
+      "alt": "Aplicação prática sobre 10 · Incidentes e melhoria",
+      "image": "premium/aplicacao-053.svg",
       "kind": "case",
-      "wordCount": 42,
-      "appliedTo": "m2-a01"
+      "wordCount": 61,
+      "appliedTo": "52",
+      "legacyModule": 3,
+      "learningPageId": "sgi-reading-053",
+      "legacyDraftReference": "Comentário autoral com base na edição anterior disponível; conferir correspondência no texto novo integral.",
+      "moduleTitle": "SST - Aplicações e evidências",
+      "contentWordCount": 84
     },
     {
-      "title": "Requisitos do cliente",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "Comece por uma solicitação real: Qual resultado foi combinado, quais critérios de aceitação foram definidos e como mudanças são analisadas? Compare proposta, pedido, contrato e instrução de trabalho. Em manutenção, “equipamento funcionando” pode ser insuficiente se o contrato também especificar teste, tolerância ou relatório de entrega.",
-      "caseText": "Caso fictício: O pedido da OS-104 fixa vibração máxima fictícia de 4,5 mm/s. A proposta comercial menciona somente teste funcional. A diferença exige análise antes da aceitação.",
-      "auditQuestion": "Quais documentos você compararia para identificar o critério de aceitação acordado?",
-      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
-      "reference": "Aula autoral original m2-a02 preservada integralmente.",
-      "visual": "Esquema didático de investigação e decisão.",
-      "alt": "Requisitos do cliente - esquema didático técnico",
-      "image": "premium/original-m2-a02.svg",
-      "kind": "case",
-      "originLessonId": "m2-a02",
-      "wordCount": 46,
-      "originalTextPreserved": true,
-      "number": 89,
-      "module": 6
-    },
-    {
-      "number": 90,
+      "number": 54,
       "module": 6,
-      "title": "Aplicação: Requisitos do cliente",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
-      "questions": [
-        "Quais documentos você compararia para identificar o critério de aceitação acordado?"
-      ],
-      "evidence": [
-        "Pedido",
-        "critério de aceitação",
-        "resultado",
-        "autorização",
-        "rastreabilidade e limitação"
-      ],
-      "caseText": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
-      "reference": "Aplicação autoral a partir da formação original.",
-      "visual": "Trilha de pergunta, verificação e conclusão.",
-      "alt": "Aplicação prática sobre Requisitos do cliente",
-      "image": "premium/aplicacao-090.svg",
+      "title": "Caso integrado: Critério e evidência",
+      "subtitle": "ABNT NBR ISO 45001:2024 + Emenda 1:2025 - Saúde e segurança do trabalho",
+      "body": "A Atlântico amplia um contrato e altera equipe, equipamento e registros. Para sst, descreva um requisito a verificar, duas fontes de evidência e uma pergunta aberta. Use a edição aplicável e diferencie fatos, hipóteses e limites. Não atribua requisitos à edição nova com base apenas no título ou no sumário.",
+      "tip": "Explique como cada evidência sustenta a conclusão.",
+      "reference": "ABNT NBR ISO 45001:2024 + Emenda 1:2025. Base internacional: ISO 45001:2018/Amd 1:2024. [CONFIRMAR NA NORMA COMPLETA] a redação por subseção.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Caso integrado: Critério e evidência",
+      "image": "premium/tecnico-033.svg",
+      "wordCount": 57,
       "kind": "case",
-      "wordCount": 42,
-      "appliedTo": "m2-a02"
+      "legacyModule": 3,
+      "learningPageId": "sgi-reading-054",
+      "legacyDraftReference": "Roteiro baseado em ISO 45001:2018. [RASCUNHO DIS – pode mudar]. A edição publicada continua sendo a ISO 45001:2018.",
+      "moduleTitle": "SST - Aplicações e evidências",
+      "contentWordCount": 57
     },
     {
-      "title": "Planejamento e operação",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "Acompanhe uma ordem de serviço do início ao fim. Verifique recursos, competência, instruções pertinentes, controles de processo e aceitação. Quando projeto e desenvolvimento fizerem parte das atividades e forem aplicáveis, investigue entradas, análises, verificação, validação e mudanças. Não declare sua ausência como desvio sem examinar escopo e aplicabilidade.",
-      "caseText": "Caso fictício: A ordem prevê teste, mas não identifica o equipamento de medição nem quem executará a atividade. A preparação operacional precisa ser investigada.",
-      "auditQuestion": "Monte uma trilha entre planejamento, execução e liberação da OS-104, indicando o que ainda falta saber.",
-      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
-      "reference": "Aula autoral original m2-a03 preservada integralmente.",
-      "visual": "Esquema didático de investigação e decisão.",
-      "alt": "Planejamento e operação - esquema didático técnico",
-      "image": "premium/original-m2-a03.svg",
-      "kind": "case",
-      "originLessonId": "m2-a03",
-      "wordCount": 48,
-      "originalTextPreserved": true,
-      "number": 91,
-      "module": 6
-    },
-    {
-      "number": 92,
+      "number": 55,
       "module": 6,
-      "title": "Aplicação: Planejamento e operação",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
-      "questions": [
-        "Monte uma trilha entre planejamento, execução e liberação da OS-104, indicando o que ainda falta saber."
-      ],
-      "evidence": [
-        "Pedido",
-        "critério de aceitação",
-        "resultado",
-        "autorização",
-        "rastreabilidade e limitação"
-      ],
-      "caseText": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
-      "reference": "Aplicação autoral a partir da formação original.",
-      "visual": "Trilha de pergunta, verificação e conclusão.",
-      "alt": "Aplicação prática sobre Planejamento e operação",
-      "image": "premium/aplicacao-092.svg",
-      "kind": "case",
-      "wordCount": 42,
-      "appliedTo": "m2-a03"
+      "title": "Edição internacional e adoção brasileira de SST",
+      "subtitle": "ABNT NBR ISO 45001:2024 + Emenda 1:2025 - Saúde e segurança do trabalho",
+      "body": "ISO 45001:2018 e ABNT NBR ISO 45001:2024 identificam a referência internacional e sua adoção brasileira. A Emenda 1:2025 complementa a edição nacional com o tema climático. Não descreva essa correspondência como substituição por uma ISO 45001:2026 final. Na auditoria, confirme o critério adotado, sua edição e as emendas aplicáveis. Para cotejar redação ou traduzir uma subseção, consulte os exemplares licenciados correspondentes.",
+      "tip": "Considere intenção, abrangência e efeito prático, além da numeração.",
+      "reference": "ABNT NBR ISO 45001:2024 + Emenda 1:2025. Base internacional: ISO 45001:2018/Amd 1:2024. [CONFIRMAR NA NORMA COMPLETA] a redação por subseção.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Comparação: ISO 45001:2018 × ISO/DIS 45001:2026",
+      "image": "premium/tecnico-034.svg",
+      "wordCount": 70,
+      "kind": "reading",
+      "legacyModule": 3,
+      "learningPageId": "sgi-reading-055",
+      "legacyDraftReference": "Roteiro baseado em ISO 45001:2018. [RASCUNHO DIS – pode mudar]. A edição publicada continua sendo a ISO 45001:2018.",
+      "moduleTitle": "SST - Aplicações e evidências",
+      "contentWordCount": 70
     },
     {
-      "title": "Fornecedores e medição",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "Investigue como fornecedores são selecionados e acompanhados segundo sua influência sobre os resultados. Um serviço terceirizado continua exigindo controles apropriados. Para instrumentos, examine a adequação ao uso, situação de verificação ou calibração quando aplicável e tratamento de resultados possivelmente comprometidos. Não imponha periodicidade universal ou certificado externo sem critério que o sustente.",
-      "caseText": "Caso fictício: O instrumento utilizado no teste foi emprestado por um fornecedor. Sua identificação está legível, mas a adequação ao ensaio ainda não foi demonstrada.",
-      "auditQuestion": "Quais informações permitem avaliar o instrumento e o controle do serviço externo, sem impor uma periodicidade arbitrária?",
-      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
-      "reference": "Aula autoral original m2-a04 preservada integralmente.",
-      "visual": "Esquema didático de investigação e decisão.",
-      "alt": "Fornecedores e medição - esquema didático técnico",
-      "image": "premium/original-m2-a04.svg",
-      "kind": "case",
-      "originLessonId": "m2-a04",
-      "wordCount": 52,
-      "originalTextPreserved": true,
-      "number": 93,
-      "module": 6
-    },
-    {
-      "number": 94,
+      "number": 56,
       "module": 6,
-      "title": "Aplicação: Fornecedores e medição",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
-      "questions": [
-        "Quais informações permitem avaliar o instrumento e o controle do serviço externo, sem impor uma periodicidade arbitrária?"
-      ],
-      "evidence": [
-        "Pedido",
-        "critério de aceitação",
-        "resultado",
-        "autorização",
-        "rastreabilidade e limitação"
-      ],
-      "caseText": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
-      "reference": "Aplicação autoral a partir da formação original.",
-      "visual": "Trilha de pergunta, verificação e conclusão.",
-      "alt": "Aplicação prática sobre Fornecedores e medição",
-      "image": "premium/aplicacao-094.svg",
-      "kind": "case",
-      "wordCount": 42,
-      "appliedTo": "m2-a04"
+      "title": "Comentário do instrutor e gabarito",
+      "subtitle": "ABNT NBR ISO 45001:2024 + Emenda 1:2025 - Saúde e segurança do trabalho",
+      "body": "Uma resposta consistente identifica critério aplicável, evidência verificável e conclusão proporcional. Documentos incompletos podem indicar necessidade de investigação, mas a classificação exige demonstrar o vínculo com o requisito. Recomendações devem ser distinguidas das não conformidades. Preserve confidencialidade e registre limitações que afetam a confiança no resultado.",
+      "tip": "Se faltar evidência essencial, registre a limitação e avalie complemento.",
+      "reference": "ABNT NBR ISO 45001:2024 + Emenda 1:2025. Base internacional: ISO 45001:2018/Amd 1:2024. [CONFIRMAR NA NORMA COMPLETA] a redação por subseção.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Comentário do instrutor e gabarito",
+      "image": "premium/tecnico-035.svg",
+      "wordCount": 56,
+      "kind": "reading",
+      "legacyModule": 3,
+      "learningPageId": "sgi-reading-056",
+      "legacyDraftReference": "Roteiro baseado em ISO 45001:2018. [RASCUNHO DIS – pode mudar]. A edição publicada continua sendo a ISO 45001:2018.",
+      "moduleTitle": "SST - Aplicações e evidências",
+      "contentWordCount": 56
     },
     {
-      "title": "Liberação e saída não conforme",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "Localize a evidência de aceitação antes da entrega. Se uma peça não satisfaz a especificação, verifique identificação, segregação ou outro controle adequado, decisão autorizada e comunicação pertinente. Uma concessão precisa ser examinada quanto à autoridade e ao requisito afetado. Ausência de reclamação não prova conformidade.",
-      "caseText": "Caso fictício: O resultado fictício da OS-104 é 6,2 mm/s para limite contratual de 4,5 mm/s. Existe entrega registrada, mas nenhuma decisão sobre a divergência foi localizada.",
-      "auditQuestion": "Redija uma solicitação de evidência para esclarecer a decisão de entrega e sua autorização.",
-      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
-      "reference": "Aula autoral original m2-a05 preservada integralmente.",
-      "visual": "Esquema didático de investigação e decisão.",
-      "alt": "Liberação e saída não conforme - esquema didático técnico",
-      "image": "premium/original-m2-a05.svg",
-      "kind": "case",
-      "originLessonId": "m2-a05",
-      "wordCount": 45,
-      "originalTextPreserved": true,
-      "number": 95,
-      "module": 6
-    },
-    {
-      "number": 96,
+      "number": 57,
       "module": 6,
-      "title": "Aplicação: Liberação e saída não conforme",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
-      "questions": [
-        "Redija uma solicitação de evidência para esclarecer a decisão de entrega e sua autorização."
-      ],
-      "evidence": [
-        "Pedido",
-        "critério de aceitação",
-        "resultado",
-        "autorização",
-        "rastreabilidade e limitação"
-      ],
-      "caseText": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
-      "reference": "Aplicação autoral a partir da formação original.",
-      "visual": "Trilha de pergunta, verificação e conclusão.",
-      "alt": "Aplicação prática sobre Liberação e saída não conforme",
-      "image": "premium/aplicacao-096.svg",
-      "kind": "case",
-      "wordCount": 42,
-      "appliedTo": "m2-a05"
-    },
-    {
-      "title": "Desempenho e melhoria",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "Cruze retrabalho, reclamações, atrasos e resultados de auditorias. Pergunte como os dados mudaram uma decisão. Ação corretiva deve considerar causas e possibilidade de recorrência. Corrigir uma peça e investigar por que ela foi liberada são atividades diferentes. A eficácia precisa ser avaliada com critério e tempo compatíveis com a ação.",
-      "caseText": "Caso fictício: Após revisar a liberação, a oficina acompanha reincidências por tipo de serviço e volume de ordens. Apenas contar ações concluídas não mostra o resultado.",
-      "auditQuestion": "Escolha um indicador de resultado e explique como evitar uma comparação enganosa entre meses.",
-      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
-      "reference": "Aula autoral original m2-a06 preservada integralmente.",
-      "visual": "Esquema didático de investigação e decisão.",
-      "alt": "Desempenho e melhoria - esquema didático técnico",
-      "image": "premium/original-m2-a06.svg",
-      "kind": "case",
-      "originLessonId": "m2-a06",
-      "wordCount": 50,
-      "originalTextPreserved": true,
-      "number": 97,
-      "module": 6
-    },
-    {
-      "number": 98,
-      "module": 6,
-      "title": "Aplicação: Desempenho e melhoria",
-      "subtitle": "Qualidade: Interpretação aplicada",
-      "body": "No caso fictício, o pedido limita a vibração a 4,5 mm/s e a ordem registra 6,2 mm/s. Há registro de entrega, mas não de retrabalho ou concessão. A investigação deve procurar autorizações adicionais e limitar a conclusão ao controle de aceitação demonstrado.",
-      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
-      "questions": [
-        "Escolha um indicador de resultado e explique como evitar uma comparação enganosa entre meses."
-      ],
-      "evidence": [
-        "Pedido",
-        "critério de aceitação",
-        "resultado",
-        "autorização",
-        "rastreabilidade e limitação"
-      ],
-      "caseText": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
-      "reference": "Aplicação autoral a partir da formação original.",
-      "visual": "Trilha de pergunta, verificação e conclusão.",
-      "alt": "Aplicação prática sobre Desempenho e melhoria",
-      "image": "premium/aplicacao-098.svg",
-      "kind": "case",
-      "wordCount": 42,
-      "appliedTo": "m2-a06"
+      "title": "Fixação e aprofundamento",
+      "subtitle": "ABNT NBR ISO 45001:2024 + Emenda 1:2025 - Saúde e segurança do trabalho",
+      "body": "Revise o que é específico da disciplina e o que pode compartilhar processos no SGI. Anote três perguntas de auditoria e escolha evidências capazes de confirmar sua resposta. Vídeos complementares ajudam na compreensão, mas não substituem o texto normativo licenciado nem validam automaticamente uma alteração de edição.",
+      "tip": "Prefira compreender o critério a memorizar apenas o número de uma cláusula.",
+      "reference": "ABNT NBR ISO 45001:2024 + Emenda 1:2025. Base internacional: ISO 45001:2018/Amd 1:2024. [CONFIRMAR NA NORMA COMPLETA] a redação por subseção.",
+      "visual": "Relação entre referência, disciplina e aplicação.",
+      "alt": "Fixação e aprofundamento",
+      "image": "premium/tecnico-036.svg",
+      "wordCount": 59,
+      "kind": "reading",
+      "legacyModule": 3,
+      "learningPageId": "sgi-reading-057",
+      "legacyDraftReference": "Roteiro baseado em ISO 45001:2018. [RASCUNHO DIS – pode mudar]. A edição publicada continua sendo a ISO 45001:2018.",
+      "moduleTitle": "SST - Aplicações e evidências",
+      "contentWordCount": 59
     }
   ],
-  "plannedPages": 270,
-  "publishedModules": 17,
-  "totalModules": 17,
+  "plannedPages": 300,
+  "publishedModules": 30,
+  "totalModules": 30,
   "modules": [
     {
       "id": 1,
-      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "title": "Qualidade - Referência, interpretação e casos",
       "start": 1,
-      "end": 19,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 12,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/9001",
       "syllabus": [
         "Interpretação: ISO 9001:2026",
         "4 · Contexto",
+        "Aplicação: 4 · Contexto",
         "5 · Liderança",
+        "Aplicação: 5 · Liderança",
         "6 · Planejamento",
+        "Aplicação: 6 · Planejamento",
         "7 · Apoio",
+        "Aplicação: 7 · Apoio",
         "8 · Operação",
-        "9 · Avaliação de desempenho",
+        "Aplicação: 8 · Operação",
+        "9 · Avaliação de desempenho"
+      ],
+      "legacyModule": 1
+    },
+    {
+      "id": 2,
+      "title": "Qualidade - Aplicações e evidências",
+      "start": 13,
+      "end": 19,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/9001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de desempenho",
         "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 9001:2015 × ISO 9001:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 1
     },
     {
-      "id": 2,
-      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "id": 3,
+      "title": "Meio ambiente - Referência, interpretação e casos",
       "start": 20,
-      "end": 38,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 31,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/14001",
       "syllabus": [
         "Interpretação: ISO 14001:2026",
         "4 · Contexto",
+        "Aplicação: 4 · Contexto",
         "5 · Liderança",
+        "Aplicação: 5 · Liderança",
         "6 · Aspectos e obrigações",
+        "Aplicação: 6 · Aspectos e obrigações",
         "7 · Apoio",
+        "Aplicação: 7 · Apoio",
         "8 · Operação e emergência",
-        "9 · Avaliação de conformidade",
+        "Aplicação: 8 · Operação e emergência",
+        "9 · Avaliação de conformidade"
+      ],
+      "legacyModule": 2
+    },
+    {
+      "id": 4,
+      "title": "Meio ambiente - Aplicações e evidências",
+      "start": 32,
+      "end": 38,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/14001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de conformidade",
         "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 14001:2015 × ISO 14001:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 2
     },
     {
-      "id": 3,
-      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "id": 5,
+      "title": "SST - ABNT NBR ISO 45001:2024 e Emenda 1:2025",
       "start": 39,
-      "end": 57,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 50,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/45001",
       "syllabus": [
-        "Interpretação: ISO/DIS 45001:2026",
+        "Interpretação: ABNT NBR ISO 45001:2024 + Emenda 1:2025",
         "4 · Contexto de SST",
+        "Aplicação: 4 · Contexto de SST",
         "5 · Consulta e participação",
+        "Aplicação: 5 · Consulta e participação",
         "6 · Perigos e riscos",
+        "Aplicação: 6 · Perigos e riscos",
         "7 · Competência e apoio",
+        "Aplicação: 7 · Competência e apoio",
         "8 · Controles operacionais",
-        "9 · Avaliação e acompanhamento",
-        "10 · Incidentes e melhoria",
-        "Caso integrado: Critério e evidência",
-        "Comparação: ISO 45001:2018 × ISO/DIS 45001:2026",
-        "Comentário do instrutor e gabarito",
-        "Fixação e aprofundamento"
-      ]
+        "Aplicação: 8 · Controles operacionais",
+        "9 · Avaliação e acompanhamento"
+      ],
+      "legacyModule": 3
     },
     {
-      "id": 4,
-      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "id": 6,
+      "title": "SST - Aplicações e evidências",
+      "start": 51,
+      "end": 57,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/45001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação e acompanhamento",
+        "10 · Incidentes e melhoria",
+        "Aplicação: 10 · Incidentes e melhoria",
+        "Caso integrado: Critério e evidência",
+        "Edição internacional e adoção brasileira de SST",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ],
+      "legacyModule": 3
+    },
+    {
+      "id": 7,
+      "title": "Auditoria - Diretrizes e planejamento",
       "start": 58,
-      "end": 76,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 69,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/19011",
       "syllabus": [
         "Interpretação: ISO 19011:2026",
         "4 · Princípios de auditoria",
+        "Aplicação: 4 · Princípios de auditoria",
         "5 · Programa de auditoria",
+        "Aplicação: 5 · Programa de auditoria",
         "6 · Início e preparação",
+        "Aplicação: 6 · Início e preparação",
         "6 · Coleta de evidências",
+        "Aplicação: 6 · Coleta de evidências",
         "6 · Constatações e conclusões",
-        "6 · Auditoria remota",
+        "Aplicação: 6 · Constatações e conclusões",
+        "6 · Auditoria remota"
+      ],
+      "legacyModule": 4
+    },
+    {
+      "id": 8,
+      "title": "Auditoria - Aplicações das diretrizes",
+      "start": 70,
+      "end": 76,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/19011",
+      "syllabus": [
+        "Aplicação: 6 · Auditoria remota",
         "7 · Competência do auditor",
+        "Aplicação: 7 · Competência do auditor",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 19011:2018 × ISO 19011:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 4
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "Fundamentos, estrutura harmonizada e integração",
       "start": 77,
       "end": 86,
       "pages": 10,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m1",
       "syllabus": [
         "Um sistema que funciona",
+        "Aplicação: Um sistema que funciona",
         "Processos e PDCA",
+        "Aplicação: Processos e PDCA",
         "Contexto e partes interessadas",
+        "Aplicação: Contexto e partes interessadas",
         "Integração sem perda de especificidade",
-        "Risco, resultado e evidência"
+        "Aplicação: Integração sem perda de especificidade",
+        "Risco, resultado e evidência",
+        "Aplicação: Risco, resultado e evidência"
       ],
       "activity": {
         "title": "Manutenção integrada de uma bomba",
@@ -396,23 +369,30 @@
           "evidência"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 5
     },
     {
-      "id": 6,
-      "title": "Qualidade: Interpretação aplicada",
+      "id": 10,
+      "title": "Qualidade - Interpretação aplicada",
       "start": 87,
       "end": 98,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m2",
       "syllabus": [
         "Compromisso e liderança",
+        "Aplicação: Compromisso e liderança",
         "Requisitos do cliente",
+        "Aplicação: Requisitos do cliente",
         "Planejamento e operação",
+        "Aplicação: Planejamento e operação",
         "Fornecedores e medição",
+        "Aplicação: Fornecedores e medição",
         "Liberação e saída não conforme",
-        "Desempenho e melhoria"
+        "Aplicação: Liberação e saída não conforme",
+        "Desempenho e melhoria",
+        "Aplicação: Desempenho e melhoria"
       ],
       "activity": {
         "title": "OS-104: Decisão de liberação",
@@ -425,23 +405,30 @@
           "rastreabilidade e limitação"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 6
     },
     {
-      "id": 7,
-      "title": "Meio ambiente: Interpretação aplicada",
+      "id": 11,
+      "title": "Meio ambiente - Interpretação aplicada",
       "start": 99,
       "end": 110,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m3",
       "syllabus": [
         "Aspectos e impactos",
+        "Aplicação: Aspectos e impactos",
         "Significância e ciclo de vida",
+        "Aplicação: Significância e ciclo de vida",
         "Obrigações aplicáveis",
+        "Aplicação: Obrigações aplicáveis",
         "Controle operacional",
+        "Aplicação: Controle operacional",
         "Emergências e mudanças",
-        "Desempenho ambiental"
+        "Aplicação: Emergências e mudanças",
+        "Desempenho ambiental",
+        "Aplicação: Desempenho ambiental"
       ],
       "activity": {
         "title": "OBS-02: Armazenamento de óleo usado",
@@ -455,23 +442,30 @@
           "controle e evidência"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 7
     },
     {
-      "id": 8,
-      "title": "Saúde e segurança do trabalho",
+      "id": 12,
+      "title": "Saúde e segurança do trabalho - Interpretação aplicada",
       "start": 111,
       "end": 122,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m4",
       "syllabus": [
         "Pessoas e participação",
+        "Aplicação: Pessoas e participação",
         "Perigos e riscos",
+        "Aplicação: Perigos e riscos",
         "Hierarquia de controles",
+        "Aplicação: Hierarquia de controles",
         "Mudanças, terceiros e aquisições",
+        "Aplicação: Mudanças, terceiros e aquisições",
         "Incidentes e emergências",
-        "Saúde, desempenho e confidencialidade"
+        "Aplicação: Incidentes e emergências",
+        "Saúde, desempenho e confidencialidade",
+        "Aplicação: Saúde, desempenho e confidencialidade"
       ],
       "activity": {
         "title": "EB-17: Verificação antes da tarefa",
@@ -484,27 +478,28 @@
           "verificação e autorização"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 8
     },
     {
-      "id": 9,
-      "title": "Técnicas de auditoria: Planejamento e execução",
+      "id": 13,
+      "title": "Técnicas de auditoria - Planejamento",
       "start": 123,
-      "end": 142,
-      "pages": 20,
-      "status": "Módulo original preservado na íntegra",
+      "end": 132,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m5",
       "syllabus": [
         "Programa versus plano",
+        "Aplicação: Programa versus plano",
         "Escopo e critérios",
+        "Aplicação: Escopo e critérios",
         "Equipe e imparcialidade",
+        "Aplicação: Equipe e imparcialidade",
         "Amostragem e riscos da auditoria",
+        "Aplicação: Amostragem e riscos da auditoria",
         "Remota e híbrida",
-        "Abertura",
-        "Entrevista útil",
-        "Trilhas e triangulação",
-        "Constatação bem escrita",
-        "Conformidade e oportunidades"
+        "Aplicação: Remota e híbrida"
       ],
       "activity": {
         "title": "Um dia de auditoria na oficina",
@@ -519,22 +514,64 @@
           "método e limitações"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 9
     },
     {
-      "id": 10,
+      "id": 14,
+      "title": "Técnicas de auditoria - Execução",
+      "start": 133,
+      "end": 142,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m5",
+      "syllabus": [
+        "Abertura",
+        "Aplicação: Abertura",
+        "Entrevista útil",
+        "Aplicação: Entrevista útil",
+        "Trilhas e triangulação",
+        "Aplicação: Trilhas e triangulação",
+        "Constatação bem escrita",
+        "Aplicação: Constatação bem escrita",
+        "Conformidade e oportunidades",
+        "Aplicação: Conformidade e oportunidades"
+      ],
+      "activity": {
+        "title": "Um dia de auditoria na oficina",
+        "instructions": "Monte agenda com horário, processo, critério, amostra, interlocutor e riscos da auditoria.",
+        "fields": [
+          "Objetivo",
+          "escopo",
+          "critério",
+          "amostra",
+          "agenda",
+          "equipe",
+          "método e limitações"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 9
+    },
+    {
+      "id": 15,
       "title": "Constatações, causas e relatório",
       "start": 143,
       "end": 152,
       "pages": 10,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m6",
       "syllabus": [
         "Encerramento e relatório",
+        "Aplicação: Encerramento e relatório",
         "Correção e ação corretiva",
+        "Aplicação: Correção e ação corretiva",
         "Análise de causas",
+        "Aplicação: Análise de causas",
         "Plano de ação",
-        "Eficácia"
+        "Aplicação: Plano de ação",
+        "Eficácia",
+        "Aplicação: Eficácia"
       ],
       "activity": {
         "title": "Da constatação à eficácia",
@@ -550,21 +587,26 @@
           "prazo e eficácia"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 10
     },
     {
-      "id": 11,
-      "title": "Laboratório integrado e avaliação",
+      "id": 16,
+      "title": "Laboratório integrado e avaliação formativa",
       "start": 153,
       "end": 160,
       "pages": 8,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m7",
       "syllabus": [
         "Preparação do laboratório",
+        "Aplicação: Preparação do laboratório",
         "Execução simulada",
+        "Aplicação: Execução simulada",
         "Entregas e defesa",
-        "Revisão do exercício"
+        "Aplicação: Entregas e defesa",
+        "Revisão do exercício",
+        "Aplicação: Revisão do exercício"
       ],
       "activity": {
         "title": "Atlântica Serviços Integrados",
@@ -579,15 +621,16 @@
           "relatório e acompanhamento"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 11
     },
     {
-      "id": 12,
-      "title": "Contexto e referências",
+      "id": 17,
+      "title": "Contexto e referências do SGI",
       "start": 161,
       "end": 168,
       "pages": 8,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Auditor Interno de SGI",
         "O que significa integrar?",
@@ -597,15 +640,16 @@
         "Auditoria combinada e integrada",
         "Quem audita e para qual finalidade?",
         "Antes de concluir, investigue"
-      ]
+      ],
+      "legacyModule": 12
     },
     {
-      "id": 13,
-      "title": "Interpretação integrada",
+      "id": 18,
+      "title": "Integração - Contexto, liderança e planejamento",
       "start": 169,
-      "end": 206,
-      "pages": 38,
-      "status": "Manuscrito para revisão normativa",
+      "end": 178,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Contexto",
         "Partes interessadas",
@@ -616,7 +660,18 @@
         "Papéis e autoridades",
         "Consulta e participação",
         "Riscos e oportunidades",
-        "Aspectos e impactos ambientais",
+        "Aspectos e impactos ambientais"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 19,
+      "title": "Integração - Apoio, competência e informação",
+      "start": 179,
+      "end": 188,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Obrigações de conformidade",
         "Perigos e riscos de SST",
         "Planejamento das ações",
@@ -626,7 +681,18 @@
         "Competência",
         "Conscientização",
         "Comunicação",
-        "Informação documentada",
+        "Informação documentada"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 20,
+      "title": "Integração - Operação e controles",
+      "start": 189,
+      "end": 198,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Planejamento operacional",
         "Requisitos de produtos e serviços",
         "Projeto e desenvolvimento",
@@ -636,7 +702,18 @@
         "Ciclo de vida e controle ambiental",
         "Preparação para emergências",
         "Hierarquia e controle de perigos",
-        "Contratadas e temas da revisão",
+        "Contratadas e temas da revisão"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 21,
+      "title": "Integração - Avaliação de desempenho e melhoria",
+      "start": 199,
+      "end": 206,
+      "pages": 8,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Monitoramento e medição",
         "Satisfação do cliente",
         "Avaliação de conformidade ambiental",
@@ -645,15 +722,16 @@
         "Não conformidade e ação corretiva",
         "Incidentes e investigação",
         "Melhoria contínua"
-      ]
+      ],
+      "legacyModule": 13
     },
     {
-      "id": 14,
-      "title": "Comparação entre edições",
+      "id": 22,
+      "title": "Comparação de edições - Método e limites",
       "start": 207,
-      "end": 224,
-      "pages": 18,
-      "status": "Manuscrito para revisão normativa",
+      "end": 215,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "ISO 9001 — Termos e referências",
         "ISO 9001 — Cultura e ética",
@@ -663,7 +741,18 @@
         "ISO 14001 — Avaliação de atendimento",
         "ISO 14001 — Estrutura da melhoria",
         "Análise crítica — ISO 14001",
-        "ISO/DIS 45001 — Saúde e retorno",
+        "ISO/DIS 45001 — Saúde e retorno"
+      ],
+      "legacyModule": 14
+    },
+    {
+      "id": 23,
+      "title": "Comparação de edições - Aplicações e cautelas",
+      "start": 216,
+      "end": 224,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "ISO/DIS 45001 — Mudanças e fornecimentos",
         "ISO/DIS 45001 — Incidentes e melhoria",
         "Análise crítica — ISO/DIS 45001",
@@ -673,15 +762,16 @@
         "Análise crítica — ISO 19011",
         "O que pode ser feito agora",
         "O que precisa aguardar confirmação"
-      ]
+      ],
+      "legacyModule": 14
     },
     {
-      "id": 15,
-      "title": "Auditoria na prática",
+      "id": 24,
+      "title": "Auditoria na prática - Preparação e coleta",
       "start": 225,
-      "end": 246,
-      "pages": 22,
-      "status": "Manuscrito para revisão normativa",
+      "end": 235,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Princípios que sustentam a auditoria",
         "Ética e confidencialidade na condução",
@@ -693,7 +783,18 @@
         "Iniciar a auditoria",
         "Preparar a auditoria",
         "Montar o plano integrado",
-        "Lista de verificação combinada",
+        "Lista de verificação combinada"
+      ],
+      "legacyModule": 15
+    },
+    {
+      "id": 25,
+      "title": "Auditoria na prática - Julgamento e comunicação",
+      "start": 236,
+      "end": 246,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Reunião de abertura",
         "Entrevistas com gestores e trabalhadores",
         "Coleta e verificação de evidências",
@@ -705,15 +806,16 @@
         "Verificar evidências digitais",
         "Conduzir entrevistas a distância",
         "Decidir sobre limitações remotas"
-      ]
+      ],
+      "legacyModule": 15
     },
     {
-      "id": 16,
-      "title": "Estudos de caso",
+      "id": 26,
+      "title": "Estudos de caso integrados",
       "start": 247,
       "end": 258,
       "pages": 12,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Caso 1 — Riscos e oportunidades no SGI",
         "Caso 1 — Registros e entrevista",
@@ -727,15 +829,16 @@
         "Caso 4 — Contratada e participação",
         "Caso 4 — Registros e entrevista",
         "Caso 4 — Gabarito comentado"
-      ]
+      ],
+      "legacyModule": 16
     },
     {
-      "id": 17,
-      "title": "Fixação e consulta",
+      "id": 27,
+      "title": "Fixação e consulta técnica",
       "start": 259,
       "end": 270,
       "pages": 12,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Fixação — Questões 1 e 2",
         "Fixação — Questões 3 e 4",
@@ -749,7 +852,71 @@
         "Checklist — Antes e durante",
         "Checklist — Ao concluir",
         "Glossário essencial"
-      ]
+      ],
+      "legacyModule": 17
+    },
+    {
+      "id": 28,
+      "title": "Laboratório integrado - Da contratação ao acompanhamento",
+      "start": 271,
+      "end": 280,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Contrato, fronteiras e objetivo da auditoria",
+        "Converter riscos em prioridades de auditoria",
+        "Matriz de critérios por trilha integrada",
+        "Amostragem orientada por mudanças e turnos",
+        "Rastrear uma entrega de ponta a ponta",
+        "Entrevistar sem induzir a resposta",
+        "Confrontar informação contraditória",
+        "Redigir uma constatação verificável",
+        "Reunião de encerramento e divergências",
+        "Acompanhar ação e verificar eficácia"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 29,
+      "title": "Auditoria digital, evidências e proteção de dados",
+      "start": 281,
+      "end": 290,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Viabilidade da auditoria remota",
+        "Minimização dos dados na auditoria",
+        "Compartilhar evidências com acesso controlado",
+        "Distinguir original, cópia e versão vigente",
+        "Rastreabilidade e integridade de arquivos",
+        "Gravação, fotografia e consentimento contextual",
+        "Interromper com segurança diante de exposição",
+        "Usar IA como apoio sem substituir evidência",
+        "Relatar limites do método digital",
+        "Fechar a sala virtual e o ciclo documental"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 30,
+      "title": "Dossiê final, avaliação e desenvolvimento do auditor",
+      "start": 291,
+      "end": 300,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Dossiê integrado da campanha fictícia",
+        "Planejar a resposta ao dossiê",
+        "Julgar conformidade sem extrapolar",
+        "Construir a análise de causas",
+        "Priorizar ações coerentes com o problema",
+        "Relatório executivo e rastreabilidade técnica",
+        "Rubrica de avaliação da prática",
+        "Devolutiva, revisão e nova tentativa",
+        "Consolidar uma conclusão de auditoria integrada",
+        "Plano de desenvolvimento do auditor"
+      ],
+      "source": "https://www.iso.org/standard/19011"
     }
   ],
   "quiz": [
@@ -874,8 +1041,11 @@
       "why": "Implementação e efeito da ação são etapas diferentes de verificação."
     }
   ],
-  "status": "Apostila autoral em revisão. Textos normativos integrais de 2026 ainda não fornecidos.",
+  "status": "300 páginas autorais e 30 módulos. Conferência normativa integral e liberação acadêmica pendentes.",
   "releaseApproved": false,
-  "version": "sgi-premium-270-v4",
-  "preservedOriginalLessons": 42
+  "version": "sgi-authorial-300-v5",
+  "preservedOriginalLessons": 42,
+  "editorialComplete": true,
+  "hoursProposed": 40,
+  "productionNotice": "Leitura editorial completa; não equivale a validação da edição acadêmica ou emissão automática."
 }

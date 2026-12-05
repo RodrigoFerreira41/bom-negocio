@@ -1,540 +1,477 @@
 {
-  "title": "Auditor Interno de SGI (Qualidade, Meio Ambiente e SST)",
+  "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
   "pages": [
     {
-      "number": 225,
-      "module": 15,
-      "title": "Princípios que sustentam a auditoria",
-      "subtitle": "Auditoria na prática",
-      "body": "Integridade, apresentação justa, cuidado profissional, confidencialidade, independência e abordagens por evidência e risco orientam a atuação. Examine como cada princípio aparece em decisões concretas. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Declare limites e conflitos de interesse.",
-      "reference": "4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Princípio, Conduta, Confiança.",
-      "alt": "Princípios que sustentam a auditoria - Princípio, Conduta, Confiança",
-      "kind": "reading",
-      "labels": [
-        "Princípio",
-        "Conduta",
-        "Confiança"
-      ],
-      "wordCount": 50,
-      "image": "premium/tecnico-155.svg",
-      "video": {
-        "id": "a83aaXlp-cE",
-        "title": "Remote auditing for internal audits - BSI Group, inglês, 2020. Referência metodológica histórica, não revisão normativa de 2026.",
-        "url": "https://www.youtube.com/watch?v=a83aaXlp-cE"
-      }
-    },
-    {
-      "number": 226,
-      "module": 15,
-      "title": "Ética e confidencialidade na condução",
-      "subtitle": "Auditoria na prática",
-      "body": "Proteja documentos e relatos. Não use informações obtidas na auditoria para finalidade incompatível. Ao comunicar resultados, diferencie fato, interpretação e limitação. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Uma conclusão precisa resistir à revisão por outro auditor.",
-      "reference": "4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Informação, Proteção, Comunicação.",
-      "alt": "Ética e confidencialidade na condução - Informação, Proteção, Comunicação",
-      "kind": "reading",
-      "labels": [
-        "Informação",
-        "Proteção",
-        "Comunicação"
-      ],
-      "wordCount": 50,
-      "image": "premium/tecnico-156.svg"
-    },
-    {
-      "number": 227,
-      "module": 15,
-      "title": "Objetivos do programa",
-      "subtitle": "Auditoria na prática",
-      "body": "Defina por que as auditorias serão realizadas e como apoiarão a avaliação do sistema. Relacione o programa às prioridades pertinentes, sem limitar o objetivo à preparação para certificação. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Objetivo do programa orienta seleção e extensão das auditorias.",
-      "reference": "5.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Prioridade, Objetivo, Programa.",
-      "alt": "Objetivos do programa - Prioridade, Objetivo, Programa",
-      "kind": "reading",
-      "labels": [
-        "Prioridade",
-        "Objetivo",
-        "Programa"
-      ],
-      "wordCount": 57,
-      "image": "premium/tecnico-157.svg"
-    },
-    {
-      "number": 228,
-      "module": 15,
-      "title": "Riscos e oportunidades do programa",
-      "subtitle": "Auditoria na prática",
-      "body": "Avalie disponibilidade de pessoas, acesso, tempo, dados e tecnologia. Uma amostra insuficiente ou um especialista indisponível pode comprometer o objetivo. Considere oportunidades de coordenação e melhoria. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Risco do programa não é o mesmo que risco operacional do auditado.",
-      "reference": "5.3 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Recurso, Limitação, Resposta.",
-      "alt": "Riscos e oportunidades do programa - Recurso, Limitação, Resposta",
-      "kind": "reading",
-      "labels": [
-        "Recurso",
-        "Limitação",
-        "Resposta"
-      ],
-      "wordCount": 58,
-      "image": "premium/tecnico-158.svg"
-    },
-    {
-      "number": 229,
-      "module": 15,
-      "title": "Recursos e extensão do programa",
-      "subtitle": "Auditoria na prática",
-      "body": "Dimensione equipe, tempo e métodos conforme complexidade, locais e importância dos processos. Reavalie o programa quando surgirem mudanças e resultados relevantes. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Distribuir auditorias não significa dar a todas a mesma duração.",
-      "reference": "5.4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Complexidade, Recursos, Extensão.",
-      "alt": "Recursos e extensão do programa - Complexidade, Recursos, Extensão",
-      "kind": "reading",
-      "labels": [
-        "Complexidade",
-        "Recursos",
-        "Extensão"
-      ],
-      "wordCount": 51,
-      "image": "premium/tecnico-159.svg"
-    },
-    {
-      "number": 230,
-      "module": 15,
-      "title": "Competência do auditor",
-      "subtitle": "Auditoria na prática",
-      "body": "Combine conhecimento de auditoria, entendimento do setor e critérios das disciplinas. Reconheça limites pessoais e use especialista quando necessário. Formação e experiência precisam sustentar a tarefa atribuída. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Certificado de curso não demonstra sozinho competência para qualquer escopo.",
-      "reference": "7.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Conhecimento, Habilidade, Aplicação.",
-      "alt": "Competência do auditor - Conhecimento, Habilidade, Aplicação",
-      "kind": "reading",
-      "labels": [
-        "Conhecimento",
-        "Habilidade",
-        "Aplicação"
-      ],
-      "wordCount": 57,
-      "image": "premium/tecnico-160.svg"
-    },
-    {
-      "number": 231,
-      "module": 15,
-      "title": "Avaliação e independência",
-      "subtitle": "Auditoria na prática",
-      "body": "Avalie competência por métodos pertinentes e acompanhe desenvolvimento. Em empresa pequena, identifique conflitos e organize revisão independente ou apoio externo proporcional. Não declare independência apenas pelo cargo. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Registre como o conflito foi tratado.",
-      "reference": "7.3 a 7.6; 4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Conflito, Medida, Revisão.",
-      "alt": "Avaliação e independência - Conflito, Medida, Revisão",
-      "kind": "reading",
-      "labels": [
-        "Conflito",
-        "Medida",
-        "Revisão"
-      ],
-      "wordCount": 56,
-      "image": "premium/tecnico-161.svg"
-    },
-    {
-      "number": 232,
-      "module": 15,
-      "title": "Iniciar a auditoria",
-      "subtitle": "Auditoria na prática",
-      "body": "Confirme contato, objetivo, escopo, critérios e viabilidade. Verifique acesso às pessoas, documentos e locais. Se faltarem condições essenciais, comunique a limitação antes de executar um plano inviável. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "A viabilidade precisa ser coerente com o objetivo.",
-      "reference": "6.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Contato, Condições, Viabilidade.",
-      "alt": "Iniciar a auditoria - Contato, Condições, Viabilidade",
-      "kind": "reading",
-      "labels": [
-        "Contato",
-        "Condições",
-        "Viabilidade"
-      ],
-      "wordCount": 55,
-      "image": "premium/tecnico-162.svg"
-    },
-    {
-      "number": 233,
-      "module": 15,
-      "title": "Preparar a auditoria",
-      "subtitle": "Auditoria na prática",
-      "body": "Examine informações iniciais e organize trilhas de investigação. Planeje interfaces e amostras pertinentes. Preparação documental não substitui observar como os processos funcionam. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Procure divergências que mereçam esclarecimento.",
-      "reference": "6.3 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Informação inicial, Trilha, Amostra.",
-      "alt": "Preparar a auditoria - Informação inicial, Trilha, Amostra",
-      "kind": "reading",
-      "labels": [
-        "Informação inicial",
-        "Trilha",
-        "Amostra"
-      ],
-      "wordCount": 48,
-      "image": "premium/tecnico-163.svg"
-    },
-    {
-      "number": 234,
-      "module": 15,
-      "title": "Montar o plano integrado",
-      "subtitle": "Auditoria na prática",
-      "body": "Indique objetivo, escopo, critérios, equipe, horários e métodos. Uma visita a compras pode reunir qualidade, ambiente e SST, mantendo critérios específicos. Preveja entrevistas e ajustes proporcionais. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "O plano é instrumento de coordenação, não roteiro imutável.",
-      "reference": "6.3.2 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Objetivo, Agenda, Critérios.",
-      "alt": "Montar o plano integrado - Objetivo, Agenda, Critérios",
-      "kind": "reading",
-      "labels": [
-        "Objetivo",
-        "Agenda",
-        "Critérios"
-      ],
-      "wordCount": 55,
-      "image": "premium/tecnico-164.svg"
-    },
-    {
-      "number": 235,
-      "module": 15,
-      "title": "Lista de verificação combinada",
-      "subtitle": "Auditoria na prática",
-      "body": "Para cada processo, relacione pergunta, critério e evidência possível. Exemplo: Na compra de produto químico, investigar especificação, aspectos ambientais e perigos da tarefa. Evite perguntas que aceitem apenas sim ou não. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Checklist apoia a investigação; não limita o que pode ser examinado.",
-      "reference": "6.3; 6.4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Processo, Pergunta, Evidência.",
-      "alt": "Lista de verificação combinada - Processo, Pergunta, Evidência",
-      "kind": "reading",
-      "labels": [
-        "Processo",
-        "Pergunta",
-        "Evidência"
-      ],
-      "wordCount": 63,
-      "image": "premium/tecnico-165.svg"
-    },
-    {
-      "number": 236,
-      "module": 15,
-      "title": "Reunião de abertura",
-      "subtitle": "Auditoria na prática",
-      "body": "Apresente objetivo, escopo, critérios, equipe e forma de comunicação. Confirme logística e tratamento de limitações. Esclareça como resultados serão comunicados e como dúvidas serão tratadas. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Alinhar entendimento reduz conflito na condução.",
-      "reference": "6.4.3 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Alinhamento, Logística, Comunicação.",
-      "alt": "Reunião de abertura - Alinhamento, Logística, Comunicação",
-      "kind": "reading",
-      "labels": [
-        "Alinhamento",
-        "Logística",
-        "Comunicação"
-      ],
-      "wordCount": 51,
-      "image": "premium/tecnico-166.svg"
-    },
-    {
-      "number": 237,
-      "module": 15,
-      "title": "Entrevistas com gestores e trabalhadores",
-      "subtitle": "Auditoria na prática",
-      "body": "Use perguntas abertas, escute e confronte informações com registros e observação. Inclua trabalhadores pertinentes à atividade, respeitando confidencialidade e condições adequadas de participação. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Não transforme a entrevista em busca de culpados.",
-      "reference": "6.4 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Pergunta, Escuta, Verificação.",
-      "alt": "Entrevistas com gestores e trabalhadores - Pergunta, Escuta, Verificação",
-      "kind": "reading",
-      "labels": [
-        "Pergunta",
-        "Escuta",
-        "Verificação"
-      ],
-      "wordCount": 51,
-      "image": "premium/tecnico-167.svg"
-    },
-    {
-      "number": 238,
-      "module": 15,
-      "title": "Coleta e verificação de evidências",
-      "subtitle": "Auditoria na prática",
-      "body": "Relacione a informação ao critério e confirme sua confiabilidade. Uma declaração pode iniciar a trilha, mas nem sempre sustenta a conclusão sozinha. Registre identificação suficiente para rastrear a amostra. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Verificável não significa obrigatoriamente impresso.",
-      "reference": "6.4.7 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Informação, Verificação, Evidência.",
-      "alt": "Coleta e verificação de evidências - Informação, Verificação, Evidência",
-      "kind": "reading",
-      "labels": [
-        "Informação",
-        "Verificação",
-        "Evidência"
-      ],
+      "title": "Encerramento e relatório",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Apresente constatações com clareza, ouça divergências e registre questões não resolvidas. O relatório deve identificar objetivo, escopo, critérios, equipe, datas, amostra, evidências, constatações e conclusão compatível com os limites. Não declare certificação ou conformidade irrestrita com base em uma auditoria interna limitada.",
+      "caseText": "Caso fictício: O gestor discorda de uma constatação documental e promete enviar um registro complementar. A divergência ainda não foi resolvida no encerramento.",
+      "auditQuestion": "Como apresentar essa situação no relatório sem omitir a divergência nem antecipar a conclusão?",
+      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
+      "reference": "Aula autoral original m6-a01 preservada integralmente.",
+      "visual": "Esquema didático de investigação e decisão.",
+      "alt": "Encerramento e relatório - esquema didático técnico",
+      "image": "premium/original-m6-a01.svg",
+      "kind": "case",
+      "originLessonId": "m6-a01",
       "wordCount": 54,
-      "image": "premium/tecnico-168.svg"
+      "originalTextPreserved": true,
+      "number": 143,
+      "module": 15,
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-143",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 91
     },
     {
-      "number": 239,
+      "number": 144,
       "module": 15,
-      "title": "Amostragem e limites",
-      "subtitle": "Auditoria na prática",
-      "body": "Selecione amostras conforme objetivo, riscos e informação disponível. Documente o que foi examinado e reconheça limites. Um resultado amostral não garante ausência de falhas em toda a organização. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Amplie a investigação quando a evidência justificar.",
-      "reference": "6.4; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: População, Seleção, Limite.",
-      "alt": "Amostragem e limites - População, Seleção, Limite",
-      "kind": "reading",
-      "labels": [
-        "População",
-        "Seleção",
-        "Limite"
+      "title": "Aplicação: Encerramento e relatório",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Retirar uma bomba com resultado fora do limite é correção. Investigar como ocorreu a liberação e mudar o controle pertinente é parte do tratamento das causas. Verificar novas liberações, com período adequado ao risco, permite avaliar eficácia.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Como apresentar essa situação no relatório sem omitir a divergência nem antecipar a conclusão?"
       ],
-      "wordCount": 56,
-      "image": "premium/tecnico-169.svg"
-    },
-    {
-      "number": 240,
-      "module": 15,
-      "title": "Redigir constatações",
-      "subtitle": "Auditoria na prática",
-      "body": "Relacione critério, evidência e conclusão. Descreva o que foi observado sem imputar intenção. Diferencie não conformidade de informação insuficiente e de sugestão de melhoria. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "A causa ainda não investigada não pertence à descrição factual.",
-      "reference": "6.4.8 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Critério, Fato, Conclusão.",
-      "alt": "Redigir constatações - Critério, Fato, Conclusão",
-      "kind": "reading",
-      "labels": [
+      "evidence": [
         "Critério",
-        "Fato",
-        "Conclusão"
+        "fato",
+        "lacuna",
+        "extensão",
+        "correção",
+        "causa demonstrada",
+        "ação",
+        "prazo e eficácia"
       ],
+      "caseText": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+      "reference": "Aplicação autoral a partir da formação original.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre Encerramento e relatório",
+      "image": "premium/aplicacao-144.svg",
+      "kind": "case",
+      "wordCount": 49,
+      "appliedTo": "m6-a01",
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-144",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 90
+    },
+    {
+      "title": "Correção e ação corretiva",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Correção trata o problema observado, ação corretiva atua sobre causas para evitar recorrência. Retirar um instrumento de uso pode ser correção. Rever o controle de disponibilidade e liberação, conforme causa demonstrada, pode ser ação corretiva. Não prescreva “treinar todos” sem investigar por que o controle falhou.",
+      "caseText": "Caso fictício: A oficina bloqueia a entrega da peça fora de especificação e inicia análise sobre a decisão que permitiu seu avanço no fluxo.",
+      "auditQuestion": "Separe a correção imediata da ação sobre causa e indique o que ainda depende de investigação.",
+      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
+      "reference": "Aula autoral original m6-a02 preservada integralmente.",
+      "visual": "Esquema didático de investigação e decisão.",
+      "alt": "Correção e ação corretiva - esquema didático técnico",
+      "image": "premium/original-m6-a02.svg",
+      "kind": "case",
+      "originLessonId": "m6-a02",
+      "wordCount": 58,
+      "originalTextPreserved": true,
+      "number": 145,
+      "module": 15,
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-145",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 98
+    },
+    {
+      "number": 146,
+      "module": 15,
+      "title": "Aplicação: Correção e ação corretiva",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Retirar uma bomba com resultado fora do limite é correção. Investigar como ocorreu a liberação e mudar o controle pertinente é parte do tratamento das causas. Verificar novas liberações, com período adequado ao risco, permite avaliar eficácia.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Separe a correção imediata da ação sobre causa e indique o que ainda depende de investigação."
+      ],
+      "evidence": [
+        "Critério",
+        "fato",
+        "lacuna",
+        "extensão",
+        "correção",
+        "causa demonstrada",
+        "ação",
+        "prazo e eficácia"
+      ],
+      "caseText": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+      "reference": "Aplicação autoral a partir da formação original.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre Correção e ação corretiva",
+      "image": "premium/aplicacao-146.svg",
+      "kind": "case",
+      "wordCount": 49,
+      "appliedTo": "m6-a02",
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-146",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 92
+    },
+    {
+      "title": "Análise de causas",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Reconstitua a sequência e teste explicações com fatos. Use porquês, diagrama de causas ou outra ferramenta adequada. Diferencie hipótese, fator contribuinte e causa sustentada. A ferramenta organiza o raciocínio, não prova automaticamente a causa. Considere condições organizacionais, interfaces e eficácia de barreiras.",
+      "caseText": "Caso fictício: O formulário antigo permanece disponível, mas não se sabe se foi utilizado nas ordens incompletas. A relação causal ainda é uma hipótese.",
+      "auditQuestion": "Quais evidências poderiam confirmar ou refutar essa hipótese? Proponha também uma explicação alternativa.",
+      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
+      "reference": "Aula autoral original m6-a03 preservada integralmente.",
+      "visual": "Esquema didático de investigação e decisão.",
+      "alt": "Análise de causas - esquema didático técnico",
+      "image": "premium/original-m6-a03.svg",
+      "kind": "case",
+      "originLessonId": "m6-a03",
       "wordCount": 54,
-      "image": "premium/tecnico-170.svg"
+      "originalTextPreserved": true,
+      "number": 147,
+      "module": 15,
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-147",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 91
     },
     {
-      "number": 241,
+      "number": 148,
       "module": 15,
-      "title": "Concluir e encerrar",
-      "subtitle": "Auditoria na prática",
-      "body": "Consolide resultados diante do objetivo e comunique conclusões e limitações. Dê oportunidade para esclarecer divergências factuais. Não confunda concordância do auditado com necessidade de alterar uma constatação sustentada. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Conclusão e constatação têm níveis de abrangência diferentes.",
-      "reference": "6.4.9; 6.4.10 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Resultados, Conclusão, Encerramento.",
-      "alt": "Concluir e encerrar - Resultados, Conclusão, Encerramento",
-      "kind": "reading",
-      "labels": [
-        "Resultados",
-        "Conclusão",
-        "Encerramento"
+      "title": "Aplicação: Análise de causas",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Retirar uma bomba com resultado fora do limite é correção. Investigar como ocorreu a liberação e mudar o controle pertinente é parte do tratamento das causas. Verificar novas liberações, com período adequado ao risco, permite avaliar eficácia.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Quais evidências poderiam confirmar ou refutar essa hipótese? Proponha também uma explicação alternativa."
       ],
-      "wordCount": 57,
-      "image": "premium/tecnico-171.svg"
+      "evidence": [
+        "Critério",
+        "fato",
+        "lacuna",
+        "extensão",
+        "correção",
+        "causa demonstrada",
+        "ação",
+        "prazo e eficácia"
+      ],
+      "caseText": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+      "reference": "Aplicação autoral a partir da formação original.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre Análise de causas",
+      "image": "premium/aplicacao-148.svg",
+      "kind": "case",
+      "wordCount": 49,
+      "appliedTo": "m6-a03",
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-148",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 89
     },
     {
-      "number": 242,
+      "title": "Plano de ação",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Defina ação, responsável, prazo, recurso e evidência de conclusão. Trate extensão do problema: Outras ordens, turnos e equipamentos podem ser afetados. Analise possíveis efeitos da mudança antes de implementar. A responsabilidade por escolher e executar ações pertence à gestão, o auditor avalia a adequação e os resultados conforme seu papel.",
+      "caseText": "Caso fictício: A ação prevê retirar versões antigas, comunicar a mudança e verificar outras pastas. Ainda faltam responsável, prazo e evidência de execução.",
+      "auditQuestion": "Complete um plano de ação fictício e indique como verificar a extensão do problema.",
+      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
+      "reference": "Aula autoral original m6-a04 preservada integralmente.",
+      "visual": "Esquema didático de investigação e decisão.",
+      "alt": "Plano de ação - esquema didático técnico",
+      "image": "premium/original-m6-a04.svg",
+      "kind": "case",
+      "originLessonId": "m6-a04",
+      "wordCount": 62,
+      "originalTextPreserved": true,
+      "number": 149,
       "module": 15,
-      "title": "Relatório e acompanhamento",
-      "subtitle": "Auditoria na prática",
-      "body": "Organize escopo, critérios, resultados e limites de forma compreensível. Acompanhe as ações conforme os arranjos definidos. Encerrar uma tarefa do plano não demonstra automaticamente eficácia. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Relatório deve permitir compreender a base da conclusão.",
-      "reference": "6.5; 6.7 — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Relatório, Ação, Eficácia.",
-      "alt": "Relatório e acompanhamento - Relatório, Ação, Eficácia",
-      "kind": "reading",
-      "labels": [
-        "Relatório",
-        "Ação",
-        "Eficácia"
-      ],
-      "wordCount": 54,
-      "image": "premium/tecnico-172.svg"
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-149",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 99
     },
     {
-      "number": 243,
+      "number": 150,
       "module": 15,
-      "title": "Quando a auditoria remota é viável?",
-      "subtitle": "Auditoria na prática",
-      "body": "Compare objetivo com acesso a documentos, pessoas e condições de observação. Confirme conectividade, autorização e proteção da informação. Se um controle exigir verificação presencial, registre a limitação e ajuste o método. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Disponibilidade de câmera não demonstra cobertura suficiente.",
-      "reference": "6.2; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Objetivo, Acesso, Método.",
-      "alt": "Quando a auditoria remota é viável? - Objetivo, Acesso, Método",
-      "kind": "reading",
-      "labels": [
-        "Objetivo",
-        "Acesso",
-        "Método"
+      "title": "Aplicação: Plano de ação",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Retirar uma bomba com resultado fora do limite é correção. Investigar como ocorreu a liberação e mudar o controle pertinente é parte do tratamento das causas. Verificar novas liberações, com período adequado ao risco, permite avaliar eficácia.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Complete um plano de ação fictício e indique como verificar a extensão do problema."
       ],
-      "wordCount": 59,
-      "image": "premium/tecnico-173.svg"
+      "evidence": [
+        "Critério",
+        "fato",
+        "lacuna",
+        "extensão",
+        "correção",
+        "causa demonstrada",
+        "ação",
+        "prazo e eficácia"
+      ],
+      "caseText": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+      "reference": "Aplicação autoral a partir da formação original.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre Plano de ação",
+      "image": "premium/aplicacao-150.svg",
+      "kind": "case",
+      "wordCount": 49,
+      "appliedTo": "m6-a04",
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-150",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 90
     },
     {
-      "number": 244,
+      "title": "Eficácia",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Escolha antecipadamente o resultado que demonstrará funcionamento do controle. Exemplo didático: Após a mudança, examinar todas as liberações do próximo lote e uma nova amostra após 30 dias, ajustando o período ao risco e à frequência real. Ação executada não equivale automaticamente a ação eficaz. Se o problema reaparece, reabrir a análise e registrar a decisão.",
+      "caseText": "Caso fictício: A versão antiga foi retirada, porém novas ordens continuam incompletas. A execução da ação não eliminou o problema observado.",
+      "auditQuestion": "Que decisão de acompanhamento você registraria e quais dados usaria para reabrir a análise?",
+      "tip": "Diferencie o critério aplicável, a evidência verificada e os limites da conclusão.",
+      "reference": "Aula autoral original m6-a05 preservada integralmente.",
+      "visual": "Esquema didático de investigação e decisão.",
+      "alt": "Eficácia - esquema didático técnico",
+      "image": "premium/original-m6-a05.svg",
+      "kind": "case",
+      "originLessonId": "m6-a05",
+      "wordCount": 68,
+      "originalTextPreserved": true,
+      "number": 151,
       "module": 15,
-      "title": "Verificar evidências digitais",
-      "subtitle": "Auditoria na prática",
-      "body": "Examine origem, contexto e integridade de registros digitais. Uma fotografia isolada pode não mostrar data, localização ou representatividade. Use fontes complementares para reduzir incerteza. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Evite concluir sobre toda a operação a partir de uma única tela.",
-      "reference": "6.4; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Origem, Contexto, Integridade.",
-      "alt": "Verificar evidências digitais - Origem, Contexto, Integridade",
-      "kind": "reading",
-      "labels": [
-        "Origem",
-        "Contexto",
-        "Integridade"
-      ],
-      "wordCount": 57,
-      "image": "premium/tecnico-174.svg"
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-151",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 103
     },
     {
-      "number": 245,
+      "number": 152,
       "module": 15,
-      "title": "Conduzir entrevistas a distância",
-      "subtitle": "Auditoria na prática",
-      "body": "Combine horários, condições de privacidade e alternativas para falhas técnicas. Confirme se o entrevistado consegue explicar o trabalho sem interferência indevida. Gravação depende de autorização e finalidade pertinente. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Confidencialidade também se aplica à plataforma utilizada.",
-      "reference": "6.4; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Acordo, Entrevista, Proteção.",
-      "alt": "Conduzir entrevistas a distância - Acordo, Entrevista, Proteção",
-      "kind": "reading",
-      "labels": [
-        "Acordo",
-        "Entrevista",
-        "Proteção"
+      "title": "Aplicação: Eficácia",
+      "subtitle": "Constatações, causas e relatório",
+      "body": "Retirar uma bomba com resultado fora do limite é correção. Investigar como ocorreu a liberação e mudar o controle pertinente é parte do tratamento das causas. Verificar novas liberações, com período adequado ao risco, permite avaliar eficácia.",
+      "tip": "Confirme o critério aplicável antes de classificar; preserve os limites da evidência.",
+      "questions": [
+        "Que decisão de acompanhamento você registraria e quais dados usaria para reabrir a análise?"
       ],
-      "wordCount": 56,
-      "image": "premium/tecnico-175.svg"
-    },
-    {
-      "number": 246,
-      "module": 15,
-      "title": "Decidir sobre limitações remotas",
-      "subtitle": "Auditoria na prática",
-      "body": "Diferencie evidência suficiente, evidência contraditória e ponto não verificável remotamente. Planeje complementação quando necessária. O relatório deve explicar o efeito da limitação sobre objetivo e conclusões. Correspondência com 2026: Texto integral em revisão técnica.",
-      "tip": "Não transforme falta de acesso em prova automática de não conformidade.",
-      "reference": "6.4 a 6.7; A — Base de auditoria na edição 2018.",
-      "visual": "Esquema didático: Evidência, Limitação, Complementação.",
-      "alt": "Decidir sobre limitações remotas - Evidência, Limitação, Complementação",
-      "kind": "reading",
-      "labels": [
-        "Evidência",
-        "Limitação",
-        "Complementação"
+      "evidence": [
+        "Critério",
+        "fato",
+        "lacuna",
+        "extensão",
+        "correção",
+        "causa demonstrada",
+        "ação",
+        "prazo e eficácia"
       ],
-      "wordCount": 60,
-      "image": "premium/tecnico-176.svg"
+      "caseText": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+      "reference": "Aplicação autoral a partir da formação original.",
+      "visual": "Trilha de pergunta, verificação e conclusão.",
+      "alt": "Aplicação prática sobre Eficácia",
+      "image": "premium/aplicacao-152.svg",
+      "kind": "case",
+      "wordCount": 49,
+      "appliedTo": "m6-a05",
+      "legacyModule": 10,
+      "learningPageId": "sgi-reading-152",
+      "moduleTitle": "Constatações, causas e relatório",
+      "contentWordCount": 90
     }
   ],
-  "plannedPages": 270,
-  "publishedModules": 17,
-  "totalModules": 17,
+  "plannedPages": 300,
+  "publishedModules": 30,
+  "totalModules": 30,
   "modules": [
     {
       "id": 1,
-      "title": "ISO 9001:2026 · Interpretação e estudos de caso",
+      "title": "Qualidade - Referência, interpretação e casos",
       "start": 1,
-      "end": 19,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 12,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/9001",
       "syllabus": [
         "Interpretação: ISO 9001:2026",
         "4 · Contexto",
+        "Aplicação: 4 · Contexto",
         "5 · Liderança",
+        "Aplicação: 5 · Liderança",
         "6 · Planejamento",
+        "Aplicação: 6 · Planejamento",
         "7 · Apoio",
+        "Aplicação: 7 · Apoio",
         "8 · Operação",
-        "9 · Avaliação de desempenho",
+        "Aplicação: 8 · Operação",
+        "9 · Avaliação de desempenho"
+      ],
+      "legacyModule": 1
+    },
+    {
+      "id": 2,
+      "title": "Qualidade - Aplicações e evidências",
+      "start": 13,
+      "end": 19,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/9001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de desempenho",
         "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 9001:2015 × ISO 9001:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 1
     },
     {
-      "id": 2,
-      "title": "ISO 14001:2026 · Interpretação e estudos de caso",
+      "id": 3,
+      "title": "Meio ambiente - Referência, interpretação e casos",
       "start": 20,
-      "end": 38,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 31,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/14001",
       "syllabus": [
         "Interpretação: ISO 14001:2026",
         "4 · Contexto",
+        "Aplicação: 4 · Contexto",
         "5 · Liderança",
+        "Aplicação: 5 · Liderança",
         "6 · Aspectos e obrigações",
+        "Aplicação: 6 · Aspectos e obrigações",
         "7 · Apoio",
+        "Aplicação: 7 · Apoio",
         "8 · Operação e emergência",
-        "9 · Avaliação de conformidade",
+        "Aplicação: 8 · Operação e emergência",
+        "9 · Avaliação de conformidade"
+      ],
+      "legacyModule": 2
+    },
+    {
+      "id": 4,
+      "title": "Meio ambiente - Aplicações e evidências",
+      "start": 32,
+      "end": 38,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/14001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de conformidade",
         "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 14001:2015 × ISO 14001:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 2
     },
     {
-      "id": 3,
-      "title": "ISO/DIS 45001:2026 · Interpretação e estudos de caso",
+      "id": 5,
+      "title": "SST - ABNT NBR ISO 45001:2024 e Emenda 1:2025",
       "start": 39,
-      "end": 57,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 50,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/45001",
       "syllabus": [
-        "Interpretação: ISO/DIS 45001:2026",
+        "Interpretação: ABNT NBR ISO 45001:2024 + Emenda 1:2025",
         "4 · Contexto de SST",
+        "Aplicação: 4 · Contexto de SST",
         "5 · Consulta e participação",
+        "Aplicação: 5 · Consulta e participação",
         "6 · Perigos e riscos",
+        "Aplicação: 6 · Perigos e riscos",
         "7 · Competência e apoio",
+        "Aplicação: 7 · Competência e apoio",
         "8 · Controles operacionais",
-        "9 · Avaliação e acompanhamento",
-        "10 · Incidentes e melhoria",
-        "Caso integrado: Critério e evidência",
-        "Comparação: ISO 45001:2018 × ISO/DIS 45001:2026",
-        "Comentário do instrutor e gabarito",
-        "Fixação e aprofundamento"
-      ]
+        "Aplicação: 8 · Controles operacionais",
+        "9 · Avaliação e acompanhamento"
+      ],
+      "legacyModule": 3
     },
     {
-      "id": 4,
-      "title": "ISO 19011:2026 · Interpretação e estudos de caso",
+      "id": 6,
+      "title": "SST - Aplicações e evidências",
+      "start": 51,
+      "end": 57,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/45001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação e acompanhamento",
+        "10 · Incidentes e melhoria",
+        "Aplicação: 10 · Incidentes e melhoria",
+        "Caso integrado: Critério e evidência",
+        "Edição internacional e adoção brasileira de SST",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ],
+      "legacyModule": 3
+    },
+    {
+      "id": 7,
+      "title": "Auditoria - Diretrizes e planejamento",
       "start": 58,
-      "end": 76,
-      "pages": 19,
-      "status": "Roteiro autoral; texto normativo integral pendente",
+      "end": 69,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "source": "https://www.iso.org/standard/19011",
       "syllabus": [
         "Interpretação: ISO 19011:2026",
         "4 · Princípios de auditoria",
+        "Aplicação: 4 · Princípios de auditoria",
         "5 · Programa de auditoria",
+        "Aplicação: 5 · Programa de auditoria",
         "6 · Início e preparação",
+        "Aplicação: 6 · Início e preparação",
         "6 · Coleta de evidências",
+        "Aplicação: 6 · Coleta de evidências",
         "6 · Constatações e conclusões",
-        "6 · Auditoria remota",
+        "Aplicação: 6 · Constatações e conclusões",
+        "6 · Auditoria remota"
+      ],
+      "legacyModule": 4
+    },
+    {
+      "id": 8,
+      "title": "Auditoria - Aplicações das diretrizes",
+      "start": 70,
+      "end": 76,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/19011",
+      "syllabus": [
+        "Aplicação: 6 · Auditoria remota",
         "7 · Competência do auditor",
+        "Aplicação: 7 · Competência do auditor",
         "Caso integrado: Critério e evidência",
         "Comparação: ISO 19011:2018 × ISO 19011:2026",
         "Comentário do instrutor e gabarito",
         "Fixação e aprofundamento"
-      ]
+      ],
+      "legacyModule": 4
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "Fundamentos, estrutura harmonizada e integração",
       "start": 77,
       "end": 86,
       "pages": 10,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m1",
       "syllabus": [
         "Um sistema que funciona",
+        "Aplicação: Um sistema que funciona",
         "Processos e PDCA",
+        "Aplicação: Processos e PDCA",
         "Contexto e partes interessadas",
+        "Aplicação: Contexto e partes interessadas",
         "Integração sem perda de especificidade",
-        "Risco, resultado e evidência"
+        "Aplicação: Integração sem perda de especificidade",
+        "Risco, resultado e evidência",
+        "Aplicação: Risco, resultado e evidência"
       ],
       "activity": {
         "title": "Manutenção integrada de uma bomba",
@@ -550,23 +487,30 @@
           "evidência"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 5
     },
     {
-      "id": 6,
-      "title": "Qualidade: Interpretação aplicada",
+      "id": 10,
+      "title": "Qualidade - Interpretação aplicada",
       "start": 87,
       "end": 98,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m2",
       "syllabus": [
         "Compromisso e liderança",
+        "Aplicação: Compromisso e liderança",
         "Requisitos do cliente",
+        "Aplicação: Requisitos do cliente",
         "Planejamento e operação",
+        "Aplicação: Planejamento e operação",
         "Fornecedores e medição",
+        "Aplicação: Fornecedores e medição",
         "Liberação e saída não conforme",
-        "Desempenho e melhoria"
+        "Aplicação: Liberação e saída não conforme",
+        "Desempenho e melhoria",
+        "Aplicação: Desempenho e melhoria"
       ],
       "activity": {
         "title": "OS-104: Decisão de liberação",
@@ -579,23 +523,30 @@
           "rastreabilidade e limitação"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 6
     },
     {
-      "id": 7,
-      "title": "Meio ambiente: Interpretação aplicada",
+      "id": 11,
+      "title": "Meio ambiente - Interpretação aplicada",
       "start": 99,
       "end": 110,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m3",
       "syllabus": [
         "Aspectos e impactos",
+        "Aplicação: Aspectos e impactos",
         "Significância e ciclo de vida",
+        "Aplicação: Significância e ciclo de vida",
         "Obrigações aplicáveis",
+        "Aplicação: Obrigações aplicáveis",
         "Controle operacional",
+        "Aplicação: Controle operacional",
         "Emergências e mudanças",
-        "Desempenho ambiental"
+        "Aplicação: Emergências e mudanças",
+        "Desempenho ambiental",
+        "Aplicação: Desempenho ambiental"
       ],
       "activity": {
         "title": "OBS-02: Armazenamento de óleo usado",
@@ -609,23 +560,30 @@
           "controle e evidência"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 7
     },
     {
-      "id": 8,
-      "title": "Saúde e segurança do trabalho",
+      "id": 12,
+      "title": "Saúde e segurança do trabalho - Interpretação aplicada",
       "start": 111,
       "end": 122,
       "pages": 12,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m4",
       "syllabus": [
         "Pessoas e participação",
+        "Aplicação: Pessoas e participação",
         "Perigos e riscos",
+        "Aplicação: Perigos e riscos",
         "Hierarquia de controles",
+        "Aplicação: Hierarquia de controles",
         "Mudanças, terceiros e aquisições",
+        "Aplicação: Mudanças, terceiros e aquisições",
         "Incidentes e emergências",
-        "Saúde, desempenho e confidencialidade"
+        "Aplicação: Incidentes e emergências",
+        "Saúde, desempenho e confidencialidade",
+        "Aplicação: Saúde, desempenho e confidencialidade"
       ],
       "activity": {
         "title": "EB-17: Verificação antes da tarefa",
@@ -638,27 +596,28 @@
           "verificação e autorização"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 8
     },
     {
-      "id": 9,
-      "title": "Técnicas de auditoria: Planejamento e execução",
+      "id": 13,
+      "title": "Técnicas de auditoria - Planejamento",
       "start": 123,
-      "end": 142,
-      "pages": 20,
-      "status": "Módulo original preservado na íntegra",
+      "end": 132,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m5",
       "syllabus": [
         "Programa versus plano",
+        "Aplicação: Programa versus plano",
         "Escopo e critérios",
+        "Aplicação: Escopo e critérios",
         "Equipe e imparcialidade",
+        "Aplicação: Equipe e imparcialidade",
         "Amostragem e riscos da auditoria",
+        "Aplicação: Amostragem e riscos da auditoria",
         "Remota e híbrida",
-        "Abertura",
-        "Entrevista útil",
-        "Trilhas e triangulação",
-        "Constatação bem escrita",
-        "Conformidade e oportunidades"
+        "Aplicação: Remota e híbrida"
       ],
       "activity": {
         "title": "Um dia de auditoria na oficina",
@@ -673,22 +632,64 @@
           "método e limitações"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 9
     },
     {
-      "id": 10,
+      "id": 14,
+      "title": "Técnicas de auditoria - Execução",
+      "start": 133,
+      "end": 142,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m5",
+      "syllabus": [
+        "Abertura",
+        "Aplicação: Abertura",
+        "Entrevista útil",
+        "Aplicação: Entrevista útil",
+        "Trilhas e triangulação",
+        "Aplicação: Trilhas e triangulação",
+        "Constatação bem escrita",
+        "Aplicação: Constatação bem escrita",
+        "Conformidade e oportunidades",
+        "Aplicação: Conformidade e oportunidades"
+      ],
+      "activity": {
+        "title": "Um dia de auditoria na oficina",
+        "instructions": "Monte agenda com horário, processo, critério, amostra, interlocutor e riscos da auditoria.",
+        "fields": [
+          "Objetivo",
+          "escopo",
+          "critério",
+          "amostra",
+          "agenda",
+          "equipe",
+          "método e limitações"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 9
+    },
+    {
+      "id": 15,
       "title": "Constatações, causas e relatório",
       "start": 143,
       "end": 152,
       "pages": 10,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m6",
       "syllabus": [
         "Encerramento e relatório",
+        "Aplicação: Encerramento e relatório",
         "Correção e ação corretiva",
+        "Aplicação: Correção e ação corretiva",
         "Análise de causas",
+        "Aplicação: Análise de causas",
         "Plano de ação",
-        "Eficácia"
+        "Aplicação: Plano de ação",
+        "Eficácia",
+        "Aplicação: Eficácia"
       ],
       "activity": {
         "title": "Da constatação à eficácia",
@@ -704,21 +705,26 @@
           "prazo e eficácia"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 10
     },
     {
-      "id": 11,
-      "title": "Laboratório integrado e avaliação",
+      "id": 16,
+      "title": "Laboratório integrado e avaliação formativa",
       "start": 153,
       "end": 160,
       "pages": 8,
-      "status": "Módulo original preservado na íntegra",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "originModuleId": "m7",
       "syllabus": [
         "Preparação do laboratório",
+        "Aplicação: Preparação do laboratório",
         "Execução simulada",
+        "Aplicação: Execução simulada",
         "Entregas e defesa",
-        "Revisão do exercício"
+        "Aplicação: Entregas e defesa",
+        "Revisão do exercício",
+        "Aplicação: Revisão do exercício"
       ],
       "activity": {
         "title": "Atlântica Serviços Integrados",
@@ -733,15 +739,16 @@
           "relatório e acompanhamento"
         ],
         "minimumCharacters": 160
-      }
+      },
+      "legacyModule": 11
     },
     {
-      "id": 12,
-      "title": "Contexto e referências",
+      "id": 17,
+      "title": "Contexto e referências do SGI",
       "start": 161,
       "end": 168,
       "pages": 8,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Auditor Interno de SGI",
         "O que significa integrar?",
@@ -751,15 +758,16 @@
         "Auditoria combinada e integrada",
         "Quem audita e para qual finalidade?",
         "Antes de concluir, investigue"
-      ]
+      ],
+      "legacyModule": 12
     },
     {
-      "id": 13,
-      "title": "Interpretação integrada",
+      "id": 18,
+      "title": "Integração - Contexto, liderança e planejamento",
       "start": 169,
-      "end": 206,
-      "pages": 38,
-      "status": "Manuscrito para revisão normativa",
+      "end": 178,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Contexto",
         "Partes interessadas",
@@ -770,7 +778,18 @@
         "Papéis e autoridades",
         "Consulta e participação",
         "Riscos e oportunidades",
-        "Aspectos e impactos ambientais",
+        "Aspectos e impactos ambientais"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 19,
+      "title": "Integração - Apoio, competência e informação",
+      "start": 179,
+      "end": 188,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Obrigações de conformidade",
         "Perigos e riscos de SST",
         "Planejamento das ações",
@@ -780,7 +799,18 @@
         "Competência",
         "Conscientização",
         "Comunicação",
-        "Informação documentada",
+        "Informação documentada"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 20,
+      "title": "Integração - Operação e controles",
+      "start": 189,
+      "end": 198,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Planejamento operacional",
         "Requisitos de produtos e serviços",
         "Projeto e desenvolvimento",
@@ -790,7 +820,18 @@
         "Ciclo de vida e controle ambiental",
         "Preparação para emergências",
         "Hierarquia e controle de perigos",
-        "Contratadas e temas da revisão",
+        "Contratadas e temas da revisão"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 21,
+      "title": "Integração - Avaliação de desempenho e melhoria",
+      "start": 199,
+      "end": 206,
+      "pages": 8,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Monitoramento e medição",
         "Satisfação do cliente",
         "Avaliação de conformidade ambiental",
@@ -799,15 +840,16 @@
         "Não conformidade e ação corretiva",
         "Incidentes e investigação",
         "Melhoria contínua"
-      ]
+      ],
+      "legacyModule": 13
     },
     {
-      "id": 14,
-      "title": "Comparação entre edições",
+      "id": 22,
+      "title": "Comparação de edições - Método e limites",
       "start": 207,
-      "end": 224,
-      "pages": 18,
-      "status": "Manuscrito para revisão normativa",
+      "end": 215,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "ISO 9001 — Termos e referências",
         "ISO 9001 — Cultura e ética",
@@ -817,7 +859,18 @@
         "ISO 14001 — Avaliação de atendimento",
         "ISO 14001 — Estrutura da melhoria",
         "Análise crítica — ISO 14001",
-        "ISO/DIS 45001 — Saúde e retorno",
+        "ISO/DIS 45001 — Saúde e retorno"
+      ],
+      "legacyModule": 14
+    },
+    {
+      "id": 23,
+      "title": "Comparação de edições - Aplicações e cautelas",
+      "start": 216,
+      "end": 224,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "ISO/DIS 45001 — Mudanças e fornecimentos",
         "ISO/DIS 45001 — Incidentes e melhoria",
         "Análise crítica — ISO/DIS 45001",
@@ -827,15 +880,16 @@
         "Análise crítica — ISO 19011",
         "O que pode ser feito agora",
         "O que precisa aguardar confirmação"
-      ]
+      ],
+      "legacyModule": 14
     },
     {
-      "id": 15,
-      "title": "Auditoria na prática",
+      "id": 24,
+      "title": "Auditoria na prática - Preparação e coleta",
       "start": 225,
-      "end": 246,
-      "pages": 22,
-      "status": "Manuscrito para revisão normativa",
+      "end": 235,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Princípios que sustentam a auditoria",
         "Ética e confidencialidade na condução",
@@ -847,7 +901,18 @@
         "Iniciar a auditoria",
         "Preparar a auditoria",
         "Montar o plano integrado",
-        "Lista de verificação combinada",
+        "Lista de verificação combinada"
+      ],
+      "legacyModule": 15
+    },
+    {
+      "id": 25,
+      "title": "Auditoria na prática - Julgamento e comunicação",
+      "start": 236,
+      "end": 246,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
         "Reunião de abertura",
         "Entrevistas com gestores e trabalhadores",
         "Coleta e verificação de evidências",
@@ -859,15 +924,16 @@
         "Verificar evidências digitais",
         "Conduzir entrevistas a distância",
         "Decidir sobre limitações remotas"
-      ]
+      ],
+      "legacyModule": 15
     },
     {
-      "id": 16,
-      "title": "Estudos de caso",
+      "id": 26,
+      "title": "Estudos de caso integrados",
       "start": 247,
       "end": 258,
       "pages": 12,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Caso 1 — Riscos e oportunidades no SGI",
         "Caso 1 — Registros e entrevista",
@@ -881,15 +947,16 @@
         "Caso 4 — Contratada e participação",
         "Caso 4 — Registros e entrevista",
         "Caso 4 — Gabarito comentado"
-      ]
+      ],
+      "legacyModule": 16
     },
     {
-      "id": 17,
-      "title": "Fixação e consulta",
+      "id": 27,
+      "title": "Fixação e consulta técnica",
       "start": 259,
       "end": 270,
       "pages": 12,
-      "status": "Manuscrito para revisão normativa",
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
       "syllabus": [
         "Fixação — Questões 1 e 2",
         "Fixação — Questões 3 e 4",
@@ -903,7 +970,71 @@
         "Checklist — Antes e durante",
         "Checklist — Ao concluir",
         "Glossário essencial"
-      ]
+      ],
+      "legacyModule": 17
+    },
+    {
+      "id": 28,
+      "title": "Laboratório integrado - Da contratação ao acompanhamento",
+      "start": 271,
+      "end": 280,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Contrato, fronteiras e objetivo da auditoria",
+        "Converter riscos em prioridades de auditoria",
+        "Matriz de critérios por trilha integrada",
+        "Amostragem orientada por mudanças e turnos",
+        "Rastrear uma entrega de ponta a ponta",
+        "Entrevistar sem induzir a resposta",
+        "Confrontar informação contraditória",
+        "Redigir uma constatação verificável",
+        "Reunião de encerramento e divergências",
+        "Acompanhar ação e verificar eficácia"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 29,
+      "title": "Auditoria digital, evidências e proteção de dados",
+      "start": 281,
+      "end": 290,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Viabilidade da auditoria remota",
+        "Minimização dos dados na auditoria",
+        "Compartilhar evidências com acesso controlado",
+        "Distinguir original, cópia e versão vigente",
+        "Rastreabilidade e integridade de arquivos",
+        "Gravação, fotografia e consentimento contextual",
+        "Interromper com segurança diante de exposição",
+        "Usar IA como apoio sem substituir evidência",
+        "Relatar limites do método digital",
+        "Fechar a sala virtual e o ciclo documental"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 30,
+      "title": "Dossiê final, avaliação e desenvolvimento do auditor",
+      "start": 291,
+      "end": 300,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Dossiê integrado da campanha fictícia",
+        "Planejar a resposta ao dossiê",
+        "Julgar conformidade sem extrapolar",
+        "Construir a análise de causas",
+        "Priorizar ações coerentes com o problema",
+        "Relatório executivo e rastreabilidade técnica",
+        "Rubrica de avaliação da prática",
+        "Devolutiva, revisão e nova tentativa",
+        "Consolidar uma conclusão de auditoria integrada",
+        "Plano de desenvolvimento do auditor"
+      ],
+      "source": "https://www.iso.org/standard/19011"
     }
   ],
   "quiz": [
@@ -1028,8 +1159,11 @@
       "why": "Implementação e efeito da ação são etapas diferentes de verificação."
     }
   ],
-  "status": "Apostila autoral em revisão. Textos normativos integrais de 2026 ainda não fornecidos.",
+  "status": "300 páginas autorais e 30 módulos. Conferência normativa integral e liberação acadêmica pendentes.",
   "releaseApproved": false,
-  "version": "sgi-premium-270-v4",
-  "preservedOriginalLessons": 42
+  "version": "sgi-authorial-300-v5",
+  "preservedOriginalLessons": 42,
+  "editorialComplete": true,
+  "hoursProposed": 40,
+  "productionNotice": "Leitura editorial completa; não equivale a validação da edição acadêmica ou emissão automática."
 }

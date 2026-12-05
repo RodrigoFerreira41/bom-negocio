@@ -1,0 +1,1214 @@
+{
+  "title": "Auditor Interno Integrado de Sistemas de Gestão da Qualidade, Meio Ambiente e Segurança e Saúde no Trabalho (SGI)",
+  "pages": [
+    {
+      "title": "Viabilidade da auditoria remota",
+      "body": "A escolha do método remoto deve considerar objetivo, acesso, confiabilidade das evidências e riscos de confidencialidade. Nem toda observação presencial pode ser substituída por uma câmera. Faça teste de conexão, confirme os participantes e estabeleça alternativas para falha. Defina quais processos exigem observação no local ou complementação posterior. Registre os limites acordados e reavalie a viabilidade se as condições mudarem. A conveniência tecnológica não deve determinar uma conclusão mais ampla que a evidência permite.",
+      "caseText": "Caso fictício: A câmera transmite a área de armazenamento, mas não permite ler identificação nem observar condição atrás dos recipientes. A equipe solicita imagens adicionais contextualizadas e programa verificação local do trecho que permanece inacessível. O relatório não declara inspeção integral da área com base na imagem parcial.",
+      "questions": [
+        "Qual objetivo não pode ser atendido remotamente?",
+        "Como registrar a complementação necessária?"
+      ],
+      "evidence": [
+        "Teste de viabilidade",
+        "Plano alternativo",
+        "Registro dos limites"
+      ],
+      "tip": "A disponibilidade de vídeo não equivale à suficiência da observação.",
+      "labels": [
+        "Objetivo",
+        "Acesso confiável",
+        "Método viável"
+      ],
+      "number": 281,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-281.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Objetivo, Acesso confiável, Método viável",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-281",
+      "wordCount": 84,
+      "contentWordCount": 152
+    },
+    {
+      "title": "Minimização dos dados na auditoria",
+      "body": "Solicite apenas os dados necessários ao objetivo. Antes de copiar um registro, verifique se é suficiente examinar campos pertinentes ou receber uma versão com dados suprimidos. Separe conteúdo técnico de identificadores pessoais. Dados de saúde exigem cuidado especial e fundamento apropriado, não uma autorização genérica do auditor. Combine canal, destinatários, controle de acesso e descarte com os responsáveis. A necessidade de evidência não transforma a equipe de auditoria em destinatária irrestrita dos arquivos da organização.",
+      "caseText": "Caso fictício: Para verificar a gestão de treinamentos, a equipe pede planilha com função, curso, validade e resultado da avaliação, sem copiar CPF, endereço ou prontuário. Se for necessário confirmar uma pessoa específica, a verificação pode ocorrer no sistema sob supervisão, com registro mínimo do procedimento e da evidência obtida.",
+      "questions": [
+        "Que campo pode ser removido sem perder evidência?",
+        "Quem precisa receber a cópia?"
+      ],
+      "evidence": [
+        "Lista minimizada",
+        "Finalidade registrada",
+        "Permissões acordadas"
+      ],
+      "tip": "Não cole evidências reais de alunos, trabalhadores ou clientes em ferramentas públicas de IA.",
+      "labels": [
+        "Finalidade",
+        "Mínimo necessário",
+        "Acesso limitado"
+      ],
+      "number": 282,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-282.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Finalidade, Mínimo necessário, Acesso limitado",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-282",
+      "wordCount": 89,
+      "contentWordCount": 158
+    },
+    {
+      "title": "Compartilhar evidências com acesso controlado",
+      "body": "Use um repositório acordado com permissões por função, evitando links públicos e envio indiscriminado por mensagens. Defina responsáveis por conceder e remover acesso. Confirme se o link exige autenticação e se a versão disponibilizada é a pretendida. Quando houver necessidade de exportação, mantenha identificação de revisão e destino. O registro da evidência deve permitir rastreabilidade sem multiplicar cópias. Ao término, revise acessos temporários e trate a conservação conforme finalidade, contrato e obrigações aplicáveis.",
+      "caseText": "Caso fictício: Uma pasta de auditoria foi configurada para qualquer pessoa com o link. A equipe interrompe o compartilhamento, informa o responsável e solicita acesso autenticado apenas aos participantes. Registra quais arquivos podem ter sido expostos e encaminha a avaliação ao responsável por segurança e privacidade.",
+      "questions": [
+        "Quem mantém o acesso depois do encerramento?",
+        "Como verificar se o link exige autenticação?"
+      ],
+      "evidence": [
+        "Lista de permissões",
+        "Revisão do arquivo",
+        "Registro de remoção de acesso"
+      ],
+      "tip": "O envio do link não comprova que a configuração de acesso é restrita. Verifique a configuração.",
+      "labels": [
+        "Autenticação",
+        "Permissão por função",
+        "Revogação do acesso"
+      ],
+      "number": 283,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-283.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Autenticação, Permissão por função, Revogação do acesso",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-283",
+      "wordCount": 89,
+      "contentWordCount": 160
+    },
+    {
+      "title": "Distinguir original, cópia e versão vigente",
+      "body": "Um arquivo com logotipo ou assinatura não é automaticamente autêntico, vigente ou aplicável. Verifique origem, aprovação, revisão, data e relação com a atividade. Quando apropriado, confronte a cópia com o repositório oficial e com o responsável pelo processo. Um resumo digital pode omitir anexos ou condições importantes. Preserve o identificador consultado e diferencie documento controlado de evidência histórica. Não altere o arquivo original durante a auditoria nem acrescente anotações de forma que pareçam parte do documento emitido.",
+      "caseText": "Caso fictício: O auditor recebe uma instrução por mensagem, revisão 5, enquanto o sistema oficial apresenta revisão 6 vigente antes da execução. A equipe verifica qual versão chegou ao operador e a partir de quando a substituição deveria ocorrer. O fato permite investigar distribuição, não atribuir automaticamente responsabilidade individual.",
+      "questions": [
+        "Qual fonte confirma a vigência?",
+        "O arquivo inclui todos os anexos necessários?"
+      ],
+      "evidence": [
+        "Repositório oficial",
+        "Histórico de revisão",
+        "Comunicação de mudança"
+      ],
+      "tip": "Registre a versão efetivamente usada na atividade, além da versão encontrada no dia da auditoria.",
+      "labels": [
+        "Origem",
+        "Revisão",
+        "Aplicabilidade"
+      ],
+      "number": 284,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-284.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Origem, Revisão, Aplicabilidade",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-284",
+      "wordCount": 92,
+      "contentWordCount": 161
+    },
+    {
+      "title": "Rastreabilidade e integridade de arquivos",
+      "body": "A integridade digital deve ser analisada conforme o uso pretendido. Um hash pode ajudar a verificar que a cópia não mudou, mas não comprova que o conteúdo era verdadeiro quando criado. Metadados e históricos são indícios que precisam de contexto. Registre origem, data de recebimento e transformações necessárias, como ocultação de dados. Preserve o vínculo entre original e versão de trabalho. Não trate uma captura de tela isolada como prova completa de uma transação sem verificar os registros de origem disponíveis.",
+      "caseText": "Caso fictício: A equipe recebe um relatório em PDF e uma planilha de resultados. A soma apresentada diverge. Calcula-se a conferência sobre uma cópia identificada, mantendo o original e registrando a fórmula utilizada. A divergência é levada ao responsável para esclarecimento antes de concluir sobre manipulação.",
+      "questions": [
+        "O hash prova a veracidade dos dados?",
+        "Que registro permite reproduzir a conferência?"
+      ],
+      "evidence": [
+        "Arquivo de origem",
+        "Cópia identificada",
+        "Memória de conferência"
+      ],
+      "tip": "Diferencie preservação do arquivo, rastreabilidade do tratamento e confiabilidade do conteúdo.",
+      "labels": [
+        "Origem registrada",
+        "Cópia preservada",
+        "Conferência reproduzível"
+      ],
+      "number": 285,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-285.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Origem registrada, Cópia preservada, Conferência reproduzível",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-285",
+      "wordCount": 92,
+      "contentWordCount": 159
+    },
+    {
+      "title": "Gravação, fotografia e consentimento contextual",
+      "body": "Antes de gravar uma reunião ou fotografar a operação, confirme necessidade, autorização pertinente e regras do local. Considere pessoas, telas e documentos que podem ser capturados incidentalmente. A concordância para participar de uma auditoria não autoriza qualquer uso futuro da imagem. Defina finalidade, acesso e conservação e ofereça método alternativo quando possível. Se a gravação não for necessária, registre a evidência por anotação técnica suficiente. Respeite limitações operacionais, confidencialidade e condições de segurança para uso de equipamentos.",
+      "caseText": "Caso fictício: Uma fotografia do quadro de planejamento mostraria nomes, telefones e dados de terceiros. A equipe solicita uma cópia com esses campos ocultos ou registra apenas a informação técnica necessária. A restrição não deve ser tratada como falta de cooperação quando outra evidência equivalente estiver disponível.",
+      "questions": [
+        "A imagem é necessária ao objetivo?",
+        "Como evitar capturar dados não pertinentes?"
+      ],
+      "evidence": [
+        "Autorização aplicável",
+        "Registro minimizado",
+        "Regra do local"
+      ],
+      "tip": "Explique a finalidade antes da captura e mantenha a opção de outra fonte de evidência quando viável.",
+      "labels": [
+        "Necessidade",
+        "Autorização",
+        "Uso delimitado"
+      ],
+      "number": 286,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-286.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Necessidade, Autorização, Uso delimitado",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-286",
+      "wordCount": 94,
+      "contentWordCount": 160
+    },
+    {
+      "title": "Interromper com segurança diante de exposição",
+      "body": "Se uma informação confidencial for compartilhada indevidamente durante a auditoria, limite a continuidade da exposição e informe o responsável designado. Preserve o que for necessário para entender o ocorrido sem ampliar o vazamento. A equipe de auditoria não deve investigar livremente todos os arquivos expostos nem decidir sozinha sobre comunicações legais. Registre horário, meio, categorias aparentes e providências imediatas. Encaminhe a avaliação de impacto e as decisões aos responsáveis por segurança, privacidade e gestão do contrato.",
+      "caseText": "Caso fictício: Durante compartilhamento de tela aparece uma planilha de saúde ocupacional não prevista. O auditor solicita interromper a exibição e retomar apenas os dados necessários. Registra a ocorrência sem copiar os diagnósticos e aciona o contato responsável para avaliação e orientação sobre conservação ou exclusão das cópias existentes.",
+      "questions": [
+        "Qual providência limita a exposição agora?",
+        "Quem deve avaliar a necessidade de comunicação?"
+      ],
+      "evidence": [
+        "Registro mínimo do ocorrido",
+        "Responsável comunicado",
+        "Providências documentadas"
+      ],
+      "tip": "A resposta inicial deve reduzir a exposição e preservar a coordenação, sem espalhar o conteúdo no próprio relato.",
+      "labels": [
+        "Limitar exposição",
+        "Informar responsável",
+        "Avaliar e acompanhar"
+      ],
+      "number": 287,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-287.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Limitar exposição, Informar responsável, Avaliar e acompanhar",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-287",
+      "wordCount": 94,
+      "contentWordCount": 164
+    },
+    {
+      "title": "Usar IA como apoio sem substituir evidência",
+      "body": "Ferramentas de IA podem ajudar a organizar perguntas e revisar clareza, mas suas respostas precisam de verificação. Não atribua uma cláusula a uma norma com base no texto gerado. Use dados fictícios ou autorizados e evite inserir segredos, dados pessoais ou documentos protegidos sem fundamento e controle apropriados. Registre quando a ferramenta tiver influenciado um produto relevante da auditoria e mantenha revisão humana. A responsabilidade pela seleção de critérios, avaliação de evidências e conclusão permanece com a equipe competente.",
+      "caseText": "Caso fictício: Um assistente gera referência a uma subseção inexistente e conclui pela não conformidade. O auditor consulta a edição licenciada, identifica o erro e descarta a referência. A redação final usa apenas o critério confirmado e a evidência examinada, mantendo a sugestão automática fora do relatório como fato.",
+      "questions": [
+        "Como confirmar a referência sugerida?",
+        "Que dado deve ser substituído por exemplo fictício?"
+      ],
+      "evidence": [
+        "Critério confirmado",
+        "Revisão humana",
+        "Controle dos dados inseridos"
+      ],
+      "tip": "IA pode sugerir uma pergunta. Não pode criar a evidência que sustenta a resposta.",
+      "labels": [
+        "Sugestão",
+        "Verificação",
+        "Decisão humana"
+      ],
+      "number": 288,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-288.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Sugestão, Verificação, Decisão humana",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-288",
+      "wordCount": 93,
+      "contentWordCount": 163
+    },
+    {
+      "title": "Relatar limites do método digital",
+      "body": "O relatório deve permitir ao destinatário compreender o que foi possível verificar e o que permaneceu limitado. Identifique períodos sem conexão, áreas fora da câmera, registros inacessíveis e dependência de informações fornecidas por terceiros. Explique como esses limites afetam a confiança e a abrangência da conclusão. Diferencie limitação de método de evidência de descumprimento. Combine prazo e responsável para eventual complementação, sem apresentar uma auditoria parcial como cobertura integral por mera conveniência contratual.",
+      "caseText": "Caso fictício: A equipe verifica documentos de emergência e entrevista brigadistas, mas não consegue observar o acesso ao equipamento no local. O relatório registra as fontes examinadas e a observação pendente. A conclusão sobre preparação documental não é ampliada para afirmar prontidão operacional completa.",
+      "questions": [
+        "Que conclusão o limite impede?",
+        "Qual complemento poderá reduzir a incerteza?"
+      ],
+      "evidence": [
+        "Plano e método utilizados",
+        "Limitações registradas",
+        "Ação de complementação"
+      ],
+      "tip": "Uma limitação explícita protege a utilidade do relatório e evita confiança maior que a evidência permite.",
+      "labels": [
+        "Método usado",
+        "Limite observado",
+        "Conclusão proporcional"
+      ],
+      "number": 289,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-289.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Método usado, Limite observado, Conclusão proporcional",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-289",
+      "wordCount": 89,
+      "contentWordCount": 153
+    },
+    {
+      "title": "Fechar a sala virtual e o ciclo documental",
+      "body": "Ao encerrar a auditoria, confirme a entrega dos documentos acordados, restrinja acessos temporários e revise as cópias mantidas pela equipe. A conservação deve seguir finalidade, contrato e obrigações aplicáveis, e não uma regra genérica de guardar tudo. Preserve rastreabilidade das versões entregues e registre descarte ou devolução quando previsto. Confirme que links de trabalho não permaneceram públicos. O encerramento documental complementa o relatório e reduz riscos posteriores de uso indevido de arquivos, mensagens e credenciais compartilhadas.",
+      "caseText": "Caso fictício: Cinco auditores acessaram uma pasta temporária. O responsável retira quatro permissões após a entrega e mantém apenas a função definida para acompanhamento, com prazo de revisão. A equipe registra quais documentos compõem o arquivo final e elimina duplicatas de trabalho conforme a regra acordada.",
+      "questions": [
+        "Qual acesso ainda é necessário?",
+        "Que documento define a conservação das cópias?"
+      ],
+      "evidence": [
+        "Termo de entrega",
+        "Permissões revisadas",
+        "Registro de conservação e descarte"
+      ],
+      "tip": "Não confunda histórico necessário com acúmulo indefinido de todas as cópias de trabalho.",
+      "labels": [
+        "Entrega confirmada",
+        "Acessos revisados",
+        "Arquivo delimitado"
+      ],
+      "number": 290,
+      "module": 29,
+      "moduleTitle": "Auditoria digital, evidências e proteção de dados",
+      "subtitle": "Auditoria digital, evidências e proteção de dados",
+      "kind": "case",
+      "image": "premium/aplicacao-final-290.svg",
+      "visual": "Fluxo de análise do caso fictício. Os valores e registros são exclusivamente didáticos.",
+      "alt": "Sequência do caso: Entrega confirmada, Acessos revisados, Arquivo delimitado",
+      "reference": "Material autoral. ISO 19011:2026, ABNT NBR ISO 9001:2026, ABNT NBR ISO 14001:2026 e ABNT NBR ISO 45001:2024 + Emenda 1:2025. Critério específico: [CONFIRMAR NA NORMA COMPLETA].",
+      "learningPageId": "sgi-reading-290",
+      "wordCount": 89,
+      "contentWordCount": 157
+    }
+  ],
+  "plannedPages": 300,
+  "publishedModules": 30,
+  "totalModules": 30,
+  "modules": [
+    {
+      "id": 1,
+      "title": "Qualidade - Referência, interpretação e casos",
+      "start": 1,
+      "end": 12,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/9001",
+      "syllabus": [
+        "Interpretação: ISO 9001:2026",
+        "4 · Contexto",
+        "Aplicação: 4 · Contexto",
+        "5 · Liderança",
+        "Aplicação: 5 · Liderança",
+        "6 · Planejamento",
+        "Aplicação: 6 · Planejamento",
+        "7 · Apoio",
+        "Aplicação: 7 · Apoio",
+        "8 · Operação",
+        "Aplicação: 8 · Operação",
+        "9 · Avaliação de desempenho"
+      ],
+      "legacyModule": 1
+    },
+    {
+      "id": 2,
+      "title": "Qualidade - Aplicações e evidências",
+      "start": 13,
+      "end": 19,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/9001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de desempenho",
+        "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 9001:2015 × ISO 9001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ],
+      "legacyModule": 1
+    },
+    {
+      "id": 3,
+      "title": "Meio ambiente - Referência, interpretação e casos",
+      "start": 20,
+      "end": 31,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/14001",
+      "syllabus": [
+        "Interpretação: ISO 14001:2026",
+        "4 · Contexto",
+        "Aplicação: 4 · Contexto",
+        "5 · Liderança",
+        "Aplicação: 5 · Liderança",
+        "6 · Aspectos e obrigações",
+        "Aplicação: 6 · Aspectos e obrigações",
+        "7 · Apoio",
+        "Aplicação: 7 · Apoio",
+        "8 · Operação e emergência",
+        "Aplicação: 8 · Operação e emergência",
+        "9 · Avaliação de conformidade"
+      ],
+      "legacyModule": 2
+    },
+    {
+      "id": 4,
+      "title": "Meio ambiente - Aplicações e evidências",
+      "start": 32,
+      "end": 38,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/14001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação de conformidade",
+        "10 · Melhoria",
+        "Aplicação: 10 · Melhoria",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 14001:2015 × ISO 14001:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ],
+      "legacyModule": 2
+    },
+    {
+      "id": 5,
+      "title": "SST - ABNT NBR ISO 45001:2024 e Emenda 1:2025",
+      "start": 39,
+      "end": 50,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/45001",
+      "syllabus": [
+        "Interpretação: ABNT NBR ISO 45001:2024 + Emenda 1:2025",
+        "4 · Contexto de SST",
+        "Aplicação: 4 · Contexto de SST",
+        "5 · Consulta e participação",
+        "Aplicação: 5 · Consulta e participação",
+        "6 · Perigos e riscos",
+        "Aplicação: 6 · Perigos e riscos",
+        "7 · Competência e apoio",
+        "Aplicação: 7 · Competência e apoio",
+        "8 · Controles operacionais",
+        "Aplicação: 8 · Controles operacionais",
+        "9 · Avaliação e acompanhamento"
+      ],
+      "legacyModule": 3
+    },
+    {
+      "id": 6,
+      "title": "SST - Aplicações e evidências",
+      "start": 51,
+      "end": 57,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/45001",
+      "syllabus": [
+        "Aplicação: 9 · Avaliação e acompanhamento",
+        "10 · Incidentes e melhoria",
+        "Aplicação: 10 · Incidentes e melhoria",
+        "Caso integrado: Critério e evidência",
+        "Edição internacional e adoção brasileira de SST",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ],
+      "legacyModule": 3
+    },
+    {
+      "id": 7,
+      "title": "Auditoria - Diretrizes e planejamento",
+      "start": 58,
+      "end": 69,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/19011",
+      "syllabus": [
+        "Interpretação: ISO 19011:2026",
+        "4 · Princípios de auditoria",
+        "Aplicação: 4 · Princípios de auditoria",
+        "5 · Programa de auditoria",
+        "Aplicação: 5 · Programa de auditoria",
+        "6 · Início e preparação",
+        "Aplicação: 6 · Início e preparação",
+        "6 · Coleta de evidências",
+        "Aplicação: 6 · Coleta de evidências",
+        "6 · Constatações e conclusões",
+        "Aplicação: 6 · Constatações e conclusões",
+        "6 · Auditoria remota"
+      ],
+      "legacyModule": 4
+    },
+    {
+      "id": 8,
+      "title": "Auditoria - Aplicações das diretrizes",
+      "start": 70,
+      "end": 76,
+      "pages": 7,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "source": "https://www.iso.org/standard/19011",
+      "syllabus": [
+        "Aplicação: 6 · Auditoria remota",
+        "7 · Competência do auditor",
+        "Aplicação: 7 · Competência do auditor",
+        "Caso integrado: Critério e evidência",
+        "Comparação: ISO 19011:2018 × ISO 19011:2026",
+        "Comentário do instrutor e gabarito",
+        "Fixação e aprofundamento"
+      ],
+      "legacyModule": 4
+    },
+    {
+      "id": 9,
+      "title": "Fundamentos, estrutura harmonizada e integração",
+      "start": 77,
+      "end": 86,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m1",
+      "syllabus": [
+        "Um sistema que funciona",
+        "Aplicação: Um sistema que funciona",
+        "Processos e PDCA",
+        "Aplicação: Processos e PDCA",
+        "Contexto e partes interessadas",
+        "Aplicação: Contexto e partes interessadas",
+        "Integração sem perda de especificidade",
+        "Aplicação: Integração sem perda de especificidade",
+        "Risco, resultado e evidência",
+        "Aplicação: Risco, resultado e evidência"
+      ],
+      "activity": {
+        "title": "Manutenção integrada de uma bomba",
+        "instructions": "A partir do cenário fictício, represente o serviço do pedido à entrega e indique um registro verificável para cada disciplina.",
+        "fields": [
+          "Objetivo",
+          "entrada",
+          "atividade",
+          "saída",
+          "responsável",
+          "interface",
+          "critério",
+          "evidência"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 5
+    },
+    {
+      "id": 10,
+      "title": "Qualidade - Interpretação aplicada",
+      "start": 87,
+      "end": 98,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m2",
+      "syllabus": [
+        "Compromisso e liderança",
+        "Aplicação: Compromisso e liderança",
+        "Requisitos do cliente",
+        "Aplicação: Requisitos do cliente",
+        "Planejamento e operação",
+        "Aplicação: Planejamento e operação",
+        "Fornecedores e medição",
+        "Aplicação: Fornecedores e medição",
+        "Liberação e saída não conforme",
+        "Aplicação: Liberação e saída não conforme",
+        "Desempenho e melhoria",
+        "Aplicação: Desempenho e melhoria"
+      ],
+      "activity": {
+        "title": "OS-104: Decisão de liberação",
+        "instructions": "Compare pedido, medição, decisão e LOG-104. Identifique a divergência e peça a evidência que falta.",
+        "fields": [
+          "Pedido",
+          "critério de aceitação",
+          "resultado",
+          "autorização",
+          "rastreabilidade e limitação"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 6
+    },
+    {
+      "id": 11,
+      "title": "Meio ambiente - Interpretação aplicada",
+      "start": 99,
+      "end": 110,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m3",
+      "syllabus": [
+        "Aspectos e impactos",
+        "Aplicação: Aspectos e impactos",
+        "Significância e ciclo de vida",
+        "Aplicação: Significância e ciclo de vida",
+        "Obrigações aplicáveis",
+        "Aplicação: Obrigações aplicáveis",
+        "Controle operacional",
+        "Aplicação: Controle operacional",
+        "Emergências e mudanças",
+        "Aplicação: Emergências e mudanças",
+        "Desempenho ambiental",
+        "Aplicação: Desempenho ambiental"
+      ],
+      "activity": {
+        "title": "OBS-02: Armazenamento de óleo usado",
+        "instructions": "Descreva atividade, aspecto, impacto potencial, controle, observação e pergunta complementar.",
+        "fields": [
+          "Atividade",
+          "aspecto",
+          "impacto",
+          "condição operacional",
+          "critério",
+          "controle e evidência"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 7
+    },
+    {
+      "id": 12,
+      "title": "Saúde e segurança do trabalho - Interpretação aplicada",
+      "start": 111,
+      "end": 122,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m4",
+      "syllabus": [
+        "Pessoas e participação",
+        "Aplicação: Pessoas e participação",
+        "Perigos e riscos",
+        "Aplicação: Perigos e riscos",
+        "Hierarquia de controles",
+        "Aplicação: Hierarquia de controles",
+        "Mudanças, terceiros e aquisições",
+        "Aplicação: Mudanças, terceiros e aquisições",
+        "Incidentes e emergências",
+        "Aplicação: Incidentes e emergências",
+        "Saúde, desempenho e confidencialidade",
+        "Aplicação: Saúde, desempenho e confidencialidade"
+      ],
+      "activity": {
+        "title": "EB-17: Verificação antes da tarefa",
+        "instructions": "Escreva cinco perguntas abertas e indique uma condição para interromper a auditoria com segurança.",
+        "fields": [
+          "Fonte de perigo",
+          "exposição",
+          "controle",
+          "responsável",
+          "verificação e autorização"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 8
+    },
+    {
+      "id": 13,
+      "title": "Técnicas de auditoria - Planejamento",
+      "start": 123,
+      "end": 132,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m5",
+      "syllabus": [
+        "Programa versus plano",
+        "Aplicação: Programa versus plano",
+        "Escopo e critérios",
+        "Aplicação: Escopo e critérios",
+        "Equipe e imparcialidade",
+        "Aplicação: Equipe e imparcialidade",
+        "Amostragem e riscos da auditoria",
+        "Aplicação: Amostragem e riscos da auditoria",
+        "Remota e híbrida",
+        "Aplicação: Remota e híbrida"
+      ],
+      "activity": {
+        "title": "Um dia de auditoria na oficina",
+        "instructions": "Monte agenda com horário, processo, critério, amostra, interlocutor e riscos da auditoria.",
+        "fields": [
+          "Objetivo",
+          "escopo",
+          "critério",
+          "amostra",
+          "agenda",
+          "equipe",
+          "método e limitações"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 9
+    },
+    {
+      "id": 14,
+      "title": "Técnicas de auditoria - Execução",
+      "start": 133,
+      "end": 142,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m5",
+      "syllabus": [
+        "Abertura",
+        "Aplicação: Abertura",
+        "Entrevista útil",
+        "Aplicação: Entrevista útil",
+        "Trilhas e triangulação",
+        "Aplicação: Trilhas e triangulação",
+        "Constatação bem escrita",
+        "Aplicação: Constatação bem escrita",
+        "Conformidade e oportunidades",
+        "Aplicação: Conformidade e oportunidades"
+      ],
+      "activity": {
+        "title": "Um dia de auditoria na oficina",
+        "instructions": "Monte agenda com horário, processo, critério, amostra, interlocutor e riscos da auditoria.",
+        "fields": [
+          "Objetivo",
+          "escopo",
+          "critério",
+          "amostra",
+          "agenda",
+          "equipe",
+          "método e limitações"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 9
+    },
+    {
+      "id": 15,
+      "title": "Constatações, causas e relatório",
+      "start": 143,
+      "end": 152,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m6",
+      "syllabus": [
+        "Encerramento e relatório",
+        "Aplicação: Encerramento e relatório",
+        "Correção e ação corretiva",
+        "Aplicação: Correção e ação corretiva",
+        "Análise de causas",
+        "Aplicação: Análise de causas",
+        "Plano de ação",
+        "Aplicação: Plano de ação",
+        "Eficácia",
+        "Aplicação: Eficácia"
+      ],
+      "activity": {
+        "title": "Da constatação à eficácia",
+        "instructions": "Redija uma constatação e separe correção, hipótese de causa, evidência necessária, ação e verificação de eficácia.",
+        "fields": [
+          "Critério",
+          "fato",
+          "lacuna",
+          "extensão",
+          "correção",
+          "causa demonstrada",
+          "ação",
+          "prazo e eficácia"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 10
+    },
+    {
+      "id": 16,
+      "title": "Laboratório integrado e avaliação formativa",
+      "start": 153,
+      "end": 160,
+      "pages": 8,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "originModuleId": "m7",
+      "syllabus": [
+        "Preparação do laboratório",
+        "Aplicação: Preparação do laboratório",
+        "Execução simulada",
+        "Aplicação: Execução simulada",
+        "Entregas e defesa",
+        "Aplicação: Entregas e defesa",
+        "Revisão do exercício",
+        "Aplicação: Revisão do exercício"
+      ],
+      "activity": {
+        "title": "Atlântica Serviços Integrados",
+        "instructions": "Entregue plano, cinco perguntas, três registros de evidência, duas constatações, uma dúvida fundamentada e relatório limitado ao escopo.",
+        "fields": [
+          "Plano",
+          "amostra",
+          "entrevistas",
+          "evidências",
+          "constatações",
+          "limites",
+          "relatório e acompanhamento"
+        ],
+        "minimumCharacters": 160
+      },
+      "legacyModule": 11
+    },
+    {
+      "id": 17,
+      "title": "Contexto e referências do SGI",
+      "start": 161,
+      "end": 168,
+      "pages": 8,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Auditor Interno de SGI",
+        "O que significa integrar?",
+        "Estrutura comum, aplicação específica",
+        "Qual documento pode sustentar a conclusão?",
+        "Requisito de gestão e diretriz de auditoria",
+        "Auditoria combinada e integrada",
+        "Quem audita e para qual finalidade?",
+        "Antes de concluir, investigue"
+      ],
+      "legacyModule": 12
+    },
+    {
+      "id": 18,
+      "title": "Integração - Contexto, liderança e planejamento",
+      "start": 169,
+      "end": 178,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Contexto",
+        "Partes interessadas",
+        "Escopo do SGI",
+        "Processos e interfaces",
+        "Comprometimento da liderança",
+        "Políticas do sistema",
+        "Papéis e autoridades",
+        "Consulta e participação",
+        "Riscos e oportunidades",
+        "Aspectos e impactos ambientais"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 19,
+      "title": "Integração - Apoio, competência e informação",
+      "start": 179,
+      "end": 188,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Obrigações de conformidade",
+        "Perigos e riscos de SST",
+        "Planejamento das ações",
+        "Objetivos e indicadores",
+        "Planejamento de mudanças",
+        "Recursos necessários",
+        "Competência",
+        "Conscientização",
+        "Comunicação",
+        "Informação documentada"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 20,
+      "title": "Integração - Operação e controles",
+      "start": 189,
+      "end": 198,
+      "pages": 10,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Planejamento operacional",
+        "Requisitos de produtos e serviços",
+        "Projeto e desenvolvimento",
+        "Provedores externos",
+        "Produção e prestação do serviço",
+        "Liberação e saídas não conformes",
+        "Ciclo de vida e controle ambiental",
+        "Preparação para emergências",
+        "Hierarquia e controle de perigos",
+        "Contratadas e temas da revisão"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 21,
+      "title": "Integração - Avaliação de desempenho e melhoria",
+      "start": 199,
+      "end": 206,
+      "pages": 8,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Monitoramento e medição",
+        "Satisfação do cliente",
+        "Avaliação de conformidade ambiental",
+        "Auditoria interna",
+        "Análise crítica pela direção",
+        "Não conformidade e ação corretiva",
+        "Incidentes e investigação",
+        "Melhoria contínua"
+      ],
+      "legacyModule": 13
+    },
+    {
+      "id": 22,
+      "title": "Comparação de edições - Método e limites",
+      "start": 207,
+      "end": 215,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "ISO 9001 — Termos e referências",
+        "ISO 9001 — Cultura e ética",
+        "ISO 9001 — Riscos e mudanças",
+        "Análise crítica — ISO 9001",
+        "ISO 14001 — Riscos e planejamento",
+        "ISO 14001 — Avaliação de atendimento",
+        "ISO 14001 — Estrutura da melhoria",
+        "Análise crítica — ISO 14001",
+        "ISO/DIS 45001 — Saúde e retorno"
+      ],
+      "legacyModule": 14
+    },
+    {
+      "id": 23,
+      "title": "Comparação de edições - Aplicações e cautelas",
+      "start": 216,
+      "end": 224,
+      "pages": 9,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "ISO/DIS 45001 — Mudanças e fornecimentos",
+        "ISO/DIS 45001 — Incidentes e melhoria",
+        "Análise crítica — ISO/DIS 45001",
+        "ISO 19011 — Princípios e programa",
+        "ISO 19011 — Condução e competência",
+        "ISO 19011 — Auditoria remota e anexos",
+        "Análise crítica — ISO 19011",
+        "O que pode ser feito agora",
+        "O que precisa aguardar confirmação"
+      ],
+      "legacyModule": 14
+    },
+    {
+      "id": 24,
+      "title": "Auditoria na prática - Preparação e coleta",
+      "start": 225,
+      "end": 235,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Princípios que sustentam a auditoria",
+        "Ética e confidencialidade na condução",
+        "Objetivos do programa",
+        "Riscos e oportunidades do programa",
+        "Recursos e extensão do programa",
+        "Competência do auditor",
+        "Avaliação e independência",
+        "Iniciar a auditoria",
+        "Preparar a auditoria",
+        "Montar o plano integrado",
+        "Lista de verificação combinada"
+      ],
+      "legacyModule": 15
+    },
+    {
+      "id": 25,
+      "title": "Auditoria na prática - Julgamento e comunicação",
+      "start": 236,
+      "end": 246,
+      "pages": 11,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Reunião de abertura",
+        "Entrevistas com gestores e trabalhadores",
+        "Coleta e verificação de evidências",
+        "Amostragem e limites",
+        "Redigir constatações",
+        "Concluir e encerrar",
+        "Relatório e acompanhamento",
+        "Quando a auditoria remota é viável?",
+        "Verificar evidências digitais",
+        "Conduzir entrevistas a distância",
+        "Decidir sobre limitações remotas"
+      ],
+      "legacyModule": 15
+    },
+    {
+      "id": 26,
+      "title": "Estudos de caso integrados",
+      "start": 247,
+      "end": 258,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Caso 1 — Riscos e oportunidades no SGI",
+        "Caso 1 — Registros e entrevista",
+        "Caso 1 — Gabarito comentado",
+        "Caso 2 — Mudança no processo",
+        "Caso 2 — Registros e entrevista",
+        "Caso 2 — Gabarito comentado",
+        "Caso 3 — Conformidade ambiental em auditoria remota",
+        "Caso 3 — Registros e entrevista",
+        "Caso 3 — Gabarito comentado",
+        "Caso 4 — Contratada e participação",
+        "Caso 4 — Registros e entrevista",
+        "Caso 4 — Gabarito comentado"
+      ],
+      "legacyModule": 16
+    },
+    {
+      "id": 27,
+      "title": "Fixação e consulta técnica",
+      "start": 259,
+      "end": 270,
+      "pages": 12,
+      "status": "Conteúdo autoral; conferência normativa por subseção permanece necessária",
+      "syllabus": [
+        "Fixação — Questões 1 e 2",
+        "Fixação — Questões 3 e 4",
+        "Fixação — Questões 5 e 6",
+        "Fixação — Questões 7 e 8",
+        "Fixação — Questões 9 e 10",
+        "Fixação — Questões 11 e 12",
+        "Gabarito — Questões 1 a 4",
+        "Gabarito — Questões 5 a 8",
+        "Gabarito — Questões 9 a 12",
+        "Checklist — Antes e durante",
+        "Checklist — Ao concluir",
+        "Glossário essencial"
+      ],
+      "legacyModule": 17
+    },
+    {
+      "id": 28,
+      "title": "Laboratório integrado - Da contratação ao acompanhamento",
+      "start": 271,
+      "end": 280,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Contrato, fronteiras e objetivo da auditoria",
+        "Converter riscos em prioridades de auditoria",
+        "Matriz de critérios por trilha integrada",
+        "Amostragem orientada por mudanças e turnos",
+        "Rastrear uma entrega de ponta a ponta",
+        "Entrevistar sem induzir a resposta",
+        "Confrontar informação contraditória",
+        "Redigir uma constatação verificável",
+        "Reunião de encerramento e divergências",
+        "Acompanhar ação e verificar eficácia"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 29,
+      "title": "Auditoria digital, evidências e proteção de dados",
+      "start": 281,
+      "end": 290,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Viabilidade da auditoria remota",
+        "Minimização dos dados na auditoria",
+        "Compartilhar evidências com acesso controlado",
+        "Distinguir original, cópia e versão vigente",
+        "Rastreabilidade e integridade de arquivos",
+        "Gravação, fotografia e consentimento contextual",
+        "Interromper com segurança diante de exposição",
+        "Usar IA como apoio sem substituir evidência",
+        "Relatar limites do método digital",
+        "Fechar a sala virtual e o ciclo documental"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    },
+    {
+      "id": 30,
+      "title": "Dossiê final, avaliação e desenvolvimento do auditor",
+      "start": 291,
+      "end": 300,
+      "pages": 10,
+      "status": "Laboratório autoral e avaliação formativa, sem nota oficial automática",
+      "syllabus": [
+        "Dossiê integrado da campanha fictícia",
+        "Planejar a resposta ao dossiê",
+        "Julgar conformidade sem extrapolar",
+        "Construir a análise de causas",
+        "Priorizar ações coerentes com o problema",
+        "Relatório executivo e rastreabilidade técnica",
+        "Rubrica de avaliação da prática",
+        "Devolutiva, revisão e nova tentativa",
+        "Consolidar uma conclusão de auditoria integrada",
+        "Plano de desenvolvimento do auditor"
+      ],
+      "source": "https://www.iso.org/standard/19011"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Integrar um sistema significa eliminar particularidades?",
+      "options": [
+        "Sim, um único critério substitui todos.",
+        "Não, processos podem ser comuns e critérios específicos continuam aplicáveis.",
+        "Sim, se a direção aprovar."
+      ],
+      "answer": 1,
+      "why": "A integração compartilha rotinas e preserva particularidades pertinentes."
+    },
+    {
+      "q": "O tipo de auditoria depende principalmente de quê?",
+      "options": [
+        "Da relação entre as partes e da finalidade.",
+        "Do tamanho da empresa.",
+        "Da duração da entrevista."
+      ],
+      "answer": 0,
+      "why": "Primeira, segunda e terceira parte distinguem relações e finalidades."
+    },
+    {
+      "q": "Qual abordagem distingue expectativa de obrigação?",
+      "options": [
+        "Tratar todas como obrigatórias.",
+        "Ignorar expectativas externas.",
+        "Verificar pertinência, aplicabilidade e compromissos aceitos."
+      ],
+      "answer": 2,
+      "why": "Uma expectativa pode se tornar requisito aplicável, mas isso precisa ser examinado."
+    },
+    {
+      "q": "Uma lista de presença prova competência?",
+      "options": [
+        "Sempre.",
+        "Não, isoladamente.",
+        "Apenas quando digital."
+      ],
+      "answer": 1,
+      "why": "Participação e capacidade demonstrada são evidências diferentes."
+    },
+    {
+      "q": "Uma licença válida comprova atendimento a todas as condições?",
+      "options": [
+        "Sim.",
+        "Somente se impressa.",
+        "Não; as condições aplicáveis precisam ser avaliadas."
+      ],
+      "answer": 2,
+      "why": "Licenciamento e avaliação do atendimento não são equivalentes."
+    },
+    {
+      "q": "Qual trilha apoia a análise de mudança?",
+      "options": [
+        "Efeitos, responsabilidades e controles pertinentes.",
+        "Somente custo da compra.",
+        "Apenas a data da alteração."
+      ],
+      "answer": 0,
+      "why": "A análise deve considerar os efeitos sobre resultados e controles aplicáveis."
+    },
+    {
+      "q": "O que sustenta uma constatação?",
+      "options": [
+        "Opinião e experiência pessoal.",
+        "Critério, evidência e conclusão coerente.",
+        "Número de pessoas entrevistadas."
+      ],
+      "answer": 1,
+      "why": "A conclusão precisa decorrer da comparação entre fatos verificados e critério aplicável."
+    },
+    {
+      "q": "Uma entrevista sem confirmação permite o quê?",
+      "options": [
+        "Concluir automaticamente conformidade.",
+        "Encerrar a auditoria.",
+        "Iniciar uma trilha e buscar outras evidências pertinentes."
+      ],
+      "answer": 2,
+      "why": "Relatos devem ser avaliados em contexto e conforme sua verificabilidade."
+    },
+    {
+      "q": "Qual cuidado é essencial na amostragem?",
+      "options": [
+        "Reconhecer seus limites.",
+        "Garantir ausência absoluta de falhas.",
+        "Examinar somente o registro mais recente."
+      ],
+      "answer": 0,
+      "why": "Amostragem não elimina a incerteza e precisa ser coerente com o objetivo."
+    },
+    {
+      "q": "Como tratar uma limitação remota?",
+      "options": [
+        "Ignorá-la.",
+        "Registrar seu efeito e avaliar complementação.",
+        "Transformá-la sempre em não conformidade."
+      ],
+      "answer": 1,
+      "why": "Falta de acesso pode limitar a conclusão e exigir outro método."
+    },
+    {
+      "q": "A orientação do DIS é automaticamente critério vigente?",
+      "options": [
+        "Sim.",
+        "Sim, se estiver no sumário.",
+        "Não; proposta e requisito aplicável devem ser separados."
+      ],
+      "answer": 2,
+      "why": "ISO/DIS 45001:2026 [RASCUNHO DIS – pode mudar]. A proposta não substitui automaticamente a base aplicável."
+    },
+    {
+      "q": "Concluir uma ação demonstra eficácia?",
+      "options": [
+        "Não, é preciso verificar o resultado pertinente.",
+        "Sempre.",
+        "Somente com assinatura da direção."
+      ],
+      "answer": 0,
+      "why": "Implementação e efeito da ação são etapas diferentes de verificação."
+    }
+  ],
+  "status": "300 páginas autorais e 30 módulos. Conferência normativa integral e liberação acadêmica pendentes.",
+  "releaseApproved": false,
+  "version": "sgi-authorial-300-v5",
+  "preservedOriginalLessons": 42,
+  "editorialComplete": true,
+  "hoursProposed": 40,
+  "productionNotice": "Leitura editorial completa; não equivale a validação da edição acadêmica ou emissão automática."
+}

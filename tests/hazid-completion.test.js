@@ -37,3 +37,5 @@ test('one free thematic certificate per CPF is immediate only after full approva
  assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM academy_free_certificates').first()).n,1);
  assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM academy_thematic_payment_intents').first()).n,0);
 });
+
+test('a refunded thematic payment cannot revoke an independently earned free certificate',async()=>{const env=await fixture();env.ACADEMY_FREE_CERTIFICATE_ENABLED='true';await academic(env);flags(env);const cert=await thematicCertificate(env,user,{});const intent=await order(env);await acceptPayment(env,payment(),intent,true);await acceptPayment(env,{...payment(),status:'refunded',transaction_amount_refunded:30,date_last_updated:new Date().toISOString()},intent,true);assert.equal((await env.DB.prepare('SELECT revoked_at FROM academy_certificates WHERE id=?').bind(cert.id).first()).revoked_at,null);assert.equal((await thematicEligibility(env,user)).certificateEligible,true);});
