@@ -1,0 +1,1578 @@
+{
+  "scope": "Production sources and initial authorial lessons, not complete courses",
+  "courses": [
+    {
+      "id": "QSMS-049",
+      "title": "Gestão de Mudanças (Management of Change) - MOC",
+      "goal": "Identificar mudanças, avaliar impactos e interfaces, definir autorizações, preparar implantação e verificar o resultado sem tratar emergência como dispensa de controle.",
+      "difference": "Trata o ciclo de decisão e implementação de mudanças. Não repete o curso de Matriz de Riscos nem autoriza mudanças reais de processo.",
+      "cases": [
+        "Troca fictícia de vedação em uma bomba de FPSO: A peça possui dimensões iguais, mas o material difere. Comparar compatibilidade, condições de uso, documentação e competências antes de classificar como reposição equivalente.",
+        "Instalação temporária fictícia em embarcação de apoio: A alteração tem prazo de 14 dias e afeta acesso e inspeção. Identificar responsável, critérios, vencimento e condição segura de retorno, sem inventar autorização operacional.",
+        "Alteração fictícia da equipe e do turno de manutenção: Avaliar transferência de conhecimento, supervisão, carga de trabalho e comunicação com contratadas. Tratar mudanças organizacionais mesmo quando não há equipamento novo."
+      ],
+      "lesson": "Uma mudança não se define apenas pela existência de equipamento novo. Alterações de material, software, equipe, organização, condição operacional ou procedimento podem afetar resultados e interfaces. O primeiro trabalho é descrever a condição atual e a condição proposta de maneira comparável. Sem essa referência, a equipe pode avaliar somente o item visível e deixar efeitos importantes sem investigação.\n\nUma reposição aparentemente igual exige critérios para demonstrar equivalência. Dimensões, função e aparência não esclarecem, sozinhas, compatibilidade de material ou limites de operação. A decisão deve usar documentação pertinente e competência técnica. Se faltarem informações essenciais, registrar a pendência é mais adequado do que preencher a lacuna com uma suposição.\n\nNo caso da vedação, o aluno deve identificar o que mudou, quais fontes podem esclarecer a compatibilidade e quais interfaces precisam participar. A atividade termina com uma recomendação de investigação, não com uma ordem para instalar o componente. A autorização de uma mudança real pertence aos responsáveis da organização e aos critérios aplicáveis.\n\nO fluxo didático segue proposta, enquadramento, análise, decisão, preparação, implantação e acompanhamento. Cada etapa tem entrada, responsável e resultado verificável. Mudanças temporárias exigem também controle de prazo e retorno. Uma urgência pode exigir processo específico, mas não demonstra que a análise de efeitos deixou de ser necessária.",
+      "activity": "Preencher condição atual, proposta, diferença técnica, interfaces, dados faltantes e decisão que ainda não pode ser tomada. Usar a troca de vedação como cenário fictício.",
+      "questions": [
+        "Por que aparência e dimensões iguais não demonstram reposição equivalente?",
+        "Quais duas informações faltantes impediriam uma recomendação técnica no caso da vedação?",
+        "Como distinguir mudança temporária de prazo indefinido sem controle?",
+        "Qual interface precisa participar quando a mudança altera inspeção e acesso?",
+        "Por que o preenchimento do formulário não autoriza a implantação?"
+      ],
+      "visuals": [
+        "Fluxograma com decisões de enquadramento e pendências",
+        "Histograma de prazos fictícios de mudanças, com classes e unidade em dias",
+        "Linha temporal de mudança temporária e retorno"
+      ],
+      "photo": "Equipe offshore com macacão e EPIs adequados verificando identificação e especificação de componente em área de manutenção. Não mostrar intervenção em equipamento energizado.",
+      "sources": [
+        [
+          "OSHA",
+          "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119",
+          "Referência norte-americana, especialmente gestão de mudanças; não é obrigação brasileira automática."
+        ]
+      ],
+      "modules": [
+        {
+          "number": 1,
+          "title": "Conceito e limites da mudança",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 2,
+          "title": "Mudança versus reposição equivalente",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 3,
+          "title": "Contexto e critérios de enquadramento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 4,
+          "title": "Papéis e autoridade de decisão",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 5,
+          "title": "Identificação e registro da proposta",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 6,
+          "title": "Descrição da condição atual",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 7,
+          "title": "Base técnica e justificativa",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 8,
+          "title": "Escopo e interfaces afetadas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 9,
+          "title": "Mudanças temporárias e definitivas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 10,
+          "title": "Mudanças emergenciais",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 11,
+          "title": "Documentos e dados de entrada",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 12,
+          "title": "Perigos, aspectos e requisitos de qualidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 13,
+          "title": "Análise de riscos e incertezas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 14,
+          "title": "Barreiras e consequências",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 15,
+          "title": "Fatores humanos e organizacionais",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 16,
+          "title": "Contratadas e cadeia de suprimentos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 17,
+          "title": "Critérios de aprovação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 18,
+          "title": "Condições impeditivas e pendências",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 19,
+          "title": "Plano de implantação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 20,
+          "title": "Comunicação e capacitação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 21,
+          "title": "Atualização documental",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 22,
+          "title": "Revisão de prontidão",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 23,
+          "title": "Liberação controlada e limites",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 24,
+          "title": "Acompanhamento da operação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 25,
+          "title": "Prazo e controle de mudanças temporárias",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 26,
+          "title": "Retorno à condição anterior",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 27,
+          "title": "Verificação de eficácia",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 28,
+          "title": "Auditoria do processo de mudanças",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 29,
+          "title": "Lições e indicadores do processo",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 30,
+          "title": "Dossiê integrado de mudança offshore",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        }
+      ],
+      "status": "editorial_in_production",
+      "targetUsefulPages": 300,
+      "completeCourse": false,
+      "pdfProduced": false,
+      "officialAssessmentEnabled": false,
+      "certificateEnabled": false,
+      "purchaseEnabled": false,
+      "proposedHours": 8,
+      "hoursValidated": false
+    },
+    {
+      "id": "QSMS-050",
+      "title": "Gestão de Riscos e Oportunidades no Sistema de Gestão Integrado (SGI)",
+      "goal": "Estabelecer contexto e critérios, identificar incertezas, avaliar respostas e acompanhar riscos e oportunidades de forma integrada e proporcional.",
+      "difference": "Aborda governança e processo de gestão, incluindo oportunidades. Não é repetição da ferramenta Matriz de Riscos ou de APR/APP.",
+      "cases": [
+        "Campanha fictícia de manutenção de guindastes: Um prazo menor oferece ganho de disponibilidade, mas altera janela, equipe e interfaces. Separar benefício esperado, incerteza, consequências e condições necessárias.",
+        "Nova rota logística fictícia para abastecimento de unidade marítima: Comparar confiabilidade de entrega, exposição ambiental, capacidade e critérios contratuais, preservando unidades e limites das estimativas.",
+        "Digitalização fictícia de inspeções: Examinar oportunidade de rastreabilidade e riscos de acesso, conectividade e perda de informação. Não considerar a existência do aplicativo como prova de redução do risco."
+      ],
+      "lesson": "Uma análise de riscos começa pelos resultados que a organização pretende alcançar. Sem objetivo e escopo, listas extensas podem reunir situações incomparáveis e produzir uma prioridade que parece precisa, mas não orienta a decisão. Diferencie a condição existente, o evento possível e suas consequências. Registre a origem das informações e o que permanece incerto.\n\nOportunidade também exige investigação. Antecipar uma campanha pode aumentar disponibilidade, mas o benefício depende de capacidade, recursos e condições que precisam ser demonstrados. O mesmo contexto pode trazer efeitos diferentes para qualidade, ambiente e SST. Integrar a análise não significa converter todos os efeitos em um número único sem critérios.\n\nNo cenário do guindaste, a pergunta inicial é qual resultado a antecipação pretende melhorar e que alterações seriam necessárias. Depois, a equipe examina consequências, exposição, controles e alternativas. Se os dados não permitirem estimar uma probabilidade de forma defensável, explicitar a limitação é parte da análise.\n\nUma matriz organiza julgamentos segundo critérios definidos. A pontuação não cria evidência, não comprova aceitabilidade e não substitui a autoridade de decisão. O registro útil mostra hipótese, fonte, controles, responsável e condição de revisão. Uma decisão acompanhada por gatilhos verificáveis é mais informativa do que uma classificação isolada.",
+      "activity": "Montar um registro com objetivo, condição, evento, consequências por disciplina, controles existentes, oportunidade, dados faltantes e gatilho de revisão.",
+      "questions": [
+        "Qual objetivo deve preceder a lista de riscos do caso?",
+        "Como diferenciar condição, evento e consequência?",
+        "Por que uma oportunidade não pode ser aceita apenas pelo benefício anunciado?",
+        "Que limite deve acompanhar uma probabilidade sem base de dados suficiente?",
+        "Qual evidência permitiria revisar a decisão após a implantação?"
+      ],
+      "visuals": [
+        "Mapa de objetivos, incertezas e respostas",
+        "Histograma de atrasos fictícios por viagem, sem inferir causalidade",
+        "Fluxograma de decisão e revisão por gatilho"
+      ],
+      "photo": "Planejamento de campanha em base offshore, com profissionais examinando mapa operacional sem dados confidenciais visíveis.",
+      "sources": [
+        [
+          "ISO",
+          "https://www.iso.org/standard/31000",
+          "Página pública de ISO 31000:2018; não foi consultado o texto integral licenciado."
+        ]
+      ],
+      "modules": [
+        {
+          "number": 1,
+          "title": "Risco, incerteza e objetivos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 2,
+          "title": "Oportunidades e resultados pretendidos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 3,
+          "title": "Contexto interno e externo",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 4,
+          "title": "Partes interessadas e necessidades",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 5,
+          "title": "Escopo e limites da análise",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 6,
+          "title": "Governança e responsabilidades",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 7,
+          "title": "Critérios de avaliação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 8,
+          "title": "Fontes de informação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 9,
+          "title": "Identificação estruturada",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 10,
+          "title": "Eventos e condições",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 11,
+          "title": "Consequências por disciplina",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 12,
+          "title": "Probabilidade e exposição",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 13,
+          "title": "Qualidade e limites dos dados",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 14,
+          "title": "Cenários e incerteza",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 15,
+          "title": "Avaliação qualitativa",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 16,
+          "title": "Avaliação quantitativa e limites",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 17,
+          "title": "Priorização e decisão",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 18,
+          "title": "Identificação de oportunidades",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 19,
+          "title": "Alternativas de tratamento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 20,
+          "title": "Seleção de controles",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 21,
+          "title": "Recursos e responsáveis",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 22,
+          "title": "Risco residual e aceitação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 23,
+          "title": "Plano de implementação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 24,
+          "title": "Comunicação e consulta",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 25,
+          "title": "Monitoramento de controles",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 26,
+          "title": "Indicadores e gatilhos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 27,
+          "title": "Mudanças e revisão da análise",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 28,
+          "title": "Auditoria e rastreabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 29,
+          "title": "Aprendizado e melhoria",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 30,
+          "title": "Caso integrado de decisão no SGI",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        }
+      ],
+      "status": "editorial_in_production",
+      "targetUsefulPages": 300,
+      "completeCourse": false,
+      "pdfProduced": false,
+      "officialAssessmentEnabled": false,
+      "certificateEnabled": false,
+      "purchaseEnabled": false,
+      "proposedHours": 8,
+      "hoursValidated": false
+    },
+    {
+      "id": "QSMS-051",
+      "title": "Auditoria de Fornecedores e Gestão de Contratadas no Sistema de Gestão Integrado (SGI)",
+      "goal": "Planejar qualificação, auditoria, mobilização e acompanhamento de fornecedores e contratadas segundo criticidade, requisitos e evidências.",
+      "difference": "Foco na relação contratante-fornecedor e em suas interfaces. Não substitui a formação geral de Auditor Interno nem confere certificação externa.",
+      "cases": [
+        "Fornecedor fictício de mangueiras: Certificado genérico não identifica o lote entregue. Rastrear especificação, ensaio, lote e critério de aceitação sem rejeitar ou liberar apenas pela aparência do documento.",
+        "Contratada fictícia de limpeza em FPSO: O contrato define prazo e preço, mas a coordenação das interfaces não está demonstrada. Investigar responsabilidades, orientações e condições conhecidas pelos trabalhadores.",
+        "Auditoria remota fictícia de oficina: A câmera não permite observar uma etapa crítica. Registrar a limitação e definir complemento em vez de concluir por cobertura integral."
+      ],
+      "lesson": "Qualificar um fornecedor é estabelecer confiança compatível com a influência do fornecimento no resultado. A existência de um certificado pode ser uma fonte de informação, mas não esclarece automaticamente capacidade, escopo ou conformidade do item entregue. Defina o que precisa ser demonstrado e qual decisão cada evidência sustentará.\n\nA auditoria deve ter objetivo, critério, escopo, método e limites. Um checklist sem relação com o fornecimento pode consumir tempo sem examinar a interface crítica. A intensidade dos controles depende de fatores como criticidade, histórico, mudanças e capacidade de verificação, e não apenas do valor comercial.\n\nNo caso da mangueira, o aluno deve seguir a trilha entre requisito de compra, identificação do produto, lote, evidência de ensaio e liberação. Um documento genérico pode demandar esclarecimento, mas a decisão precisa considerar o critério realmente aplicável. Não se deve inventar obrigatoriedade de um modelo específico de documento.\n\nNa gestão de contratadas, o contrato comercial não demonstra, sozinho, coordenação operacional. Investigue como responsabilidades e controles são comunicados nas interfaces. Terceirizar a execução não elimina automaticamente os compromissos assumidos pela contratante. A conclusão deve ser proporcional às fontes examinadas e às condições do escopo.",
+      "activity": "Construir uma trilha de qualificação e aceitação para o lote fictício, indicando requisito, fonte, evidência disponível, informação faltante e decisão autorizada.",
+      "questions": [
+        "Por que um certificado genérico não comprova o lote entregue?",
+        "Qual é a relação entre criticidade e intensidade do controle?",
+        "Que interface precisa ser esclarecida antes de mobilizar a contratada?",
+        "Como registrar uma observação que a câmera não permitiu realizar?",
+        "Qual evidência distingue documento recebido e requisito atendido?"
+      ],
+      "visuals": [
+        "Fluxograma de qualificação, aceitação e reavaliação",
+        "Histograma fictício de prazos de entrega por fornecedor, com populações comparáveis",
+        "Matriz de interfaces entre contratante e contratadas"
+      ],
+      "photo": "Inspeção de recebimento em base offshore, profissionais verificando identificação de materiais, com EPIs e sem marcas ou documentos de clientes.",
+      "sources": [
+        [
+          "ASQ",
+          "https://asq.org/quality-resources/supplier-quality",
+          "Visão metodológica pública; não equivale a leitura de norma ou acreditação."
+        ]
+      ],
+      "modules": [
+        {
+          "number": 1,
+          "title": "Cadeia de fornecimento e interfaces",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 2,
+          "title": "Fornecedor, contratada e subcontratada",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 3,
+          "title": "Escopo de fornecimento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 4,
+          "title": "Criticidade e influência no resultado",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 5,
+          "title": "Critérios de seleção",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 6,
+          "title": "Qualificação documental",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 7,
+          "title": "Competência e capacidade técnica",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 8,
+          "title": "Requisitos contratuais",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 9,
+          "title": "Comunicação de especificações",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 10,
+          "title": "Planejamento da auditoria",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 11,
+          "title": "Objetivos e critérios de auditoria",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 12,
+          "title": "Equipe e independência",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 13,
+          "title": "Amostragem e rastreabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 14,
+          "title": "Entrevistas e observação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 15,
+          "title": "Verificação remota e limitações",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 16,
+          "title": "Inspeção e aceitação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 17,
+          "title": "Mobilização de contratadas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 18,
+          "title": "Integração e coordenação operacional",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 19,
+          "title": "Gestão de subcontratação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 20,
+          "title": "Controle de mudanças no fornecimento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 21,
+          "title": "Desempenho e reclamações",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 22,
+          "title": "Não conformidades e disposição",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 23,
+          "title": "Análise de causas nas interfaces",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 24,
+          "title": "Ações corretivas e eficácia",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 25,
+          "title": "Reavaliação e desenvolvimento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 26,
+          "title": "Suspensão e decisão de continuidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 27,
+          "title": "Indicadores de fornecimento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 28,
+          "title": "Ética e confidencialidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 29,
+          "title": "Encerramento e desmobilização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 30,
+          "title": "Dossiê de auditoria e acompanhamento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        }
+      ],
+      "status": "editorial_in_production",
+      "targetUsefulPages": 300,
+      "completeCourse": false,
+      "pdfProduced": false,
+      "officialAssessmentEnabled": false,
+      "certificateEnabled": false,
+      "purchaseEnabled": false,
+      "proposedHours": 8,
+      "hoursValidated": false
+    },
+    {
+      "id": "QSMS-052",
+      "title": "Custos da Qualidade e da Não Qualidade (Cost of Quality e Cost of Poor Quality) - COQ / COPQ",
+      "goal": "Classificar custos com critérios explícitos, conferir cálculos, evitar dupla contagem e apoiar decisões de melhoria com limites e rastreabilidade.",
+      "difference": "Foco na classificação e no uso gerencial de custos ligados à qualidade. Não repete ferramentas de priorização nem representa orientação contábil ou tributária.",
+      "cases": [
+        "Campanha fictícia em oficina offshore: Prevenção R$ 2.000, avaliação R$ 1.500, falhas internas R$ 3.000 e externas R$ 4.500. Pelas categorias adotadas, COQ R$ 11.000 e COPQ R$ 7.500. Não apresentar os valores como registros reais.",
+        "Retrabalho fictício de tubulação: Uma nota de serviço inclui material e horas que também aparecem em outra planilha. Rastrear a origem e reconciliar os registros antes de somar.",
+        "Projeto fictício de inspeção: Comparar custo de prevenção, hipótese de redução de falhas e resultado observado. Não apresentar economia prevista como dinheiro efetivamente recebido."
+      ],
+      "lesson": "Medir custos da qualidade exige definir escopo e regras de classificação antes de somar valores. No modelo didático adotado, prevenção, avaliação, falhas internas e falhas externas formam o custo da qualidade. As duas categorias de falha compõem o custo da não qualidade. A convenção precisa estar explícita para evitar comparações com relatórios que utilizem outra abrangência.\n\nO caso da oficina contém valores fictícios e já classificados. A soma de R$ 2.000, R$ 1.500, R$ 3.000 e R$ 4.500 é R$ 11.000. As falhas somam R$ 7.500. Esse cálculo não demonstra que todo o custo foi identificado, nem prova que aumentar prevenção reduzirá falhas na mesma proporção. A classificação e a hipótese de benefício exigem evidências próprias.\n\nUma fonte de erro frequente é somar o lançamento consolidado com seus componentes. Outra é atribuir toda uma parada à qualidade quando existem causas compartilhadas ou informações insuficientes. Preserve a fonte, a regra de alocação e a incerteza, diferenciando custo observado e estimado.\n\nA comparação entre períodos deve manter moeda, alcance, critério e exposição coerentes. Um valor absoluto menor pode decorrer de menor volume de atividade. Use indicadores com denominador definido e explique os limites. Este curso trata de análise gerencial didática, não substitui critérios contábeis da organização ou orientação profissional específica.",
+      "activity": "Reconciliar o quadro de custos fictícios, calcular COQ e COPQ, identificar um risco de dupla contagem e registrar uma informação necessária antes da comparação mensal.",
+      "questions": [
+        "Quais categorias entram no COQ deste exercício?",
+        "Quanto somam as falhas internas e externas do caso?",
+        "Por que não somar uma nota consolidada e seus componentes novamente?",
+        "Que condição deve ser mantida para comparar períodos?",
+        "Como distinguir economia prevista e resultado observado?"
+      ],
+      "visuals": [
+        "Gráfico de composição de custos com valores fictícios",
+        "Histograma de custos de retrabalho por ordem, com unidade monetária",
+        "Fluxograma de coleta, classificação e reconciliação"
+      ],
+      "photo": "Inspeção de qualidade e conferência de componentes em oficina de apoio offshore, sem associar fotografia ilustrativa aos valores do caso.",
+      "sources": [
+        [
+          "ASQ",
+          "https://asq.org/quality-resources/cost-of-quality",
+          "Modelo público de categorias de custo; sem alegação de regra contábil universal."
+        ]
+      ],
+      "modules": [
+        {
+          "number": 1,
+          "title": "Conceitos de COQ e COPQ",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 2,
+          "title": "Objetivo gerencial e escopo",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 3,
+          "title": "Prevenção",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 4,
+          "title": "Avaliação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 5,
+          "title": "Falhas internas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 6,
+          "title": "Falhas externas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 7,
+          "title": "Definições e regras de classificação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 8,
+          "title": "Fontes e evidências de custo",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 9,
+          "title": "Período e moeda",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 10,
+          "title": "Custos diretos e alocações",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 11,
+          "title": "Horas e critérios de valorização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 12,
+          "title": "Retrabalho",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 13,
+          "title": "Refugo e perda de material",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 14,
+          "title": "Inspeção e repetição de ensaio",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 15,
+          "title": "Garantia e reclamação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 16,
+          "title": "Logística e devolução",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 17,
+          "title": "Paradas e limites de atribuição",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 18,
+          "title": "Custos ocultos e incerteza",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 19,
+          "title": "Dupla contagem e reconciliação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 20,
+          "title": "Indicadores e denominadores",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 21,
+          "title": "Pareto de custos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 22,
+          "title": "Distribuição e histograma",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 23,
+          "title": "Comparação de períodos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 24,
+          "title": "Cenários de investimento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 25,
+          "title": "Benefício esperado versus realizado",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 26,
+          "title": "Custos e causas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 27,
+          "title": "Priorização de projetos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 28,
+          "title": "Acompanhamento do resultado",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 29,
+          "title": "Comunicação executiva",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 30,
+          "title": "Dossiê de custos da campanha offshore",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        }
+      ],
+      "status": "editorial_in_production",
+      "targetUsefulPages": 300,
+      "completeCourse": false,
+      "pdfProduced": false,
+      "officialAssessmentEnabled": false,
+      "certificateEnabled": false,
+      "purchaseEnabled": false,
+      "proposedHours": 8,
+      "hoursValidated": false
+    },
+    {
+      "id": "QSMS-053",
+      "title": "Gestão de Indicadores de Desempenho do Sistema de Gestão Integrado (SGI) - KPIs",
+      "goal": "Construir indicadores ligados aos objetivos e controles, verificar dados e fórmulas e interpretar sinais sem confundir painel verde com eficácia comprovada.",
+      "difference": "Foco em desenho, governança e interpretação de indicadores integrados. Não repete o cálculo de uma ferramenta estatística isolada.",
+      "cases": [
+        "Programa fictício de inspeções: De 50 inspeções previstas para o período, 40 foram realizadas. Com a definição adotada, o cumprimento é 80%. Não misturar inspeções de outra população nem considerar execução como eficácia do controle.",
+        "Painel fictício de ocorrências: Zero eventos em período com poucas operações. Examinar exposição, qualidade de reporte e controles antecedentes antes de concluir que o risco foi eliminado.",
+        "Indicador ambiental fictício: Comparar consumo total e consumo por unidade de atividade com escopo e denominador identificados, sem somar unidades incompatíveis."
+      ],
+      "lesson": "Um indicador precisa apoiar uma decisão. A primeira pergunta é qual resultado ou controle ele representa e o que será feito quando o sinal mudar. Um painel com muitas medidas pode continuar sem informar se as barreiras importantes funcionam. Separe indicadores de execução, condição e resultado.\n\nNo exemplo, 40 inspeções realizadas de uma população de 50 previstas correspondem a 80%. O cálculo só faz sentido se período, população e critério de realização forem os mesmos. Inspeções canceladas, adicionadas ou vencidas precisam de regra transparente. Se o denominador for zero, o percentual não é automaticamente zero ou cem: A razão está indefinida para aquela base e deve ser tratada explicitamente.\n\nCumprir o plano não demonstra, isoladamente, a eficácia da inspeção. É necessário examinar qualidade da execução, critérios, tratamento dos achados e funcionamento do controle relacionado. Da mesma forma, ausência de ocorrência não prova ausência de exposição ou de falha.\n\nA ficha do indicador deve informar objetivo, fórmula, fonte, unidade, período, responsável, população, limitações e gatilho de ação. Mantenha a linha de base e registre mudanças de definição. Uma melhoria aparente pode vir de alteração do denominador ou da regra de registro, sem mudança real do processo.",
+      "activity": "Preencher a ficha do indicador de inspeções, calcular o resultado, tratar o caso de denominador zero e propor uma evidência de qualidade além da execução.",
+      "questions": [
+        "Qual decisão o indicador de inspeções deve apoiar?",
+        "Qual é o resultado de 40 dividido por 50 em percentual?",
+        "Como apresentar uma razão com denominador zero?",
+        "Por que execução não comprova eficácia?",
+        "Que mudança na definição pode criar melhoria apenas aparente?"
+      ],
+      "visuals": [
+        "Série temporal com metas e mudanças de definição sinalizadas",
+        "Histograma de tempos de tratamento de achados",
+        "Fluxograma entre medição, verificação e decisão"
+      ],
+      "photo": "Reunião de análise de desempenho em unidade offshore com quadro fictício, profissionais de operação e SGI e nenhum dado real de cliente legível.",
+      "sources": [
+        [
+          "HSE",
+          "https://www.hse.gov.uk/pubns/books/hsg254.htm",
+          "Página de apresentação do guia de indicadores de segurança de processo; leitura integral do guia ainda pendente."
+        ]
+      ],
+      "modules": [
+        {
+          "number": 1,
+          "title": "Objetivos e decisões",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 2,
+          "title": "Resultado, processo e controle",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 3,
+          "title": "Indicadores antecedentes e de resultado",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 4,
+          "title": "Mapa de objetivos e barreiras",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 5,
+          "title": "Ficha técnica do indicador",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 6,
+          "title": "Numerador e denominador",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 7,
+          "title": "Exposição e população",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 8,
+          "title": "Fonte e rastreabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 9,
+          "title": "Frequência e oportunidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 10,
+          "title": "Responsável e governança",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 11,
+          "title": "Validade e confiabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 12,
+          "title": "Dados faltantes",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 13,
+          "title": "Duplicidade e inconsistência",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 14,
+          "title": "Unidades e normalização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 15,
+          "title": "Metas e critérios",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 16,
+          "title": "Linha de base",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 17,
+          "title": "Série temporal",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 18,
+          "title": "Histogramas e distribuição",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 19,
+          "title": "Estratificação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 20,
+          "title": "Alertas e gatilhos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 21,
+          "title": "Pequenos números e variabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 22,
+          "title": "Comparação entre unidades",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 23,
+          "title": "Indicadores de qualidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 24,
+          "title": "Indicadores ambientais",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 25,
+          "title": "Indicadores de SST e barreiras",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 26,
+          "title": "Efeitos adversos de metas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 27,
+          "title": "Análise de causas dos desvios",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 28,
+          "title": "Reunião de desempenho e decisão",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 29,
+          "title": "Revisão do indicador",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 30,
+          "title": "Dossiê de painel crítico do SGI",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        }
+      ],
+      "status": "editorial_in_production",
+      "targetUsefulPages": 300,
+      "completeCourse": false,
+      "pdfProduced": false,
+      "officialAssessmentEnabled": false,
+      "certificateEnabled": false,
+      "purchaseEnabled": false,
+      "proposedHours": 8,
+      "hoursValidated": false
+    },
+    {
+      "id": "QSMS-054",
+      "title": "Padronização do Trabalho e Procedimentos Operacionais no Sistema de Gestão Integrado (SGI)",
+      "goal": "Representar o trabalho real, estabelecer critérios e controles úteis, validar procedimentos com usuários e manter mudanças rastreáveis sem reduzir competência à assinatura de leitura.",
+      "difference": "Trata desenho, uso, validação e revisão de procedimentos. Não repete 5S nem transforma todo trabalho em sequência rígida sem avaliação de variabilidade.",
+      "cases": [
+        "Procedimento fictício de recebimento de componente em base: O texto manda conferir, mas não define o que comparar e o que fazer em caso de divergência. Desenvolver critério, fonte e ponto de decisão.",
+        "Instrução fictícia de manutenção em FPSO: O documento disponível no ponto de uso tem revisão anterior. Investigar distribuição, acesso e decisão local, sem encerrar a análise em desatenção.",
+        "Teste fictício de procedimento com operadores: Dois grupos interpretam de forma diferente uma condição de parada. Reescrever e testar a clareza sem substituir análise de risco ou autorização de serviço."
+      ],
+      "lesson": "Padronizar o trabalho é criar condições para execução coerente e resultado verificável. Um procedimento útil informa quando se aplica, quais condições são necessárias, o que precisa ser feito, quais critérios devem ser atendidos e como agir diante de uma diferença. Verbos genéricos como conferir ou garantir precisam de objeto, referência e condição de decisão.\n\nNo recebimento do componente, a instrução deve permitir ao usuário identificar a especificação aplicável, comparar a identificação e reconhecer quando a divergência exige segregação ou consulta. O aluno não deve inventar tolerâncias técnicas: Elas precisam vir da fonte pertinente ao item e ao processo.\n\nA redação deve ser confrontada com o trabalho real e com a experiência dos usuários. Uma assinatura de leitura não comprova compreensão, recurso disponível ou capacidade de executar. Testes controlados e observações podem revelar ambiguidades, passos inviáveis e interfaces ausentes.\n\nQuando a execução difere do documento, investigue como a pessoa compreendeu a situação e quais condições estavam presentes. O documento pode estar desatualizado, inacessível ou inadequado à tarefa, mas também pode existir descumprimento de um critério pertinente. A conclusão depende de evidência, não de suposição. Este roteiro didático não autoriza intervenções em instalações reais.",
+      "activity": "Reescrever uma instrução genérica em sequência com referência, condição necessária, critério de aceitação, ação diante de divergência e registro esperado.",
+      "questions": [
+        "O que falta na orientação conferir o componente?",
+        "De onde deve vir a tolerância técnica de aceitação?",
+        "Por que assinatura de leitura não demonstra competência?",
+        "Como avaliar a compreensão de uma condição de parada?",
+        "Que fontes devem ser investigadas diante de revisão desatualizada no ponto de uso?"
+      ],
+      "visuals": [
+        "Fluxograma com condições de início, desvio e interrupção",
+        "Histograma fictício de duração de tarefa em condições comparáveis, sem transformar tempo médio em limite de segurança",
+        "Sequência visual de recebimento e aceitação"
+      ],
+      "photo": "Profissionais em base offshore confrontando instrução visual e identificação de componente em área organizada, com EPIs adequados à tarefa.",
+      "sources": [
+        [
+          "OSHA",
+          "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.119",
+          "Procedimentos operacionais como referência internacional de comparação, sem aplicação jurídica automática ao Brasil."
+        ]
+      ],
+      "modules": [
+        {
+          "number": 1,
+          "title": "Finalidade da padronização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 2,
+          "title": "Trabalho prescrito e trabalho real",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 3,
+          "title": "Escopo e limites da tarefa",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 4,
+          "title": "Observação e participação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 5,
+          "title": "Entradas e condições necessárias",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 6,
+          "title": "Sequência e interfaces",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 7,
+          "title": "Critérios de qualidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 8,
+          "title": "Perigos e controles de SST",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 9,
+          "title": "Aspectos e controles ambientais",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 10,
+          "title": "Condições impeditivas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 11,
+          "title": "Pontos de decisão e interrupção",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 12,
+          "title": "Linguagem operacional",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 13,
+          "title": "Fluxogramas e instruções visuais",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 14,
+          "title": "Recursos e ferramentas",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 15,
+          "title": "Competência e autorização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 16,
+          "title": "Responsabilidades",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 17,
+          "title": "Ergonomia e usabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 18,
+          "title": "Variação normal e contingências",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 19,
+          "title": "Redação de procedimento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 20,
+          "title": "Validação com usuários",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 21,
+          "title": "Teste em condição controlada",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 22,
+          "title": "Comunicação e capacitação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 23,
+          "title": "Controle documental",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 24,
+          "title": "Disponibilidade no ponto de uso",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 25,
+          "title": "Revisão após mudança",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 26,
+          "title": "Desvio e tratamento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 27,
+          "title": "Análise de causas de diferenças",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 28,
+          "title": "Verificação de efetividade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 29,
+          "title": "Auditoria do padrão",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 30,
+          "title": "Dossiê de procedimento operacional",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        }
+      ],
+      "status": "editorial_in_production",
+      "targetUsefulPages": 300,
+      "completeCourse": false,
+      "pdfProduced": false,
+      "officialAssessmentEnabled": false,
+      "certificateEnabled": false,
+      "purchaseEnabled": false,
+      "proposedHours": 8,
+      "hoursValidated": false
+    },
+    {
+      "id": "QSMS-055",
+      "title": "Lições Aprendidas e Gestão do Conhecimento no Sistema de Gestão Integrado (SGI)",
+      "goal": "Transformar evidências e experiência em aprendizado verificável, avaliar aplicabilidade, incorporar mudanças e verificar adoção sem confundir divulgação com aprendizagem.",
+      "difference": "Foco no ciclo de conhecimento e aplicação das lições. Não repete investigação de causa raiz nem substitui a análise técnica que origina uma lição.",
+      "cases": [
+        "Lição fictícia sobre atualização documental: Um comunicado foi enviado a 80 destinatários e teve 60 confirmações. As confirmações não demonstram que a prática foi compreendida ou aplicada. Definir evidência de adoção e eficácia.",
+        "Transferência fictícia de conhecimento entre campanhas offshore: Uma solução de outra unidade depende de equipamento e condição que não existem no novo contexto. Avaliar aplicabilidade antes de copiar a ação.",
+        "Desmobilização fictícia de contratada: O histórico de falhas e decisões permanece com uma pessoa. Estruturar registro mínimo, revisão técnica, acesso e continuidade sem coletar dados pessoais desnecessários."
+      ],
+      "lesson": "Uma lição aprendida deve conectar uma situação, suas evidências, o entendimento do mecanismo e uma implicação para decisões futuras. Um comunicado com o título do evento não demonstra, sozinho, aprendizado. A análise precisa explicar o contexto e distinguir o que foi observado do que permanece hipótese.\n\nNo caso da atualização documental, registrar envio e confirmação de leitura ajuda a acompanhar a comunicação. Esses dados não comprovam compreensão, incorporação ao trabalho ou redução de recorrência. A verificação deve procurar uma mudança pertinente de prática e um resultado coerente com o objetivo da lição.\n\nA transferência para outra unidade exige avaliar diferenças de tarefa, equipamento, organização e requisitos. Uma ação eficaz em um contexto pode ser inadequada em outro. O aprendizado pode levar a uma solução diferente que trate o mesmo mecanismo causal, em vez de simplesmente reproduzir um formulário ou equipamento.\n\nO conhecimento também precisa de governança: Quem revisa, quem pode acessar, como localizar e quando atualizar ou retirar uma orientação obsoleta. Preserve rastreabilidade e confidencialidade. A captura de experiência não autoriza acumular relatos pessoais ou documentos sem finalidade. Uma lição aplicável, incorporada e verificada tem mais valor que uma biblioteca extensa sem evidência de uso.",
+      "activity": "Construir uma ficha de lição com contexto, fato, mecanismo sustentado, limites, destinatários, avaliação de aplicabilidade, mudança proposta e evidência de adoção.",
+      "questions": [
+        "Qual é a diferença entre comunicado e lição aplicada?",
+        "O que uma confirmação de leitura realmente demonstra?",
+        "Que diferença de contexto pode impedir copiar uma solução?",
+        "Qual evidência mostra incorporação no trabalho?",
+        "Como evitar que uma orientação obsoleta continue sendo usada?"
+      ],
+      "visuals": [
+        "Fluxograma de captura, revisão, aplicabilidade, incorporação e eficácia",
+        "Histograma fictício de tempo até incorporação da lição",
+        "Mapa de transferência de conhecimento entre turnos e contratadas"
+      ],
+      "photo": "Diálogo de passagem de turno em ambiente de apoio offshore, profissionais com EPIs pertinentes, quadro de informações inteiramente fictícias e sem exposição de dados pessoais.",
+      "sources": [
+        [
+          "HSE",
+          "https://www.hse.gov.uk/foi/internalops/og/ogprocedures/investigation/coreobjectives.htm",
+          "Orientação pública de investigação e lições; referência britânica, não legislação brasileira."
+        ],
+        [
+          "ISO",
+          "https://www.iso.org/standard/68683.html",
+          "Página pública da ISO 30401:2018 e indicação de emendas/revisão; texto normativo integral não consultado."
+        ]
+      ],
+      "modules": [
+        {
+          "number": 1,
+          "title": "Conhecimento e resultado organizacional",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 2,
+          "title": "Experiência, dado e interpretação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 3,
+          "title": "Fontes de aprendizado",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 4,
+          "title": "Critérios de seleção de lições",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 5,
+          "title": "Contexto e limites do evento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 6,
+          "title": "Evidências e rastreabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 7,
+          "title": "Qualidade da análise causal",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 8,
+          "title": "Formulação da lição",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 9,
+          "title": "Fato, hipótese e recomendação",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 10,
+          "title": "Conhecimento tácito e explícito",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 11,
+          "title": "Entrevistas e escuta",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 12,
+          "title": "Revisão por pares",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 13,
+          "title": "Comunidades de prática",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 14,
+          "title": "Captura e organização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 15,
+          "title": "Classificação e busca",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 16,
+          "title": "Confidencialidade e minimização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 17,
+          "title": "Avaliação de aplicabilidade",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 18,
+          "title": "Adaptação ao contexto",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 19,
+          "title": "Decisão e responsabilidades",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 20,
+          "title": "Incorporação em processos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 21,
+          "title": "Mudanças de documentos e recursos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 22,
+          "title": "Transferência entre turnos",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 23,
+          "title": "Mobilização e desmobilização",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 24,
+          "title": "Capacitação e demonstração",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 25,
+          "title": "Verificação da adoção",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 26,
+          "title": "Indicadores de aprendizado",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 27,
+          "title": "Eficácia e recorrência",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 28,
+          "title": "Revisão e obsolescência",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 29,
+          "title": "Governança do conhecimento",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        },
+        {
+          "number": 30,
+          "title": "Dossiê de lição aplicada e verificada",
+          "plannedUsefulPages": 10,
+          "assessmentQuestionsTarget": 5
+        }
+      ],
+      "status": "editorial_in_production",
+      "targetUsefulPages": 300,
+      "completeCourse": false,
+      "pdfProduced": false,
+      "officialAssessmentEnabled": false,
+      "certificateEnabled": false,
+      "purchaseEnabled": false,
+      "proposedHours": 8,
+      "hoursValidated": false
+    }
+  ]
+}

@@ -368,3 +368,28 @@ Esta determinação do proprietário substitui a meta anterior de 150 páginas p
 14. Publicação: Curso em produção continua identificado como tal, sem promessa de conclusão, avaliação oficial ou certificado já liberados. Não habilitar cobrança/emissão pela simples aplicação deste padrão. Preservar cadastro, históricos, preços, gratuidade por CPF, direitos adquiridos e validações comerciais vigentes.
 
 Sequência de produção: QSMS-046 (MSA) e QSMS-047 (DOE) permanecem reservados conforme os registros existentes. Iniciar como próximo tema novo QSMS-048 - Gestão de Não Conformidades e Ações Corretivas no Sistema de Gestão Integrado (SGI), com foco no ciclo de registro, análise, ação e eficácia, distinto do curso geral de Análise de Causa Raiz. Estado inicial: Ementa e plano editorial em preparação, sem curso completo ou publicação comercial presumidos.
+
+
+## 31. Lote de produção QSMS-049 a QSMS-055
+
+Esta seção registra os temas atribuídos aos sete IDs solicitados pelo proprietário e aplica o padrão de 300 páginas úteis. Não altera preços, carga horária validada, matrículas ou certificados. QSMS-046, 047 e 048 permanecem preservados.
+
+| ID | Nome completo oficial | Estado |
+| --- | --- | --- |
+| QSMS-049 | Gestão de Mudanças (Management of Change) - MOC | Ementa e aula inicial; em produção |
+| QSMS-050 | Gestão de Riscos e Oportunidades no Sistema de Gestão Integrado (SGI) | Ementa e aula inicial; em produção |
+| QSMS-051 | Auditoria de Fornecedores e Gestão de Contratadas no Sistema de Gestão Integrado (SGI) | Ementa e aula inicial; em produção |
+| QSMS-052 | Custos da Qualidade e da Não Qualidade (Cost of Quality e Cost of Poor Quality) - COQ / COPQ | Ementa e aula inicial; em produção |
+| QSMS-053 | Gestão de Indicadores de Desempenho do Sistema de Gestão Integrado (SGI) - KPIs | Ementa e aula inicial; em produção |
+| QSMS-054 | Padronização do Trabalho e Procedimentos Operacionais no Sistema de Gestão Integrado (SGI) | Ementa e aula inicial; em produção |
+| QSMS-055 | Lições Aprendidas e Gestão do Conhecimento no Sistema de Gestão Integrado (SGI) | Ementa e aula inicial; em produção |
+
+Cada curso possui grade editorial de 30 módulos, meta de 300 páginas didáticas, casos offshore específicos, recursos visuais planejados, roteiro de fotografias pertinentes, análise de causas, atividade interativa especificada e pelo menos cinco questões oficiais por módulo a produzir. Preservar aprovação igual ou maior que 7,0 e revisão/integridade dos bancos no servidor.
+
+Entregas verificadas nesta etapa: Sete ementas completas em nível de planejamento, sete aulas introdutórias autorais, 21 cenários fictícios e 35 questões abertas formativas. Total de 210 módulos planejados. Não são 2.100 páginas prontas nem 1.050 questões oficiais produzidas. Fotografias, gráficos finais, laboratórios programados, vídeos revisados, PDFs integrais e bancos privados do lote permanecem em produção. Não declarar que foram concluídos pela existência da ementa.
+
+Fontes públicas metodológicas iniciais: OSHA 1910.119, ASQ Supplier Quality, ASQ Cost of Quality, página oficial ISO 31000:2018, apresentação HSE HSG254, orientação pública HSE de investigação e página ISO 30401:2018. As referências estrangeiras não são obrigação legal brasileira automática. Textos integrais licenciados, emendas aplicáveis, revisão normativa brasileira e validação audiovisual/pedagógica devem ser verificados quando pertinentes.
+
+Arquivos do lote: docs/academy/cursos/novos-049-055/ no repositório RodrigoFerreira41/bom-negocio. fontes-editoriais.json contém IDs, títulos, módulos, aulas, casos, objetivos, fontes e estados. README.md diferencia entregas iniciais e metas futuras.
+
+Prosseguir primeiro na produção substantiva e validação do QSMS-048 e deste lote, sem abandonar os cursos anteriores incompletos. Preservar Em produção e Prévia de leitura enquanto faltar validação, sem habilitar compra, nota oficial ou certificado a partir desta atualização documental.
