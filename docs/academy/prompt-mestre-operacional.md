@@ -26,7 +26,7 @@ Defina a grade por competências, em progressão de fundamentos, método, aplica
 
 ## 3. Produção editorial
 
-Entregue pelo menos **150 páginas didáticas substantivas**. Capa, sumário, separadores, páginas vazias e repetições não contam. Para cada módulo, produza:
+Entregue **300 páginas didáticas substantivas**, conforme a padronização Premium vigente. Capa, sumário, separadores, páginas vazias e repetições não contam. Para cada módulo, produza:
 
 1. Objetivos, leitura autoral e exemplos resolvidos ligados ao tema.
 2. Caso fictício completo, com dados coerentes, contexto, pergunta, atividade e rubrica.
@@ -62,7 +62,7 @@ Use o modelo aprovado de até **duas páginas**, com modalidade on-line, rastrea
 
 Execute e registre, com versão e resultado:
 
-- **Editorial:** Contagem das 150 páginas úteis, renderização, títulos, imagens, créditos, casos, equivalência PDF/flipbook, fontes e links.
+- **Editorial:** Contagem das 300 páginas úteis, renderização, títulos, imagens, créditos, casos, equivalência PDF/flipbook, fontes e links.
 - **Experiência:** Celular e desktop, navegação, teclado/toque, retomada e estados de matrícula, progresso, prova e indisponibilidade.
 - **Acadêmico:** Duas contas de teste, CPF único, limite de dois IDs, nova edição, requisições concorrentes, progresso isolado, prova bloqueada antes das leituras, notas, tentativas, média e preservação da edição legada.
 - **Financeiro e certificado:** Pagamento pendente, recusado, expirado, confirmado, duplicado e reembolso; confirmação autenticada do provedor; não cobrança indevida; emissão única e consulta sem dados pessoais. Diferencie teste local, ambiente de testes e verificação real. Não efetue cobrança ou transferência sem autorização específica.
@@ -342,3 +342,29 @@ Aplicação: Dez módulos, 150 estudos e trinta exercícios Vetor, seis observa�
 Referências metodológicas consultadas: NIST/SEMATECH Principal Components e NIST Dataplot Standardize. Vídeo complementar StatQuest: Principal Component Analysis (PCA), Step-by-Step, de StatQuest with Josh Starmer, localizado por metadados públicos; reprodução integral, legendas e incorporação pendentes. Não apresentar consulta de metadados como revisão audiovisual completa.
 
 187 testes locais aprovados, incluindo cinco do núcleo multivariado. Permanecem revisão pedagógica e audiovisual, validação das oito horas, banco restrito com cinco questões por módulo, prática e avaliações oficiais, contas reais e todos os fluxos públicos não testados. Emissor e signatário: Rodrigo Santos Ferreira. Mercado Pago não configurado, cobrança e emissão bloqueadas. Publicar como prévia de leitura, distinguindo implantação, conferência pública e conclusão comercial.
+
+
+## 30. Padrão Premium de 300 páginas para os próximos cursos
+
+Atualização por determinação do proprietário em 05/12/2026, America/Sao_Paulo.
+
+### Padrão obrigatório de produção Premium - 300 páginas por curso
+
+Esta determinação do proprietário substitui a meta anterior de 150 páginas para cursos novos e novas edições, inclusive temáticos. Aplica-se também ao Auditor, preservando suas condições e carga horária próprias. Registros históricos de 150 páginas permanecem como evidência da versão anterior, sem serem apresentados como atendimento à nova meta.
+
+1. Conteúdo: Entregar 300 páginas didáticas efetivas por curso, com profundidade e progressão. Capa, sumário, separadores, páginas vazias, bibliografia isolada, gabaritos isolados e repetições não completam a meta. Não transformar um parágrafo em várias páginas nem trocar somente nomes, cores ou números para fabricar conteúdo novo. O PDF físico pode ter páginas adicionais de organização e avaliação, claramente discriminadas.
+2. Módulos: Grade-base de 30 módulos com aproximadamente dez páginas didáticas cada. Definir objetivos observáveis, pré-requisitos e sequência do fundamento à aplicação. Ajustes na distribuição exigem justificativa pedagógica, mantendo as 300 páginas efetivas. Não criar módulos vazios para atingir quantidade.
+3. Material profissional: Texto autoral substancial, comentários do instrutor, exemplos resolvidos, aplicação operacional, síntese, referências verificadas e terminologia coerente. Usar o nome completo oficial no catálogo, leitor, PDF, avaliações e certificado. Não reproduzir normas protegidas integralmente sem autorização. Manter limites e edições aplicáveis explícitos.
+4. Visuais: Toda página didática deve ter recurso visual pertinente ao conteúdo: Fotografia offshore, gráfico, histograma, fluxograma, esquema, tabela analítica ou sequência lógica. Integrar os visuais ao raciocínio, com legenda, leitura orientada e texto alternativo. Gráficos devem trazer dados, unidades, eixos, fonte, método e limites. Não inserir histograma sem dados ou usá-lo para provar causalidade. Priorizar histogramas e fluxogramas nos casos em que tenham função técnica real.
+5. Fotografias offshore: Usar plataforma, FPSO, embarcação ou base ligados ao tema de cada módulo, com EPIs coerentes e macacões vermelhos/laranjas quando adequados ao cenário. Variar enquadramentos, atividades e ambientes, evitando repetição consecutiva e reutilização meramente decorativa. Registrar autoria/licença e identificar imagens sintéticas como ilustrativas. Fotos não comprovam fatos de um caso fictício. Reutilizar acervo somente quando houver pertinência e procedência.
+6. Casos: Incluir caso offshore desenvolvido em cada módulo e um dossiê integrador final, com contexto, fatos, documentos ou dados fictícios identificados, problema, perguntas, solução comentada e limites. Casos retomados devem acrescentar análise ou decisão nova, sem contar o mesmo conteúdo repetido como nova página substantiva.
+7. Análise de causas: Incluir investigação aplicada ao tema, separando fato, hipótese, fator contribuinte, causa demonstrada e recomendação. Trabalhar sequência de eventos, barreiras, mudanças, Ishikawa, Porquês ou outra ferramenta pertinente, com verificação e contraprova. Não encerrar automaticamente em erro humano ou falta de treinamento. Correlacionar causa, ação e verificação de eficácia, sem reduzir todo curso ao mesmo exemplo genérico.
+8. Interatividade: Uma atividade aplicada por módulo, além da avaliação: Decisão ramificada, preenchimento de análise, construção de diagrama, exploração de dados, cálculo, ordenação ou simulação. Oferecer teclado/toque, instruções, validação, feedback e alternativa acessível. Permitir salvar e retomar rascunhos e exportar resultados quando pertinente. Diferenciar exercício local formativo de conclusão oficial registrada no servidor.
+9. Avaliações: Avaliação ao final de cada módulo, com pelo menos cinco questões próprias e contextualizadas, objetivos mapeados, alternativas plausíveis e revisão pedagógica. Para a grade-base de 30 módulos, prever pelo menos 150 questões no banco restrito, sem duplicação artificial. Correção oficial no servidor, preservação de tentativas e isolamento por aluno/curso/edição. Gabaritos e justificativas oficiais nunca vão para assets públicos. Oferecer devolutiva e nova tentativa conforme a política vigente.
+10. Conclusão: Exigir todos os módulos, suas avaliações, avaliação final integradora e prática quando prevista. Aprovação com nota igual ou maior que 7,0, sem arredondamento para aprovar nota inferior. A configuração deve dizer claramente a regra por módulo e para a prova final. Não modificar notas, direitos ou certificados de edições anteriores retroativamente.
+11. Formatos: PDF navegável e flipbook equivalentes, sumário, numeração, navegação por módulo/página, tela cheia, celular, títulos legíveis, texto bem distribuído e arquivo-fonte editável. Preservar vídeos complementares do YouTube com autoria, URL, idioma e alcance da revisão registrados. Vídeo não substitui conteúdo ou avaliação.
+12. Aceite: Conferir páginas efetivas e físicas separadamente, conteúdo integral, duplicação, correção técnica, cálculos, gráficos, fotos, direitos de uso, acessibilidade, avaliação de cada módulo e equivalência entre formatos. Inspecionar a renderização e testar interatividade, salvamento, retomada e isolamento. Contagem automática ou aparência Premium não comprova aprovação pedagógica.
+13. Carga horária: Preservar 8 horas dos temáticos e 40 horas do Auditor como definições vigentes, sujeitas à validação da distribuição real de leitura, atividades, avaliações e prática. Não aumentar ou validar horas automaticamente por chegar a 300 páginas. Se houver incompatibilidade pedagógica, registrar e revisar antes da oferta, sem omitir a divergência.
+14. Publicação: Curso em produção continua identificado como tal, sem promessa de conclusão, avaliação oficial ou certificado já liberados. Não habilitar cobrança/emissão pela simples aplicação deste padrão. Preservar cadastro, históricos, preços, gratuidade por CPF, direitos adquiridos e validações comerciais vigentes.
+
+Sequência de produção: QSMS-046 (MSA) e QSMS-047 (DOE) permanecem reservados conforme os registros existentes. Iniciar como próximo tema novo QSMS-048 - Gestão de Não Conformidades e Ações Corretivas no Sistema de Gestão Integrado (SGI), com foco no ciclo de registro, análise, ação e eficácia, distinto do curso geral de Análise de Causa Raiz. Estado inicial: Ementa e plano editorial em preparação, sem curso completo ou publicação comercial presumidos.
