@@ -9219,4 +9219,1157 @@ export const lateCourses = {
     ]
   ]
 }
+,
+  "qsms-071": {
+  "title": "Gestão de Riscos Ocupacionais (GRO/PGR)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "GRO e PGR",
+      "example": "Empresa fictícia organiza cadastro de perigos por setor.",
+      "topics": [
+        {
+          "title": "GRO",
+          "concept": "Processo de gerenciar riscos ocupacionais de maneira contínua."
+        },
+        {
+          "title": "PGR",
+          "concept": "Instrumento que reúne informações e ações previstas na regulamentação aplicável."
+        },
+        {
+          "title": "Vigência",
+          "concept": "Consulte texto oficial vigente e requisitos específicos antes de implementar."
+        }
+      ]
+    },
+    {
+      "name": "Contexto",
+      "example": "Duas equipes atuam em locais e condições distintos.",
+      "topics": [
+        {
+          "title": "Atividade",
+          "concept": "Descreva tarefas, ambientes e grupos expostos."
+        },
+        {
+          "title": "Interfaces",
+          "concept": "Inclua serviços contratados e atividades interdependentes conforme aplicabilidade."
+        },
+        {
+          "title": "Mudanças",
+          "concept": "Identifique alterações de processo e organização relevantes."
+        }
+      ]
+    },
+    {
+      "name": "Identificação de perigos",
+      "example": "Escritório fictício tem problemas de circulação e organização.",
+      "topics": [
+        {
+          "title": "Perigo",
+          "concept": "Fonte ou situação com potencial de causar dano."
+        },
+        {
+          "title": "Exposição",
+          "concept": "Examine quem pode ser afetado e circunstâncias pertinentes."
+        },
+        {
+          "title": "Dados",
+          "concept": "Consulte trabalhadores, registros e avaliação competente."
+        }
+      ]
+    },
+    {
+      "name": "Avaliação dos riscos",
+      "example": "Equipe compara situações por critérios definidos.",
+      "topics": [
+        {
+          "title": "Probabilidade",
+          "concept": "Avalie possibilidade conforme metodologia documentada."
+        },
+        {
+          "title": "Severidade",
+          "concept": "Considere consequências plausíveis e pessoas afetadas."
+        },
+        {
+          "title": "Critério",
+          "concept": "Use escalas justificadas e requisitos aplicáveis, não valores genéricos."
+        }
+      ]
+    },
+    {
+      "name": "Inventário",
+      "example": "Lista fictícia inclui tarefas administrativas e movimentação de materiais.",
+      "topics": [
+        {
+          "title": "Descrição",
+          "concept": "Registre atividade, perigos, possíveis danos e controles existentes."
+        },
+        {
+          "title": "Classificação",
+          "concept": "Documente resultado, método e premissas."
+        },
+        {
+          "title": "Rastreabilidade",
+          "concept": "Vincule riscos, evidências, grupos expostos e revisão."
+        }
+      ]
+    },
+    {
+      "name": "Plano de ação",
+      "example": "Inventário indica melhoria de organização e comunicação.",
+      "topics": [
+        {
+          "title": "Medida",
+          "concept": "Selecione prevenção considerando hierarquia de controles e requisitos aplicáveis."
+        },
+        {
+          "title": "Responsabilidade",
+          "concept": "Defina ação, responsável, prazo e evidência."
+        },
+        {
+          "title": "Acompanhamento",
+          "concept": "Verifique execução e eficácia, não apenas fechamento."
+        }
+      ]
+    },
+    {
+      "name": "Fatores psicossociais",
+      "example": "Equipe relata conflito de demandas e recursos insuficientes.",
+      "topics": [
+        {
+          "title": "Contexto",
+          "concept": "Avalie fatores associados à organização do trabalho."
+        },
+        {
+          "title": "Participação",
+          "concept": "Consulte trabalhadores sem expor informações pessoais desnecessárias."
+        },
+        {
+          "title": "Prevenção",
+          "concept": "Priorize medidas organizacionais fundamentadas em avaliação competente."
+        }
+      ]
+    },
+    {
+      "name": "Monitoramento",
+      "example": "Plano possui ações em execução e mudanças de tarefa.",
+      "topics": [
+        {
+          "title": "Indicadores",
+          "concept": "Combine acompanhamento de controles e resultados."
+        },
+        {
+          "title": "Reavaliação",
+          "concept": "Revise riscos conforme gatilhos e exigências vigentes."
+        },
+        {
+          "title": "Registros",
+          "concept": "Preserve histórico e justificativa das decisões."
+        }
+      ]
+    },
+    {
+      "name": "Integração",
+      "example": "Programa se relaciona com processos de saúde e emergência.",
+      "topics": [
+        {
+          "title": "Interface",
+          "concept": "Coordene informações com responsáveis pelos programas aplicáveis."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Disponibilize informações pertinentes aos trabalhadores."
+        },
+        {
+          "title": "Confidencialidade",
+          "concept": "Proteja dados pessoais e clínicos conforme regras vigentes."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Construa inventário e plano fictícios para área administrativa.",
+      "topics": [
+        {
+          "title": "Inventário",
+          "concept": "Registre fontes, perigos, classificação e limitações."
+        },
+        {
+          "title": "Plano",
+          "concept": "Proponha controles e critérios de eficácia."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não substitui PGR real, avaliação profissional ou análise normativa vigente."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-01-atualizada-2024-ii.pdf"
+    ]
+  ]
+},
+  "qsms-072": {
+  "title": "Higiene Ocupacional – Fundamentos",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Equipe deseja compreender exposição a ruído em ambiente fictício.",
+      "topics": [
+        {
+          "title": "Higiene",
+          "concept": "Reconhecimento, avaliação e controle de exposições ocupacionais."
+        },
+        {
+          "title": "Agente",
+          "concept": "Diferencie natureza física, química e biológica conforme cenário."
+        },
+        {
+          "title": "Objetivo",
+          "concept": "Estimar exposição e fundamentar prevenção com avaliação competente."
+        }
+      ]
+    },
+    {
+      "name": "Reconhecimento",
+      "example": "Setor tem fontes sonoras e tarefas variáveis.",
+      "topics": [
+        {
+          "title": "Fonte",
+          "concept": "Identifique origem, propagação e condições de exposição."
+        },
+        {
+          "title": "Grupo",
+          "concept": "Considere trabalhadores com perfis de exposição semelhantes."
+        },
+        {
+          "title": "Tempo",
+          "concept": "Registre atividade, duração e variabilidade pertinentes."
+        }
+      ]
+    },
+    {
+      "name": "Estratégia de avaliação",
+      "example": "Tarefas mudam ao longo da semana.",
+      "topics": [
+        {
+          "title": "Representatividade",
+          "concept": "Planeje medições que reflitam condições relevantes."
+        },
+        {
+          "title": "Método",
+          "concept": "Selecione referência técnica adequada e vigente."
+        },
+        {
+          "title": "Competência",
+          "concept": "Avaliação exige profissionais e instrumentos apropriados."
+        }
+      ]
+    },
+    {
+      "name": "Ruído",
+      "example": "Dados simulados apresentam níveis diferentes em tarefas distintas.",
+      "topics": [
+        {
+          "title": "Decibel",
+          "concept": "Escala logarítmica; não some níveis diretamente como valores lineares."
+        },
+        {
+          "title": "Exposição",
+          "concept": "Considere duração e método de avaliação aplicável."
+        },
+        {
+          "title": "Controle",
+          "concept": "Priorize redução na fonte e medidas coletivas conforme análise técnica."
+        }
+      ]
+    },
+    {
+      "name": "Calor",
+      "example": "Ambiente fictício apresenta variação térmica ao longo do dia.",
+      "topics": [
+        {
+          "title": "Fatores",
+          "concept": "Considere condições térmicas, atividade e vestimentas pertinentes."
+        },
+        {
+          "title": "Método",
+          "concept": "Utilize procedimento e índices aplicáveis para avaliação profissional."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não determine tempo seguro de exposição a partir de exemplo didático."
+        }
+      ]
+    },
+    {
+      "name": "Agentes químicos",
+      "example": "Laboratório fictício possui produtos com propriedades distintas.",
+      "topics": [
+        {
+          "title": "Reconhecimento",
+          "concept": "Consulte identificação, FDS e processos associados."
+        },
+        {
+          "title": "Amostragem",
+          "concept": "Escolha método validado para agente e objetivo específicos."
+        },
+        {
+          "title": "Comparação",
+          "concept": "Utilize limite aplicável, unidade, período e avaliação competente."
+        }
+      ]
+    },
+    {
+      "name": "Agentes biológicos",
+      "example": "Atividade envolve materiais de origem diversa.",
+      "topics": [
+        {
+          "title": "Fonte",
+          "concept": "Avalie reservatório, vias e condições possíveis de exposição."
+        },
+        {
+          "title": "Controle",
+          "concept": "Considere medidas técnicas, organizacionais e higiene adequadas."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não deduza risco clínico ou seleção de proteção sem avaliação específica."
+        }
+      ]
+    },
+    {
+      "name": "Incerteza e qualidade",
+      "example": "Dois resultados simulados diferem perto de critério.",
+      "topics": [
+        {
+          "title": "Qualidade",
+          "concept": "Confirme calibração, método, ambiente e dados brutos."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Considere limitações e variabilidade na interpretação."
+        },
+        {
+          "title": "Registro",
+          "concept": "Informe fonte, unidade, período e condições de avaliação."
+        }
+      ]
+    },
+    {
+      "name": "Controle e verificação",
+      "example": "Equipe implementa melhoria de fonte após avaliação profissional.",
+      "topics": [
+        {
+          "title": "Hierarquia",
+          "concept": "Priorize eliminar ou reduzir exposição por medidas técnicas e coletivas."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Compare avaliações representativas antes e depois."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Reavalie diante de alteração ou evidência de controle insuficiente."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Planeje avaliação hipotética sem medir exposição real.",
+      "topics": [
+        {
+          "title": "Plano",
+          "concept": "Registre agentes, atividades, dados requeridos e referências."
+        },
+        {
+          "title": "Relatório",
+          "concept": "Descreva método, limitações e responsabilidades."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não autoriza trabalho, seleciona EPI ou determina exposição segura."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/fundacentro/pt-br/centrais-de-conteudo/biblioteca/nhos"
+    ]
+  ]
+},
+  "qsms-073": {
+  "title": "Ergonomia e Organização do Trabalho",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Equipe administrativa executa tarefas com demandas variadas.",
+      "topics": [
+        {
+          "title": "Ergonomia",
+          "concept": "Adequação do trabalho às características humanas, considerando sistema e contexto."
+        },
+        {
+          "title": "Dimensões",
+          "concept": "Integre fatores físicos, cognitivos e organizacionais."
+        },
+        {
+          "title": "Requisito",
+          "concept": "Consulte NR-17 vigente e demais critérios aplicáveis."
+        }
+      ]
+    },
+    {
+      "name": "Análise da atividade",
+      "example": "Procedimento descreve tarefa diferente da prática observada.",
+      "topics": [
+        {
+          "title": "Tarefa",
+          "concept": "Identifique trabalho prescrito, objetivo e meios previstos."
+        },
+        {
+          "title": "Atividade",
+          "concept": "Observe como trabalho é realizado e variabilidade real."
+        },
+        {
+          "title": "Participação",
+          "concept": "Ouça trabalhadores sem inferir diagnóstico ou culpabilidade."
+        }
+      ]
+    },
+    {
+      "name": "Exigências físicas",
+      "example": "Posto fictício exige repetição de movimentos e alcance variável.",
+      "topics": [
+        {
+          "title": "Demanda",
+          "concept": "Considere frequência, intensidade, duração e postura."
+        },
+        {
+          "title": "Contexto",
+          "concept": "Observe ferramentas, espaço, ritmo e pausas organizacionais."
+        },
+        {
+          "title": "Avaliação",
+          "concept": "Encaminhe situações complexas a profissional competente."
+        }
+      ]
+    },
+    {
+      "name": "Organização do trabalho",
+      "example": "Equipe precisa cumprir múltiplos prazos concorrentes.",
+      "topics": [
+        {
+          "title": "Ritmo",
+          "concept": "Avalie demanda, autonomia, recursos e variabilidade."
+        },
+        {
+          "title": "Recuperação",
+          "concept": "Considere organização de pausas conforme análise e requisitos."
+        },
+        {
+          "title": "Coordenação",
+          "concept": "Analise interfaces e interrupções que afetam trabalho."
+        }
+      ]
+    },
+    {
+      "name": "Fatores cognitivos",
+      "example": "Sistema exige alternância frequente entre telas.",
+      "topics": [
+        {
+          "title": "Informação",
+          "concept": "Avalie legibilidade e consistência de campos."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Identifique carga de atenção e ambiguidades."
+        },
+        {
+          "title": "Feedback",
+          "concept": "Projete confirmação compreensível e redução de erros previsíveis."
+        }
+      ]
+    },
+    {
+      "name": "Posto e ferramentas",
+      "example": "Mesa fictícia tem ajuste limitado para usuários distintos.",
+      "topics": [
+        {
+          "title": "Variabilidade",
+          "concept": "Considere diversidade antropométrica e necessidades de adaptação."
+        },
+        {
+          "title": "Ajuste",
+          "concept": "Avalie compatibilidade entre posto, pessoa e tarefa."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não prescreva ajustes clínicos ou universais sem avaliação individual."
+        }
+      ]
+    },
+    {
+      "name": "Avaliação ergonômica",
+      "example": "Equipe identifica queixas e dificuldades na execução.",
+      "topics": [
+        {
+          "title": "Triagem",
+          "concept": "Levante condições e evidências sem diagnosticar trabalhadores."
+        },
+        {
+          "title": "Aprofundamento",
+          "concept": "Defina análise especializada quando requerida."
+        },
+        {
+          "title": "Documentação",
+          "concept": "Registre método, participação, limitações e recomendações."
+        }
+      ]
+    },
+    {
+      "name": "Intervenção",
+      "example": "Novo fluxo pretende reduzir retrabalho e demanda simultânea.",
+      "topics": [
+        {
+          "title": "Projeto",
+          "concept": "Priorize alterações de sistema e organização do trabalho."
+        },
+        {
+          "title": "Teste",
+          "concept": "Avalie efeitos com participação dos trabalhadores."
+        },
+        {
+          "title": "Risco novo",
+          "concept": "Verifique impactos não pretendidos antes de expansão."
+        }
+      ]
+    },
+    {
+      "name": "Monitoramento",
+      "example": "Após mudança, equipe relata melhora em alguns aspectos.",
+      "topics": [
+        {
+          "title": "Indicadores",
+          "concept": "Combine percepção, observação e dados de processo."
+        },
+        {
+          "title": "Comparação",
+          "concept": "Considere mudanças de demanda e composição da equipe."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Ajuste ação com evidência e validação pertinente."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Analise posto administrativo fictício de cadastro.",
+      "topics": [
+        {
+          "title": "Diagnóstico",
+          "concept": "Descreva atividade e demandas observáveis."
+        },
+        {
+          "title": "Proposta",
+          "concept": "Apresente melhorias e critérios de verificação."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não substitui avaliação ergonômica ou orientação clínica profissional."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-17.pdf/@@download/file"
+    ]
+  ]
+},
+  "qsms-074": {
+  "title": "Gestão de EPIs e EPCs",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Setor fictício revisa sua estratégia de proteção.",
+      "topics": [
+        {
+          "title": "EPI",
+          "concept": "Recurso de proteção individual selecionado para risco específico conforme requisitos."
+        },
+        {
+          "title": "EPC",
+          "concept": "Medida de proteção coletiva que atua sobre fontes ou exposição de pessoas."
+        },
+        {
+          "title": "Hierarquia",
+          "concept": "Priorize eliminação e medidas coletivas conforme avaliação e normas aplicáveis."
+        }
+      ]
+    },
+    {
+      "name": "Seleção",
+      "example": "Atividades fictícias apresentam exposições diferentes.",
+      "topics": [
+        {
+          "title": "Risco",
+          "concept": "Identifique perigos, condições e requisitos por avaliação profissional."
+        },
+        {
+          "title": "Adequação",
+          "concept": "Considere proteção, compatibilidade, usuário e ambiente."
+        },
+        {
+          "title": "Validação",
+          "concept": "Utilize especificações e aprovações exigidas, não indicação genérica."
+        }
+      ]
+    },
+    {
+      "name": "Documentação",
+      "example": "Cadastro possui equipamentos de modelos diferentes.",
+      "topics": [
+        {
+          "title": "Identificação",
+          "concept": "Registre modelo e demais dados necessários à rastreabilidade."
+        },
+        {
+          "title": "CA",
+          "concept": "Verifique certificação aplicável na fonte oficial e critérios de validade."
+        },
+        {
+          "title": "Requisito",
+          "concept": "Consulte instruções do fabricante e normas vigentes."
+        }
+      ]
+    },
+    {
+      "name": "Entrega",
+      "example": "Empregados recebem itens de proteção conforme função.",
+      "topics": [
+        {
+          "title": "Registro",
+          "concept": "Documente fornecimento e identificação conforme regras da organização e legislação."
+        },
+        {
+          "title": "Orientação",
+          "concept": "Assegure compreensão de uso, limites e cuidados."
+        },
+        {
+          "title": "Substituição",
+          "concept": "Encaminhe dano ou inadequação ao responsável conforme procedimento."
+        }
+      ]
+    },
+    {
+      "name": "Uso e conservação",
+      "example": "Item fictício apresenta desgaste visível.",
+      "topics": [
+        {
+          "title": "Inspeção",
+          "concept": "Compare condição com critérios do fabricante e procedimento aprovado."
+        },
+        {
+          "title": "Higiene",
+          "concept": "Observe método apropriado sem improvisar produtos incompatíveis."
+        },
+        {
+          "title": "Segregação",
+          "concept": "Retire de uso item considerado inadequado segundo fluxo autorizado."
+        }
+      ]
+    },
+    {
+      "name": "Compatibilidade",
+      "example": "Tarefa pode exigir diferentes tipos de proteção.",
+      "topics": [
+        {
+          "title": "Interação",
+          "concept": "Avalie se uso conjunto compromete ajuste ou desempenho."
+        },
+        {
+          "title": "Limites",
+          "concept": "Não presuma que equipamentos são compatíveis apenas por certificação isolada."
+        },
+        {
+          "title": "Competência",
+          "concept": "Obtenha avaliação técnica e verificação requerida."
+        }
+      ]
+    },
+    {
+      "name": "Proteção coletiva",
+      "example": "Ambiente fictício depende de barreira de isolamento.",
+      "topics": [
+        {
+          "title": "Função",
+          "concept": "Defina como medida coletiva reduz exposição."
+        },
+        {
+          "title": "Disponibilidade",
+          "concept": "Verifique condição e desempenho conforme projeto e procedimento."
+        },
+        {
+          "title": "Falha",
+          "concept": "Comunique indisponibilidade e trate conforme análise competente."
+        }
+      ]
+    },
+    {
+      "name": "Matriz e estoques",
+      "example": "Cadastro possui itens por função e movimentação de estoque.",
+      "topics": [
+        {
+          "title": "Matriz",
+          "concept": "Vincule proteção à avaliação de risco e requisitos aplicáveis."
+        },
+        {
+          "title": "Rastreabilidade",
+          "concept": "Controle produto, entrega, validade pertinente e reposição."
+        },
+        {
+          "title": "Mudança",
+          "concept": "Reavalie quando tarefa, exposição ou equipamento mudar."
+        }
+      ]
+    },
+    {
+      "name": "Auditoria",
+      "example": "Amostra de registros mostra itens sem evidência de orientação.",
+      "topics": [
+        {
+          "title": "Evidência",
+          "concept": "Compare entrega, adequação e compreensão com requisitos reais."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Observe proteção em contexto autorizado e avalie lacunas."
+        },
+        {
+          "title": "Ação",
+          "concept": "Trate causas do desvio sem transferir toda responsabilidade ao usuário."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Modelar matriz fictícia de controle de EPI/EPC.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Defina campos e critérios documentais sem selecionar proteção para risco real."
+        },
+        {
+          "title": "Fluxo",
+          "concept": "Simule entrega, verificação, retirada e reposição."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não substitui seleção por profissional competente nem capacitação obrigatória."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-6-nr-6"
+    ]
+  ]
+},
+  "qsms-075": {
+  "title": "Segurança de Processos – Fundamentos",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Simulação abstrata de perda de controle de um processo industrial.",
+      "topics": [
+        {
+          "title": "Segurança de processos",
+          "concept": "Gerencia riscos de eventos decorrentes de perda de controle de processos perigosos."
+        },
+        {
+          "title": "Distinção",
+          "concept": "Indicadores de SST pessoal não demonstram sozinhos integridade de processo."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Identifique instalações, operações e requisitos aplicáveis."
+        }
+      ]
+    },
+    {
+      "name": "Informações de processo",
+      "example": "Documentos fictícios apresentam versões divergentes.",
+      "topics": [
+        {
+          "title": "Informação",
+          "concept": "Controle dados de processo, projeto e equipamentos pertinentes."
+        },
+        {
+          "title": "Qualidade",
+          "concept": "Verifique consistência, validade e disponibilidade."
+        },
+        {
+          "title": "Autoridade",
+          "concept": "Alterações técnicas exigem avaliação e aprovação competentes."
+        }
+      ]
+    },
+    {
+      "name": "Identificação de perigos",
+      "example": "Equipe realiza discussão acadêmica de cenário abstrato.",
+      "topics": [
+        {
+          "title": "Cenário",
+          "concept": "Identifique ameaça, perda de controle e consequência possível."
+        },
+        {
+          "title": "Método",
+          "concept": "Selecione técnica conforme risco, objetivo e requisito aplicável."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não trate exercício como estudo operacional."
+        }
+      ]
+    },
+    {
+      "name": "Barreiras",
+      "example": "Modelo fictício contém controles preventivos e mitigadores.",
+      "topics": [
+        {
+          "title": "Função",
+          "concept": "Diferencie prevenir evento de reduzir consequência."
+        },
+        {
+          "title": "Desempenho",
+          "concept": "Estabeleça evidências verificáveis conforme análise e projeto."
+        },
+        {
+          "title": "Dependência",
+          "concept": "Considere causas comuns que comprometam controles."
+        }
+      ]
+    },
+    {
+      "name": "Gestão de mudanças",
+      "example": "Proposta altera interface de processo simulada.",
+      "topics": [
+        {
+          "title": "Avaliação",
+          "concept": "Identifique impactos antes da implementação."
+        },
+        {
+          "title": "Controle",
+          "concept": "Atualize informações, procedimentos e treinamento conforme processo aprovado."
+        },
+        {
+          "title": "Liberação",
+          "concept": "Obtenha autorização competente; estudo não constitui aprovação."
+        }
+      ]
+    },
+    {
+      "name": "Integridade mecânica",
+      "example": "Registro de equipamento fictício apresenta inspeção atrasada.",
+      "topics": [
+        {
+          "title": "Base",
+          "concept": "Considere função, mecanismos de degradação e requisitos aplicáveis."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Acompanhe inspeção, manutenção e testes autorizados."
+        },
+        {
+          "title": "Desvio",
+          "concept": "Encaminhe condição a decisão técnica conforme procedimento local."
+        }
+      ]
+    },
+    {
+      "name": "Competência e operação",
+      "example": "Equipe nova revisa documentos de um processo.",
+      "topics": [
+        {
+          "title": "Treinamento",
+          "concept": "Vincule competência à função e riscos pertinentes."
+        },
+        {
+          "title": "Procedimentos",
+          "concept": "Controle versões, limites e condições de aplicação autorizadas."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Avalie capacidade antes de liberação por responsável."
+        }
+      ]
+    },
+    {
+      "name": "Eventos e aprendizagem",
+      "example": "Desvio fictício não gerou consequência final.",
+      "topics": [
+        {
+          "title": "Notificação",
+          "concept": "Registre perda de controle e precursores conforme critérios."
+        },
+        {
+          "title": "Investigação",
+          "concept": "Analise causas, condições e barreiras."
+        },
+        {
+          "title": "Ação",
+          "concept": "Verifique efeito de melhorias e compartilhe lições apropriadas."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores e governança",
+      "example": "Relatório acompanha controles e eventos.",
+      "topics": [
+        {
+          "title": "Antecedentes",
+          "concept": "Avalie estado e desempenho de barreiras conforme critérios definidos."
+        },
+        {
+          "title": "Resultados",
+          "concept": "Use definições confiáveis de ocorrências e exposição."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Não utilize ausência de incidentes como prova isolada de segurança."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Crie estudo abstrato sobre governança de processo fictício.",
+      "topics": [
+        {
+          "title": "Modelo",
+          "concept": "Relacione contexto, informação, riscos e barreiras."
+        },
+        {
+          "title": "Plano",
+          "concept": "Defina responsabilidades de acompanhamento e evidências."
+        },
+        {
+          "title": "Limite",
+          "concept": "Material introdutório não habilita decisões operacionais ou de engenharia."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.osha.gov/process-safety-management"
+    ]
+  ]
+},
+  "qsms-076": {
+  "title": "Integridade de Ativos e Inspeção Baseada em Risco",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Ativos fictícios possuem funções e criticidades distintas.",
+      "topics": [
+        {
+          "title": "Integridade",
+          "concept": "Capacidade de manter função conforme condições e requisitos aplicáveis."
+        },
+        {
+          "title": "RBI",
+          "concept": "Abordagem para planejar inspeção considerando risco."
+        },
+        {
+          "title": "Limite",
+          "concept": "Decisões reais exigem dados, normas aplicáveis e especialistas."
+        }
+      ]
+    },
+    {
+      "name": "Inventário",
+      "example": "Cadastro contém três equipamentos abstratos e registros incompletos.",
+      "topics": [
+        {
+          "title": "Identificação",
+          "concept": "Registre função, local e identificação rastreável."
+        },
+        {
+          "title": "Informação",
+          "concept": "Reúna projeto, operação, intervenções e histórico pertinentes."
+        },
+        {
+          "title": "Lacunas",
+          "concept": "Declare informações ausentes e necessidade de verificação."
+        }
+      ]
+    },
+    {
+      "name": "Mecanismos de degradação",
+      "example": "Equipamento fictício sofre alteração de condições de serviço.",
+      "topics": [
+        {
+          "title": "Mecanismo",
+          "concept": "Processo físico ou químico que pode deteriorar capacidade."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Relacione hipótese a material, condições e histórico."
+        },
+        {
+          "title": "Avaliação",
+          "concept": "Exija análise técnica competente, sem assumir taxa genérica."
+        }
+      ]
+    },
+    {
+      "name": "Probabilidade de falha",
+      "example": "Dois ativos fictícios apresentam condições diferentes.",
+      "topics": [
+        {
+          "title": "Fatores",
+          "concept": "Considere degradação, evidências e incerteza."
+        },
+        {
+          "title": "Método",
+          "concept": "Use metodologia aprovada e hipóteses rastreáveis."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não invente probabilidade para justificar intervalo real."
+        }
+      ]
+    },
+    {
+      "name": "Consequência de falha",
+      "example": "Ativo abstrato tem interfaces com outros processos.",
+      "topics": [
+        {
+          "title": "Conseqüência",
+          "concept": "Avalie efeitos plausíveis sobre pessoas, ambiente e operação."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Defina fronteira e condições relevantes."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Encaminhe magnitude desconhecida para avaliação especializada."
+        }
+      ]
+    },
+    {
+      "name": "Priorização baseada em risco",
+      "example": "Comitê classifica ativos simulados por critérios fictícios.",
+      "topics": [
+        {
+          "title": "Risco",
+          "concept": "Relacione probabilidade e consequência segundo metodologia."
+        },
+        {
+          "title": "Comparação",
+          "concept": "Considere qualidade dos dados e sensibilidade da classificação."
+        },
+        {
+          "title": "Critério",
+          "concept": "Não utilize matriz didática para prorrogar inspeção real."
+        }
+      ]
+    },
+    {
+      "name": "Métodos de inspeção",
+      "example": "Equipe avalia opções de detecção em estudo conceitual.",
+      "topics": [
+        {
+          "title": "Capacidade",
+          "concept": "Método deve responder ao mecanismo e tipo de indicação esperado."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Considere cobertura, sensibilidade e condições de aplicação."
+        },
+        {
+          "title": "Qualificação",
+          "concept": "Requer procedimento aprovado, instrumentos e pessoal competente."
+        }
+      ]
+    },
+    {
+      "name": "Plano de inspeção",
+      "example": "Ativo fictício possui data de revisão e dados incompletos.",
+      "topics": [
+        {
+          "title": "Escopo",
+          "concept": "Defina finalidade, elementos a avaliar e requisitos aplicáveis."
+        },
+        {
+          "title": "Intervalo",
+          "concept": "Somente decisão técnica fundamentada e autorizada define periodicidade real."
+        },
+        {
+          "title": "Registro",
+          "concept": "Documente evidências, limitações e encaminhamentos."
+        }
+      ]
+    },
+    {
+      "name": "Reavaliação",
+      "example": "Mudança de serviço altera hipóteses do estudo.",
+      "topics": [
+        {
+          "title": "Gatilho",
+          "concept": "Revise após mudanças, resultados inesperados e condições previstas."
+        },
+        {
+          "title": "Condição",
+          "concept": "Encaminhe desvios de integridade conforme procedimento autorizado."
+        },
+        {
+          "title": "Histórico",
+          "concept": "Preserve decisões anteriores, dados e atualizações."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Simule cadastro de criticidade de três ativos abstratos.",
+      "topics": [
+        {
+          "title": "Matriz",
+          "concept": "Documente critérios fictícios e evidências necessárias."
+        },
+        {
+          "title": "Plano",
+          "concept": "Liste perguntas para especialistas e controle documental."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não autoriza operação, prorrogação de inspeção ou decisão de engenharia."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.hse.gov.uk/comah/sragtech/techmeasndt.htm"
+    ]
+  ]
+}
 };
