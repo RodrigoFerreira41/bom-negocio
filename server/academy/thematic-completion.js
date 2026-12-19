@@ -1,3 +1,4 @@
+import {newThematicPilot} from '../../public/academia/thematic-pilot-data.js';
 import {freeCertificateRight} from './free-certificate.js';
 import {paidCertificateWindow} from './certificate-window.js';
 import {fail,readJSON,now,token} from '../security.js';
@@ -6,7 +7,7 @@ import {hazid} from './hazid-config.js';
 import {mercadoPagoAPI,checkoutURL,secretReady} from './mercadopago.js';
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 export async function thematicEligibility(env,user,config=hazid){
- const prefix=config.prefix||'ACADEMY_HAZID',entitlements=config.id==='qsms-007'?'academy_eightd_entitlements':config.id==='qsms-006'?'academy_porques_entitlements':config.id==='qsms-005'?'academy_ishikawa_entitlements':'academy_thematic_entitlements';
+ const prefix=config.prefix||'ACADEMY_HAZID',entitlements=newThematicPilot(config.id)?'academy_new_thematic_entitlements':config.id==='qsms-007'?'academy_eightd_entitlements':config.id==='qsms-006'?'academy_porques_entitlements':config.id==='qsms-005'?'academy_ishikawa_entitlements':'academy_thematic_entitlements';
  const id=config.id,edition=config.edition,reasons=[];
  const enrolled=await sql(env,'SELECT enrolled_at FROM academy_thematic_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,id,edition).first();
  if(!enrolled)reasons.push('Matrícula do curso pendente.');
@@ -21,7 +22,7 @@ export async function thematicEligibility(env,user,config=hazid){
  const right=await sql(env,`SELECT 1 AS ok FROM ${entitlements} WHERE user_id=? AND course_id=? AND edition=? AND active=1`,user.id,id,edition).first();
  const freeRight=!right&&await freeCertificateRight(env,user,id,edition);
  if(!right&&!freeRight)reasons.push('Pagamento do certificado deste curso ainda não confirmado.');
- const paymentFamily=config.id==='qsms-007'?'eightd':config.id==='qsms-006'?'porques':config.id==='qsms-005'?'ishikawa':'hazid';
+ const paymentFamily=newThematicPilot(config.id)?'new-thematic':config.id==='qsms-007'?'eightd':config.id==='qsms-006'?'porques':config.id==='qsms-005'?'ishikawa':'hazid';
  const window=right?await paidCertificateWindow(env,user.id,id,edition,paymentFamily):null;
  if(window&&!window.ready)reasons.push(window.reason);
  if(env[prefix+'_RELEASE_APPROVED']!=='true'||env[prefix+'_HOURS_VALIDATED']!==String(config.hours)||env.LEGAL_READY!=='true')reasons.push('Validação final da edição pendente.');
@@ -30,7 +31,7 @@ export async function thematicEligibility(env,user,config=hazid){
  return {checkoutAvailable,academicEligible,certificateEligible:reasons.length===0,reasons,theoryAverage:average,practiceGrade:practice?.grade??null,hasPaymentRight:Boolean(right),hasFreeRight:Boolean(freeRight),certificateReleaseAt:window?.releaseAt??null};
 }
 export async function thematicCheckout(request,env,user,state,fetcher=fetch,config=hazid){
- const prefix=config.prefix||'ACADEMY_HAZID',intents=config.id==='qsms-007'?'academy_eightd_payment_intents':config.id==='qsms-006'?'academy_porques_payment_intents':config.id==='qsms-005'?'academy_ishikawa_payment_intents':'academy_thematic_payment_intents';
+ const prefix=config.prefix||'ACADEMY_HAZID',intents=newThematicPilot(config.id)?'academy_new_thematic_payment_intents':config.id==='qsms-007'?'academy_eightd_payment_intents':config.id==='qsms-006'?'academy_porques_payment_intents':config.id==='qsms-005'?'academy_ishikawa_payment_intents':'academy_thematic_payment_intents';
  if(!state.academicEligible)fail(403,'Conclua os requisitos acadêmicos antes de solicitar o certificado.');
  if(await freeCertificateRight(env,user,config.id,config.edition))fail(409,'O certificado deste curso pode usar sua gratuidade por CPF. Solicite a emissão sem pagamento.');
  if(state.hasPaymentRight)fail(409,'Direito de emissão já confirmado.');
