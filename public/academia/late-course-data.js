@@ -14982,4 +14982,197 @@ export const lateCourses = {
     ]
   ]
 }
+,
+  "qsms-002": {
+  "title": "Análise Preliminar de Riscos e Análise Preliminar de Perigos (APR / APP)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Uma equipe fictícia avalia preparação de atividade administrativa e acesso ao local de trabalho.",
+      "topics": [
+        {
+          "title": "Perigo",
+          "concept": "Identifique fonte ou situação com potencial de dano."
+        },
+        {
+          "title": "Risco",
+          "concept": "Analise possibilidade e consequência considerando condições de exposição."
+        },
+        {
+          "title": "Limite",
+          "concept": "A APR/APP apoia planejamento e não constitui autorização ou substituto de avaliação competente."
+        }
+      ]
+    },
+    {
+      "name": "Escopo",
+      "example": "Atividade fictícia inclui preparação, conferência e encerramento.",
+      "topics": [
+        {
+          "title": "Tarefa",
+          "concept": "Defina sequência, fronteiras e finalidade sem deixar interfaces implícitas."
+        },
+        {
+          "title": "Pessoas",
+          "concept": "Identifique grupos potencialmente expostos e responsáveis legítimos."
+        },
+        {
+          "title": "Condição",
+          "concept": "Registre ambiente, equipamentos, mudanças e premissas pertinentes."
+        }
+      ]
+    },
+    {
+      "name": "Reconhecimento",
+      "example": "Equipe observa área com circulação de pessoas e materiais.",
+      "topics": [
+        {
+          "title": "Fonte",
+          "concept": "Identifique origem do perigo vinculada a cada etapa."
+        },
+        {
+          "title": "Evento",
+          "concept": "Formule como perda de controle pode ocorrer."
+        },
+        {
+          "title": "Consequência",
+          "concept": "Descreva possível efeito sem presumir gravidade não avaliada."
+        }
+      ]
+    },
+    {
+      "name": "Evidências",
+      "example": "Documentação disponível não confirma condição atual.",
+      "topics": [
+        {
+          "title": "Inspeção",
+          "concept": "Reúna observações e registros autorizados, sem se expor a risco."
+        },
+        {
+          "title": "Consulta",
+          "concept": "Inclua trabalhadores e responsáveis pela atividade."
+        },
+        {
+          "title": "Lacuna",
+          "concept": "Registre incerteza e encaminhe avaliação antes de decisão."
+        }
+      ]
+    },
+    {
+      "name": "Avaliação preliminar",
+      "example": "Equipe utiliza escalas didáticas de probabilidade e consequência.",
+      "topics": [
+        {
+          "title": "Critério",
+          "concept": "Defina método documentado e limites de aplicação."
+        },
+        {
+          "title": "Classificação",
+          "concept": "Justifique resultado com base em contexto e controles existentes."
+        },
+        {
+          "title": "Limite",
+          "concept": "Matriz fictícia não determina aceitabilidade de risco real."
+        }
+      ]
+    },
+    {
+      "name": "Hierarquia de controle",
+      "example": "Condição fictícia pode ser eliminada ao redesenhar processo.",
+      "topics": [
+        {
+          "title": "Eliminação",
+          "concept": "Avalie possibilidade de remover fonte ou exposição."
+        },
+        {
+          "title": "Engenharia",
+          "concept": "Considere controle coletivo conforme projeto e avaliação técnica."
+        },
+        {
+          "title": "Demais controles",
+          "concept": "Integre medidas organizacionais e EPI adequado sem substituir controles superiores."
+        }
+      ]
+    },
+    {
+      "name": "Interfaces",
+      "example": "Duas equipes compartilham recurso e área de circulação.",
+      "topics": [
+        {
+          "title": "SIMOPS",
+          "concept": "Identifique interação entre atividades simultâneas."
+        },
+        {
+          "title": "Responsabilidade",
+          "concept": "Defina função que confirma compatibilidade e controles."
+        },
+        {
+          "title": "Mudança",
+          "concept": "Reavalie impacto com autoridade competente antes de executar."
+        }
+      ]
+    },
+    {
+      "name": "Comunicação e assimilação",
+      "example": "Equipe recebe análise com condições e controles definidos.",
+      "topics": [
+        {
+          "title": "Clareza",
+          "concept": "Utilize termos vinculados à atividade e critérios observáveis."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Confirme compreensão de riscos, limites e forma de encaminhar dúvidas."
+        },
+        {
+          "title": "Registro",
+          "concept": "Documente participação e resultados sem confundir assinatura com entendimento."
+        }
+      ]
+    },
+    {
+      "name": "Revisão e acompanhamento",
+      "example": "Condição real difere de premissa original da análise.",
+      "topics": [
+        {
+          "title": "Gatilho",
+          "concept": "Trate alterações, desvios e novas informações conforme procedimento local."
+        },
+        {
+          "title": "Validação",
+          "concept": "Confirme controles e autorizações pertinentes por responsável competente."
+        },
+        {
+          "title": "Aprendizagem",
+          "concept": "Atualize análise com evidências de campo e lições verificadas."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Monte APR/APP exclusivamente fictícia para conferência documental em área administrativa.",
+      "topics": [
+        {
+          "title": "Registro",
+          "concept": "Separe etapa, perigo, evento, consequência, controle e evidência."
+        },
+        {
+          "title": "Plano",
+          "concept": "Defina perguntas, lacunas e responsabilidades de validação."
+        },
+        {
+          "title": "Limite",
+          "concept": "Material acadêmico não habilita execução, seleção de proteção ou aprovação de risco real."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "HSE – etapas de gestão de risco",
+      "https://www.hse.gov.uk/simple-Health-Safety/risk/steps-needed-to-manage-risk.htm"
+    ]
+  ]
+}
 };
