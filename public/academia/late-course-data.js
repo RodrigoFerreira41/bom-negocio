@@ -6913,4 +6913,965 @@ export const lateCourses = {
     ]
   ]
 }
+,
+  "qsms-059": {
+  "title": "Gestão de Mudanças (MOC)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos de MOC",
+      "example": "Uma equipe pretende modificar o fluxo de aprovação de um documento.",
+      "topics": [
+        {
+          "title": "Mudança",
+          "concept": "Diferencie alteração proposta de manutenção equivalente segundo procedimento aplicável."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Considere tecnologia, organização, procedimentos, materiais e interfaces."
+        },
+        {
+          "title": "Finalidade",
+          "concept": "Avalie efeitos e obtenha autorização antes da implementação real."
+        }
+      ]
+    },
+    {
+      "name": "Identificação",
+      "example": "Novo formulário altera campos e responsáveis.",
+      "topics": [
+        {
+          "title": "Descrição",
+          "concept": "Registre situação atual e proposta com justificativa."
+        },
+        {
+          "title": "Fronteira",
+          "concept": "Identifique processos, documentos e pessoas afetados."
+        },
+        {
+          "title": "Duração",
+          "concept": "Classifique mudança temporária ou permanente conforme regra vigente."
+        }
+      ]
+    },
+    {
+      "name": "Triagem",
+      "example": "Alterações propostas apresentam impactos diferentes.",
+      "topics": [
+        {
+          "title": "Criticidade",
+          "concept": "Avalie consequências plausíveis e necessidade de análise especializada."
+        },
+        {
+          "title": "Critério",
+          "concept": "Use procedimento aprovado para determinar nível de análise."
+        },
+        {
+          "title": "Controle",
+          "concept": "Não classifique alteração como equivalente sem evidência."
+        }
+      ]
+    },
+    {
+      "name": "Análise de impacto",
+      "example": "Mudança de sistema afeta transferência de registros.",
+      "topics": [
+        {
+          "title": "Interfaces",
+          "concept": "Verifique dependências e responsabilidades entre equipes."
+        },
+        {
+          "title": "Riscos",
+          "concept": "Identifique efeitos novos, agravados e diminuídos."
+        },
+        {
+          "title": "Requisitos",
+          "concept": "Consulte fontes contratuais e técnicas aplicáveis."
+        }
+      ]
+    },
+    {
+      "name": "Participação",
+      "example": "Mudança envolve operação, qualidade e tecnologia.",
+      "topics": [
+        {
+          "title": "Equipe",
+          "concept": "Inclua funções afetadas e pessoas competentes para avaliar riscos."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Registre questões, decisões e informações faltantes."
+        },
+        {
+          "title": "Conflito",
+          "concept": "Escale divergências que comprometam critérios de aprovação."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento",
+      "example": "Projeto requer revisão de procedimento e treinamento.",
+      "topics": [
+        {
+          "title": "Ações",
+          "concept": "Relacione controle, responsável, evidência e prazo."
+        },
+        {
+          "title": "Dependências",
+          "concept": "Identifique condições que devem preceder ativação."
+        },
+        {
+          "title": "Contingência",
+          "concept": "Prepare plano autorizado para falhas de implantação."
+        }
+      ]
+    },
+    {
+      "name": "Autorização",
+      "example": "Proposta está pronta para decisão de gestor competente.",
+      "topics": [
+        {
+          "title": "Evidência",
+          "concept": "Reúna análise, controles, testes e pendências."
+        },
+        {
+          "title": "Condição",
+          "concept": "Não implementar antes das liberações exigidas."
+        },
+        {
+          "title": "Registro",
+          "concept": "Documente aprovadores, restrições e versão autorizada."
+        }
+      ]
+    },
+    {
+      "name": "Implantação",
+      "example": "Novo processo é introduzido em ambiente de teste.",
+      "topics": [
+        {
+          "title": "Validação",
+          "concept": "Teste casos normais e exceções previstos."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Atualize documentos e evidências de competência."
+        },
+        {
+          "title": "Acompanhamento",
+          "concept": "Monitorize desvios e encaminhe problemas pelo procedimento."
+        }
+      ]
+    },
+    {
+      "name": "Mudança temporária",
+      "example": "Um fluxo provisório tem prazo definido.",
+      "topics": [
+        {
+          "title": "Prazo",
+          "concept": "Registre condição, vigência e responsável."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Reavalie antes de prorrogar conforme autoridade definida."
+        },
+        {
+          "title": "Retorno",
+          "concept": "Confirme restauração ou conversão formal, sem prolongamento informal."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Simule mudança de software administrativo.",
+      "topics": [
+        {
+          "title": "Dossiê",
+          "concept": "Apresente descrição, interfaces e análise de impactos."
+        },
+        {
+          "title": "Plano",
+          "concept": "Especifique ações, testes e critérios de decisão."
+        },
+        {
+          "title": "Encerramento",
+          "concept": "Registre evidências e limitações sem autorizar mudança operacional real."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.osha.gov/sites/default/files/publications/OSHA3132.pdf"
+    ]
+  ]
+},
+  "qsms-060": {
+  "title": "Gestão de Barreiras (Bow-Tie)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Arquivo fictício pode ser disponibilizado a destinatário incorreto.",
+      "topics": [
+        {
+          "title": "Perigo",
+          "concept": "Fonte ou condição com potencial de dano, conforme escopo."
+        },
+        {
+          "title": "Evento topo",
+          "concept": "Perda de controle definida, distinta de causa ou consequência."
+        },
+        {
+          "title": "Bow-Tie",
+          "concept": "Relaciona ameaças, evento, consequências e controles."
+        }
+      ]
+    },
+    {
+      "name": "Delimitação",
+      "example": "Equipe avalia perda de controle sobre informação de acesso restrito.",
+      "topics": [
+        {
+          "title": "Escopo",
+          "concept": "Defina sistema, fronteira e condição analisada."
+        },
+        {
+          "title": "Evento",
+          "concept": "Formule transição observável sem confundir com dano final."
+        },
+        {
+          "title": "Premissa",
+          "concept": "Registre contexto e informações faltantes."
+        }
+      ]
+    },
+    {
+      "name": "Ameaças",
+      "example": "Falha de cadastro e erro de seleção podem levar ao evento.",
+      "topics": [
+        {
+          "title": "Ameaça",
+          "concept": "Caminho plausível que pode iniciar perda de controle."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Use dados e conhecimento do processo para justificar caminhos."
+        },
+        {
+          "title": "Distinção",
+          "concept": "Não classifique ausência de barreira como causa sem explicar mecanismo."
+        }
+      ]
+    },
+    {
+      "name": "Consequências",
+      "example": "Divulgação indevida pode gerar retrabalho e exposição indesejada.",
+      "topics": [
+        {
+          "title": "Consequência",
+          "concept": "Resultado possível após evento topo."
+        },
+        {
+          "title": "Abrangência",
+          "concept": "Separe tipos de impacto conforme análise de contexto."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Não declare magnitude sem base verificável."
+        }
+      ]
+    },
+    {
+      "name": "Barreiras preventivas",
+      "example": "Validação de destinatário é avaliada em simulação.",
+      "topics": [
+        {
+          "title": "Função",
+          "concept": "Defina como controle interrompe caminho antes do evento."
+        },
+        {
+          "title": "Independência",
+          "concept": "Investigue dependência entre controles."
+        },
+        {
+          "title": "Desempenho",
+          "concept": "Especifique critério verificável, não apenas existência nominal."
+        }
+      ]
+    },
+    {
+      "name": "Barreiras mitigadoras",
+      "example": "Fluxo de contenção é definido para envio indevido fictício.",
+      "topics": [
+        {
+          "title": "Função",
+          "concept": "Limite consequência depois do evento, conforme procedimento."
+        },
+        {
+          "title": "Tempo",
+          "concept": "Avalie requisito de resposta e capacidade sem assumir eficácia."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Verifique desempenho com exercício aprovado."
+        }
+      ]
+    },
+    {
+      "name": "Degradação",
+      "example": "Mudança de cadastro enfraquece verificação automatizada.",
+      "topics": [
+        {
+          "title": "Fator",
+          "concept": "Identifique condição que reduz eficácia de barreira."
+        },
+        {
+          "title": "Controle",
+          "concept": "Defina ação que administra a degradação."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Evite listar todos os procedimentos como barreiras independentes."
+        }
+      ]
+    },
+    {
+      "name": "Gestão de barreiras",
+      "example": "Um controle não tem proprietário formal.",
+      "topics": [
+        {
+          "title": "Responsabilidade",
+          "concept": "Atribua função que verifica e mantém o controle."
+        },
+        {
+          "title": "Teste",
+          "concept": "Defina evidência e frequência conforme criticidade e procedimento."
+        },
+        {
+          "title": "Estado",
+          "concept": "Registre indisponibilidade e encaminhe decisão autorizada."
+        }
+      ]
+    },
+    {
+      "name": "Comunicação",
+      "example": "Equipe precisa compreender diagrama sem linguagem excessiva.",
+      "topics": [
+        {
+          "title": "Visual",
+          "concept": "Posicione ameaças à esquerda e consequências à direita."
+        },
+        {
+          "title": "Rastreabilidade",
+          "concept": "Vincule elementos a requisitos e evidências."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Atualize após mudanças e aprendizagem de incidentes."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Desenvolva Bow-Tie fictício para perda de controle documental.",
+      "topics": [
+        {
+          "title": "Diagrama",
+          "concept": "Separe evento, ameaças, consequências e controles."
+        },
+        {
+          "title": "Matriz",
+          "concept": "Registre função, proprietário e evidência de cada barreira."
+        },
+        {
+          "title": "Validação",
+          "concept": "Declare lacunas e necessidade de análise competente para aplicação real."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.iogp.org/pubs/476.pdf"
+    ]
+  ]
+},
+  "qsms-061": {
+  "title": "LOPA – Análise de Camadas de Proteção",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos da LOPA",
+      "example": "Simulação de falha de aprovação de documento, sem instalação real.",
+      "topics": [
+        {
+          "title": "Cenário",
+          "concept": "Defina evento iniciador, consequência específica e condições."
+        },
+        {
+          "title": "Camada",
+          "concept": "Controle capaz de reduzir frequência ou probabilidade do cenário."
+        },
+        {
+          "title": "Limite",
+          "concept": "Método semiquantitativo não substitui análise detalhada quando requerida."
+        }
+      ]
+    },
+    {
+      "name": "Identificação",
+      "example": "Erro de cadastro pode iniciar um caminho de perda de controle.",
+      "topics": [
+        {
+          "title": "Iniciador",
+          "concept": "Evento definido a partir do qual cenário é analisado."
+        },
+        {
+          "title": "Frequência",
+          "concept": "Utilize dados representativos e justifique unidades."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Sem dados, mantenha hipótese explícita e não invente taxa real."
+        }
+      ]
+    },
+    {
+      "name": "Consequência",
+      "example": "Documento inadequado pode receber aceite indevido.",
+      "topics": [
+        {
+          "title": "Severidade",
+          "concept": "Defina categorias usando metodologia aprovada."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Separe consequências distintas e premissas."
+        },
+        {
+          "title": "Critério",
+          "concept": "Não adote tolerabilidade genérica como regra operacional."
+        }
+      ]
+    },
+    {
+      "name": "Independência",
+      "example": "Dois controles usam o mesmo cadastro e lógica de validação.",
+      "topics": [
+        {
+          "title": "Dependência",
+          "concept": "Uma causa comum pode comprometer ambos."
+        },
+        {
+          "title": "Crédito",
+          "concept": "Não contabilize controles dependentes como camadas independentes."
+        },
+        {
+          "title": "Justificativa",
+          "concept": "Registre evidência de independência funcional e organizacional."
+        }
+      ]
+    },
+    {
+      "name": "Confiabilidade",
+      "example": "Camada fictícia tem probabilidade de falha sob demanda hipotética.",
+      "topics": [
+        {
+          "title": "PFD",
+          "concept": "Probabilidade de não cumprir função quando solicitada, sob premissas definidas."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Estimativa exige fonte, testes e análise apropriada."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não arbitre valores para justificar aceitação de cenário real."
+        }
+      ]
+    },
+    {
+      "name": "Raciocínio quantitativo",
+      "example": "Exercício abstrato adota frequência 0,1/ano e duas camadas hipotéticas independentes de PFD 0,1.",
+      "topics": [
+        {
+          "title": "Produto",
+          "concept": "Multiplicação resulta em 0,001/ano no modelo simplificado."
+        },
+        {
+          "title": "Unidades",
+          "concept": "PFD é adimensional, resultado conserva unidade da frequência."
+        },
+        {
+          "title": "Premissas",
+          "concept": "Não extrapole valores fictícios para decisões de segurança de processo."
+        }
+      ]
+    },
+    {
+      "name": "Condições e modificadores",
+      "example": "Um cenário pode depender de condição específica de exposição.",
+      "topics": [
+        {
+          "title": "Condição",
+          "concept": "Identifique quando cenário é fisicamente possível."
+        },
+        {
+          "title": "Modificador",
+          "concept": "Justifique fator adicional sem dupla contagem."
+        },
+        {
+          "title": "Dependência",
+          "concept": "Considere correlação com iniciador e controles."
+        }
+      ]
+    },
+    {
+      "name": "Comparação e decisões",
+      "example": "Resultado fictício necessita avaliação por responsável competente.",
+      "topics": [
+        {
+          "title": "Critério",
+          "concept": "Use referência de risco definida pela organização e requisitos aplicáveis."
+        },
+        {
+          "title": "Lacuna",
+          "concept": "Identifique evidências que faltam para decisão."
+        },
+        {
+          "title": "Autoridade",
+          "concept": "Não interprete cálculo de estudo como aprovação de operação."
+        }
+      ]
+    },
+    {
+      "name": "Documentação",
+      "example": "Equipe registra cenário e hipóteses de cálculo.",
+      "topics": [
+        {
+          "title": "Rastreabilidade",
+          "concept": "Vincule fontes, versão e responsáveis técnicos."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Registre alternativas, sensibilidade e limitações."
+        },
+        {
+          "title": "Governança",
+          "concept": "Encaminhe alterações a processo de mudança autorizado."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Construa modelo acadêmico de cenário documental abstrato.",
+      "topics": [
+        {
+          "title": "Planilha",
+          "concept": "Registre hipóteses, unidades e cálculo demonstrativo."
+        },
+        {
+          "title": "Discussão",
+          "concept": "Mostre efeito da perda de independência sem aplicação industrial."
+        },
+        {
+          "title": "Conclusão",
+          "concept": "Delimite estudo e necessidade de avaliação especializada em uso real."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.hse.gov.uk/offshore/assets/docs/functional-safety-inspection-guide.pdf"
+    ]
+  ]
+},
+  "qsms-062": {
+  "title": "Análise de Árvore de Falhas (FTA)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Introdução à FTA",
+      "example": "Sistema fictício de relatórios deixa de entregar documento.",
+      "topics": [
+        {
+          "title": "Evento topo",
+          "concept": "Resultado indesejado específico definido para análise."
+        },
+        {
+          "title": "Dedução",
+          "concept": "Investigue combinações lógicas que podem explicá-lo."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Delimite sistema, período e condições analisadas."
+        }
+      ]
+    },
+    {
+      "name": "Estrutura",
+      "example": "Entrega depende de geração e envio do relatório.",
+      "topics": [
+        {
+          "title": "Evento intermediário",
+          "concept": "Resultado de outros eventos representados na árvore."
+        },
+        {
+          "title": "Evento básico",
+          "concept": "Limite de decomposição conforme finalidade e dados disponíveis."
+        },
+        {
+          "title": "Evento não desenvolvido",
+          "concept": "Registre lacuna em vez de preencher por especulação."
+        }
+      ]
+    },
+    {
+      "name": "Porta OU",
+      "example": "Relatório não sai se geração ou envio falhar.",
+      "topics": [
+        {
+          "title": "Lógica",
+          "concept": "Qualquer entrada verdadeira torna saída verdadeira."
+        },
+        {
+          "title": "Exemplo",
+          "concept": "A ou B representa alternativas suficientes no modelo."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Verifique se alternativas são realmente suficientes para evento pai."
+        }
+      ]
+    },
+    {
+      "name": "Porta E",
+      "example": "Dois canais fictícios precisam falhar para perder comunicação.",
+      "topics": [
+        {
+          "title": "Lógica",
+          "concept": "Todas as entradas precisam ocorrer simultaneamente na definição."
+        },
+        {
+          "title": "Exemplo",
+          "concept": "A e B representam combinação necessária."
+        },
+        {
+          "title": "Dependência",
+          "concept": "Porta E não demonstra independência estatística."
+        }
+      ]
+    },
+    {
+      "name": "Construção",
+      "example": "Equipe diferencia falha de aplicativo e cadastro.",
+      "topics": [
+        {
+          "title": "Hierarquia",
+          "concept": "Desdobre eventos segundo relações causais e lógicas."
+        },
+        {
+          "title": "Consistência",
+          "concept": "Use termos observáveis e evite ciclos."
+        },
+        {
+          "title": "Cobertura",
+          "concept": "Revise exclusões, fronteiras e caminhos omitidos."
+        }
+      ]
+    },
+    {
+      "name": "Conjuntos mínimos",
+      "example": "Modelo abstrato representa A ou (B e C).",
+      "topics": [
+        {
+          "title": "Conjunto",
+          "concept": "A e combinação B,C são conjuntos mínimos deste modelo."
+        },
+        {
+          "title": "Minimalidade",
+          "concept": "Retirar evento de conjunto impede suficiência lógica."
+        },
+        {
+          "title": "Prioridade",
+          "concept": "Identifique caminhos que merecem investigação, sem confundir com probabilidade."
+        }
+      ]
+    },
+    {
+      "name": "Probabilidade",
+      "example": "A e B são eventos fictícios independentes com 0,1 cada.",
+      "topics": [
+        {
+          "title": "E",
+          "concept": "Probabilidade conjunta é 0,01 sob independência."
+        },
+        {
+          "title": "OU",
+          "concept": "Probabilidade da união é 0,19 neste exemplo."
+        },
+        {
+          "title": "Premissa",
+          "concept": "Dependência exige modelo apropriado; não multiplique automaticamente."
+        }
+      ]
+    },
+    {
+      "name": "Causas comuns",
+      "example": "Dois canais fictícios usam a mesma fonte de dados.",
+      "topics": [
+        {
+          "title": "Causa comum",
+          "concept": "Uma condição pode afetar múltiplos elementos."
+        },
+        {
+          "title": "Modelo",
+          "concept": "Represente dependência explicitamente quando houver evidência."
+        },
+        {
+          "title": "Sensibilidade",
+          "concept": "Explore impacto de hipótese sem declarar confiabilidade real."
+        }
+      ]
+    },
+    {
+      "name": "Revisão",
+      "example": "Equipe encontra eventos duplicados e ambiguidades.",
+      "topics": [
+        {
+          "title": "Verificação",
+          "concept": "Confira lógica de cada porta e repetição de eventos."
+        },
+        {
+          "title": "Validação",
+          "concept": "Compare com arquitetura e conhecimento de especialistas."
+        },
+        {
+          "title": "Limites",
+          "concept": "Registre incertezas e dados necessários."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Monte árvore de falhas de emissão administrativa simulada.",
+      "topics": [
+        {
+          "title": "Árvore",
+          "concept": "Inclua evento topo, entradas e portas justificadas."
+        },
+        {
+          "title": "Análise",
+          "concept": "Derive conjuntos mínimos do exemplo e declare hipóteses."
+        },
+        {
+          "title": "Entrega",
+          "concept": "Apresente documento rastreável, sem uso em decisões operacionais reais."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://s3vi.ndc.nasa.gov/ssri-kb/static/resources/Fault%20Tree%20Handbook_NASA.pdf"
+    ]
+  ]
+},
+  "qsms-063": {
+  "title": "Análise de Árvore de Eventos (ETA)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos da ETA",
+      "example": "Evento fictício: formulário é enviado com dado incorreto.",
+      "topics": [
+        {
+          "title": "Iniciador",
+          "concept": "Defina ocorrência que inicia sequência analisada."
+        },
+        {
+          "title": "Indução",
+          "concept": "Explore caminhos possíveis a partir do iniciador."
+        },
+        {
+          "title": "Resultado",
+          "concept": "Classifique estados finais sem confundir causa e consequência."
+        }
+      ]
+    },
+    {
+      "name": "Sequência",
+      "example": "Após erro, uma revisão pode detectar falha.",
+      "topics": [
+        {
+          "title": "Função",
+          "concept": "Escolha eventos posteriores que alteram trajetória."
+        },
+        {
+          "title": "Ordem",
+          "concept": "Organize sequência segundo dependência lógica e temporal do modelo."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Não extrapole para procedimentos reais sem análise competente."
+        }
+      ]
+    },
+    {
+      "name": "Ramos",
+      "example": "Revisão detecta ou não detecta divergência.",
+      "topics": [
+        {
+          "title": "Ramo",
+          "concept": "Representa estado mutuamente exclusivo do evento considerado."
+        },
+        {
+          "title": "Cobertura",
+          "concept": "Verifique se alternativas cobrem estados relevantes."
+        },
+        {
+          "title": "Condição",
+          "concept": "Defina estado dado o caminho anterior."
+        }
+      ]
+    },
+    {
+      "name": "Estados finais",
+      "example": "Documento pode ser corrigido ou permanecer divergente.",
+      "topics": [
+        {
+          "title": "Resultado",
+          "concept": "Descreva efeito observável em cada sequência."
+        },
+        {
+          "title": "Agrupamento",
+          "concept": "Combine caminhos somente quando efeitos forem equivalentes."
+        },
+        {
+          "title": "Rastreabilidade",
+          "concept": "Mantenha relação do resultado com trajetória original."
+        }
+      ]
+    },
+    {
+      "name": "Probabilidades condicionais",
+      "example": "Revisão fictícia detecta a falha em 80% dos casos de exercício.",
+      "topics": [
+        {
+          "title": "Condicional",
+          "concept": "Probabilidade deve considerar condições da sequência anterior."
+        },
+        {
+          "title": "Complemento",
+          "concept": "Em evento binário completo, não detectar é 20% neste exemplo."
+        },
+        {
+          "title": "Fonte",
+          "concept": "Não utilize percentual de exercício como dado operacional."
+        }
+      ]
+    },
+    {
+      "name": "Cálculo",
+      "example": "Iniciador fictício 0,2/ano e chance condicional de não detectar 0,2.",
+      "topics": [
+        {
+          "title": "Sequência",
+          "concept": "Frequência do caminho é 0,04/ano sob hipóteses do exemplo."
+        },
+        {
+          "title": "Soma",
+          "concept": "Some caminhos exclusivos que representem o mesmo estado final."
+        },
+        {
+          "title": "Unidade",
+          "concept": "Distinga frequência anual e probabilidade adimensional."
+        }
+      ]
+    },
+    {
+      "name": "Dependências",
+      "example": "Revisão e comunicação compartilham dados.",
+      "topics": [
+        {
+          "title": "Dependência",
+          "concept": "Probabilidades podem mudar conforme caminho já ocorrido."
+        },
+        {
+          "title": "Modelo",
+          "concept": "Utilize condicionais justificadas ou análise complementar."
+        },
+        {
+          "title": "Lacuna",
+          "concept": "Declare falta de dados em vez de presumir independência."
+        }
+      ]
+    },
+    {
+      "name": "Barreiras",
+      "example": "Controle fictício de correção atua após detecção.",
+      "topics": [
+        {
+          "title": "Função",
+          "concept": "Defina resultado esperado de cada controle posterior."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Valide capacidade e critérios de sucesso no cenário."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não use diagrama como garantia de disponibilidade real."
+        }
+      ]
+    },
+    {
+      "name": "Revisão",
+      "example": "Equipe percebe ramo ausente para correção não concluída.",
+      "topics": [
+        {
+          "title": "Completude",
+          "concept": "Avalie estados possíveis e limites do modelo."
+        },
+        {
+          "title": "Sensibilidade",
+          "concept": "Investigue consequências de hipóteses alternativas."
+        },
+        {
+          "title": "Documentação",
+          "concept": "Registre fonte, versão e responsáveis técnicos."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Elabore árvore de eventos fictícia de registro incorreto.",
+      "topics": [
+        {
+          "title": "Árvore",
+          "concept": "Inclua iniciador, funções, ramos e estados finais."
+        },
+        {
+          "title": "Cálculo",
+          "concept": "Verifique somas e unidades para números hipotéticos."
+        },
+        {
+          "title": "Conclusão",
+          "concept": "Apresente incertezas e requisitos de validação especializada."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://ntrs.nasa.gov/api/citations/19980004058/downloads/19980004058.pdf"
+    ]
+  ]
+}
 };
