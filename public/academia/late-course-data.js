@@ -4415,4 +4415,581 @@ export const lateCourses = {
       ]
     ]
   }
+,
+  "qsms-046": {
+  "title": "MSA – Análise dos Sistemas de Medição",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Decisão baseada em medição",
+      "example": "Conferência fictícia de diâmetro de buchas; dois instrumentos divergem 0,04 mm.",
+      "topics": [
+        {
+          "title": "Mensurando",
+          "concept": "Defina a grandeza, a unidade, a geometria e condições da medição."
+        },
+        {
+          "title": "Sistema",
+          "concept": "Considere instrumento, operador, método, ambiente, fixação e software."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Compare a incerteza com a tolerância e o custo de aceitar peça inadequada."
+        }
+      ]
+    },
+    {
+      "name": "Resolução e repetição",
+      "example": "Um visor registra somente décimos, mas a tolerância total é 0,20 mm.",
+      "topics": [
+        {
+          "title": "Resolução",
+          "concept": "Avalie se o incremento indicado distingue diferenças relevantes para a decisão."
+        },
+        {
+          "title": "Repetibilidade",
+          "concept": "Estime dispersão de medições repetidas sob condições mantidas."
+        },
+        {
+          "title": "Arredondamento",
+          "concept": "Verifique se a discretização produz empates e mascara variação real."
+        }
+      ]
+    },
+    {
+      "name": "Reprodutibilidade",
+      "example": "Três inspetores medem a mesma peça com procedimentos diferentes.",
+      "topics": [
+        {
+          "title": "Operador",
+          "concept": "Compare médias após controlar peça e instrumento."
+        },
+        {
+          "title": "Interação",
+          "concept": "Investigue se a diferença entre operadores depende da geometria da peça."
+        },
+        {
+          "title": "Padronização",
+          "concept": "Defina método, posicionamento e registro antes de repetir o estudo."
+        }
+      ]
+    },
+    {
+      "name": "Viés e referência",
+      "example": "Padrão rastreável de 20,00 mm tem leituras médias 20,03 mm.",
+      "topics": [
+        {
+          "title": "Viés",
+          "concept": "Diferença estimada entre média observada e valor de referência: +0,03 mm."
+        },
+        {
+          "title": "Referência",
+          "concept": "Inclua a incerteza e a validade do valor atribuído ao padrão."
+        },
+        {
+          "title": "Correção",
+          "concept": "Não corrija por conta própria: documente e submeta ajuste à autoridade metrológica."
+        }
+      ]
+    },
+    {
+      "name": "Linearidade e estabilidade",
+      "example": "Padrões de 10, 20 e 30 mm apresentam desvios de 0,01, 0,02 e 0,04 mm.",
+      "topics": [
+        {
+          "title": "Linearidade",
+          "concept": "Compare tendência do viés ao longo da faixa de uso."
+        },
+        {
+          "title": "Estabilidade",
+          "concept": "Monitore medições de um padrão ao longo do tempo e sob condições documentadas."
+        },
+        {
+          "title": "Deriva",
+          "concept": "Investigue tendências e mudanças antes de usar dados para decisão."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento R&R",
+      "example": "Laboratório prepara dez peças representativas e três operadores em duas rodadas.",
+      "topics": [
+        {
+          "title": "Desenho cruzado",
+          "concept": "Use as mesmas peças para cada operador quando a medição não as altera."
+        },
+        {
+          "title": "Aleatorização",
+          "concept": "Embaralhe a ordem e impeça consulta a resultados anteriores."
+        },
+        {
+          "title": "Representatividade",
+          "concept": "Escolha peças que cubram a variação real pertinente ao estudo."
+        }
+      ]
+    },
+    {
+      "name": "Componentes de variância",
+      "example": "Desvios estimados de repetibilidade 0,02 e reprodutibilidade 0,03 mm.",
+      "topics": [
+        {
+          "title": "Combinação",
+          "concept": "Assumindo independência, raiz de 0,02²+0,03² resulta em 0,036 mm."
+        },
+        {
+          "title": "ANOVA",
+          "concept": "Estime componentes e interação quando o desenho e o modelo permitirem."
+        },
+        {
+          "title": "Entre peças",
+          "concept": "Separe variação de produto da contribuição do sistema de medição."
+        }
+      ]
+    },
+    {
+      "name": "Interpretação",
+      "example": "Tolerância total 0,60 mm e desvio R&R 0,036 mm.",
+      "topics": [
+        {
+          "title": "Percentual da tolerância",
+          "concept": "Seis desvios R&R divididos pela tolerância dão aproximadamente 36%."
+        },
+        {
+          "title": "Percentual do estudo",
+          "concept": "Use como denominador a variação total estimada, não a tolerância."
+        },
+        {
+          "title": "Critério",
+          "concept": "A decisão depende do requisito documentado, criticidade e finalidade da medição."
+        }
+      ]
+    },
+    {
+      "name": "MSA por atributos",
+      "example": "Dois avaliadores classificam fotos fictícias de defeitos em duas ocasiões.",
+      "topics": [
+        {
+          "title": "Concordância",
+          "concept": "Separe consistência do próprio avaliador e acordo entre avaliadores."
+        },
+        {
+          "title": "Referência",
+          "concept": "Quando disponível, compare as classificações com padrão independente validado."
+        },
+        {
+          "title": "Erros",
+          "concept": "Separe falsos aceites e falsas rejeições; concordância global pode esconder desequilíbrios."
+        }
+      ]
+    },
+    {
+      "name": "Projeto aplicado",
+      "example": "A qualidade precisa justificar um instrumento para uma inspeção dimensional de baixo risco.",
+      "topics": [
+        {
+          "title": "Plano",
+          "concept": "Registre finalidade, desenho de estudo, condições, dados brutos e critérios."
+        },
+        {
+          "title": "Relatório",
+          "concept": "Mostre componentes, limitações, conclusão e ações com responsável."
+        },
+        {
+          "title": "Reestudo",
+          "concept": "Repita após mudança do método, equipamento ou condição relevante."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "NIST – Engineering Statistics Handbook",
+      "https://www.itl.nist.gov/div898/handbook/mpc/section4/mpc41.htm"
+    ]
+  ]
+},
+  "qsms-047": {
+  "title": "Capabilidade de Processos (Cp e Cpk)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Finalidade",
+      "example": "Usinagem fictícia de anéis com diâmetro entre 49,70 e 50,30 mm.",
+      "topics": [
+        {
+          "title": "Especificação",
+          "concept": "Limites vêm do requisito do produto; não são calculados dos dados."
+        },
+        {
+          "title": "Capabilidade",
+          "concept": "Compara dispersão de processo estável com limites de especificação."
+        },
+        {
+          "title": "Meta",
+          "concept": "Pode não coincidir com o centro geométrico da tolerância."
+        }
+      ]
+    },
+    {
+      "name": "Dados confiáveis",
+      "example": "Medições de três turnos apresentam instrumentos e ajustes distintos.",
+      "topics": [
+        {
+          "title": "MSA",
+          "concept": "Verifique adequação do sistema antes de interpretar diferenças de processo."
+        },
+        {
+          "title": "Subgrupos",
+          "concept": "Agrupe condições semelhantes para estimar variação interna."
+        },
+        {
+          "title": "Sequência",
+          "concept": "Mantenha ordem temporal, lote, máquina e contexto para investigar mudanças."
+        }
+      ]
+    },
+    {
+      "name": "Estabilidade",
+      "example": "Carta de controle mostra mudança de nível depois de uma manutenção.",
+      "topics": [
+        {
+          "title": "Controle",
+          "concept": "Investigue sinais de causas especiais conforme regras do método escolhido."
+        },
+        {
+          "title": "Limite de controle",
+          "concept": "Deriva do comportamento observado; não significa requisito do cliente."
+        },
+        {
+          "title": "Não estabilidade",
+          "concept": "Adie a interpretação preditiva de Cp/Cpk até esclarecer a mudança."
+        }
+      ]
+    },
+    {
+      "name": "Dispersão",
+      "example": "Dados estáveis simulados têm média 50,00 e desvio interno 0,05 mm.",
+      "topics": [
+        {
+          "title": "Unidade",
+          "concept": "Use mesma unidade para limites, média e desvio."
+        },
+        {
+          "title": "Amplitude natural",
+          "concept": "Para modelo normal, seis desvios representam aproximadamente a largura central de 99,73%."
+        },
+        {
+          "title": "Estimativa",
+          "concept": "Declare como o desvio foi estimado e não o trate como constante universal."
+        }
+      ]
+    },
+    {
+      "name": "Cp",
+      "example": "Especificação 49,70–50,30 e desvio interno 0,05 mm.",
+      "topics": [
+        {
+          "title": "Fórmula",
+          "concept": "Cp=(LSE−LIE)/(6s); aqui 0,60/0,30=2,00."
+        },
+        {
+          "title": "Interpretação",
+          "concept": "Cp mede a dispersão potencial, sem avaliar descentramento."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Não aplique o índice bilateral a requisito apenas unilateral sem adaptação."
+        }
+      ]
+    },
+    {
+      "name": "Cpk",
+      "example": "Com os mesmos limites, média desloca para 50,18 mm.",
+      "topics": [
+        {
+          "title": "Cpu",
+          "concept": "Distância superior dividida por três desvios: 0,12/0,15=0,80."
+        },
+        {
+          "title": "Cpl",
+          "concept": "Distância inferior dividida por três desvios: 0,48/0,15=3,20."
+        },
+        {
+          "title": "Cpk",
+          "concept": "Menor componente: 0,80; Cp permanece 2,00 apesar do deslocamento."
+        }
+      ]
+    },
+    {
+      "name": "Pp e Ppk",
+      "example": "A variação de longo prazo inclui diferenças entre turnos.",
+      "topics": [
+        {
+          "title": "Pp",
+          "concept": "Usa desvio global com largura de tolerância, não o desvio intrassubgrupo."
+        },
+        {
+          "title": "Ppk",
+          "concept": "Considera também a centralização com desvio global."
+        },
+        {
+          "title": "Diagnóstico",
+          "concept": "Diferenças entre famílias de índices podem indicar variação entre subgrupos."
+        }
+      ]
+    },
+    {
+      "name": "Distribuição e incerteza",
+      "example": "Tempos de atendimento são assimétricos, com cauda de atrasos.",
+      "topics": [
+        {
+          "title": "Normalidade",
+          "concept": "Analise histograma e gráficos apropriados antes de inferir fração fora de especificação."
+        },
+        {
+          "title": "Alternativa",
+          "concept": "Use quantis ou modelo adequado e declare as premissas."
+        },
+        {
+          "title": "Intervalo",
+          "concept": "Índices amostrais têm incerteza; apresente tamanho amostral e intervalo quando possível."
+        }
+      ]
+    },
+    {
+      "name": "Plano de melhoria",
+      "example": "Processo estável tem Cp 1,8 e Cpk 0,7 no limite inferior.",
+      "topics": [
+        {
+          "title": "Centralizar",
+          "concept": "Investigue o ajuste do nível médio antes de investir apenas na redução de dispersão."
+        },
+        {
+          "title": "Reduzir",
+          "concept": "Identifique fontes comprovadas de variabilidade com dados estratificados."
+        },
+        {
+          "title": "Reavaliar",
+          "concept": "Depois de mudança autorizada, recolha amostra independente e verifique estabilidade."
+        }
+      ]
+    },
+    {
+      "name": "Projeto aplicado",
+      "example": "Gestor pede conclusão sobre duas linhas com índices diferentes.",
+      "topics": [
+        {
+          "title": "Relatório",
+          "concept": "Inclua requisito, dados, MSA, carta, índices, premissas e limitações."
+        },
+        {
+          "title": "Critério",
+          "concept": "Compare com exigência contratual efetiva; não assuma um valor obrigatório universal."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Demonstre resultados antes/depois sem converter estimativa em garantia de conformidade."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "NIST – Engineering Statistics Handbook",
+      "https://itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm"
+    ]
+  ]
+},
+  "qsms-048": {
+  "title": "Amostragem de Aceitação (AQL)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Decisão sobre lotes",
+      "example": "Um lote fictício de etiquetas será avaliado antes de entrar no estoque.",
+      "topics": [
+        {
+          "title": "Finalidade",
+          "concept": "Decidir disposição do lote conforme plano de amostragem aprovado."
+        },
+        {
+          "title": "Distinção",
+          "concept": "Amostragem de aceitação não estima automaticamente a qualidade de cada unidade."
+        },
+        {
+          "title": "Alternativas",
+          "concept": "Considere inspeção integral, certificação do fornecedor ou monitoramento conforme risco."
+        }
+      ]
+    },
+    {
+      "name": "Lote e rastreabilidade",
+      "example": "Há etiquetas de dois fornecedores e três ordens de compra distintas.",
+      "topics": [
+        {
+          "title": "Homogeneidade",
+          "concept": "Defina agrupamento compatível com histórico e origem, sem mascarar mistura."
+        },
+        {
+          "title": "Identificação",
+          "concept": "Registre tamanho, lote, fornecedor e critérios utilizados."
+        },
+        {
+          "title": "Segregação",
+          "concept": "Mantenha o lote sob controle até disposição devidamente autorizada."
+        }
+      ]
+    },
+    {
+      "name": "Atributos e variáveis",
+      "example": "Etiqueta pode ter cor incorreta ou largura fora de tolerância.",
+      "topics": [
+        {
+          "title": "Atributos",
+          "concept": "Classifique unidades conforme requisito verificável; distinga unidade defeituosa de número de defeitos."
+        },
+        {
+          "title": "Variáveis",
+          "concept": "Registre medições quantitativas e use plano compatível quando aplicável."
+        },
+        {
+          "title": "Classificação",
+          "concept": "Defina critérios e severidade antes de selecionar a amostra."
+        }
+      ]
+    },
+    {
+      "name": "AQL",
+      "example": "Fornecedor propõe AQL 1,0 para defeitos de impressão.",
+      "topics": [
+        {
+          "title": "Parâmetro",
+          "concept": "AQL caracteriza a qualidade de referência de um esquema de aceitação, não licença de defeitos."
+        },
+        {
+          "title": "Contrato",
+          "concept": "A seleção do AQL e plano deve estar documentada e acordada."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Não garante que um lote aceito tenha exatamente 1% de unidades defeituosas ou menos."
+        }
+      ]
+    },
+    {
+      "name": "Seleção da amostra",
+      "example": "Quinhentas etiquetas em cinco caixas, com etiquetas de posições diferentes.",
+      "topics": [
+        {
+          "title": "Aleatoriedade",
+          "concept": "Selecione unidades sem preferência por posição ou aparência."
+        },
+        {
+          "title": "Cobertura",
+          "concept": "Quando a origem importa, planeje estratificação coerente com o lote e a decisão."
+        },
+        {
+          "title": "Substituição",
+          "concept": "Não troque itens difíceis de acessar sem procedimento documentado."
+        }
+      ]
+    },
+    {
+      "name": "Plano simples",
+      "example": "Em exemplo didático independente de tabela normativa, n=20 e Ac=1.",
+      "topics": [
+        {
+          "title": "n",
+          "concept": "Quantidade de unidades a inspecionar: vinte."
+        },
+        {
+          "title": "Ac/Re",
+          "concept": "Aceitar até um defeituoso e rejeitar a partir de dois neste plano ilustrativo."
+        },
+        {
+          "title": "Aplicação",
+          "concept": "Dois defeituosos em vinte levam à rejeição pelo plano fictício; não substitui requisito real."
+        }
+      ]
+    },
+    {
+      "name": "Curva de operação",
+      "example": "Plano n=20, Ac=1, amostra independente de população muito grande.",
+      "topics": [
+        {
+          "title": "Probabilidade",
+          "concept": "Com fração p, chance de aceitar é (1−p)^20+20p(1−p)^19."
+        },
+        {
+          "title": "Risco do produtor",
+          "concept": "Chance de rejeitar um lote em qualidade de referência considerada aceitável."
+        },
+        {
+          "title": "Risco do consumidor",
+          "concept": "Chance de aceitar lote em nível ruim previamente definido."
+        }
+      ]
+    },
+    {
+      "name": "Esquemas de inspeção",
+      "example": "Fornecedor apresenta evolução da qualidade em entregas sucessivas.",
+      "topics": [
+        {
+          "title": "Normal e intensificada",
+          "concept": "A mudança de regime deve seguir regras do esquema aprovado, não preferência do inspetor."
+        },
+        {
+          "title": "Reduzida",
+          "concept": "Exige condições de histórico e autorização definidas pelo plano aplicável."
+        },
+        {
+          "title": "Dupla",
+          "concept": "Pode exigir segunda amostra e critérios de aceitação/rejeição acumulados específicos."
+        }
+      ]
+    },
+    {
+      "name": "Disposição e registros",
+      "example": "Uma entrega fictícia tem resultado de rejeição pelo plano acordado.",
+      "topics": [
+        {
+          "title": "Disposição",
+          "concept": "Segregar e encaminhar para decisão autorizada conforme contrato e risco."
+        },
+        {
+          "title": "Retrabalho",
+          "concept": "Reinspeção não apaga resultado original; mantenha vínculo e evidência."
+        },
+        {
+          "title": "Tendência",
+          "concept": "Use histórico para ações com fornecedor, sem confundir aceitação pontual com controle de processo."
+        }
+      ]
+    },
+    {
+      "name": "Projeto aplicado",
+      "example": "Comitê recebe proposta de plano de amostragem para embalagens administrativas.",
+      "topics": [
+        {
+          "title": "Plano",
+          "concept": "Documente lote, unidade, requisitos, regra de seleção, n, Ac/Re e responsáveis."
+        },
+        {
+          "title": "Justificativa",
+          "concept": "Mostre riscos de decisão e consulte norma/tabela licenciada aplicável antes de uso real."
+        },
+        {
+          "title": "Entrega",
+          "concept": "Apresente registro de inspeção e fluxo de disposição; não use o exemplo didático como plano oficial."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "NIST – Engineering Statistics Handbook",
+      "https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm"
+    ]
+  ]
+}
 };
