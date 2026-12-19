@@ -10372,4 +10372,1541 @@ export const lateCourses = {
     ]
   ]
 }
+,
+  "qsms-077": {
+  "title": "Gestão de Aspectos e Impactos Ambientais",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Conceitos",
+      "example": "Escritório utiliza papel e energia.",
+      "topics": [
+        {
+          "title": "Aspecto",
+          "concept": "Elemento da atividade que interage ou pode interagir com ambiente."
+        },
+        {
+          "title": "Impacto",
+          "concept": "Alteração ambiental associada a aspecto, benéfica ou adversa."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Delimite atividades, produtos e serviços."
+        }
+      ]
+    },
+    {
+      "name": "Inventário",
+      "example": "Mapeamento inclui compras, uso e descarte.",
+      "topics": [
+        {
+          "title": "Entradas",
+          "concept": "Identifique recursos, energia e materiais."
+        },
+        {
+          "title": "Saídas",
+          "concept": "Identifique emissões, resíduos e outras interações."
+        },
+        {
+          "title": "Interface",
+          "concept": "Considere etapas controladas ou influenciáveis."
+        }
+      ]
+    },
+    {
+      "name": "Condições",
+      "example": "Atividade possui rotinas e situações não usuais.",
+      "topics": [
+        {
+          "title": "Normal",
+          "concept": "Avalie condições típicas."
+        },
+        {
+          "title": "Anormal",
+          "concept": "Considere variações e desvios previsíveis."
+        },
+        {
+          "title": "Emergência",
+          "concept": "Inclua cenários plausíveis conforme análise competente."
+        }
+      ]
+    },
+    {
+      "name": "Ciclo de vida",
+      "example": "Compra de embalagem afeta uso e destinação.",
+      "topics": [
+        {
+          "title": "Aquisição",
+          "concept": "Avalie possibilidade de influenciar especificação."
+        },
+        {
+          "title": "Uso",
+          "concept": "Considere consumo e desempenho."
+        },
+        {
+          "title": "Destino",
+          "concept": "Examine reutilização, recuperação ou descarte conforme requisitos."
+        }
+      ]
+    },
+    {
+      "name": "Significância",
+      "example": "Aspectos apresentam características distintas.",
+      "topics": [
+        {
+          "title": "Critério",
+          "concept": "Defina metodologia consistente com contexto e requisitos."
+        },
+        {
+          "title": "Magnitude",
+          "concept": "Considere extensão, duração e receptores afetados."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Documente dados faltantes, sem inventar classificação."
+        }
+      ]
+    },
+    {
+      "name": "Controle",
+      "example": "Consumo de material aumentou após mudança.",
+      "topics": [
+        {
+          "title": "Prevenção",
+          "concept": "Reduza impacto na origem quando viável."
+        },
+        {
+          "title": "Controle",
+          "concept": "Defina requisitos operacionais e responsabilidades."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Observe condições e resultado das medidas."
+        }
+      ]
+    },
+    {
+      "name": "Obrigações",
+      "example": "Contrato inclui metas ambientais fictícias.",
+      "topics": [
+        {
+          "title": "Fonte",
+          "concept": "Identifique obrigações aplicáveis e versões oficiais."
+        },
+        {
+          "title": "Vínculo",
+          "concept": "Relacione requisitos a aspectos específicos."
+        },
+        {
+          "title": "Reavaliação",
+          "concept": "Acompanhe alterações e responsabilidades."
+        }
+      ]
+    },
+    {
+      "name": "Objetivos",
+      "example": "Organização deseja reduzir desperdício.",
+      "topics": [
+        {
+          "title": "Linha de base",
+          "concept": "Defina referência e unidade comparável."
+        },
+        {
+          "title": "Meta",
+          "concept": "Estabeleça resultado mensurável e recursos."
+        },
+        {
+          "title": "Plano",
+          "concept": "Vincule responsáveis e prazo a verificação."
+        }
+      ]
+    },
+    {
+      "name": "Monitoramento",
+      "example": "Dados de resíduos e energia são mensais.",
+      "topics": [
+        {
+          "title": "Indicador",
+          "concept": "Escolha medida relevante a aspecto significativo."
+        },
+        {
+          "title": "Normalização",
+          "concept": "Considere volume de atividade e períodos."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Avalie tendências e eficácia de controles."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Modele matriz fictícia de aspectos e impactos.",
+      "topics": [
+        {
+          "title": "Matriz",
+          "concept": "Registre atividades, condições, critérios e impactos."
+        },
+        {
+          "title": "Plano",
+          "concept": "Identifique controles e evidências."
+        },
+        {
+          "title": "Limite",
+          "concept": "Avaliação real exige contexto, requisitos vigentes e competência."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://committee.iso.org/cms/live/live/en/sites/isoorg/home/insights-news/resources/iso-14001-explained.html"
+    ]
+  ]
+},
+  "qsms-078": {
+  "title": "Gestão de Resíduos Sólidos",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Unidade fictícia gera papel e embalagens.",
+      "topics": [
+        {
+          "title": "Resíduo",
+          "concept": "Material descartado com destinação a avaliar conforme legislação."
+        },
+        {
+          "title": "Rejeito",
+          "concept": "Parcela sem alternativa viável de tratamento ou recuperação segundo critérios aplicáveis."
+        },
+        {
+          "title": "Hierarquia",
+          "concept": "Priorize evitar geração e reduzir, conforme requisitos vigentes."
+        }
+      ]
+    },
+    {
+      "name": "Inventário",
+      "example": "Três setores geram materiais distintos.",
+      "topics": [
+        {
+          "title": "Origem",
+          "concept": "Identifique atividade geradora."
+        },
+        {
+          "title": "Quantidade",
+          "concept": "Registre massa ou volume com unidade consistente."
+        },
+        {
+          "title": "Características",
+          "concept": "Identifique composição, condição e informação técnica."
+        }
+      ]
+    },
+    {
+      "name": "Classificação",
+      "example": "Recipientes apresentam conteúdo de origem desconhecida.",
+      "topics": [
+        {
+          "title": "Identificação",
+          "concept": "Não classifique apenas pela aparência."
+        },
+        {
+          "title": "Critério",
+          "concept": "Consulte normas e requisitos aplicáveis com especialista."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Segregue e encaminhe material desconhecido segundo procedimento."
+        }
+      ]
+    },
+    {
+      "name": "Segregação",
+      "example": "Papel limpo e outros resíduos chegam ao mesmo ponto.",
+      "topics": [
+        {
+          "title": "Compatibilidade",
+          "concept": "Evite misturas que comprometem segurança ou recuperação."
+        },
+        {
+          "title": "Identificação",
+          "concept": "Use recipientes e identificação adequados ao controle local."
+        },
+        {
+          "title": "Treinamento",
+          "concept": "Verifique compreensão dos fluxos existentes."
+        }
+      ]
+    },
+    {
+      "name": "Armazenamento",
+      "example": "Área fictícia possui registros de entrada e saída.",
+      "topics": [
+        {
+          "title": "Controle",
+          "concept": "Considere condições e requisitos específicos por classe."
+        },
+        {
+          "title": "Rastreabilidade",
+          "concept": "Vincule lote, origem, quantidade e período."
+        },
+        {
+          "title": "Inspeção",
+          "concept": "Registre desvios e encaminhe ação competente."
+        }
+      ]
+    },
+    {
+      "name": "Transporte",
+      "example": "Fornecedor retira material para destinação.",
+      "topics": [
+        {
+          "title": "Habilitação",
+          "concept": "Confirme requisitos e autorizações aplicáveis."
+        },
+        {
+          "title": "Documento",
+          "concept": "Verifique registros de transferência exigidos."
+        },
+        {
+          "title": "Destino",
+          "concept": "Confira recebedor e compatibilidade com tipo de resíduo."
+        }
+      ]
+    },
+    {
+      "name": "Destinação",
+      "example": "Organização pretende aumentar recuperação de materiais.",
+      "topics": [
+        {
+          "title": "Alternativas",
+          "concept": "Avalie redução, reutilização, reciclagem e tratamento viáveis."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Obtenha comprovação idônea do recebimento e destino."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não confunda promessa de reciclagem com comprovação."
+        }
+      ]
+    },
+    {
+      "name": "Logística reversa",
+      "example": "Compra fictícia inclui itens sujeitos a devolução.",
+      "topics": [
+        {
+          "title": "Aplicabilidade",
+          "concept": "Identifique sistemas e requisitos pertinentes ao produto."
+        },
+        {
+          "title": "Responsabilidade",
+          "concept": "Registre papéis das partes conforme fonte aplicável."
+        },
+        {
+          "title": "Controle",
+          "concept": "Preserve evidência de devolução ou encaminhamento."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores",
+      "example": "Produção aumentou e resíduos totais também.",
+      "topics": [
+        {
+          "title": "Intensidade",
+          "concept": "Compare resíduos por unidade de atividade pertinente."
+        },
+        {
+          "title": "Recuperação",
+          "concept": "Defina cálculo e documentação de destino."
+        },
+        {
+          "title": "Tendência",
+          "concept": "Separe classes e origens ao analisar resultado."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Crie inventário e fluxo fictícios de resíduos.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Registre tipo, origem, quantidade e critérios."
+        },
+        {
+          "title": "Fluxo",
+          "concept": "Relacione segregação, transferência e evidências."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não substitui plano legal, classificação ou autorização real."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.sinir.gov.br/informacoes/sobre/"
+    ]
+  ]
+},
+  "qsms-079": {
+  "title": "Gestão de Produtos Químicos e FDS",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Empresa fictícia possui produtos com fichas distintas.",
+      "topics": [
+        {
+          "title": "Perigo",
+          "concept": "Propriedade com potencial de causar dano."
+        },
+        {
+          "title": "Risco",
+          "concept": "Relaciona perigo a condições de exposição e controles."
+        },
+        {
+          "title": "Identificação",
+          "concept": "Consulte produto e documentação legítima."
+        }
+      ]
+    },
+    {
+      "name": "Inventário",
+      "example": "Três setores armazenam materiais identificados.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Registre produto, fornecedor, uso e local autorizado."
+        },
+        {
+          "title": "Versão",
+          "concept": "Controle revisão da FDS aplicável."
+        },
+        {
+          "title": "Mudança",
+          "concept": "Reavalie antes de introduzir novo produto."
+        }
+      ]
+    },
+    {
+      "name": "FDS",
+      "example": "Equipe recebe ficha técnica de segurança.",
+      "topics": [
+        {
+          "title": "Finalidade",
+          "concept": "FDS comunica perigos, precauções e dados relevantes à gestão segura."
+        },
+        {
+          "title": "Seções",
+          "concept": "Localize informações de identificação, perigos e controles na ficha vigente."
+        },
+        {
+          "title": "Limite",
+          "concept": "FDS não substitui análise de risco específica."
+        }
+      ]
+    },
+    {
+      "name": "Rotulagem",
+      "example": "Recipiente fictício apresenta identificação incompleta.",
+      "topics": [
+        {
+          "title": "Identidade",
+          "concept": "Verifique correspondência com produto e documentação."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Considere elementos de perigo exigidos conforme classificação aplicável."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Encaminhe recipiente desconhecido segundo procedimento autorizado."
+        }
+      ]
+    },
+    {
+      "name": "Exposição",
+      "example": "Tarefas fictícias têm condições de uso diferentes.",
+      "topics": [
+        {
+          "title": "Vias",
+          "concept": "Considere inalação, contato e outras vias pertinentes."
+        },
+        {
+          "title": "Avaliação",
+          "concept": "Encaminhe identificação e medição a profissional competente."
+        },
+        {
+          "title": "Controles",
+          "concept": "Priorize redução de exposição na origem conforme análise."
+        }
+      ]
+    },
+    {
+      "name": "Compatibilidade",
+      "example": "Produtos possuem propriedades distintas.",
+      "topics": [
+        {
+          "title": "Segregação",
+          "concept": "Avalie incompatibilidades com documentação e especialista."
+        },
+        {
+          "title": "Armazenamento",
+          "concept": "Utilize requisitos do produto, projeto e regras aplicáveis."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não presuma compatibilidade com base em nome ou embalagem."
+        }
+      ]
+    },
+    {
+      "name": "Proteção",
+      "example": "Equipe consulta FDS antes de planejamento fictício.",
+      "topics": [
+        {
+          "title": "Medidas",
+          "concept": "Avalie controles coletivos e organizacionais antes de proteção individual."
+        },
+        {
+          "title": "Seleção",
+          "concept": "Requer análise de risco e especificações adequadas."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Confirme evidências exigidas antes do uso real."
+        }
+      ]
+    },
+    {
+      "name": "Emergências",
+      "example": "Exercício de mesa simula condição inesperada.",
+      "topics": [
+        {
+          "title": "Informação",
+          "concept": "Localize orientações e canais oficiais do plano vigente."
+        },
+        {
+          "title": "Resposta",
+          "concept": "Acione equipe competente segundo procedimento local."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não improvise neutralização, limpeza ou primeiros socorros."
+        }
+      ]
+    },
+    {
+      "name": "Treinamento",
+      "example": "Dois usuários interpretam rótulo de forma distinta.",
+      "topics": [
+        {
+          "title": "Compreensão",
+          "concept": "Verifique entendimento da identificação e limites de atuação."
+        },
+        {
+          "title": "Acesso",
+          "concept": "Disponibilize documentação pertinente em linguagem acessível."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Atualize após mudanças de produtos e procedimentos."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Monte cadastro fictício e checklist de revisão de FDS.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Inclua identificação, fonte, revisão e pendências."
+        },
+        {
+          "title": "Análise",
+          "concept": "Relacione informações necessárias à avaliação profissional."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não autoriza armazenamento, mistura, uso ou resposta real."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2022/portaria-mtp-n-o-2-770-nova-nr-26.pdf/@@download/file"
+    ]
+  ]
+},
+  "qsms-080": {
+  "title": "Gestão de Efluentes e Recursos Hídricos",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Unidade fictícia utiliza água em atividades administrativas.",
+      "topics": [
+        {
+          "title": "Recurso",
+          "concept": "Água possui usos concorrentes e disponibilidade variável."
+        },
+        {
+          "title": "Efluente",
+          "concept": "Corrente de saída cuja composição e destino exigem avaliação."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Identifique fontes, usos, retornos e limites do sistema."
+        }
+      ]
+    },
+    {
+      "name": "Balanço hídrico",
+      "example": "Unidade recebe 100 m³ e registra saídas de 75 m³.",
+      "topics": [
+        {
+          "title": "Entrada",
+          "concept": "Registre origem e volume no período."
+        },
+        {
+          "title": "Saída",
+          "concept": "Identifique descargas, consumo e variação de armazenamento."
+        },
+        {
+          "title": "Balanço",
+          "concept": "Investigue diferença de 25 m³ sem presumir perda ou vazamento."
+        }
+      ]
+    },
+    {
+      "name": "Captação",
+      "example": "Projeto avalia fonte de abastecimento.",
+      "topics": [
+        {
+          "title": "Origem",
+          "concept": "Diferencie fornecimento contratado e captação própria."
+        },
+        {
+          "title": "Requisito",
+          "concept": "Consulte autoridade competente sobre autorizações pertinentes."
+        },
+        {
+          "title": "Medição",
+          "concept": "Defina pontos de registro e verificação."
+        }
+      ]
+    },
+    {
+      "name": "Caracterização de efluentes",
+      "example": "Correntes fictícias possuem origens distintas.",
+      "topics": [
+        {
+          "title": "Parâmetro",
+          "concept": "Selecione características relevantes com especialista."
+        },
+        {
+          "title": "Amostragem",
+          "concept": "Use método e frequência aprovados para finalidade."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não determine conformidade com base em amostra inadequada."
+        }
+      ]
+    },
+    {
+      "name": "Tratamento",
+      "example": "Equipe avalia opções conceituais para correntes distintas.",
+      "topics": [
+        {
+          "title": "Função",
+          "concept": "Tratamento visa atingir qualidade requerida para destino."
+        },
+        {
+          "title": "Seleção",
+          "concept": "Depende de composição, vazão, projeto e requisitos."
+        },
+        {
+          "title": "Operação",
+          "concept": "Exige procedimento e competência; não use aula como instrução de operação."
+        }
+      ]
+    },
+    {
+      "name": "Descarga e reúso",
+      "example": "Unidade discute alternativas de aproveitamento.",
+      "topics": [
+        {
+          "title": "Destino",
+          "concept": "Identifique receptor e requisitos efetivamente aplicáveis."
+        },
+        {
+          "title": "Reúso",
+          "concept": "Avalie adequação à finalidade e restrições de qualidade."
+        },
+        {
+          "title": "Autorização",
+          "concept": "Não presuma permissão a partir de benefício ambiental."
+        }
+      ]
+    },
+    {
+      "name": "Controle de rotina",
+      "example": "Relatório apresenta parâmetros sem unidade.",
+      "topics": [
+        {
+          "title": "Registro",
+          "concept": "Informe data, amostra, método, valor e unidade."
+        },
+        {
+          "title": "Qualidade",
+          "concept": "Verifique laboratório e dados conforme critérios."
+        },
+        {
+          "title": "Desvio",
+          "concept": "Encaminhe resultado fora do critério a responsável competente."
+        }
+      ]
+    },
+    {
+      "name": "Prevenção",
+      "example": "Consumo de água aumentou após mudança.",
+      "topics": [
+        {
+          "title": "Eficiência",
+          "concept": "Identifique usos e oportunidades com dados."
+        },
+        {
+          "title": "Segregação",
+          "concept": "Avalie separação de correntes para evitar complicações."
+        },
+        {
+          "title": "Mudança",
+          "concept": "Analise impactos antes de modificar instalações."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores",
+      "example": "Consumo mensal varia com número de usuários.",
+      "topics": [
+        {
+          "title": "Intensidade",
+          "concept": "Normalize por população ou atividade justificável."
+        },
+        {
+          "title": "Tendência",
+          "concept": "Compare períodos equivalentes."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Avalie economia junto à qualidade e conformidade."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Elabore balanço hídrico fictício e plano de monitoramento.",
+      "topics": [
+        {
+          "title": "Balanço",
+          "concept": "Demonstre entradas, saídas e lacunas."
+        },
+        {
+          "title": "Plano",
+          "concept": "Defina fontes, parâmetros a avaliar e responsáveis."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não constitui outorga, licença, projeto ou autorização de descarga."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/ana/pt-br/todos-os-documentos-do-portal/documentos-sre/manual-de-outorga.pdf/@@download/file"
+    ]
+  ]
+},
+  "qsms-081": {
+  "title": "Emissões Atmosféricas e Inventário de GEE",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Organização fictícia quer conhecer emissões de suas atividades.",
+      "topics": [
+        {
+          "title": "Emissão",
+          "concept": "Liberação de substância ao ambiente conforme contexto."
+        },
+        {
+          "title": "GEE",
+          "concept": "Gases associados ao efeito estufa, com equivalência definida por método."
+        },
+        {
+          "title": "Inventário",
+          "concept": "Quantificação organizada em período e fronteira definidos."
+        }
+      ]
+    },
+    {
+      "name": "Limites",
+      "example": "Empresa tem filiais, contratos e operações distintas.",
+      "topics": [
+        {
+          "title": "Organizacional",
+          "concept": "Defina método de consolidação pertinente."
+        },
+        {
+          "title": "Operacional",
+          "concept": "Identifique fontes dentro das fronteiras."
+        },
+        {
+          "title": "Período",
+          "concept": "Estabeleça ano de referência e regras de inclusão."
+        }
+      ]
+    },
+    {
+      "name": "Escopo 1",
+      "example": "Veículo próprio e equipamento hipotético consomem combustível.",
+      "topics": [
+        {
+          "title": "Direta",
+          "concept": "Emissões de fontes controladas conforme abordagem selecionada."
+        },
+        {
+          "title": "Dados",
+          "concept": "Registre consumo e tipo de combustível."
+        },
+        {
+          "title": "Fator",
+          "concept": "Use fonte, unidade e vigência adequadas."
+        }
+      ]
+    },
+    {
+      "name": "Escopo 2",
+      "example": "Escritório compra eletricidade.",
+      "topics": [
+        {
+          "title": "Indireta",
+          "concept": "Emissões associadas à energia adquirida nas condições do padrão."
+        },
+        {
+          "title": "Dados",
+          "concept": "Utilize consumo documentado em unidade consistente."
+        },
+        {
+          "title": "Método",
+          "concept": "Declare abordagem e fatores relevantes."
+        }
+      ]
+    },
+    {
+      "name": "Escopo 3",
+      "example": "Fornecedores e transporte contratado integram cadeia de valor.",
+      "topics": [
+        {
+          "title": "Categorias",
+          "concept": "Identifique fontes indiretas fora dos escopos 1 e 2."
+        },
+        {
+          "title": "Relevância",
+          "concept": "Priorize dados conforme critérios do padrão."
+        },
+        {
+          "title": "Limite",
+          "concept": "Evite dupla contagem dentro do inventário."
+        }
+      ]
+    },
+    {
+      "name": "Quantificação",
+      "example": "Exercício usa 100 unidades e fator fictício 2 kg CO₂e/unidade.",
+      "topics": [
+        {
+          "title": "Cálculo",
+          "concept": "100 × 2 resulta em 200 kg CO₂e no exercício."
+        },
+        {
+          "title": "Conversão",
+          "concept": "200 kg equivalem a 0,2 tonelada."
+        },
+        {
+          "title": "Fator",
+          "concept": "Valor é didático e não deve ser usado em inventário real."
+        }
+      ]
+    },
+    {
+      "name": "Emissões atmosféricas",
+      "example": "Fonte industrial abstrata emite poluentes monitorados.",
+      "topics": [
+        {
+          "title": "Distinção",
+          "concept": "Poluentes locais e GEE têm indicadores e requisitos diferentes."
+        },
+        {
+          "title": "Medição",
+          "concept": "Use método apropriado e autoridade competente."
+        },
+        {
+          "title": "Conformidade",
+          "concept": "Compare com critérios específicos efetivamente aplicáveis."
+        }
+      ]
+    },
+    {
+      "name": "Qualidade de dados",
+      "example": "Duas estimativas têm fontes e precisão diferentes.",
+      "topics": [
+        {
+          "title": "Hierarquia",
+          "concept": "Priorize dados representativos e documentados."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Declare fatores, hipóteses e lacunas."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Faça reconciliação e revisão independente quando exigida."
+        }
+      ]
+    },
+    {
+      "name": "Metas e redução",
+      "example": "Organização pretende reduzir emissão por unidade produzida.",
+      "topics": [
+        {
+          "title": "Linha de base",
+          "concept": "Defina ano e critérios de recálculo."
+        },
+        {
+          "title": "Meta",
+          "concept": "Diferencie valor absoluto de intensidade."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Verifique redução real, evitando atribuições sem evidência."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Monte inventário fictício com três fontes.",
+      "topics": [
+        {
+          "title": "Planilha",
+          "concept": "Registre fronteira, atividade, fator, fonte e cálculo."
+        },
+        {
+          "title": "Relatório",
+          "concept": "Distinga emissões diretas e indiretas."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não equivale a inventário auditado ou declaração de conformidade."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://ghgprotocol.org/corporate-standard"
+    ]
+  ]
+},
+  "qsms-082": {
+  "title": "Gestão de Energia e Eficiência Energética",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Unidade fictícia monitora consumo de energia.",
+      "topics": [
+        {
+          "title": "Energia",
+          "concept": "Quantifique consumo em unidade apropriada."
+        },
+        {
+          "title": "Eficiência",
+          "concept": "Compare serviço útil ou produção com energia requerida."
+        },
+        {
+          "title": "Gestão",
+          "concept": "Estruture melhoria contínua com critérios e responsabilidades."
+        }
+      ]
+    },
+    {
+      "name": "Revisão energética",
+      "example": "Escritório possui iluminação, climatização e equipamentos.",
+      "topics": [
+        {
+          "title": "Fontes",
+          "concept": "Identifique tipos e origens de energia."
+        },
+        {
+          "title": "Usos",
+          "concept": "Mapeie equipamentos e atividades consumidoras."
+        },
+        {
+          "title": "Significância",
+          "concept": "Priorize usos com consumo ou potencial relevante."
+        }
+      ]
+    },
+    {
+      "name": "Dados e medição",
+      "example": "Faturas possuem períodos de leitura diferentes.",
+      "topics": [
+        {
+          "title": "Unidade",
+          "concept": "Converta grandezas de modo consistente."
+        },
+        {
+          "title": "Frequência",
+          "concept": "Defina período e fonte de medição."
+        },
+        {
+          "title": "Qualidade",
+          "concept": "Registre lacunas e reconcilie leituras."
+        }
+      ]
+    },
+    {
+      "name": "Linha de base",
+      "example": "Consumo varia com ocupação e temperatura.",
+      "topics": [
+        {
+          "title": "Referência",
+          "concept": "Estabeleça período representativo."
+        },
+        {
+          "title": "Variáveis",
+          "concept": "Identifique fatores que influenciam desempenho."
+        },
+        {
+          "title": "Ajuste",
+          "concept": "Documente método e premissas de comparação."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores",
+      "example": "Unidade usa 600 kWh em 300 atendimentos.",
+      "topics": [
+        {
+          "title": "Intensidade",
+          "concept": "600/300 resulta em 2 kWh por atendimento no exemplo."
+        },
+        {
+          "title": "Normalização",
+          "concept": "Avalie mudança de volume e condições."
+        },
+        {
+          "title": "Limite",
+          "concept": "Indicador isolado pode ocultar consumo absoluto."
+        }
+      ]
+    },
+    {
+      "name": "Oportunidades",
+      "example": "Equipamentos ficam ativos fora do período necessário.",
+      "topics": [
+        {
+          "title": "Diagnóstico",
+          "concept": "Investigue causas de consumo evitável."
+        },
+        {
+          "title": "Ação",
+          "concept": "Compare opções e impactos sem comprometer requisitos."
+        },
+        {
+          "title": "Validação",
+          "concept": "Teste economia com dados representativos."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento",
+      "example": "Duas melhorias competem por investimento.",
+      "topics": [
+        {
+          "title": "Prioridade",
+          "concept": "Considere economia, risco, custo e viabilidade."
+        },
+        {
+          "title": "Meta",
+          "concept": "Defina resultado verificável e prazo."
+        },
+        {
+          "title": "Responsabilidade",
+          "concept": "Estabeleça dono da ação e evidência."
+        }
+      ]
+    },
+    {
+      "name": "Operação e aquisição",
+      "example": "Equipe compra equipamentos para setor fictício.",
+      "topics": [
+        {
+          "title": "Especificação",
+          "concept": "Inclua desempenho energético quando pertinente."
+        },
+        {
+          "title": "Operação",
+          "concept": "Avalie condições e procedimentos aprovados."
+        },
+        {
+          "title": "Mudanças",
+          "concept": "Verifique efeitos sobre segurança e qualidade."
+        }
+      ]
+    },
+    {
+      "name": "Monitoramento",
+      "example": "Resultado do trimestre mostra redução de consumo.",
+      "topics": [
+        {
+          "title": "Comparação",
+          "concept": "Controle diferenças de atividade e condições."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Confirme mudança sustentada e custos reais."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Atualize ações conforme evidências."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Desenvolva plano energético fictício.",
+      "topics": [
+        {
+          "title": "Diagnóstico",
+          "concept": "Mapeie usos, dados e linha de base."
+        },
+        {
+          "title": "Painel",
+          "concept": "Proponha indicadores e metas justificadas."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não substitui projeto elétrico, auditoria ou certificação."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.iso.org/standard/69426.html"
+    ]
+  ]
+},
+  "qsms-083": {
+  "title": "Licenciamento Ambiental e Gestão de Condicionantes",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Projeto fictício considera implantação de atividade nova.",
+      "topics": [
+        {
+          "title": "Licenciamento",
+          "concept": "Processo administrativo sujeito a competências e requisitos aplicáveis."
+        },
+        {
+          "title": "Autoridade",
+          "concept": "Identifique órgão competente conforme atividade e localização."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não presuma modalidade, dispensa ou autorização."
+        }
+      ]
+    },
+    {
+      "name": "Enquadramento",
+      "example": "Empreendimento tem escopo e porte ainda em definição.",
+      "topics": [
+        {
+          "title": "Caracterização",
+          "concept": "Registre localização, atividades e potenciais impactos."
+        },
+        {
+          "title": "Fonte",
+          "concept": "Consulte legislação e orientação oficial vigentes."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Solicite análise competente antes de concluir enquadramento."
+        }
+      ]
+    },
+    {
+      "name": "Estudos ambientais",
+      "example": "Projeto demanda avaliação de informações ambientais.",
+      "topics": [
+        {
+          "title": "Escopo",
+          "concept": "Observe termo de referência efetivamente aplicável."
+        },
+        {
+          "title": "Dados",
+          "concept": "Reúna informações confiáveis e declare limitações."
+        },
+        {
+          "title": "Responsabilidade",
+          "concept": "Estudos reais exigem equipe qualificada conforme requisitos."
+        }
+      ]
+    },
+    {
+      "name": "Documentação",
+      "example": "Processo reúne requerimentos e versões de estudos.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Organize identificação, responsáveis e protocolos."
+        },
+        {
+          "title": "Versão",
+          "concept": "Preserve documentos enviados e respostas do órgão."
+        },
+        {
+          "title": "Pendência",
+          "concept": "Registre solicitação, prazo e comprovação."
+        }
+      ]
+    },
+    {
+      "name": "Licença e condições",
+      "example": "Documento fictício contém obrigações com prazos distintos.",
+      "topics": [
+        {
+          "title": "Leitura",
+          "concept": "Identifique texto, prazo, escopo e vinculação de cada condição."
+        },
+        {
+          "title": "Responsável",
+          "concept": "Atribua acompanhamento da obrigação conforme governança."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Confirme forma de comprovação exigida."
+        }
+      ]
+    },
+    {
+      "name": "Matriz de condicionantes",
+      "example": "Equipe acompanha quatro condições hipotéticas.",
+      "topics": [
+        {
+          "title": "Campos",
+          "concept": "Registre número, requisito, prazo, responsável e status."
+        },
+        {
+          "title": "Gatilhos",
+          "concept": "Identifique eventos que iniciam prazos conforme documento."
+        },
+        {
+          "title": "Alerta",
+          "concept": "Antecipe verificação e encaminhe riscos de atraso."
+        }
+      ]
+    },
+    {
+      "name": "Monitoramento",
+      "example": "Relatório periódico tem informação incompleta.",
+      "topics": [
+        {
+          "title": "Dados",
+          "concept": "Utilize método e fonte requeridos."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Preserve resultados, protocolos e comunicação oficial."
+        },
+        {
+          "title": "Desvio",
+          "concept": "Encaminhe lacunas a responsável competente."
+        }
+      ]
+    },
+    {
+      "name": "Alterações",
+      "example": "Projeto propõe mudança de capacidade e localização.",
+      "topics": [
+        {
+          "title": "Análise",
+          "concept": "Verifique impacto sobre escopo e títulos existentes."
+        },
+        {
+          "title": "Consulta",
+          "concept": "Obtenha orientação e autorização quando exigidas."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não presuma que licença anterior cubra alteração."
+        }
+      ]
+    },
+    {
+      "name": "Auditoria",
+      "example": "Gestor verifica cumprimento de condições no período.",
+      "topics": [
+        {
+          "title": "Amostra",
+          "concept": "Examine documentos e registros pertinentes."
+        },
+        {
+          "title": "Conformidade",
+          "concept": "Diferencie ação executada, protocolada e aceita quando aplicável."
+        },
+        {
+          "title": "Plano",
+          "concept": "Trate pendências e controle rastreabilidade."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Crie matriz fictícia de quatro condicionantes.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Defina fonte, prazo, evidência e responsáveis."
+        },
+        {
+          "title": "Controle",
+          "concept": "Simule acompanhamento sem protocolar documentação real."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não constitui parecer legal, licença ou aprovação ambiental."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/ibama/pt-br/assuntos/laf/sobre"
+    ]
+  ]
+},
+  "qsms-084": {
+  "title": "Avaliação de Conformidade Legal em QSMS",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Contrato fictício precisa mapear obrigações QSMS.",
+      "topics": [
+        {
+          "title": "Obrigação",
+          "concept": "Requisito legal ou outro compromisso aplicável ao contexto."
+        },
+        {
+          "title": "Aplicabilidade",
+          "concept": "Depende de atividade, localização, competência e circunstâncias."
+        },
+        {
+          "title": "Limite",
+          "concept": "Avaliação didática não constitui parecer legal."
+        }
+      ]
+    },
+    {
+      "name": "Fontes",
+      "example": "Equipe consulta documentos de várias origens.",
+      "topics": [
+        {
+          "title": "Oficial",
+          "concept": "Priorize diário oficial, órgão competente e texto consolidado autorizado."
+        },
+        {
+          "title": "Vigência",
+          "concept": "Confira data, alteração e eventual transição."
+        },
+        {
+          "title": "Rastreabilidade",
+          "concept": "Registre link, referência e revisão."
+        }
+      ]
+    },
+    {
+      "name": "Cadastro",
+      "example": "Organização monta matriz de requisitos.",
+      "topics": [
+        {
+          "title": "Identificação",
+          "concept": "Registre dispositivo, fonte, tema e versão."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Vincule unidade, atividade e condição de aplicação."
+        },
+        {
+          "title": "Responsável",
+          "concept": "Defina função autorizada para acompanhar requisito."
+        }
+      ]
+    },
+    {
+      "name": "Interpretação",
+      "example": "Dois requisitos parecem semelhantes, mas têm escopos distintos.",
+      "topics": [
+        {
+          "title": "Contexto",
+          "concept": "Leia definições, exceções e condições do dispositivo."
+        },
+        {
+          "title": "Dúvida",
+          "concept": "Encaminhe interpretação complexa a responsável jurídico ou técnico."
+        },
+        {
+          "title": "Registro",
+          "concept": "Documente fundamento sem presumir conclusão."
+        }
+      ]
+    },
+    {
+      "name": "Desdobramento",
+      "example": "Obrigação fictícia exige comprovação periódica.",
+      "topics": [
+        {
+          "title": "Ação",
+          "concept": "Traduza requisito em controle verificável."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Identifique documento, registro ou condição pertinente."
+        },
+        {
+          "title": "Prazo",
+          "concept": "Use periodicidade efetivamente prevista, não estimativa genérica."
+        }
+      ]
+    },
+    {
+      "name": "Avaliação",
+      "example": "Amostra revela documentos atualizados e alguns ausentes.",
+      "topics": [
+        {
+          "title": "Critério",
+          "concept": "Compare fato com requisito específico aplicável."
+        },
+        {
+          "title": "Classificação",
+          "concept": "Diferencie atendido, não atendido, não aplicável e não avaliado."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Ausência de evidência pode exigir investigação; não invente conformidade."
+        }
+      ]
+    },
+    {
+      "name": "Tratamento",
+      "example": "Uma obrigação está pendente de validação.",
+      "topics": [
+        {
+          "title": "Contenção",
+          "concept": "Encaminhe situação a autoridade conforme risco e procedimento."
+        },
+        {
+          "title": "Plano",
+          "concept": "Defina responsável, prazo e evidência."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Confirme adequação após implementação."
+        }
+      ]
+    },
+    {
+      "name": "Atualização normativa",
+      "example": "Fonte oficial publica nova revisão.",
+      "topics": [
+        {
+          "title": "Monitoramento",
+          "concept": "Identifique alterações e vigência."
+        },
+        {
+          "title": "Impacto",
+          "concept": "Avalie controles, documentos e treinamento afetados."
+        },
+        {
+          "title": "Transição",
+          "concept": "Planeje adequação conforme prazos reais."
+        }
+      ]
+    },
+    {
+      "name": "Gestão e indicadores",
+      "example": "Matriz possui 20 requisitos, 15 avaliados.",
+      "topics": [
+        {
+          "title": "Cobertura",
+          "concept": "15/20 = 75% avaliados, não percentual de conformidade."
+        },
+        {
+          "title": "Conformidade",
+          "concept": "Calcule apenas com categorias e denominador definidos."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Apresente lacunas, riscos e decisões de recursos."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Monte matriz hipotética de obrigações QSMS.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Registre fonte, aplicação, controle e evidência."
+        },
+        {
+          "title": "Relatório",
+          "concept": "Diferencie status e questões para análise especializada."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não substitui avaliação jurídica, técnica ou inspeção oficial."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio; conferir revisão vigente para aplicação",
+      "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras/"
+    ]
+  ]
+}
 };
