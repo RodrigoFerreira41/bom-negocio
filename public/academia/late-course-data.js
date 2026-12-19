@@ -1918,5 +1918,965 @@ export const lateCourses = {
         "https://asq.org/quality-resources/qfd-quality-function-deployment/"
       ]
     ]
+  },
+  "qsms-023": {
+    "title": "Diagrama do Processo de Decisão (Process Decision Program Chart) - PDPC",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Objetivo e limites",
+        "example": "Mobilização fictícia de inspeção: objetivo entregar 40 relatórios aprovados em cinco dias.",
+        "topics": [
+          {
+            "title": "Objetivo",
+            "concept": "Defina resultado, prazo e condição de aceitação antes de imaginar falhas; uma meta vaga torna impossível avaliar contingências."
+          },
+          {
+            "title": "Escopo",
+            "concept": "Liste as etapas incluídas e as interfaces externas; não misture consequências fora do projeto sem indicar a dependência."
+          },
+          {
+            "title": "Critério de sucesso",
+            "concept": "Explicite quantidade, qualidade do relatório e segurança; cumprir apenas o prazo não representa sucesso."
+          }
+        ]
+      },
+      {
+        "name": "Estrutura do plano",
+        "example": "A equipe planeja recursos, execução e entrega de relatórios.",
+        "topics": [
+          {
+            "title": "Decomposição",
+            "concept": "Organize objetivo, atividades e tarefas em níveis; cada tarefa deve ser verificável."
+          },
+          {
+            "title": "Responsabilidade",
+            "concept": "Vincule cada tarefa a uma função responsável e sua interface."
+          },
+          {
+            "title": "Dependências",
+            "concept": "Identifique entradas que precisam estar disponíveis antes da tarefa, como autorização ou documentação."
+          }
+        ]
+      },
+      {
+        "name": "Identificar problemas",
+        "example": "O cadastro tem 4 dos 40 relatórios com identificação potencialmente duplicada.",
+        "topics": [
+          {
+            "title": "Falha potencial",
+            "concept": "Descreva o que pode impedir uma tarefa, sem afirmar que ocorreu."
+          },
+          {
+            "title": "Causa hipotética",
+            "concept": "Identifique a condição que poderia gerar o desvio, como importação duplicada; peça evidência."
+          },
+          {
+            "title": "Consequência",
+            "concept": "Explicite efeito no objetivo, como perda de rastreabilidade ou reenvio."
+          }
+        ]
+      },
+      {
+        "name": "Seleção de cenários",
+        "example": "A falta de um certificado bloqueia cinco inspeções; uma falha de fonte reduz legibilidade.",
+        "topics": [
+          {
+            "title": "Significância",
+            "concept": "Priorize cenários pelo efeito sobre os critérios do projeto e por plausibilidade."
+          },
+          {
+            "title": "Incerteza",
+            "concept": "Registre quando frequência ou efeito são desconhecidos; não atribua precisão artificial."
+          },
+          {
+            "title": "Risco residual",
+            "concept": "Um cenário mantido exige resposta apropriada mesmo que haja controles existentes."
+          }
+        ]
+      },
+      {
+        "name": "Contramedidas preventivas",
+        "example": "A equipe identifica documentos ausentes antes da mobilização.",
+        "topics": [
+          {
+            "title": "Prevenção",
+            "concept": "Antecipe medidas que reduzam a plausibilidade da falha, como conferência prévia."
+          },
+          {
+            "title": "Controle verificável",
+            "concept": "Defina qual evidência demonstra que a conferência foi executada e eficaz."
+          },
+          {
+            "title": "Alternativa",
+            "concept": "Compare soluções pelo efeito esperado, requisitos e recursos, sem suprimir controles obrigatórios."
+          }
+        ]
+      },
+      {
+        "name": "Contingências",
+        "example": "O sistema de registro fica indisponível em exercício simulado.",
+        "topics": [
+          {
+            "title": "Resposta contingente",
+            "concept": "Defina resposta aprovada caso ocorra o cenário, incluindo quem decide e quando."
+          },
+          {
+            "title": "Gatilho",
+            "concept": "Estabeleça condição observável que aciona a resposta, distinta do simples receio."
+          },
+          {
+            "title": "Reversibilidade",
+            "concept": "Planeje recuperação e reconciliação dos registros quando a condição normal retornar."
+          }
+        ]
+      },
+      {
+        "name": "Viabilidade",
+        "example": "Alternativas custam 2 horas, 6 horas ou dependem de recurso indisponível.",
+        "topics": [
+          {
+            "title": "Classificação",
+            "concept": "Use O para contramedidas viáveis e X para não viáveis, com justificativa registrada."
+          },
+          {
+            "title": "Restrições",
+            "concept": "Compare prazo, custo, segurança, competência e disponibilidade; custo não prevalece sobre requisito obrigatório."
+          },
+          {
+            "title": "Escolha combinada",
+            "concept": "Medidas complementares podem ser selecionadas juntas; verifique conflitos e responsáveis."
+          }
+        ]
+      },
+      {
+        "name": "Diagrama e rastreabilidade",
+        "example": "O PDPC associa tarefa T2, problema P2 e medidas M1 e M2.",
+        "topics": [
+          {
+            "title": "Encadeamento",
+            "concept": "Mostre a ligação objetivo → tarefa → problema potencial → contramedida de modo inequívoco."
+          },
+          {
+            "title": "Identificadores",
+            "concept": "Use códigos para preservar a referência entre diagrama, plano e evidências."
+          },
+          {
+            "title": "Revisão visual",
+            "concept": "Procure problemas ou medidas órfãos e ramificações sem análise."
+          }
+        ]
+      },
+      {
+        "name": "Monitoramento",
+        "example": "Depois de uma simulação, uma contingência fica inviável por dependência externa.",
+        "topics": [
+          {
+            "title": "Atualização",
+            "concept": "Revise o PDPC quando recursos ou premissas mudarem, registrando decisão e versão."
+          },
+          {
+            "title": "Teste",
+            "concept": "Exercite respostas em ambiente autorizado e documente observações sem simular aprovação."
+          },
+          {
+            "title": "Indicadores",
+            "concept": "Acompanhe proporção de cenários com medidas viáveis e lacunas pendentes, sem tratar cobertura como garantia."
+          }
+        ]
+      },
+      {
+        "name": "Oficina integrada",
+        "example": "Um fornecedor atrasa a documentação; um inspetor falta; a entrega final tem prazo fixo.",
+        "topics": [
+          {
+            "title": "Produção",
+            "concept": "Monte uma árvore de três tarefas com dois problemas potenciais por tarefa e contramedidas justificadas."
+          },
+          {
+            "title": "Defesa",
+            "concept": "Explique por que uma opção foi rejeitada e o que faltaria saber para reconsiderar."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Apresente versão, registro de decisões, evidências necessárias e responsável pela revisão."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – PDPC",
+        "https://asq.org/quality-resources/process-decision-program-chart"
+      ]
+    ]
+  },
+  "qsms-024": {
+    "title": "Diagrama de Setas",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Fundamentos de rede",
+        "example": "Um pacote fictício de relatórios depende de coleta de dados, análise, revisão e envio.",
+        "topics": [
+          {
+            "title": "Atividade",
+            "concept": "Defina um trabalho com início, término e duração mensuráveis."
+          },
+          {
+            "title": "Precedência",
+            "concept": "Identifique a relação lógica que faz uma atividade depender de outra."
+          },
+          {
+            "title": "Rede",
+            "concept": "Represente o conjunto de dependências antes de fixar as datas."
+          }
+        ]
+      },
+      {
+        "name": "Escopo e decomposição",
+        "example": "Separe dez tarefas administrativas de uma inspeção fictícia.",
+        "topics": [
+          {
+            "title": "Pacote",
+            "concept": "Uma atividade deve ter entrega definida, sem combinar tarefas com dependências incompatíveis."
+          },
+          {
+            "title": "Marco",
+            "concept": "Um marco representa evento relevante sem trabalho ou duração próprios."
+          },
+          {
+            "title": "Estimativa",
+            "concept": "Registre unidade de duração e origem da estimativa, com incerteza."
+          }
+        ]
+      },
+      {
+        "name": "Dependências",
+        "example": "A coleta A dura 2 dias; a revisão B só pode iniciar depois de A.",
+        "topics": [
+          {
+            "title": "Término-início",
+            "concept": "A tarefa sucessora começa após o término da anterior, se essa for a dependência real."
+          },
+          {
+            "title": "Paralelismo",
+            "concept": "Atividades independentes podem ocorrer simultaneamente, desde que haja recursos disponíveis."
+          },
+          {
+            "title": "Restrição",
+            "concept": "Diferencie dependência técnica de indisponibilidade temporária de pessoas."
+          }
+        ]
+      },
+      {
+        "name": "Diagrama",
+        "example": "A e B podem começar juntas; C depende das duas.",
+        "topics": [
+          {
+            "title": "Convergência",
+            "concept": "A atividade de junção aguarda todas as predecessoras exigidas."
+          },
+          {
+            "title": "Ramificação",
+            "concept": "Uma atividade pode liberar mais de uma sucessora; desenhe cada vínculo necessário."
+          },
+          {
+            "title": "Consistência",
+            "concept": "Elimine ciclos impossíveis e tarefas sem ligação com o objetivo."
+          }
+        ]
+      },
+      {
+        "name": "Cálculo para frente",
+        "example": "A dura 2 dias, B dura 4, C depende de ambas e dura 3.",
+        "topics": [
+          {
+            "title": "Início cedo",
+            "concept": "Na convenção a partir de zero, ES de uma tarefa é o maior EF das predecessoras."
+          },
+          {
+            "title": "Término cedo",
+            "concept": "EF = ES + duração; no exemplo, C inicia em 4 e termina em 7."
+          },
+          {
+            "title": "Duração mínima",
+            "concept": "A rede leva 7 dias pela lógica e durações dadas; recursos podem aumentar o prazo."
+          }
+        ]
+      },
+      {
+        "name": "Cálculo para trás",
+        "example": "Com término em dia 7 e C com duração 3, recalcule A e B.",
+        "topics": [
+          {
+            "title": "Término tarde",
+            "concept": "LF é o menor LS entre as sucessoras, respeitando a meta final."
+          },
+          {
+            "title": "Início tarde",
+            "concept": "LS = LF − duração; C deve iniciar até o dia 4."
+          },
+          {
+            "title": "Folga total",
+            "concept": "LS − ES indica atraso possível sem mudar o término calculado; B tem zero e A tem dois dias."
+          }
+        ]
+      },
+      {
+        "name": "Caminho crítico",
+        "example": "A-C dura 5 dias, B-C dura 7 dias.",
+        "topics": [
+          {
+            "title": "Caminho crítico",
+            "concept": "A maior duração entre caminhos determina o prazo mínimo quando não há restrições adicionais."
+          },
+          {
+            "title": "Múltiplos caminhos",
+            "concept": "Dois caminhos podem ser críticos simultaneamente; acompanhe ambos."
+          },
+          {
+            "title": "Mudança de criticidade",
+            "concept": "Se A passar a durar 5, A-C torna-se mais longo; recalcule a rede."
+          }
+        ]
+      },
+      {
+        "name": "Recursos e incertezas",
+        "example": "A e B competem pelo mesmo analista fictício.",
+        "topics": [
+          {
+            "title": "Nivelamento",
+            "concept": "Disponibilidade limitada pode tornar inviável o paralelismo lógico; ajuste e recalcule."
+          },
+          {
+            "title": "Estimativa incerta",
+            "concept": "Considere cenários realistas em vez de apresentar previsão como garantia."
+          },
+          {
+            "title": "Controle de mudanças",
+            "concept": "Registre qual premissa mudou, impacto e decisão no planejamento."
+          }
+        ]
+      },
+      {
+        "name": "Monitoramento e comunicação",
+        "example": "A tarefa B atrasou um dia no exercício.",
+        "topics": [
+          {
+            "title": "Atualização",
+            "concept": "Substitua estimativas por andamento real e revise durações restantes."
+          },
+          {
+            "title": "Alertas",
+            "concept": "Comunique impacto no caminho crítico e alternativas, sem mascarar atrasos."
+          },
+          {
+            "title": "Replanejamento",
+            "concept": "Valide mudanças e dependências com responsáveis antes de atualizar a linha de base."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Rede fictícia A=2, B=3, C=5 após A, D=2 após A e B, E=1 após C e D.",
+        "topics": [
+          {
+            "title": "Cálculo",
+            "concept": "Determine ES, EF, LS, LF e folga de todas as tarefas; o caminho A-C-E dura 8."
+          },
+          {
+            "title": "Interpretação",
+            "concept": "Compare o efeito do atraso de B e C sobre a conclusão e justifique com a rede."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Apresente diagrama, tabela de cálculo, premissas, riscos e plano de acompanhamento."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Diagrama de Setas",
+        "https://asq.org/quality-resources/arrow-diagram"
+      ]
+    ]
+  },
+  "qsms-025": {
+    "title": "Introdução ao Sistema de Gestão da Qualidade (SGQ)",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "O sistema de gestão",
+        "example": "Uma prestadora fictícia recebe reclamações sobre laudos inconsistentes.",
+        "topics": [
+          {
+            "title": "Qualidade",
+            "concept": "Resultado deve atender requisitos definidos, não apenas parecer adequado."
+          },
+          {
+            "title": "Sistema",
+            "concept": "Processos, recursos, responsabilidades e registros interagem para produzir resultados."
+          },
+          {
+            "title": "Foco",
+            "concept": "Identifique necessidades do cliente e requisitos aplicáveis antes de projetar controles."
+          }
+        ]
+      },
+      {
+        "name": "Contexto e escopo",
+        "example": "A empresa atua com inspeção em terra e offshore.",
+        "topics": [
+          {
+            "title": "Partes interessadas",
+            "concept": "Diferencie grupos relevantes e requisitos que efetivamente se aplicam."
+          },
+          {
+            "title": "Limites",
+            "concept": "Declare processos e unidades abrangidos, evitando escopo ambíguo."
+          },
+          {
+            "title": "Interfaces",
+            "concept": "Identifique onde outras organizações e setores influenciam resultados."
+          }
+        ]
+      },
+      {
+        "name": "Processos",
+        "example": "A cadeia vai da solicitação à entrega do laudo.",
+        "topics": [
+          {
+            "title": "Entrada e saída",
+            "concept": "Defina condição inicial, transformação e resultado esperado."
+          },
+          {
+            "title": "Dono do processo",
+            "concept": "Atribua responsabilidade pela coordenação, desempenho e melhoria."
+          },
+          {
+            "title": "Interação",
+            "concept": "Mapeie dependências entre compras, operação, qualidade e cliente."
+          }
+        ]
+      },
+      {
+        "name": "Liderança",
+        "example": "Gerência pede reduzir retrabalho sem alterar critérios de aceitação.",
+        "topics": [
+          {
+            "title": "Objetivo",
+            "concept": "Uma meta útil conecta requisito, indicador, prazo e responsável."
+          },
+          {
+            "title": "Recursos",
+            "concept": "Competência, tempo e ferramentas precisam ser adequados ao processo."
+          },
+          {
+            "title": "Comunicação",
+            "concept": "Responsáveis devem entender critérios e mudanças que influenciam o trabalho."
+          }
+        ]
+      },
+      {
+        "name": "Riscos e oportunidades",
+        "example": "O cadastro de instrumentos possui dados inconsistentes.",
+        "topics": [
+          {
+            "title": "Risco",
+            "concept": "Considere como incertezas podem afetar objetivos e resultados."
+          },
+          {
+            "title": "Oportunidade",
+            "concept": "Avalie possibilidades de melhorar rastreabilidade e reduzir repetição de tarefas."
+          },
+          {
+            "title": "Resposta",
+            "concept": "Associe medidas proporcionais e verifique se produziram efeito."
+          }
+        ]
+      },
+      {
+        "name": "Informação documentada",
+        "example": "Há três revisões de instruções na pasta compartilhada.",
+        "topics": [
+          {
+            "title": "Controle de versão",
+            "concept": "Identifique edição aprovada, acesso e substituições para evitar uso equivocado."
+          },
+          {
+            "title": "Registro",
+            "concept": "Preserve evidência suficiente para reconstruir o que ocorreu."
+          },
+          {
+            "title": "Proteção",
+            "concept": "Defina acesso, confidencialidade e armazenamento conforme necessidade."
+          }
+        ]
+      },
+      {
+        "name": "Controle operacional",
+        "example": "Uma especificação técnica define tolerâncias para material recebido.",
+        "topics": [
+          {
+            "title": "Critério",
+            "concept": "Estabeleça requisitos verificáveis de inspeção antes de liberar a saída."
+          },
+          {
+            "title": "Não conformidade",
+            "concept": "Identifique, controle e documente resultado que não atende requisito; autorização competente é necessária."
+          },
+          {
+            "title": "Rastreabilidade",
+            "concept": "Conecte item, inspeção, identificação e decisão de aceitação."
+          }
+        ]
+      },
+      {
+        "name": "Avaliação de desempenho",
+        "example": "A unidade registra 90 laudos no prazo em um total de 100.",
+        "topics": [
+          {
+            "title": "Indicador",
+            "concept": "Calcule 90% no prazo e mantenha período, fonte e denominador explícitos."
+          },
+          {
+            "title": "Auditoria",
+            "concept": "Compare evidências e critérios; não conclua apenas pela impressão de quem audita."
+          },
+          {
+            "title": "Análise",
+            "concept": "Investigue tendências e distribuição por processo antes de definir prioridades."
+          }
+        ]
+      },
+      {
+        "name": "Melhoria",
+        "example": "Três retrabalhos decorrem de campos ausentes no relatório.",
+        "topics": [
+          {
+            "title": "Correção",
+            "concept": "Resolva o desvio detectado, sem confundir com tratamento da causa."
+          },
+          {
+            "title": "Ação corretiva",
+            "concept": "Investigue mecanismo, implemente medida e verifique recorrência em período adequado."
+          },
+          {
+            "title": "Aprendizagem",
+            "concept": "Atualize método e competências quando evidências sustentarem mudança."
+          }
+        ]
+      },
+      {
+        "name": "Oficina integrada",
+        "example": "Equipe elabora um SGQ fictício para emissão de laudos.",
+        "topics": [
+          {
+            "title": "Mapa",
+            "concept": "Escolha três processos e represente entradas, saídas, indicadores e interfaces."
+          },
+          {
+            "title": "Plano",
+            "concept": "Registre objetivos, riscos, controles, responsáveis e evidências."
+          },
+          {
+            "title": "Avaliação",
+            "concept": "Defenda escolhas e identifique pontos que dependem de norma vigente ou auditoria competente."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ISO – Gestão da qualidade",
+        "https://www.iso.org/quality-management"
+      ]
+    ]
+  },
+  "qsms-026": {
+    "title": "Introdução ao Lean",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Valor e propósito",
+        "example": "Cliente fictício valoriza laudos corretos entregues sem espera desnecessária.",
+        "topics": [
+          {
+            "title": "Valor",
+            "concept": "Resultado útil ao usuário orienta melhoria; atividades de segurança e conformidade não podem ser descartadas por não transformar produto."
+          },
+          {
+            "title": "Problema",
+            "concept": "Defina diferença entre experiência desejada e atual antes de escolher ferramenta."
+          },
+          {
+            "title": "Respeito",
+            "concept": "Envolva pessoas que realizam o trabalho sem atribuir falhas automaticamente a elas."
+          }
+        ]
+      },
+      {
+        "name": "Fluxo de valor",
+        "example": "Reposição de peças demora oito dias, com dois dias de processamento.",
+        "topics": [
+          {
+            "title": "Fluxo",
+            "concept": "Acompanhe material e informação da demanda à entrega, incluindo esperas."
+          },
+          {
+            "title": "Lead time",
+            "concept": "Tempo total entre solicitação e entrega; não equivale a tempo produtivo."
+          },
+          {
+            "title": "Mapa atual",
+            "concept": "Registre situação observada, não processo idealizado."
+          }
+        ]
+      },
+      {
+        "name": "Desperdícios",
+        "example": "Pedidos são copiados manualmente entre três planilhas.",
+        "topics": [
+          {
+            "title": "Retrabalho",
+            "concept": "Repetir atividade por erro consome capacidade e pode introduzir novos erros."
+          },
+          {
+            "title": "Espera",
+            "concept": "Tempo parado por fila ou falta de informação é oportunidade de investigação."
+          },
+          {
+            "title": "Transferência",
+            "concept": "Movimento ou transmissão desnecessária pode ser reduzido sem prejudicar controles."
+          }
+        ]
+      },
+      {
+        "name": "Fluxo contínuo",
+        "example": "Relatórios aguardam lote de 20 para revisão.",
+        "topics": [
+          {
+            "title": "Lote",
+            "concept": "Lotes grandes podem aumentar espera; compare alternativas com evidência."
+          },
+          {
+            "title": "Gargalo",
+            "concept": "Identifique etapa que limita a taxa de entrega em condições reais."
+          },
+          {
+            "title": "Capacidade",
+            "concept": "Avalie demanda e recursos antes de exigir velocidade."
+          }
+        ]
+      },
+      {
+        "name": "Sistema puxado",
+        "example": "A revisão recebe mais relatórios do que consegue verificar.",
+        "topics": [
+          {
+            "title": "Puxar",
+            "concept": "Autorize novo trabalho pela capacidade e demanda do processo seguinte."
+          },
+          {
+            "title": "Limite WIP",
+            "concept": "Defina quantidade máxima de trabalho em andamento para tornar espera visível."
+          },
+          {
+            "title": "Exceções",
+            "concept": "Requisitos legais, urgências reais e segurança exigem regras explícitas de tratamento."
+          }
+        ]
+      },
+      {
+        "name": "Trabalho padronizado",
+        "example": "Dois profissionais adotam sequências diferentes de conferência.",
+        "topics": [
+          {
+            "title": "Padrão",
+            "concept": "Defina melhor método conhecido após validar qualidade, segurança e condições."
+          },
+          {
+            "title": "Variação",
+            "concept": "Observe por que o padrão não funciona em determinadas situações."
+          },
+          {
+            "title": "Revisão",
+            "concept": "Padrões devem evoluir com testes e participação das equipes."
+          }
+        ]
+      },
+      {
+        "name": "Gestão visual",
+        "example": "Equipe não identifica quais registros aguardam validação.",
+        "topics": [
+          {
+            "title": "Estado",
+            "concept": "Quadro visual distingue categorias e critérios de passagem."
+          },
+          {
+            "title": "Sinal",
+            "concept": "Use status para identificar problema, não para ocultar atraso."
+          },
+          {
+            "title": "Reunião",
+            "concept": "Discuta obstáculo, responsável e próximo passo com respeito."
+          }
+        ]
+      },
+      {
+        "name": "Experimentação",
+        "example": "Equipe testa formulário que evita digitação duplicada.",
+        "topics": [
+          {
+            "title": "Hipótese",
+            "concept": "Especifique resultado esperado e mecanismo para testá-lo."
+          },
+          {
+            "title": "Medição",
+            "concept": "Compare antes e depois com critério consistente e volume comparável."
+          },
+          {
+            "title": "Decisão",
+            "concept": "Adote, ajuste ou abandone a mudança segundo evidências."
+          }
+        ]
+      },
+      {
+        "name": "Liderança e sustentação",
+        "example": "Um ganho desaparece após mudança de responsável.",
+        "topics": [
+          {
+            "title": "Gemba",
+            "concept": "Observe trabalho real com autorização e escuta, evitando interferência na atividade."
+          },
+          {
+            "title": "Coaching",
+            "concept": "Perguntas orientam aprendizagem, não substituem competência técnica."
+          },
+          {
+            "title": "Sustentação",
+            "concept": "Acompanhe indicador, mantenha recursos e atualize padrões."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Fluxo de 8 dias: 2 de execução, 1 de revisão, 5 de espera.",
+        "topics": [
+          {
+            "title": "Diagnóstico",
+            "concept": "Represente fluxo e calcule tempo de espera de 5 dias sem concluir que toda espera pode ser eliminada."
+          },
+          {
+            "title": "Teste",
+            "concept": "Proponha redução de uma fila, identifique riscos e defina medição."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Mapa atual e futuro, hipótese, plano de teste, responsáveis e critério de sucesso."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "Lean Enterprise Institute – What is Lean?",
+        "https://www.lean.org/explore-lean/what-is-lean/"
+      ]
+    ]
+  },
+  "qsms-027": {
+    "title": "Introdução ao Six Sigma",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Fundamentos",
+        "example": "Uma operação fictícia recebe laudos incompletos e prazos variáveis.",
+        "topics": [
+          {
+            "title": "Variação",
+            "concept": "Resultados oscilam mesmo em processos aparentemente iguais; medir a distribuição ajuda a entender o comportamento."
+          },
+          {
+            "title": "Defeito",
+            "concept": "Defina violação de requisito por oportunidade; não confunda defeitos com unidades defeituosas."
+          },
+          {
+            "title": "Objetivo",
+            "concept": "Reduza variação indesejada e erros em relação às necessidades do usuário."
+          }
+        ]
+      },
+      {
+        "name": "Definir",
+        "example": "O cliente recebe 12 laudos incompletos em 100 entregas.",
+        "topics": [
+          {
+            "title": "Problema",
+            "concept": "Registre período, unidade, condição observada e impacto, sem imputação antecipada de causa."
+          },
+          {
+            "title": "CTQ",
+            "concept": "Transforme necessidade em característica crítica mensurável e critério de aceitação."
+          },
+          {
+            "title": "Escopo",
+            "concept": "Delimite início, fim, equipe e entregável do projeto."
+          }
+        ]
+      },
+      {
+        "name": "Medir",
+        "example": "Analistas divergem na classificação de campo incompleto.",
+        "topics": [
+          {
+            "title": "Definição operacional",
+            "concept": "Descreva exatamente como identificar e contabilizar o defeito."
+          },
+          {
+            "title": "Confiabilidade",
+            "concept": "Verifique concordância ou consistência de medição antes de confiar no indicador."
+          },
+          {
+            "title": "Amostra",
+            "concept": "Defina população, período e seleção para evitar conclusões representativas indevidas."
+          }
+        ]
+      },
+      {
+        "name": "Indicadores",
+        "example": "Em 100 laudos com 4 oportunidades cada, foram observados 12 defeitos.",
+        "topics": [
+          {
+            "title": "DPO",
+            "concept": "Defeitos por oportunidade = 12/400 = 0,03, se oportunidades forem realmente comparáveis."
+          },
+          {
+            "title": "DPMO",
+            "concept": "Multiplique DPO por um milhão: 30.000 neste exemplo, sem inferir nível sigma automaticamente."
+          },
+          {
+            "title": "Taxa de unidade",
+            "concept": "A porcentagem de laudos defeituosos exige número de laudos distintos afetados."
+          }
+        ]
+      },
+      {
+        "name": "Analisar",
+        "example": "O defeito aparece em dois turnos com volumes diferentes.",
+        "topics": [
+          {
+            "title": "Estratificação",
+            "concept": "Compare taxas usando denominadores por grupo, não só contagens."
+          },
+          {
+            "title": "Hipótese",
+            "concept": "Examine causas possíveis e especifique dados para testá-las."
+          },
+          {
+            "title": "Causalidade",
+            "concept": "Associação estatística não demonstra mecanismo causal sem verificação adicional."
+          }
+        ]
+      },
+      {
+        "name": "Variação e estabilidade",
+        "example": "Os tempos de emissão variam de 2 a 18 horas.",
+        "topics": [
+          {
+            "title": "Distribuição",
+            "concept": "Observe forma, dispersão e extremos; a média sozinha oculta diferenças."
+          },
+          {
+            "title": "Estabilidade",
+            "concept": "Processo estável possui comportamento estatístico previsível nas condições observadas."
+          },
+          {
+            "title": "Capacidade",
+            "concept": "Comparar desempenho a especificações exige avaliar estabilidade e premissas do índice escolhido."
+          }
+        ]
+      },
+      {
+        "name": "Melhorar",
+        "example": "Equipe considera validação automática de campos obrigatórios.",
+        "topics": [
+          {
+            "title": "Alternativas",
+            "concept": "Compare mecanismos para reduzir defeito, recursos e efeitos colaterais."
+          },
+          {
+            "title": "Piloto",
+            "concept": "Teste em escopo delimitado, com critério definido e autorização."
+          },
+          {
+            "title": "Resultado",
+            "concept": "Avalie melhoria observada, incerteza, qualidade e possíveis efeitos indesejados."
+          }
+        ]
+      },
+      {
+        "name": "Controlar",
+        "example": "Depois do piloto houve queda dos erros, mas a equipe muda.",
+        "topics": [
+          {
+            "title": "Plano de controle",
+            "concept": "Define responsável, indicador, frequência, limites e resposta a desvios."
+          },
+          {
+            "title": "Padronização",
+            "concept": "Incorpore alteração validada em procedimentos e treinamento."
+          },
+          {
+            "title": "Reação",
+            "concept": "Determine como investigar regressão sem ocultar dados ou violar controles."
+          }
+        ]
+      },
+      {
+        "name": "Projeto e comunicação",
+        "example": "Gestor quer declarar sucesso após uma semana favorável.",
+        "topics": [
+          {
+            "title": "Benefício",
+            "concept": "Apresente ganho acompanhado de premissas e intervalo observado."
+          },
+          {
+            "title": "Limite",
+            "concept": "Diferencie evidência de curto prazo de sustentação comprovada."
+          },
+          {
+            "title": "Governança",
+            "concept": "Mantenha decisões, recursos, riscos e responsabilidade rastreáveis."
+          }
+        ]
+      },
+      {
+        "name": "Oficina integrada",
+        "example": "Em 200 registros com cinco oportunidades foram detectados 20 defeitos.",
+        "topics": [
+          {
+            "title": "Diagnóstico",
+            "concept": "Calcule DPO 0,02 e DPMO 20.000; descreva dados necessários para interpretar."
+          },
+          {
+            "title": "Projeto",
+            "concept": "Faça plano DMAIC com hipótese, método de medição, análise, piloto e controle."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Apresente resultados fictícios sem simular validação real e indique próximos testes."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Six Sigma",
+        "https://asq.org/quality-resources/six-sigma"
+      ]
+    ]
   }
 };
