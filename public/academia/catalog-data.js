@@ -53,8 +53,12 @@ export const scheduledCourses = [
     "priceCents": 0,
     "certificatePriceCents": 3000,
     "enrollmentEnabled": false,
-    "readerURL": "/academia/cursos/qsms-002/",
-    "materialPDF": "/academia/cursos/qsms-002/material.pdf"
+    "readerURL": "/academia/cursos/qsms-002/previa/leitor/",
+    "materialPDF": "/academia/cursos/qsms-002/material.pdf",
+    "readerUrl": "/academia/cursos/qsms-002/previa/leitor/",
+    "legacyReaderURL": "/academia/cursos/qsms-002/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-003",
