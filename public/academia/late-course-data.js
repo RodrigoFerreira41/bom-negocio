@@ -2878,5 +2878,1541 @@ export const lateCourses = {
         "https://asq.org/quality-resources/six-sigma"
       ]
     ]
+  },
+  "qsms-028": {
+    "title": "Melhoria Contínua",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Conceitos",
+        "example": "Uma base fictícia entrega laudos com atraso recorrente.",
+        "topics": [
+          {
+            "title": "Melhoria",
+            "concept": "Uma mudança precisa produzir resultado melhor medido por critério explícito."
+          },
+          {
+            "title": "Incremental",
+            "concept": "Pequenos experimentos reduzem a incerteza antes de mudanças amplas."
+          },
+          {
+            "title": "Sustentabilidade",
+            "concept": "Ganho inicial precisa ser acompanhado ao longo do tempo."
+          }
+        ]
+      },
+      {
+        "name": "Problema",
+        "example": "40 de 100 relatórios chegam após o prazo.",
+        "topics": [
+          {
+            "title": "Linha de base",
+            "concept": "Registre 40% de atraso com população, período e fonte."
+          },
+          {
+            "title": "Escopo",
+            "concept": "Delimite emissão de relatórios, não toda a operação."
+          },
+          {
+            "title": "Meta",
+            "concept": "Defina resultado pretendido e prazo, mantendo qualidade e segurança."
+          }
+        ]
+      },
+      {
+        "name": "Escuta",
+        "example": "Operação e cliente divergem sobre motivo do atraso.",
+        "topics": [
+          {
+            "title": "Perspectivas",
+            "concept": "Reúna quem executa e recebe o serviço."
+          },
+          {
+            "title": "Evidência",
+            "concept": "Separe relatos de fatos confirmados nos registros."
+          },
+          {
+            "title": "Prioridade",
+            "concept": "Avalie impactos e frequência com dados comparáveis."
+          }
+        ]
+      },
+      {
+        "name": "Análise",
+        "example": "A maior fila ocorre antes da conferência.",
+        "topics": [
+          {
+            "title": "Fluxo",
+            "concept": "Mapeie etapas e tempos de espera."
+          },
+          {
+            "title": "Gargalo",
+            "concept": "Verifique se a etapa realmente limita a entrega."
+          },
+          {
+            "title": "Causa",
+            "concept": "Teste mecanismos antes de recomendar soluções."
+          }
+        ]
+      },
+      {
+        "name": "Planejamento",
+        "example": "Equipe propõe formulário com campos obrigatórios.",
+        "topics": [
+          {
+            "title": "Hipótese",
+            "concept": "Defina mecanismo e melhoria esperada."
+          },
+          {
+            "title": "Teste",
+            "concept": "Delimite área, duração, critério e aprovação."
+          },
+          {
+            "title": "Medidas",
+            "concept": "Acompanhe atraso, retrabalho e qualidade simultaneamente."
+          }
+        ]
+      },
+      {
+        "name": "Execução",
+        "example": "A alteração é testada com 20 registros fictícios.",
+        "topics": [
+          {
+            "title": "Fidelidade",
+            "concept": "Registre se a alteração foi executada como planejada."
+          },
+          {
+            "title": "Desvios",
+            "concept": "Anote exceções e mudanças de condição."
+          },
+          {
+            "title": "Segurança",
+            "concept": "Não suprima controles obrigatórios para acelerar a entrega."
+          }
+        ]
+      },
+      {
+        "name": "Verificação",
+        "example": "Atraso cai de 40% para 25% em amostra comparável.",
+        "topics": [
+          {
+            "title": "Comparação",
+            "concept": "Queda de 15 pontos percentuais não é redução de 15% relativo."
+          },
+          {
+            "title": "Incerteza",
+            "concept": "Considere tamanho amostral e sazonalidade."
+          },
+          {
+            "title": "Efeito",
+            "concept": "Verifique se outro indicador piorou."
+          }
+        ]
+      },
+      {
+        "name": "Ação",
+        "example": "O piloto reduziu fila mas aumentou correções.",
+        "topics": [
+          {
+            "title": "Decisão",
+            "concept": "Ajuste antes de expandir se efeito colateral for relevante."
+          },
+          {
+            "title": "Padronização",
+            "concept": "Registre método validado e treinamento correspondente."
+          },
+          {
+            "title": "Revisão",
+            "concept": "Programe novo ciclo com hipóteses revisadas."
+          }
+        ]
+      },
+      {
+        "name": "Gestão",
+        "example": "Equipe registra 12 ideias mas só três foram testadas.",
+        "topics": [
+          {
+            "title": "Funil",
+            "concept": "Diferencie ideia, teste, implementação e benefício validado."
+          },
+          {
+            "title": "Responsável",
+            "concept": "Cada iniciativa necessita de dono, prazo e evidência."
+          },
+          {
+            "title": "Aprendizagem",
+            "concept": "Registre também resultados negativos."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Desenhe um teste para reduzir atraso de emissão em uma base fictícia.",
+        "topics": [
+          {
+            "title": "Plano",
+            "concept": "Use linha de base, meta, hipótese, teste e critérios."
+          },
+          {
+            "title": "Verificação",
+            "concept": "Interprete dados simulados e indique limitações."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Apresente plano de sustentação sem confundir teste com sucesso comprovado."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Melhoria contínua",
+        "https://asq.org/quality-resources/continuous-improvement/"
+      ]
+    ]
+  },
+  "qsms-029": {
+    "title": "Análise de Causa Raiz",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Definição",
+        "example": "Um lote fictício foi rejeitado por divergência documental.",
+        "topics": [
+          {
+            "title": "Evento",
+            "concept": "Descreva condição observada, momento e requisito não atendido."
+          },
+          {
+            "title": "Causa",
+            "concept": "Fator causal deve explicar mecanismo que contribuiu para o evento."
+          },
+          {
+            "title": "Sintoma",
+            "concept": "Corrigir a manifestação não garante prevenção de recorrência."
+          }
+        ]
+      },
+      {
+        "name": "Preservação",
+        "example": "Registros mostram três versões de um formulário.",
+        "topics": [
+          {
+            "title": "Evidência",
+            "concept": "Preserve versão, origem, contexto e autorização de acesso."
+          },
+          {
+            "title": "Cronologia",
+            "concept": "Organize eventos confirmados e intervalos desconhecidos."
+          },
+          {
+            "title": "Lacuna",
+            "concept": "Não preencha informação ausente por suposição."
+          }
+        ]
+      },
+      {
+        "name": "Delimitação",
+        "example": "A falha ocorre em dois de cinco fluxos.",
+        "topics": [
+          {
+            "title": "Escopo",
+            "concept": "Defina processo, interfaces e condições em que o evento ocorreu."
+          },
+          {
+            "title": "Contraste",
+            "concept": "Compare casos com e sem ocorrência."
+          },
+          {
+            "title": "Requisito",
+            "concept": "Identifique o critério aplicável e sua fonte."
+          }
+        ]
+      },
+      {
+        "name": "Hipóteses",
+        "example": "Possíveis fatores incluem cadastro, conferência e comunicação.",
+        "topics": [
+          {
+            "title": "Hipótese",
+            "concept": "Formule mecanismo verificável em vez de atribuição pessoal."
+          },
+          {
+            "title": "Diversidade",
+            "concept": "Considere fatores humanos, técnicos e organizacionais."
+          },
+          {
+            "title": "Refutação",
+            "concept": "Identifique dados que contradiriam cada hipótese."
+          }
+        ]
+      },
+      {
+        "name": "Ferramentas",
+        "example": "A equipe avalia 5 Porquês e Ishikawa.",
+        "topics": [
+          {
+            "title": "Ishikawa",
+            "concept": "Organize famílias de hipóteses sem tratá-las como causas comprovadas."
+          },
+          {
+            "title": "Porquês",
+            "concept": "Explore encadeamento sustentado por evidência, podendo ramificar."
+          },
+          {
+            "title": "Árvore",
+            "concept": "Represente combinações de eventos e condições quando necessário."
+          }
+        ]
+      },
+      {
+        "name": "Verificação",
+        "example": "Logs revelam cadastro alterado antes de três divergências.",
+        "topics": [
+          {
+            "title": "Sequência",
+            "concept": "Anterioridade é necessária para muitos nexos, mas não basta."
+          },
+          {
+            "title": "Mecanismo",
+            "concept": "Explique como a alteração poderia produzir divergência."
+          },
+          {
+            "title": "Contraste",
+            "concept": "Procure registros sem divergência e outras explicações."
+          }
+        ]
+      },
+      {
+        "name": "Controles",
+        "example": "Conferência documental foi executada apenas em alguns registros.",
+        "topics": [
+          {
+            "title": "Barreira",
+            "concept": "Avalie se a medida tinha função preventiva ou detectiva."
+          },
+          {
+            "title": "Falha de controle",
+            "concept": "Diferencie ausência, indisponibilidade e aplicação inadequada."
+          },
+          {
+            "title": "Sistema",
+            "concept": "Considere recursos, responsabilidades e condições que influenciaram o controle."
+          }
+        ]
+      },
+      {
+        "name": "Contramedidas",
+        "example": "Equipe propõe corrigir cadastro e revisar processo de mudança.",
+        "topics": [
+          {
+            "title": "Correção",
+            "concept": "Trate registros afetados imediatamente segundo procedimento."
+          },
+          {
+            "title": "Ação corretiva",
+            "concept": "Intervenha em fatores causais verificados, com aprovação."
+          },
+          {
+            "title": "Eficácia",
+            "concept": "Defina critério que demonstre menor recorrência em condições comparáveis."
+          }
+        ]
+      },
+      {
+        "name": "Registro",
+        "example": "Cliente solicita conclusão antes de terminar investigação.",
+        "topics": [
+          {
+            "title": "Transparência",
+            "concept": "Declare fatos, hipóteses e pendências separadamente."
+          },
+          {
+            "title": "Responsabilidade",
+            "concept": "Atribua ações futuras sem inventar culpa individual."
+          },
+          {
+            "title": "Revisão",
+            "concept": "Atualize conclusão quando novas evidências surgirem."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Cinco laudos foram devolvidos por códigos incorretos em duas semanas.",
+        "topics": [
+          {
+            "title": "Análise",
+            "concept": "Formule três hipóteses, dados necessários e critérios de rejeição."
+          },
+          {
+            "title": "Plano",
+            "concept": "Proponha medidas condicionadas à verificação."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Relatório rastreável com limites e acompanhamento."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Análise de causa raiz",
+        "https://asq.org/quality-resources/root-cause-analysis"
+      ]
+    ]
+  },
+  "qsms-030": {
+    "title": "5 Porquês: Aplicação e verificação de causas",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Propósito",
+        "example": "Cinco desvios foram encerrados fora do prazo.",
+        "topics": [
+          {
+            "title": "Pergunta",
+            "concept": "Use por quê para explorar condições que explicam um efeito definido."
+          },
+          {
+            "title": "Número",
+            "concept": "Cinco é referência prática, não obrigação matemática."
+          },
+          {
+            "title": "Limite",
+            "concept": "A técnica isolada não prova causalidade."
+          }
+        ]
+      },
+      {
+        "name": "Problema",
+        "example": "A meta de fechamento é sete dias; cinco registros excederam.",
+        "topics": [
+          {
+            "title": "Descrição",
+            "concept": "Explicite requisito, resultado, período e unidades afetadas."
+          },
+          {
+            "title": "Escopo",
+            "concept": "Selecione evento ou padrão sem misturar ocorrências diferentes."
+          },
+          {
+            "title": "Evidência",
+            "concept": "Anexe registros datados que sustentem a descrição."
+          }
+        ]
+      },
+      {
+        "name": "Primeiro nível",
+        "example": "Três ações aguardavam documento, duas aguardavam aprovação.",
+        "topics": [
+          {
+            "title": "Causa imediata",
+            "concept": "Identifique condição diretamente ligada ao atraso."
+          },
+          {
+            "title": "Ramificação",
+            "concept": "Separe caminhos distintos em vez de forçar uma cadeia única."
+          },
+          {
+            "title": "Confirmação",
+            "concept": "Verifique dados de cada registro antes de avançar."
+          }
+        ]
+      },
+      {
+        "name": "Níveis seguintes",
+        "example": "Documento não chegou porque fornecedor não recebeu solicitação formal.",
+        "topics": [
+          {
+            "title": "Encadeamento",
+            "concept": "Cada resposta deve explicar a condição precedente."
+          },
+          {
+            "title": "Teste",
+            "concept": "Pergunte se a condição explicaria o efeito em casos comparáveis."
+          },
+          {
+            "title": "Alternativa",
+            "concept": "Considere outras condições que também poderiam produzir atraso."
+          }
+        ]
+      },
+      {
+        "name": "Fatores sistêmicos",
+        "example": "A ferramenta não alerta sobre solicitação ausente.",
+        "topics": [
+          {
+            "title": "Controle",
+            "concept": "Verifique função planejada e evidência de funcionamento."
+          },
+          {
+            "title": "Organização",
+            "concept": "Considere recursos, regras, responsabilidades e comunicação."
+          },
+          {
+            "title": "Evitar culpa",
+            "concept": "A expressão erro humano isolada não demonstra mecanismo nem condição de trabalho."
+          }
+        ]
+      },
+      {
+        "name": "Verificação",
+        "example": "Em outros casos o alerta também faltou, mas não houve atraso.",
+        "topics": [
+          {
+            "title": "Contraste",
+            "concept": "Procure elementos adicionais que diferenciem ocorrências."
+          },
+          {
+            "title": "Incerteza",
+            "concept": "Marque respostas sem prova como hipóteses, não causas."
+          },
+          {
+            "title": "Parada",
+            "concept": "Interrompa cadeia quando a evidência não permite avançar e planeje coleta."
+          }
+        ]
+      },
+      {
+        "name": "Árvore",
+        "example": "Os caminhos documento e aprovação convergem na fila final.",
+        "topics": [
+          {
+            "title": "Relações",
+            "concept": "Indique relações necessárias ou contribuintes sem afirmar exclusividade."
+          },
+          {
+            "title": "Rastreio",
+            "concept": "Vincule perguntas a fontes e respostas comprovadas."
+          },
+          {
+            "title": "Coerência",
+            "concept": "Leia a cadeia em sentido inverso para examinar se a sequência faz sentido."
+          }
+        ]
+      },
+      {
+        "name": "Ações",
+        "example": "Proposta: configurar alerta, responsabilidades e prazo de retorno.",
+        "topics": [
+          {
+            "title": "Correção",
+            "concept": "Resolva situação existente sem declarar causa eliminada."
+          },
+          {
+            "title": "Tratamento",
+            "concept": "Vincule cada ação ao mecanismo comprovado."
+          },
+          {
+            "title": "Eficácia",
+            "concept": "Defina como avaliar novos atrasos em prazo suficiente."
+          }
+        ]
+      },
+      {
+        "name": "Comunicação",
+        "example": "O cliente pede uma causa única para todos os registros.",
+        "topics": [
+          {
+            "title": "Síntese",
+            "concept": "Informe múltiplos caminhos quando os fatos indicam diferenças."
+          },
+          {
+            "title": "Limite",
+            "concept": "Não reduza complexidade para completar cinco níveis artificialmente."
+          },
+          {
+            "title": "Decisão",
+            "concept": "Registre qual investigação precisa continuar."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Uma atividade fictícia começou sem registro documental completo.",
+        "topics": [
+          {
+            "title": "Perguntas",
+            "concept": "Estruture cadeia ramificada de hipóteses e evidências requeridas."
+          },
+          {
+            "title": "Contraprova",
+            "concept": "Proponha dois dados que poderiam invalidar explicações."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Apresente árvore, respostas confirmadas e ações condicionadas."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Causa raiz",
+        "https://asq.org/quality-resources/root-cause-analysis"
+      ]
+    ]
+  },
+  "qsms-031": {
+    "title": "Brainstorming / Brainwriting",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Fundamentos",
+        "example": "Equipe fictícia busca reduzir perda de informações na passagem de turno.",
+        "topics": [
+          {
+            "title": "Divergência",
+            "concept": "Produza alternativas antes de avaliá-las."
+          },
+          {
+            "title": "Convergência",
+            "concept": "Selecione ideias depois, usando critérios explícitos."
+          },
+          {
+            "title": "Inclusão",
+            "concept": "Permita participação equivalente sem confundir quantidade com qualidade."
+          }
+        ]
+      },
+      {
+        "name": "Definição do desafio",
+        "example": "Quatro de 20 passagens não incluem pendências.",
+        "topics": [
+          {
+            "title": "Enunciado",
+            "concept": "Delimite problema, dados e objetivo em pergunta aberta."
+          },
+          {
+            "title": "Restrições",
+            "concept": "Informe requisitos que não podem ser alterados."
+          },
+          {
+            "title": "Facilitador",
+            "concept": "Designar pessoa para manter ritmo e equidade."
+          }
+        ]
+      },
+      {
+        "name": "Preparação",
+        "example": "Equipe inclui operação, qualidade e logística.",
+        "topics": [
+          {
+            "title": "Diversidade",
+            "concept": "Conhecimento de diferentes interfaces gera hipóteses variadas."
+          },
+          {
+            "title": "Segurança psicológica",
+            "concept": "Evite críticas pessoais durante geração."
+          },
+          {
+            "title": "Tempo",
+            "concept": "Use sessões curtas com objetivo e instrução claros."
+          }
+        ]
+      },
+      {
+        "name": "Brainstorming oral",
+        "example": "Cinco pessoas sugerem alternativas de registro.",
+        "topics": [
+          {
+            "title": "Rodada",
+            "concept": "Convide todas as pessoas a contribuir, respeitando opção de passar."
+          },
+          {
+            "title": "Captura",
+            "concept": "Registre cada ideia sem alterar significado."
+          },
+          {
+            "title": "Construção",
+            "concept": "Combine e amplie propostas sem decidir prematuramente."
+          }
+        ]
+      },
+      {
+        "name": "Brainwriting",
+        "example": "Cada participante escreve três ideias antes da discussão.",
+        "topics": [
+          {
+            "title": "Escrita individual",
+            "concept": "Reduz influência da fala inicial e favorece reflexão."
+          },
+          {
+            "title": "Compartilhamento",
+            "concept": "Troque registros para inspiração, sem atribuir mérito obrigatório."
+          },
+          {
+            "title": "Sistematização",
+            "concept": "Preserve ideias originais e versões combinadas."
+          }
+        ]
+      },
+      {
+        "name": "Organização",
+        "example": "Há 22 ideias, cinco repetidas parcialmente.",
+        "topics": [
+          {
+            "title": "Afinidade",
+            "concept": "Agrupe por relação de sentido e preserve diferenças importantes."
+          },
+          {
+            "title": "Rótulo",
+            "concept": "Nomeie grupos sem converter sugestões em causas comprovadas."
+          },
+          {
+            "title": "Redundância",
+            "concept": "Una duplicatas com registro de origem."
+          }
+        ]
+      },
+      {
+        "name": "Avaliação",
+        "example": "Alternativas variam em custos, tempo e viabilidade.",
+        "topics": [
+          {
+            "title": "Critério",
+            "concept": "Defina critérios e ponderação antes da escolha."
+          },
+          {
+            "title": "Triagem",
+            "concept": "Elimine propostas incompatíveis com controles obrigatórios."
+          },
+          {
+            "title": "Incerteza",
+            "concept": "Sinalize ideias que dependem de teste."
+          }
+        ]
+      },
+      {
+        "name": "Priorização",
+        "example": "Três alternativas podem ser testadas em pequena escala.",
+        "topics": [
+          {
+            "title": "Matriz",
+            "concept": "Compare alternativas com escala definida, não apenas preferência pessoal."
+          },
+          {
+            "title": "Votação",
+            "concept": "Use como apoio, não prova objetiva de eficácia."
+          },
+          {
+            "title": "Seleção",
+            "concept": "Registre justificativa e premissas."
+          }
+        ]
+      },
+      {
+        "name": "Teste",
+        "example": "Equipe escolhe checklist piloto.",
+        "topics": [
+          {
+            "title": "Hipótese",
+            "concept": "Estabeleça redução esperada de pendências esquecidas."
+          },
+          {
+            "title": "Indicador",
+            "concept": "Compare ocorrências e amostra antes e depois."
+          },
+          {
+            "title": "Feedback",
+            "concept": "Colete dificuldades e ajuste proposta."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Construa uma solução para passagem de turno em equipe fictícia.",
+        "topics": [
+          {
+            "title": "Geração",
+            "concept": "Produza ideias individuais e coletivas com registro."
+          },
+          {
+            "title": "Convergência",
+            "concept": "Agrupe e selecione com critérios mensuráveis."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Apresente matriz, plano de teste e responsabilidade."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Brainstorming",
+        "https://asq.org/quality-resources/brainstorming"
+      ]
+    ]
+  },
+  "qsms-032": {
+    "title": "Método de Análise e Solução de Problemas (MASP)",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "MASP e PDCA",
+        "example": "Uma base fictícia registra repetidas devoluções de inspeção.",
+        "topics": [
+          {
+            "title": "Método",
+            "concept": "MASP é roteiro estruturado de solução de problemas relacionado ao PDCA."
+          },
+          {
+            "title": "Problema",
+            "concept": "Defina diferença mensurável entre situação real e desejada."
+          },
+          {
+            "title": "Governança",
+            "concept": "Designe equipe e responsabilidade antes da intervenção."
+          }
+        ]
+      },
+      {
+        "name": "Identificação",
+        "example": "20 de 100 registros são devolvidos.",
+        "topics": [
+          {
+            "title": "Linha de base",
+            "concept": "Calcule taxa de 20% e documente período."
+          },
+          {
+            "title": "Prioridade",
+            "concept": "Compare impacto, frequência e capacidade de tratamento."
+          },
+          {
+            "title": "Meta",
+            "concept": "Defina alvo com prazo e escopo, sem sacrificar critérios técnicos."
+          }
+        ]
+      },
+      {
+        "name": "Observação",
+        "example": "Falhas são mais frequentes em determinado tipo de documento.",
+        "topics": [
+          {
+            "title": "Estratificação",
+            "concept": "Separe por tipo, etapa, período ou condição relevante."
+          },
+          {
+            "title": "Fonte",
+            "concept": "Use dados com definição e origem rastreáveis."
+          },
+          {
+            "title": "Fluxo",
+            "concept": "Identifique onde ocorre e onde é detectado o desvio."
+          }
+        ]
+      },
+      {
+        "name": "Análise",
+        "example": "O formulário possui campos ambíguos.",
+        "topics": [
+          {
+            "title": "Hipótese",
+            "concept": "Examine fatores que poderiam explicar o padrão."
+          },
+          {
+            "title": "Ferramentas",
+            "concept": "Escolha Ishikawa, Pareto ou Porquês conforme pergunta."
+          },
+          {
+            "title": "Validação",
+            "concept": "Confirme mecanismo com dados e contraste."
+          }
+        ]
+      },
+      {
+        "name": "Plano de ação",
+        "example": "Proposta: corrigir rótulos e testar conferência.",
+        "topics": [
+          {
+            "title": "Vínculo",
+            "concept": "Associe medida ao fator causal verificado."
+          },
+          {
+            "title": "Planejamento",
+            "concept": "Registre ação, responsável, prazo e evidência."
+          },
+          {
+            "title": "Critérios",
+            "concept": "Especifique recursos e resultado esperado."
+          }
+        ]
+      },
+      {
+        "name": "Execução",
+        "example": "Mudança é testada em 30 registros fictícios.",
+        "topics": [
+          {
+            "title": "Piloto",
+            "concept": "Restrinja escopo e preserve controles obrigatórios."
+          },
+          {
+            "title": "Registro",
+            "concept": "Documente mudanças e condições do teste."
+          },
+          {
+            "title": "Comunicação",
+            "concept": "Instrua envolvidos sobre versão aplicável."
+          }
+        ]
+      },
+      {
+        "name": "Verificação",
+        "example": "Taxa de devolução cai para 10% em período piloto.",
+        "topics": [
+          {
+            "title": "Comparação",
+            "concept": "Verifique denominadores e comparabilidade antes de atribuir ganho."
+          },
+          {
+            "title": "Efeito colateral",
+            "concept": "Acompanhe qualidade, tempo e outras consequências."
+          },
+          {
+            "title": "Decisão",
+            "concept": "Se evidência insuficiente, volte à análise ou teste."
+          }
+        ]
+      },
+      {
+        "name": "Padronização",
+        "example": "A alteração funciona em amostra comparável após revisão.",
+        "topics": [
+          {
+            "title": "Procedimento",
+            "concept": "Atualize instruções e critérios formalmente aprovados."
+          },
+          {
+            "title": "Competência",
+            "concept": "Verifique capacidade de aplicar o novo método."
+          },
+          {
+            "title": "Indicadores",
+            "concept": "Monitore recorrência e reação a desvios."
+          }
+        ]
+      },
+      {
+        "name": "Conclusão",
+        "example": "Projeto apresenta ganhos e duas questões não resolvidas.",
+        "topics": [
+          {
+            "title": "Aprendizado",
+            "concept": "Registre resultados, hipóteses descartadas e limitações."
+          },
+          {
+            "title": "Pendências",
+            "concept": "Atribua responsável e prazo para lacunas."
+          },
+          {
+            "title": "Escala",
+            "concept": "Avalie se outra área tem mesmas condições antes de replicar."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Desenvolva MASP para devoluções de laudos em cenário fictício.",
+        "topics": [
+          {
+            "title": "Diagnóstico",
+            "concept": "Defina problema, dados e causas a verificar."
+          },
+          {
+            "title": "Ações",
+            "concept": "Produza plano e hipótese de teste."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Relatório em oito etapas com critérios de eficácia e revisão."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Melhoria contínua",
+        "https://asq.org/quality-resources/continuous-improvement/"
+      ]
+    ]
+  },
+  "qsms-033": {
+    "title": "Priorização e Risco",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Decisão multicritério",
+        "example": "Gestor precisa priorizar seis demandas de manutenção documental.",
+        "topics": [
+          {
+            "title": "Objetivo",
+            "concept": "Defina decisão e resultado esperado antes de criar ranking."
+          },
+          {
+            "title": "Alternativas",
+            "concept": "Liste opções realmente disponíveis, com limites."
+          },
+          {
+            "title": "Triagem",
+            "concept": "Demandas de cumprimento obrigatório exigem encaminhamento específico, não só pontuação."
+          }
+        ]
+      },
+      {
+        "name": "Critérios",
+        "example": "Demandas variam em impacto, prazo e dificuldade.",
+        "topics": [
+          {
+            "title": "Critério",
+            "concept": "Escolha dimensões relevantes sem duplicar o mesmo efeito."
+          },
+          {
+            "title": "Escala",
+            "concept": "Defina âncoras observáveis para cada nível."
+          },
+          {
+            "title": "Peso",
+            "concept": "Ponderação reflete preferências justificadas, não frequência do risco."
+          }
+        ]
+      },
+      {
+        "name": "Dados",
+        "example": "Duas demandas têm histórico incompleto.",
+        "topics": [
+          {
+            "title": "Qualidade",
+            "concept": "Registre fonte, data e grau de confiança."
+          },
+          {
+            "title": "Ausência",
+            "concept": "Não atribua zero automaticamente a um dado desconhecido."
+          },
+          {
+            "title": "Revisão",
+            "concept": "Solicite informação quando ela puder mudar a escolha."
+          }
+        ]
+      },
+      {
+        "name": "Risco",
+        "example": "Uma demanda afeta rastreabilidade de inspeção.",
+        "topics": [
+          {
+            "title": "Consequência",
+            "concept": "Distinga efeito potencial de exposição ou probabilidade."
+          },
+          {
+            "title": "Incerteza",
+            "concept": "Declare limites de estimativa."
+          },
+          {
+            "title": "Controle",
+            "concept": "Considere eficácia demonstrada, não simples presença em lista."
+          }
+        ]
+      },
+      {
+        "name": "Pontuação",
+        "example": "Alternativa A recebe impacto 4, prazo 3 e esforço favorável 2.",
+        "topics": [
+          {
+            "title": "Direção",
+            "concept": "Mantenha sentido comum: valor maior deve representar preferência definida."
+          },
+          {
+            "title": "Normalização",
+            "concept": "Escalas diferentes exigem tratamento compatível antes de somar."
+          },
+          {
+            "title": "Composição",
+            "concept": "Uma soma ponderada é apoio à decisão e depende das premissas."
+          }
+        ]
+      },
+      {
+        "name": "Comparação",
+        "example": "Pesos 0,5; 0,3; 0,2 resultam em 3,3 para A.",
+        "topics": [
+          {
+            "title": "Cálculo",
+            "concept": "Multiplique cada nota pelo peso e some: 2 + 0,9 + 0,4."
+          },
+          {
+            "title": "Rastreabilidade",
+            "concept": "Documente origem de notas e pesos."
+          },
+          {
+            "title": "Empate",
+            "concept": "Investigue critérios decisivos ou mantenha opções equivalentes."
+          }
+        ]
+      },
+      {
+        "name": "Sensibilidade",
+        "example": "A alternativa B vence se prazo ganhar peso.",
+        "topics": [
+          {
+            "title": "Teste",
+            "concept": "Varie pesos plausíveis e observe alterações no ranking."
+          },
+          {
+            "title": "Robustez",
+            "concept": "Decisão estável sob variações moderadas tem menos dependência de premissa."
+          },
+          {
+            "title": "Transparência",
+            "concept": "Informe pontos em que a escolha muda."
+          }
+        ]
+      },
+      {
+        "name": "Restrições",
+        "example": "Uma tarefa requer autorização técnica ainda pendente.",
+        "topics": [
+          {
+            "title": "Elegibilidade",
+            "concept": "Não classifique medida inviável como pronta para execução."
+          },
+          {
+            "title": "Escalonamento",
+            "concept": "Condição de risco exige encaminhamento à função competente."
+          },
+          {
+            "title": "Recursos",
+            "concept": "Considere capacidade, dependências e prazos após selecionar."
+          }
+        ]
+      },
+      {
+        "name": "Acompanhamento",
+        "example": "Um evento novo altera criticidade das demandas.",
+        "topics": [
+          {
+            "title": "Atualização",
+            "concept": "Reavalie ranking quando contexto ou evidência mudar."
+          },
+          {
+            "title": "Decisão",
+            "concept": "Registre justificativa e versão do instrumento."
+          },
+          {
+            "title": "Indicador",
+            "concept": "Verifique execução de prioridades e impacto observado."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Compare quatro demandas fictícias usando três critérios.",
+        "topics": [
+          {
+            "title": "Matriz",
+            "concept": "Defina âncoras, pesos e dados necessários."
+          },
+          {
+            "title": "Interpretação",
+            "concept": "Calcule classificação e analise sensibilidade."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Inclua restrições, lacunas, justificativa e plano de verificação."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Ferramentas de gestão e planejamento",
+        "https://asq.org/quality-resources/new-management-planning-tools"
+      ]
+    ]
+  },
+  "qsms-034": {
+    "title": "Matriz de Gravidade, Urgência e Tendência (GUT)",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Finalidade",
+        "example": "Quatro pendências fictícias disputam atenção da equipe.",
+        "topics": [
+          {
+            "title": "GUT",
+            "concept": "Gravidade, urgência e tendência são dimensões gerenciais distintas."
+          },
+          {
+            "title": "Escopo",
+            "concept": "Matriz ordena demandas comparáveis, não substitui avaliação de risco."
+          },
+          {
+            "title": "Limite",
+            "concept": "Não autoriza ignorar requisitos obrigatórios ou condições impeditivas."
+          }
+        ]
+      },
+      {
+        "name": "Gravidade",
+        "example": "Uma pendência afeta entrega do cliente, outra causa retrabalho pequeno.",
+        "topics": [
+          {
+            "title": "Consequência",
+            "concept": "Defina qual efeito a escala representa."
+          },
+          {
+            "title": "Âncoras",
+            "concept": "Descreva níveis com critérios observáveis."
+          },
+          {
+            "title": "Incerteza",
+            "concept": "Registre quando impacto ainda não é conhecido."
+          }
+        ]
+      },
+      {
+        "name": "Urgência",
+        "example": "Uma obrigação tem prazo amanhã, outra em 30 dias.",
+        "topics": [
+          {
+            "title": "Tempo",
+            "concept": "Avalie janela para intervenção segundo consequências."
+          },
+          {
+            "title": "Prazo",
+            "concept": "Diferencie data limite de preferência administrativa."
+          },
+          {
+            "title": "Encaminhamento",
+            "concept": "Prazo legal ou impeditivo deve seguir regra aplicável."
+          }
+        ]
+      },
+      {
+        "name": "Tendência",
+        "example": "Uma fila cresce dois registros por dia; outra permanece constante.",
+        "topics": [
+          {
+            "title": "Evolução",
+            "concept": "Avalie possível agravamento sem intervenção."
+          },
+          {
+            "title": "Evidência",
+            "concept": "Use tendências observadas quando disponíveis."
+          },
+          {
+            "title": "Cenários",
+            "concept": "Registre hipóteses de evolução e fatores modificadores."
+          }
+        ]
+      },
+      {
+        "name": "Escala",
+        "example": "Equipe define 1 a 5 para cada dimensão.",
+        "topics": [
+          {
+            "title": "Consistência",
+            "concept": "Atribua descrições a cada nota antes de classificar."
+          },
+          {
+            "title": "Comparabilidade",
+            "concept": "Use mesma regra entre demandas do mesmo conjunto."
+          },
+          {
+            "title": "Revisão",
+            "concept": "Treine avaliadores e discuta divergências."
+          }
+        ]
+      },
+      {
+        "name": "Cálculo",
+        "example": "A: G=4 U=3 T=2; B: G=3 U=4 T=3.",
+        "topics": [
+          {
+            "title": "Produto",
+            "concept": "Pontuação G×U×T gera 24 e 36, respectivamente."
+          },
+          {
+            "title": "Ordem",
+            "concept": "Pelo método escolhido, B recebe maior prioridade nominal."
+          },
+          {
+            "title": "Interpretação",
+            "concept": "Produto não mede risco físico nem implica proporcionalidade real."
+          }
+        ]
+      },
+      {
+        "name": "Validação",
+        "example": "A dimensão gravidade possui duas notas divergentes.",
+        "topics": [
+          {
+            "title": "Justificativa",
+            "concept": "Registre motivo e evidência para cada nota."
+          },
+          {
+            "title": "Consenso",
+            "concept": "Discuta diferença sem apagar incerteza."
+          },
+          {
+            "title": "Sensibilidade",
+            "concept": "Teste se mudar um nível altera a classificação."
+          }
+        ]
+      },
+      {
+        "name": "Decisão",
+        "example": "B demanda ação disponível; A depende de terceiro.",
+        "topics": [
+          {
+            "title": "Viabilidade",
+            "concept": "Ranking não define disponibilidade de recursos."
+          },
+          {
+            "title": "Escalonamento",
+            "concept": "Pendências críticas exigem responsáveis e tratamento formal."
+          },
+          {
+            "title": "Plano",
+            "concept": "Associe prioridade a prazo, responsável e ação."
+          }
+        ]
+      },
+      {
+        "name": "Monitoramento",
+        "example": "A tendência de A aumenta após uma semana.",
+        "topics": [
+          {
+            "title": "Reclassificação",
+            "concept": "Atualize notas se condições observadas mudarem."
+          },
+          {
+            "title": "Histórico",
+            "concept": "Preserve versão anterior e justificativa."
+          },
+          {
+            "title": "Eficácia",
+            "concept": "Avalie resultado das ações em indicadores apropriados."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Quatro pendências fictícias com dados de impacto, prazo e tendência.",
+        "topics": [
+          {
+            "title": "Aplicação",
+            "concept": "Defina escala e calcule os produtos de quatro linhas."
+          },
+          {
+            "title": "Crítica",
+            "concept": "Discuta empate, incerteza e condições que exigem outra avaliação."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Prioridades, justificativas, responsáveis e revisão programada."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "ASQ – Ferramentas de priorização",
+        "https://asq.org/quality-resources/new-management-planning-tools"
+      ]
+    ]
+  },
+  "qsms-035": {
+    "title": "Matriz de Riscos",
+    "hours": 8,
+    "modules": [
+      {
+        "name": "Fundamentos",
+        "example": "Equipe fictícia discute riscos de emissão de documentos e interface de atividades.",
+        "topics": [
+          {
+            "title": "Perigo",
+            "concept": "Fonte ou situação com potencial de dano deve ser identificada."
+          },
+          {
+            "title": "Consequência",
+            "concept": "Descreva resultado adverso possível para pessoas, ambiente ou operação."
+          },
+          {
+            "title": "Risco",
+            "concept": "Avalie incerteza e consequências no contexto especificado."
+          }
+        ]
+      },
+      {
+        "name": "Escopo",
+        "example": "Avaliação considera uma atividade simulada e suas interfaces.",
+        "topics": [
+          {
+            "title": "Contexto",
+            "concept": "Defina condições, pessoas expostas e limites."
+          },
+          {
+            "title": "Requisito",
+            "concept": "Consulte critérios locais vigentes e responsáveis competentes."
+          },
+          {
+            "title": "Dados",
+            "concept": "Registre informações necessárias e lacunas."
+          }
+        ]
+      },
+      {
+        "name": "Cenários",
+        "example": "Uma tarefa documental pode gerar instrução desatualizada.",
+        "topics": [
+          {
+            "title": "Cenário",
+            "concept": "Descreva fonte, mecanismo de exposição ou evento e efeito."
+          },
+          {
+            "title": "Distinção",
+            "concept": "Não confunda causas, perigos e consequências."
+          },
+          {
+            "title": "Vulnerabilidade",
+            "concept": "Considere condições que influenciam possibilidade e efeito."
+          }
+        ]
+      },
+      {
+        "name": "Severidade",
+        "example": "Dois cenários têm consequências distintas.",
+        "topics": [
+          {
+            "title": "Escala",
+            "concept": "Defina níveis com critérios explícitos e coerentes."
+          },
+          {
+            "title": "Credibilidade",
+            "concept": "Considere consequência plausível no contexto e documente premissas."
+          },
+          {
+            "title": "Incerteza",
+            "concept": "Não reduza classificação sem evidência que sustente mudança."
+          }
+        ]
+      },
+      {
+        "name": "Probabilidade",
+        "example": "Histórico limitado registra dois desvios e exposição desconhecida.",
+        "topics": [
+          {
+            "title": "Frequência",
+            "concept": "Contagem isolada não determina probabilidade sem contexto."
+          },
+          {
+            "title": "Exposição",
+            "concept": "Analise oportunidades ou duração de exposição quando pertinente."
+          },
+          {
+            "title": "Estimativa",
+            "concept": "Use escala definida e identifique confiança e lacunas."
+          }
+        ]
+      },
+      {
+        "name": "Matriz didática",
+        "example": "Escalas 1 a 5 em cenário fictício: severidade 4 e probabilidade 3.",
+        "topics": [
+          {
+            "title": "Cálculo",
+            "concept": "Produto 12 é pontuação de exemplo; não representa probabilidade numérica."
+          },
+          {
+            "title": "Categoria",
+            "concept": "Limiar deve vir de critério formal aplicável, não de cores inventadas."
+          },
+          {
+            "title": "Limite",
+            "concept": "Matrizes qualitativas podem agrupar cenários diferentes e apoiar, não substituir julgamento."
+          }
+        ]
+      },
+      {
+        "name": "Controles",
+        "example": "Em caso fictício, documentação tem revisão independente.",
+        "topics": [
+          {
+            "title": "Hierarquia",
+            "concept": "Examine eliminação e medidas mais eficazes conforme situação e avaliação competente."
+          },
+          {
+            "title": "Eficácia",
+            "concept": "Registre evidência de disponibilidade, adequação e funcionamento."
+          },
+          {
+            "title": "Residual",
+            "concept": "Reavalie após medidas comprovadas, sem presumir redução."
+          }
+        ]
+      },
+      {
+        "name": "Tratamento",
+        "example": "Risco não pode ser aceito pela equipe sem autorização.",
+        "topics": [
+          {
+            "title": "Decisão",
+            "concept": "Encaminhe avaliação ao responsável autorizado conforme critérios da organização."
+          },
+          {
+            "title": "Interrupção",
+            "concept": "Condição impeditiva deve seguir procedimentos locais e autoridade de parada."
+          },
+          {
+            "title": "Plano",
+            "concept": "Defina responsáveis, critérios de acompanhamento e evidências."
+          }
+        ]
+      },
+      {
+        "name": "Revisão",
+        "example": "Atividade muda de escopo após a classificação inicial.",
+        "topics": [
+          {
+            "title": "Mudança",
+            "concept": "Reavalie cenários quando condições, equipe ou recursos mudarem."
+          },
+          {
+            "title": "Monitoramento",
+            "concept": "Verifique controles e sinais de degradação."
+          },
+          {
+            "title": "Registro",
+            "concept": "Documente versão, fontes e limites da avaliação."
+          }
+        ]
+      },
+      {
+        "name": "Oficina",
+        "example": "Utilize três cenários fictícios de gestão documental e de interfaces.",
+        "topics": [
+          {
+            "title": "Matriz",
+            "concept": "Construa escalas didáticas e classifique com justificativas; não use em execução real."
+          },
+          {
+            "title": "Análise",
+            "concept": "Mostre incertezas e dados que poderiam alterar a decisão."
+          },
+          {
+            "title": "Entrega",
+            "concept": "Apresente matriz, plano de verificação e encaminhamento a profissional competente."
+          }
+        ]
+      }
+    ],
+    "references": [
+      [
+        "HSE – Avaliação de riscos",
+        "https://www.hse.gov.uk/simple-health-safety/risk/index.htm"
+      ]
+    ]
   }
 };
