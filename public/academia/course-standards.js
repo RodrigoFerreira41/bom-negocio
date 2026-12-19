@@ -2,6 +2,7 @@
 (async()=>{const response=await fetch('/academia/course-standards.json');if(!response.ok)return;const {courses}=await response.json(),id=location.pathname.match(/qsms-\d{3}/)?.[0]||(location.pathname.includes('sgi-2026')?'sgi-integrado':null),config=courses[id];const css=document.createElement('link');css.rel='stylesheet';css.href='/academia/course-standards.css';document.head.append(css);if(!config)return;
 const main=document.querySelector('main');if(!main)return;
 const panel=document.createElement('aside');panel.className='premium-course-standard';panel.setAttribute('aria-label','Identificação do curso');const title=document.createElement('strong');title.textContent=config.title;const hours=document.createElement('p');hours.textContent='Carga horária: '+config.hours+' horas. Materiais complementares não alteram a carga. Liberação acadêmica e comercial conforme disponibilidade.';panel.append(title,hours);main.before(panel);
+import('/academia/learning-method.js').then(({mountLearningMethod})=>mountLearningMethod(panel,{id,title:config.title})).catch(()=>{});
 const videoMap={
 'qsms-001':['afnj14AV7s8','Plano de ação 5W2H - Sebrae SC','Apoio ao planejamento de ações.'],
 'qsms-002':['xyANahuhGs0','Health and safety risk assessment and management - HSE','Fundamentos complementares de perigo, risco e controle, inglês, 2020.'],
