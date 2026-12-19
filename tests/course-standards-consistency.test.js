@@ -9,6 +9,7 @@ test('all catalog courses share official titles and workloads with reader identi
  for(const item of scheduledCourses){
   assert.equal(standards[item.id]?.title,item.title,item.id);
   assert.equal(standards[item.id].hours,item.hours,item.id);
+  if(Number(item.id.slice(-3))>=46)assert.equal(standards[item.id].hoursValidated,false,item.id);
   const path=item.readerURL||`/academia/cursos/${item.id}/previa/`;
   assert(existsSync(new URL('../public'+path+'index.html',import.meta.url)),path);
  }

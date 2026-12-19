@@ -321,6 +321,446 @@
       "hours": 40,
       "visualRequired": true,
       "youtubeRequired": true
+    },
+    "qsms-046": {
+      "title": "MSA – Análise dos Sistemas de Medição",
+      "previousTitle": "MSA – Análise dos Sistemas de Medição",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-047": {
+      "title": "Capabilidade de Processos (Cp e Cpk)",
+      "previousTitle": "Capabilidade de Processos (Cp e Cpk)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-048": {
+      "title": "Amostragem de Aceitação (AQL)",
+      "previousTitle": "Amostragem de Aceitação (AQL)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-049": {
+      "title": "Metrologia, Calibração e Rastreabilidade",
+      "previousTitle": "Metrologia, Calibração e Rastreabilidade",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-050": {
+      "title": "Gestão de Não Conformidades",
+      "previousTitle": "Gestão de Não Conformidades",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-051": {
+      "title": "Ações Corretivas e Preventivas (CAPA)",
+      "previousTitle": "Ações Corretivas e Preventivas (CAPA)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-052": {
+      "title": "Auditoria de Processos",
+      "previousTitle": "Auditoria de Processos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-053": {
+      "title": "Gestão de Fornecedores e Qualificação",
+      "previousTitle": "Gestão de Fornecedores e Qualificação",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-054": {
+      "title": "Inspeção e Controle da Qualidade",
+      "previousTitle": "Inspeção e Controle da Qualidade",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-055": {
+      "title": "Gestão de Documentos e Registros",
+      "previousTitle": "Gestão de Documentos e Registros",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-056": {
+      "title": "Indicadores de Desempenho (KPIs) de QSMS",
+      "previousTitle": "Indicadores de Desempenho (KPIs) de QSMS",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-057": {
+      "title": "Balanced Scorecard (BSC) aplicado ao SGI",
+      "previousTitle": "Balanced Scorecard (BSC) aplicado ao SGI",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-058": {
+      "title": "Gestão de Competências e Matriz de Treinamentos",
+      "previousTitle": "Gestão de Competências e Matriz de Treinamentos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-059": {
+      "title": "Gestão de Mudanças (MOC)",
+      "previousTitle": "Gestão de Mudanças (MOC)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-060": {
+      "title": "Gestão de Barreiras (Bow-Tie)",
+      "previousTitle": "Gestão de Barreiras (Bow-Tie)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-061": {
+      "title": "LOPA – Análise de Camadas de Proteção",
+      "previousTitle": "LOPA – Análise de Camadas de Proteção",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-062": {
+      "title": "Análise de Árvore de Falhas (FTA)",
+      "previousTitle": "Análise de Árvore de Falhas (FTA)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-063": {
+      "title": "Análise de Árvore de Eventos (ETA)",
+      "previousTitle": "Análise de Árvore de Eventos (ETA)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-064": {
+      "title": "Investigação de Incidentes e Acidentes",
+      "previousTitle": "Investigação de Incidentes e Acidentes",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-065": {
+      "title": "Fatores Humanos e Organizacionais",
+      "previousTitle": "Fatores Humanos e Organizacionais",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-066": {
+      "title": "Cultura de Segurança e Liderança",
+      "previousTitle": "Cultura de Segurança e Liderança",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-067": {
+      "title": "Observação Comportamental e Aprendizagem",
+      "previousTitle": "Observação Comportamental e Aprendizagem",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-068": {
+      "title": "Permissão de Trabalho (PT) – Gestão e Interfaces",
+      "previousTitle": "Permissão de Trabalho (PT) – Gestão e Interfaces",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-069": {
+      "title": "Gestão de Trabalhos Simultâneos (SIMOPS)",
+      "previousTitle": "Gestão de Trabalhos Simultâneos (SIMOPS)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-070": {
+      "title": "Gestão de Emergências e Simulados",
+      "previousTitle": "Gestão de Emergências e Simulados",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-071": {
+      "title": "Gestão de Riscos Ocupacionais (GRO/PGR)",
+      "previousTitle": "Gestão de Riscos Ocupacionais (GRO/PGR)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-072": {
+      "title": "Higiene Ocupacional – Fundamentos",
+      "previousTitle": "Higiene Ocupacional – Fundamentos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-073": {
+      "title": "Ergonomia e Organização do Trabalho",
+      "previousTitle": "Ergonomia e Organização do Trabalho",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-074": {
+      "title": "Gestão de EPIs e EPCs",
+      "previousTitle": "Gestão de EPIs e EPCs",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-075": {
+      "title": "Segurança de Processos – Fundamentos",
+      "previousTitle": "Segurança de Processos – Fundamentos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-076": {
+      "title": "Integridade de Ativos e Inspeção Baseada em Risco",
+      "previousTitle": "Integridade de Ativos e Inspeção Baseada em Risco",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-077": {
+      "title": "Gestão de Aspectos e Impactos Ambientais",
+      "previousTitle": "Gestão de Aspectos e Impactos Ambientais",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-078": {
+      "title": "Gestão de Resíduos Sólidos",
+      "previousTitle": "Gestão de Resíduos Sólidos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-079": {
+      "title": "Gestão de Produtos Químicos e FDS",
+      "previousTitle": "Gestão de Produtos Químicos e FDS",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-080": {
+      "title": "Gestão de Efluentes e Recursos Hídricos",
+      "previousTitle": "Gestão de Efluentes e Recursos Hídricos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-081": {
+      "title": "Emissões Atmosféricas e Inventário de GEE",
+      "previousTitle": "Emissões Atmosféricas e Inventário de GEE",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-082": {
+      "title": "Gestão de Energia e Eficiência Energética",
+      "previousTitle": "Gestão de Energia e Eficiência Energética",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-083": {
+      "title": "Licenciamento Ambiental e Gestão de Condicionantes",
+      "previousTitle": "Licenciamento Ambiental e Gestão de Condicionantes",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-084": {
+      "title": "Avaliação de Conformidade Legal em QSMS",
+      "previousTitle": "Avaliação de Conformidade Legal em QSMS",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-085": {
+      "title": "ISO 9001 – Interpretação e Implementação do SGQ",
+      "previousTitle": "ISO 9001 – Interpretação e Implementação do SGQ",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-086": {
+      "title": "ISO 14001 – Interpretação e Implementação do SGA",
+      "previousTitle": "ISO 14001 – Interpretação e Implementação do SGA",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-087": {
+      "title": "ISO 45001 – Interpretação e Implementação do SGSST",
+      "previousTitle": "ISO 45001 – Interpretação e Implementação do SGSST",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-088": {
+      "title": "Integração dos Sistemas ISO 9001, 14001 e 45001",
+      "previousTitle": "Integração dos Sistemas ISO 9001, 14001 e 45001",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-089": {
+      "title": "Gestão de Riscos Corporativos (ISO 31000)",
+      "previousTitle": "Gestão de Riscos Corporativos (ISO 31000)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-090": {
+      "title": "Análise Crítica pela Direção",
+      "previousTitle": "Análise Crítica pela Direção",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-091": {
+      "title": "Gestão de Projetos aplicada ao QSMS",
+      "previousTitle": "Gestão de Projetos aplicada ao QSMS",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-092": {
+      "title": "VSM – Mapeamento do Fluxo de Valor",
+      "previousTitle": "VSM – Mapeamento do Fluxo de Valor",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-093": {
+      "title": "Poka-Yoke – Prevenção de Erros",
+      "previousTitle": "Poka-Yoke – Prevenção de Erros",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-094": {
+      "title": "Kaizen – Eventos de Melhoria",
+      "previousTitle": "Kaizen – Eventos de Melhoria",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-095": {
+      "title": "Gestão Visual e Trabalho Padronizado",
+      "previousTitle": "Gestão Visual e Trabalho Padronizado",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-096": {
+      "title": "TPM e OEE – Fundamentos",
+      "previousTitle": "TPM e OEE – Fundamentos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-097": {
+      "title": "SMED – Redução de Tempo de Preparação",
+      "previousTitle": "SMED – Redução de Tempo de Preparação",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-098": {
+      "title": "DOE – Planejamento de Experimentos",
+      "previousTitle": "DOE – Planejamento de Experimentos",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-099": {
+      "title": "Gestão de Custos da Qualidade (COQ/COPQ)",
+      "previousTitle": "Gestão de Custos da Qualidade (COQ/COPQ)",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
+    },
+    "qsms-100": {
+      "title": "Excel e Power BI aplicados aos Indicadores do SGI",
+      "previousTitle": "Excel e Power BI aplicados aos Indicadores do SGI",
+      "hours": 8,
+      "hoursValidated": false,
+      "visualRequired": true,
+      "youtubeRequired": true
     }
   },
   "notes": "Requisitos não significam liberação comercial. Preservar históricos e certificados emitidos."

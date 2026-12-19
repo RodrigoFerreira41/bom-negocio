@@ -23,17 +23,17 @@ const rubric=()=>Object.fromEntries([['plan',20],['questions',15],['evidence',20
 
 test('seven reconciled modules preserve 42 lessons and proposed 40 hours',()=>{assert.equal(course.modules.length,7);assert.equal(course.modules.flatMap(m=>m.lessons).length,42);assert.equal(course.modules.reduce((n,m)=>n+m.hoursProposed,0),40);assert.equal(course.hoursValidated,false);assert.equal(course.complement.required,false);assert(course.modules.every(m=>m.lessons.every(l=>l.video===null&&l.text.length>200)));});
 test('public catalog works without database and private routes fail closed',async()=>{assert.equal((await call({},null,'/catalog')).status,200);assert.equal((await call({},null,'/dashboard')).status,401);const e=env(),p=await register(e,'aluno');e.DB.db.exec('DROP TABLE academy_schema');assert.equal((await call(e,p,'/dashboard')).status,503);assert.equal((await api(req('/status'),e)).status,200);});
-test('planned catalog preserves all 45 consecutive dates and distinct commercial models without activating sales',async()=>{
+test('catalog preserves all 100 consecutive dates and distinct commercial models without activating sales',async()=>{
   const catalog=await data({},null,'/catalog');
-  assert.equal(catalog.scheduledCourses.length,45);
-  assert.equal(new Set(scheduledCourses.map(c=>c.id)).size,45);
+  assert.equal(catalog.scheduledCourses.length,100);
+  assert.equal(new Set(scheduledCourses.map(c=>c.id)).size,100);
   assert.equal(scheduledCourses[0].scheduledDate,'2026-12-02');
-  assert.equal(scheduledCourses.at(-1).scheduledDate,'2027-01-15');
+  assert.equal(scheduledCourses.at(-1).scheduledDate,'2027-03-11');
   scheduledCourses.forEach((c,i)=>{
     assert.equal(c.scheduledDate,new Date(Date.UTC(2026,11,2+i)).toISOString().slice(0,10));
     assert(c.scheduledAt.endsWith('T08:00:00-03:00'));
     assert.equal(c.commercialModel,'free_optional');assert.equal(c.priceCents,0);assert.equal(c.certificatePriceCents,3000);
-    assert.equal(c.status,i<2?'published':'planned');assert.equal(c.enrollmentEnabled,false);
+    assert.equal(c.status,'published');assert.ok(c.readerURL, c.id);assert.equal(c.enrollmentEnabled,false);
   });
   assert.equal(catalog.policy.timezone,'America/Sao_Paulo');assert.equal(catalog.paymentsEnabled,false);
   const audit=catalog.courses.find(c=>c.id==='sgi-integrado');
