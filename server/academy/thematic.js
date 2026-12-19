@@ -1,3 +1,5 @@
+import {newThematicPilots,newThematicPilot} from '../../public/academia/thematic-pilot-data.js';
+import {seal,unseal} from '../identity.js';
 import sixmEnvelope from './sixm-bank.encrypted.js';
 import ishikawaQsmsEnvelope from './ishikawa-qsms-bank.encrypted.js';
 import checksheetEnvelope from './checksheet-bank.encrypted.js';
@@ -16,6 +18,7 @@ import {thematicPractice} from './thematic-practice.js';
 import {fail,readJSON,now,secureHeaders} from '../security.js';
 
 const editions={
+  ...Object.fromEntries(newThematicPilots.map(c=>[c.id,c])),
   'qsms-013':{edition:'sixm-2026-01',prefix:'ACADEMY_SIXM',rate:'sixm'},
   'qsms-012':{edition:'ishikawa-qsms-2026-01',prefix:'ACADEMY_ISHIKAWA_QSMS',rate:'ishikawa-qsms'},
   'qsms-011':{edition:'checksheet-2026-01',prefix:'ACADEMY_CHECKSHEET',rate:'checksheet'},
@@ -31,9 +34,16 @@ const pageCount=150;
 const json=data=>new Response(JSON.stringify(data),{headers:secureHeaders(new Headers({'Content-Type':'application/json'}),true)});
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 
+export function validateThematicPilotBank(bank){
+ if(!Array.isArray(bank)||bank.length!==10||!bank.every(m=>Array.isArray(m)&&m.length===5&&m.every(q=>typeof q?.prompt==='string'&&q.prompt.trim().length>=10&&q.prompt.length<=2000&&Array.isArray(q.options)&&q.options.length===3&&new Set(q.options).size===3&&q.options.every(x=>typeof x==='string'&&x.trim().length>0&&x.length<=2000)&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3)))fail(400,'Banco exige 10 módulos, cinco questões por módulo, três alternativas distintas e gabarito válido.');
+ if(new Set(bank.flat().map(q=>q.prompt.trim())).size!==50)fail(400,'Cada questão deve ter enunciado distinto.');
+ const normalized=bank.map(m=>m.map(({prompt,options,correct})=>({prompt:prompt.trim(),options:options.map(x=>x.trim()),correct})));if(normalized.flat().some(q=>new Set(q.options).size!==3)||new TextEncoder().encode(JSON.stringify(normalized)).length>65000)fail(400,'Banco excede limite seguro ou contém alternativas repetidas.');return normalized;
+}
+
 async function privateBank(env,config){
   try{
-    const bank=JSON.parse(env[config.prefix+'_BANK']||'null')||(config.prefix==='ACADEMY_SIXM'?await loadEncryptedBank(env,sixmEnvelope,'ACADEMY_SIXM_BANK_PRIVATE_KEY','qsms-013:sixm-2026-01'):config.prefix==='ACADEMY_ISHIKAWA_QSMS'?await loadEncryptedBank(env,ishikawaQsmsEnvelope,'ACADEMY_ISHIKAWA_QSMS_BANK_PRIVATE_KEY','qsms-012:ishikawa-qsms-2026-01'):config.prefix==='ACADEMY_CHECKSHEET'?await loadEncryptedBank(env,checksheetEnvelope,'ACADEMY_CHECKSHEET_BANK_PRIVATE_KEY','qsms-011:checksheet-2026-01'):config.prefix==='ACADEMY_PROCESSMAP'?await loadEncryptedBank(env,processmapEnvelope,'ACADEMY_PROCESSMAP_BANK_PRIVATE_KEY','qsms-009:mapa-processos-2026-01'):config.prefix==='ACADEMY_FLOWCHART'?await loadEncryptedBank(env,flowchartEnvelope,'ACADEMY_FLOWCHART_BANK_PRIVATE_KEY','qsms-010:fluxograma-2026-01'):config.prefix==='ACADEMY_HAZID'?await loadEncryptedBank(env,hazidEnvelope):config.prefix==='ACADEMY_ISHIKAWA'?await loadEncryptedBank(env,ishikawaEnvelope,'ACADEMY_ISHIKAWA_BANK_PRIVATE_KEY','qsms-005:ishikawa-fundamentos-2026-01'):config.prefix==='ACADEMY_PORQUES'?await loadEncryptedBank(env,porquesEnvelope,'ACADEMY_PORQUES_BANK_PRIVATE_KEY','qsms-006:porques-2026-01'):config.prefix==='ACADEMY_EIGHTD'?await loadEncryptedBank(env,eightdEnvelope,'ACADEMY_EIGHTD_BANK_PRIVATE_KEY','qsms-007:8d-2026-01'):null);
+    const stored=config.id?await sql(env,'SELECT questions_json FROM academy_banks WHERE course_id=? AND edition=? ORDER BY created_at DESC,id DESC LIMIT 1',config.id,config.edition).first():null;
+    const bank=stored?.questions_json?.startsWith('sealed:')?JSON.parse(await unseal(env,stored.questions_json.slice(7))):JSON.parse(env[config.prefix+'_BANK']||'null')||(config.prefix==='ACADEMY_SIXM'?await loadEncryptedBank(env,sixmEnvelope,'ACADEMY_SIXM_BANK_PRIVATE_KEY','qsms-013:sixm-2026-01'):config.prefix==='ACADEMY_ISHIKAWA_QSMS'?await loadEncryptedBank(env,ishikawaQsmsEnvelope,'ACADEMY_ISHIKAWA_QSMS_BANK_PRIVATE_KEY','qsms-012:ishikawa-qsms-2026-01'):config.prefix==='ACADEMY_CHECKSHEET'?await loadEncryptedBank(env,checksheetEnvelope,'ACADEMY_CHECKSHEET_BANK_PRIVATE_KEY','qsms-011:checksheet-2026-01'):config.prefix==='ACADEMY_PROCESSMAP'?await loadEncryptedBank(env,processmapEnvelope,'ACADEMY_PROCESSMAP_BANK_PRIVATE_KEY','qsms-009:mapa-processos-2026-01'):config.prefix==='ACADEMY_FLOWCHART'?await loadEncryptedBank(env,flowchartEnvelope,'ACADEMY_FLOWCHART_BANK_PRIVATE_KEY','qsms-010:fluxograma-2026-01'):config.prefix==='ACADEMY_HAZID'?await loadEncryptedBank(env,hazidEnvelope):config.prefix==='ACADEMY_ISHIKAWA'?await loadEncryptedBank(env,ishikawaEnvelope,'ACADEMY_ISHIKAWA_BANK_PRIVATE_KEY','qsms-005:ishikawa-fundamentos-2026-01'):config.prefix==='ACADEMY_PORQUES'?await loadEncryptedBank(env,porquesEnvelope,'ACADEMY_PORQUES_BANK_PRIVATE_KEY','qsms-006:porques-2026-01'):config.prefix==='ACADEMY_EIGHTD'?await loadEncryptedBank(env,eightdEnvelope,'ACADEMY_EIGHTD_BANK_PRIVATE_KEY','qsms-007:8d-2026-01'):null);
     if(Array.isArray(bank)&&bank.length===10&&bank.every(m=>Array.isArray(m)&&m.length===5&&m.every(q=>
       typeof q?.prompt==='string'&&q.prompt.length>0&&Array.isArray(q.options)&&q.options.length===3
       &&q.options.every(x=>typeof x==='string'&&x.length>0)&&Number.isInteger(q.correct)&&q.correct>=0&&q.correct<3)))return bank;
@@ -56,11 +66,22 @@ export async function thematicAPI(request,env,user,rate,authorize){
   if(!user)fail(401,'Entre na sua conta.');
   const schema=await sql(env,"SELECT version FROM academy_schema WHERE version='0006_thematic'").first();
   if(!schema)fail(503,'Edição acadêmica aguarda atualização do banco.');
+  if(action==='bank'&&newThematicPilot(id)){
+    if(!authorize||!['admin','instructor'].includes(await authorize(request,env,user)))fail(403,'Somente instrutor ou administrador com acesso reforçado.');
+    if(request.method==='GET')return json({bankReady:Boolean(await privateBank(env,config))});
+    if(request.method!=='POST')fail(405,'Método indisponível.');
+    await rate(env,'thematic-bank:'+user.id,20,3600);const body=await readJSON(request,90000);
+    if(body?.reviewed!==true)fail(400,'Confirme a revisão técnica e pedagógica do banco.');
+    const bank=validateThematicPilotBank(body.questions),qid=crypto.randomUUID(),payload='sealed:'+await seal(env,JSON.stringify(bank));
+    const inserted=await sql(env,'INSERT INTO academy_banks(id,course_id,edition,questions_json,reviewer_id,created_at) SELECT ?,?,?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM academy_banks WHERE course_id=? AND edition=?) AND NOT EXISTS (SELECT 1 FROM academy_thematic_attempts WHERE course_id=? AND edition=?) RETURNING id',qid,id,version,payload,user.id,now(),id,version,id,version).first();
+    if(!inserted)fail(409,'Banco já registrado ou edição com tentativas. Uma revisão exige nova edição.');
+    return json({bankReady:true,count:50,id:inserted.id});
+  }
   if(['practice','review-practice'].includes(action)){
     if(env[config.prefix+'_PRACTICE_ENABLED']!=='true')fail(404,'Prática oficial ainda indisponível.');
     return json(await thematicPractice(request,env,user,id,version,action,rate,authorize));
   }
-  if(['qsms-009','qsms-010','qsms-011','qsms-012','qsms-013'].includes(id)&&['eligibility','checkout','certificate'].includes(action)){
+  if((newThematicPilot(id)||['qsms-009','qsms-010','qsms-011','qsms-012','qsms-013'].includes(id))&&['eligibility','checkout','certificate'].includes(action)){
     if(action!=='eligibility'||request.method!=='GET')fail(503,'Emissão e pagamento pendentes de integração e validação financeira.');
     const enrolled=Boolean(await sql(env,'SELECT enrolled_at FROM academy_thematic_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,id,version).first());
     const read=await sql(env,'SELECT COUNT(*) AS total FROM academy_thematic_pages WHERE user_id=? AND course_id=? AND edition=?',user.id,id,version).first();
