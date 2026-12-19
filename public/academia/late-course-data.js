@@ -4992,4 +4992,1925 @@ export const lateCourses = {
     ]
   ]
 }
+,
+  "qsms-049": {
+  "title": "Metrologia, Calibração e Rastreabilidade",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Grandezas e unidades",
+      "example": "Conferência fictícia de arruela de 20 mm.",
+      "topics": [
+        {
+          "title": "Mensurando",
+          "concept": "Defina diâmetro interno, plano e temperatura de referência."
+        },
+        {
+          "title": "Unidades",
+          "concept": "Converta milímetros e metros sem alterar grandeza."
+        },
+        {
+          "title": "Método",
+          "concept": "Documente posicionamento, equipamento e procedimento utilizado."
+        }
+      ]
+    },
+    {
+      "name": "Instrumento e padrão",
+      "example": "Micrômetro e bloco-padrão identificados no laboratório.",
+      "topics": [
+        {
+          "title": "Padrão",
+          "concept": "Referência com valor atribuído e incerteza conhecida."
+        },
+        {
+          "title": "Resolução",
+          "concept": "Menor variação perceptível na indicação."
+        },
+        {
+          "title": "Faixa",
+          "concept": "Restrinja uso às condições e amplitudes especificadas."
+        }
+      ]
+    },
+    {
+      "name": "Calibração",
+      "example": "Padrão 20,000 mm indicado como 20,018 mm.",
+      "topics": [
+        {
+          "title": "Erro",
+          "concept": "Indicação menos referência resulta em +0,018 mm."
+        },
+        {
+          "title": "Correção",
+          "concept": "Valor oposto ao erro estimado sob as condições aplicáveis."
+        },
+        {
+          "title": "Calibrar não ajustar",
+          "concept": "Calibração caracteriza relação; ajuste altera desempenho e exige nova avaliação."
+        }
+      ]
+    },
+    {
+      "name": "Rastreabilidade",
+      "example": "Certificado apresenta cadeia de padrões e respectivas incertezas.",
+      "topics": [
+        {
+          "title": "Cadeia",
+          "concept": "Relacione resultado a referência por comparações documentadas."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Cada elo contribui para a dúvida quantitativa do resultado."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Etiqueta de calibração sozinha não demonstra rastreabilidade."
+        }
+      ]
+    },
+    {
+      "name": "Incerteza de medição",
+      "example": "Contribuições independentes de 0,01 e 0,02 mm.",
+      "topics": [
+        {
+          "title": "Tipo A",
+          "concept": "Estime componente a partir de observações repetidas."
+        },
+        {
+          "title": "Tipo B",
+          "concept": "Use certificados, resolução e informações técnicas pertinentes."
+        },
+        {
+          "title": "Combinação",
+          "concept": "Para componentes independentes, raiz da soma de quadrados fornece 0,0224 mm."
+        }
+      ]
+    },
+    {
+      "name": "Certificado",
+      "example": "Relatório inclui pontos avaliados, erros e incertezas.",
+      "topics": [
+        {
+          "title": "Identificação",
+          "concept": "Confira série, escopo e data da calibração."
+        },
+        {
+          "title": "Condições",
+          "concept": "Compare faixa e ambiente do certificado com uso previsto."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Defina regra de aceitação considerando requisito e incerteza."
+        }
+      ]
+    },
+    {
+      "name": "Intervalo",
+      "example": "Instrumento submetido a uso frequente e histórico de desvios.",
+      "topics": [
+        {
+          "title": "Periodicidade",
+          "concept": "Estabeleça intervalo conforme risco, uso, histórico e requisito."
+        },
+        {
+          "title": "Verificação intermediária",
+          "concept": "Monitore estabilidade entre calibrações com referência apropriada."
+        },
+        {
+          "title": "Alerta",
+          "concept": "Retire de uso conforme procedimento ao detectar desvio."
+        }
+      ]
+    },
+    {
+      "name": "Controle de equipamento",
+      "example": "Instrumento apresenta dano após transporte.",
+      "topics": [
+        {
+          "title": "Segregação",
+          "concept": "Identifique equipamento indisponível para evitar utilização indevida."
+        },
+        {
+          "title": "Avaliação retrospectiva",
+          "concept": "Analise resultados afetados desde última evidência confiável."
+        },
+        {
+          "title": "Registro",
+          "concept": "Preserve histórico de reparo, verificação e nova liberação."
+        }
+      ]
+    },
+    {
+      "name": "Sistema de medição",
+      "example": "Dois inspetores medem a mesma peça com resultados distintos.",
+      "topics": [
+        {
+          "title": "Repetibilidade",
+          "concept": "Examine dispersão mantendo condições constantes."
+        },
+        {
+          "title": "Reprodutibilidade",
+          "concept": "Avalie diferenças entre operadores ou condições."
+        },
+        {
+          "title": "Adequação",
+          "concept": "Considere tolerância, incerteza e finalidade do resultado."
+        }
+      ]
+    },
+    {
+      "name": "Projeto de metrologia",
+      "example": "Crie cadastro de cinco instrumentos fictícios de inspeção.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Vincule ID, faixa, criticidade, certificado e responsável."
+        },
+        {
+          "title": "Plano",
+          "concept": "Priorize controles segundo risco e frequência de uso."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Avalie desvios, instrumentos vencidos e decisões potencialmente afetadas."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.nist.gov/metrology/metrological-traceability"
+    ]
+  ]
+},
+  "qsms-050": {
+  "title": "Gestão de Não Conformidades",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Definição e evidência",
+      "example": "Relatório de entrega incompleto em contrato fictício.",
+      "topics": [
+        {
+          "title": "Requisito",
+          "concept": "Identifique o critério documental aplicável antes de classificar."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Registre fato verificável e documento de origem."
+        },
+        {
+          "title": "Não conformidade",
+          "concept": "Demonstre a lacuna entre requisito e evidência, sem acusação pessoal."
+        }
+      ]
+    },
+    {
+      "name": "Identificação",
+      "example": "Pedido de serviço apresenta revisão divergente.",
+      "topics": [
+        {
+          "title": "Descrição",
+          "concept": "Informe fato, local, data, item e requisito."
+        },
+        {
+          "title": "Rastreabilidade",
+          "concept": "Vincule identificação única a registros pertinentes."
+        },
+        {
+          "title": "Distinção",
+          "concept": "Observação não equivale automaticamente a descumprimento."
+        }
+      ]
+    },
+    {
+      "name": "Contenção",
+      "example": "Vinte formulários aguardam liberação e três contêm erros.",
+      "topics": [
+        {
+          "title": "Isolamento",
+          "concept": "Controle distribuição dos documentos afetados."
+        },
+        {
+          "title": "Abrangência",
+          "concept": "Verifique se outras unidades compartilham a mesma origem do problema."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Informe funções responsáveis conforme fluxo autorizado."
+        }
+      ]
+    },
+    {
+      "name": "Classificação",
+      "example": "Falhas de documentação e de entrega competem por recursos.",
+      "topics": [
+        {
+          "title": "Risco",
+          "concept": "Estime consequência e extensão com critérios documentados."
+        },
+        {
+          "title": "Recorrência",
+          "concept": "Histórico ajuda a indicar problema sistêmico."
+        },
+        {
+          "title": "Prioridade",
+          "concept": "Classifique considerando impacto, urgência e controles disponíveis."
+        }
+      ]
+    },
+    {
+      "name": "Correção",
+      "example": "Documento com data incorreta é substituído.",
+      "topics": [
+        {
+          "title": "Correção",
+          "concept": "Elimine a condição não conforme identificada."
+        },
+        {
+          "title": "Disposição",
+          "concept": "Defina encaminhamento segundo autorização e requisito."
+        },
+        {
+          "title": "Concessão",
+          "concept": "Não trate exceção como conformidade sem aprovação legítima."
+        }
+      ]
+    },
+    {
+      "name": "Investigação",
+      "example": "Mesmo erro aparece em três setores.",
+      "topics": [
+        {
+          "title": "Causa",
+          "concept": "Diferencie condição imediata de fatores de sistema."
+        },
+        {
+          "title": "Dados",
+          "concept": "Examine versões, responsáveis, interfaces e testes."
+        },
+        {
+          "title": "Hipótese",
+          "concept": "Verifique explicações concorrentes antes de concluir."
+        }
+      ]
+    },
+    {
+      "name": "Plano de tratamento",
+      "example": "Equipe propõe atualizar formulário e treinar usuários.",
+      "topics": [
+        {
+          "title": "Ação",
+          "concept": "Relacione medida à causa comprovada."
+        },
+        {
+          "title": "Responsável",
+          "concept": "Defina função, prazo, recursos e critério de entrega."
+        },
+        {
+          "title": "Risco residual",
+          "concept": "Avalie falhas possíveis da própria solução."
+        }
+      ]
+    },
+    {
+      "name": "Verificação",
+      "example": "Novo formulário foi divulgado há um mês.",
+      "topics": [
+        {
+          "title": "Implementação",
+          "concept": "Confirme evidência de execução, não somente declaração."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Compare frequência e qualidade dos resultados antes e depois."
+        },
+        {
+          "title": "Amostra",
+          "concept": "Escolha período e registros suficientes para a decisão."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores",
+      "example": "Mês apresenta 12 ocorrências em 400 entregas.",
+      "topics": [
+        {
+          "title": "Taxa",
+          "concept": "12/400 corresponde a 3% das entregas afetadas neste exemplo."
+        },
+        {
+          "title": "Estratificação",
+          "concept": "Separe tipos e processos para priorizar."
+        },
+        {
+          "title": "Tendência",
+          "concept": "Observe volume e denominador antes de interpretar variação."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Simulação de não conformidade em compras.",
+      "topics": [
+        {
+          "title": "Registro",
+          "concept": "Formule requisito, evidência e tratamento."
+        },
+        {
+          "title": "Plano",
+          "concept": "Apresente causa testável e ações com critérios."
+        },
+        {
+          "title": "Encerramento",
+          "concept": "Justifique status, eficácia e pendências não resolvidas."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.iso.org/quality-management/principles"
+    ]
+  ]
+},
+  "qsms-051": {
+  "title": "Ações Corretivas e Preventivas (CAPA)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "CAPA e prevenção",
+      "example": "Retrabalho recorrente na emissão de relatórios.",
+      "topics": [
+        {
+          "title": "Correção",
+          "concept": "Repare o resultado específico que não atende ao requisito."
+        },
+        {
+          "title": "Corretiva",
+          "concept": "Elimine causa identificada para reduzir recorrência."
+        },
+        {
+          "title": "Prevenção",
+          "concept": "Trate riscos antes da falha; não confunda com correção posterior."
+        }
+      ]
+    },
+    {
+      "name": "Gatilhos",
+      "example": "Auditoria, reclamação e indicador revelam desvios distintos.",
+      "topics": [
+        {
+          "title": "Entrada",
+          "concept": "Classifique fonte e relevância de cada sinal."
+        },
+        {
+          "title": "Triagem",
+          "concept": "Defina necessidade de investigação proporcional ao risco."
+        },
+        {
+          "title": "Critério",
+          "concept": "Registre decisão e fundamento, mesmo quando não abrir CAPA."
+        }
+      ]
+    },
+    {
+      "name": "Abertura",
+      "example": "Três erros semelhantes aparecem em versões diferentes.",
+      "topics": [
+        {
+          "title": "Escopo",
+          "concept": "Determine processos, produtos e período afetados."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Preserve dados originais e condições observadas."
+        },
+        {
+          "title": "Equipe",
+          "concept": "Inclua quem conhece processo e autoridade para mudar controles."
+        }
+      ]
+    },
+    {
+      "name": "Análise causal",
+      "example": "Revisões antigas permanecem em pastas paralelas.",
+      "topics": [
+        {
+          "title": "Hipótese",
+          "concept": "Diferencie mecanismo causal de associação temporal."
+        },
+        {
+          "title": "Teste",
+          "concept": "Verifique se remover a condição altera resultado esperado."
+        },
+        {
+          "title": "Sistema",
+          "concept": "Avalie desenho de fluxo, responsabilidade e controle de acesso."
+        }
+      ]
+    },
+    {
+      "name": "Desenho da ação",
+      "example": "Proposta de restringir modelos obsoletos.",
+      "topics": [
+        {
+          "title": "Hierarquia",
+          "concept": "Prefira modificar fonte do problema a depender só de lembretes."
+        },
+        {
+          "title": "Interface",
+          "concept": "Analise efeitos em setores que utilizam o documento."
+        },
+        {
+          "title": "Critério",
+          "concept": "Defina resultado mensurável e limite aceitável acordado."
+        }
+      ]
+    },
+    {
+      "name": "Plano CAPA",
+      "example": "Cinco ações têm prazos e responsáveis distintos.",
+      "topics": [
+        {
+          "title": "Entrega",
+          "concept": "Especifique artefato ou mudança observável."
+        },
+        {
+          "title": "Recursos",
+          "concept": "Valide disponibilidade antes de compromisso."
+        },
+        {
+          "title": "Dependência",
+          "concept": "Encaminhe bloqueios e ordene ações pré-requisito."
+        }
+      ]
+    },
+    {
+      "name": "Implementação",
+      "example": "Novo fluxo é testado por equipe piloto.",
+      "topics": [
+        {
+          "title": "Teste",
+          "concept": "Compare cenário normal e exceções antes da expansão."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Atualize instruções e evidências de transferência."
+        },
+        {
+          "title": "Controle",
+          "concept": "Mantenha trilha de versões e aprovação conforme governança."
+        }
+      ]
+    },
+    {
+      "name": "Eficácia",
+      "example": "Após alteração, 80 relatórios são examinados.",
+      "topics": [
+        {
+          "title": "Amostragem",
+          "concept": "Defina critério antes de recolher dados."
+        },
+        {
+          "title": "Recorrência",
+          "concept": "Verifique se assinatura causal deixou de aparecer."
+        },
+        {
+          "title": "Efeito adverso",
+          "concept": "Avalie atraso, duplicação ou novo erro criado."
+        }
+      ]
+    },
+    {
+      "name": "Aprendizagem",
+      "example": "Desvio semelhante surgiu em outra unidade.",
+      "topics": [
+        {
+          "title": "Extensão",
+          "concept": "Avalie aplicabilidade da solução sem impor cópia cega."
+        },
+        {
+          "title": "Prevenção",
+          "concept": "Atualize análise de risco e controles relacionados."
+        },
+        {
+          "title": "Gestão",
+          "concept": "Leve tendências e recursos à análise crítica."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Monte CAPA para erro fictício de cadastro.",
+      "topics": [
+        {
+          "title": "Dossiê",
+          "concept": "Reúna problema, evidência, causa e decisão."
+        },
+        {
+          "title": "Plano",
+          "concept": "Relacione ação, risco, responsável e critério."
+        },
+        {
+          "title": "Encerramento",
+          "concept": "Demonstre eficácia e registre limitações."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://asq.org/quality-press/display-item?item=H1610"
+    ]
+  ]
+},
+  "qsms-052": {
+  "title": "Auditoria de Processos",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Auditoria de processo",
+      "example": "Auditoria fictícia do recebimento de materiais administrativos.",
+      "topics": [
+        {
+          "title": "Objetivo",
+          "concept": "Defina o que se pretende avaliar, como cumprimento e eficácia do fluxo."
+        },
+        {
+          "title": "Critérios",
+          "concept": "Identifique requisitos internos, contratuais e aplicáveis."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Delimite atividade, local, interfaces e período."
+        }
+      ]
+    },
+    {
+      "name": "Programa",
+      "example": "Há três setores e recursos limitados.",
+      "topics": [
+        {
+          "title": "Prioridade",
+          "concept": "Considere risco, mudanças, resultados anteriores e relevância."
+        },
+        {
+          "title": "Independência",
+          "concept": "Evite conflito de interesse e assegure imparcialidade."
+        },
+        {
+          "title": "Competência",
+          "concept": "Selecione equipe com conhecimento de auditoria e tema."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento",
+      "example": "Auditor prepara agenda e documentos necessários.",
+      "topics": [
+        {
+          "title": "Amostra",
+          "concept": "Defina fontes e períodos representativos, reconhecendo limitações."
+        },
+        {
+          "title": "Roteiro",
+          "concept": "Organize questões por etapas e pontos de decisão."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Alinhe acesso, escopo e logística com responsáveis."
+        }
+      ]
+    },
+    {
+      "name": "Abordagem de processo",
+      "example": "Pedido passa por compras, recebimento e faturamento.",
+      "topics": [
+        {
+          "title": "Entradas",
+          "concept": "Confirme dados e recursos necessários."
+        },
+        {
+          "title": "Transformação",
+          "concept": "Observe controles e critérios de execução."
+        },
+        {
+          "title": "Saídas",
+          "concept": "Examine resultados, destinatários e interfaces."
+        }
+      ]
+    },
+    {
+      "name": "Evidências",
+      "example": "Entrevista indica rotina distinta do registro.",
+      "topics": [
+        {
+          "title": "Entrevista",
+          "concept": "Faça perguntas abertas e confirme entendimento."
+        },
+        {
+          "title": "Observação",
+          "concept": "Registre condição e contexto sem generalização indevida."
+        },
+        {
+          "title": "Documento",
+          "concept": "Compare fontes, versões e evidências para sustentar achado."
+        }
+      ]
+    },
+    {
+      "name": "Constatações",
+      "example": "Três de dez registros não incluem campo requerido.",
+      "topics": [
+        {
+          "title": "Requisito",
+          "concept": "Cite critério efetivamente aplicável."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Descreva amostra e fato objetivo."
+        },
+        {
+          "title": "Classificação",
+          "concept": "Use regras aprovadas, não gravidade presumida."
+        }
+      ]
+    },
+    {
+      "name": "Reuniões",
+      "example": "Auditor identifica divergências durante a visita.",
+      "topics": [
+        {
+          "title": "Abertura",
+          "concept": "Confirme objetivo, equipe, horário e condições."
+        },
+        {
+          "title": "Comunicação de risco",
+          "concept": "Encaminhe situação crítica segundo procedimento existente."
+        },
+        {
+          "title": "Encerramento",
+          "concept": "Apresente achados e esclareça divergências factuais."
+        }
+      ]
+    },
+    {
+      "name": "Relatório",
+      "example": "Gestor precisa decidir prioridades após auditoria.",
+      "topics": [
+        {
+          "title": "Resumo",
+          "concept": "Informe escopo, critérios, método e limitações."
+        },
+        {
+          "title": "Achado",
+          "concept": "Relacione fato e requisito de forma rastreável."
+        },
+        {
+          "title": "Conclusão",
+          "concept": "Restrinja conclusões às evidências disponíveis."
+        }
+      ]
+    },
+    {
+      "name": "Acompanhamento",
+      "example": "Responsável apresenta plano de correção.",
+      "topics": [
+        {
+          "title": "Causa",
+          "concept": "Solicite análise proporcional ao problema."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Verifique resultados após implementação."
+        },
+        {
+          "title": "Fechamento",
+          "concept": "Registre decisão, evidência e itens pendentes."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Audite ficticiamente o controle de registros.",
+      "topics": [
+        {
+          "title": "Plano",
+          "concept": "Elabore amostra, agenda e perguntas."
+        },
+        {
+          "title": "Relatório",
+          "concept": "Registre dois achados hipotéticos com evidência e critério."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Identifique vieses, limitações e ações de acompanhamento."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.iso.org/quality-management/principles"
+    ]
+  ]
+},
+  "qsms-053": {
+  "title": "Gestão de Fornecedores e Qualificação",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Qualificação",
+      "example": "Empresa seleciona fornecedor de materiais de escritório.",
+      "topics": [
+        {
+          "title": "Requisito",
+          "concept": "Traduza necessidades em especificação verificável."
+        },
+        {
+          "title": "Risco",
+          "concept": "Considere impacto de falhas e dependência do fornecedor."
+        },
+        {
+          "title": "Capacidade",
+          "concept": "Avalie evidências de recursos, competência e desempenho."
+        }
+      ]
+    },
+    {
+      "name": "Critérios",
+      "example": "Duas propostas diferem em qualidade e prazo.",
+      "topics": [
+        {
+          "title": "Peso",
+          "concept": "Defina critérios objetivos antes de comparar ofertas."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Exija registros proporcionais à criticidade."
+        },
+        {
+          "title": "Limite",
+          "concept": "Documente critérios eliminatórios e de aprovação."
+        }
+      ]
+    },
+    {
+      "name": "Homologação",
+      "example": "Fornecedor apresenta cadastro e amostra inicial.",
+      "topics": [
+        {
+          "title": "Documentos",
+          "concept": "Confirme validade, escopo e autenticidade pertinente."
+        },
+        {
+          "title": "Amostra",
+          "concept": "Avalie conformidade com requisito e método acordado."
+        },
+        {
+          "title": "Aprovação",
+          "concept": "Registre autorização, validade e restrições."
+        }
+      ]
+    },
+    {
+      "name": "Especificação",
+      "example": "Pedido omite revisão da especificação.",
+      "topics": [
+        {
+          "title": "Revisão",
+          "concept": "Identifique versão contratual que o fornecedor deve utilizar."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Formalize critérios de aceitação e documentação."
+        },
+        {
+          "title": "Alteração",
+          "concept": "Controle mudanças para evitar fornecimento incompatível."
+        }
+      ]
+    },
+    {
+      "name": "Recebimento",
+      "example": "Lote fictício chega com registros incompletos.",
+      "topics": [
+        {
+          "title": "Identificação",
+          "concept": "Vincule pedido, lote, fornecedor e certificado."
+        },
+        {
+          "title": "Inspeção",
+          "concept": "Aplique método aprovado e proporcional ao risco."
+        },
+        {
+          "title": "Disposição",
+          "concept": "Segregue pendências até decisão autorizada."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores",
+      "example": "De 100 entregas, 92 chegaram pontualmente.",
+      "topics": [
+        {
+          "title": "OTD",
+          "concept": "92/100 corresponde a 92% conforme definição aplicada."
+        },
+        {
+          "title": "Qualidade",
+          "concept": "Monitore proporção de lotes aceitos e retrabalho."
+        },
+        {
+          "title": "Contexto",
+          "concept": "Compare volumes e condições antes de punir fornecedor."
+        }
+      ]
+    },
+    {
+      "name": "Auditoria",
+      "example": "Histórico recente mostra falhas recorrentes.",
+      "topics": [
+        {
+          "title": "Escopo",
+          "concept": "Foque processos que afetam requisitos contratados."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Combine registros, observação e entrevistas."
+        },
+        {
+          "title": "Ação",
+          "concept": "Solicite tratamento rastreável dos desvios comprovados."
+        }
+      ]
+    },
+    {
+      "name": "Desenvolvimento",
+      "example": "Fornecedor deseja reduzir devoluções.",
+      "topics": [
+        {
+          "title": "Causa",
+          "concept": "Investigue etapas compartilhadas e requisitos ambíguos."
+        },
+        {
+          "title": "Plano",
+          "concept": "Defina metas, recursos, ações e evidências."
+        },
+        {
+          "title": "Reavaliação",
+          "concept": "Compare resultados com linha de base."
+        }
+      ]
+    },
+    {
+      "name": "Continuidade",
+      "example": "Há fornecedor único para item relevante.",
+      "topics": [
+        {
+          "title": "Dependência",
+          "concept": "Analise concentração, prazo e alternativas."
+        },
+        {
+          "title": "Contingência",
+          "concept": "Planeje opção de abastecimento aprovada e compatível."
+        },
+        {
+          "title": "Transição",
+          "concept": "Valide fornecedor substituto antes de mudança real."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Construa matriz fictícia de três fornecedores.",
+      "topics": [
+        {
+          "title": "Matriz",
+          "concept": "Documente pesos, critérios e registros."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Justifique aprovação ou restrição com base em evidência."
+        },
+        {
+          "title": "Monitoramento",
+          "concept": "Proponha frequência de avaliação e gatilhos de revisão."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://asq.org/quality-resources/supplier-quality"
+    ]
+  ]
+},
+  "qsms-054": {
+  "title": "Inspeção e Controle da Qualidade",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Recebimento fictício de componentes de baixo risco.",
+      "topics": [
+        {
+          "title": "Controle",
+          "concept": "Verifica características do resultado diante de critérios definidos."
+        },
+        {
+          "title": "Garantia",
+          "concept": "Estrutura procedimentos que favorecem resultados consistentes."
+        },
+        {
+          "title": "Requisito",
+          "concept": "Identifique especificação aprovada antes de inspecionar."
+        }
+      ]
+    },
+    {
+      "name": "Plano de inspeção",
+      "example": "Projeto tem controles de entrada, processo e saída.",
+      "topics": [
+        {
+          "title": "Ponto",
+          "concept": "Defina etapa em que característica pode ser verificada."
+        },
+        {
+          "title": "Método",
+          "concept": "Escolha inspeção visual, dimensional ou documental pertinente."
+        },
+        {
+          "title": "Critério",
+          "concept": "Documente tolerância, amostra e regra de decisão."
+        }
+      ]
+    },
+    {
+      "name": "Instrumentação",
+      "example": "Inspetor usa medidor de largura de etiqueta.",
+      "topics": [
+        {
+          "title": "Adequação",
+          "concept": "Confirme resolução, faixa e condição metrológica."
+        },
+        {
+          "title": "Referência",
+          "concept": "Consulte identificação e requisitos do método."
+        },
+        {
+          "title": "Registro",
+          "concept": "Vincule instrumento e medição ao item inspecionado."
+        }
+      ]
+    },
+    {
+      "name": "Inspeção visual",
+      "example": "Embalagens têm padrões distintos de aparência.",
+      "topics": [
+        {
+          "title": "Iluminação",
+          "concept": "Use condição prevista no método aprovado."
+        },
+        {
+          "title": "Padrão",
+          "concept": "Defina exemplos e critérios objetivos de defeito."
+        },
+        {
+          "title": "Consistência",
+          "concept": "Avalie concordância entre inspetores."
+        }
+      ]
+    },
+    {
+      "name": "Inspeção dimensional",
+      "example": "Peças fictícias têm limite de 10,00 a 10,20 mm.",
+      "topics": [
+        {
+          "title": "Medição",
+          "concept": "Documente valor observado, unidade e condição."
+        },
+        {
+          "title": "Resultado",
+          "concept": "Compare com regra de decisão aplicável incluindo incerteza."
+        },
+        {
+          "title": "Limites",
+          "concept": "Diferencie especificação do cliente de controle estatístico."
+        }
+      ]
+    },
+    {
+      "name": "Amostragem",
+      "example": "Lote de 300 unidades exige plano conforme contrato.",
+      "topics": [
+        {
+          "title": "Seleção",
+          "concept": "Evite escolhas por conveniência ou aparência."
+        },
+        {
+          "title": "Plano",
+          "concept": "Use tabela autorizada e critério de aceitação documentado."
+        },
+        {
+          "title": "Limitação",
+          "concept": "Lote aceito não significa ausência total de defeitos."
+        }
+      ]
+    },
+    {
+      "name": "Registros",
+      "example": "Formulário possui campos faltantes.",
+      "topics": [
+        {
+          "title": "Rastreabilidade",
+          "concept": "Associe item, lote, requisito, inspetor e data."
+        },
+        {
+          "title": "Integridade",
+          "concept": "Preserve dados brutos e alteração identificada."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Inclua anexos adequados para sustentar decisão."
+        }
+      ]
+    },
+    {
+      "name": "Não conformidade",
+      "example": "Duas peças apresentam divergência dimensional.",
+      "topics": [
+        {
+          "title": "Segregação",
+          "concept": "Evite envio ou utilização sem decisão autorizada."
+        },
+        {
+          "title": "Notificação",
+          "concept": "Descreva requisito e evidência sem inferir causa."
+        },
+        {
+          "title": "Disposição",
+          "concept": "Registre devolução, retrabalho ou outra medida aprovada."
+        }
+      ]
+    },
+    {
+      "name": "Desempenho",
+      "example": "Dentre 80 itens, quatro exigiram retrabalho.",
+      "topics": [
+        {
+          "title": "Taxa",
+          "concept": "4/80 representa 5% sob definição de unidade retrabalhada."
+        },
+        {
+          "title": "Tendência",
+          "concept": "Estratifique por origem e tipo de defeito."
+        },
+        {
+          "title": "Melhoria",
+          "concept": "Proponha controle baseado em causa demonstrada."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Elabore plano de inspeção de embalagem administrativa.",
+      "topics": [
+        {
+          "title": "Plano",
+          "concept": "Especifique método, critérios e registros."
+        },
+        {
+          "title": "Simulação",
+          "concept": "Classifique cinco casos usando requisitos fictícios."
+        },
+        {
+          "title": "Relatório",
+          "concept": "Justifique disposição, limitações e melhorias."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://asq.org/quality-resources/quality-assurance-vs-control"
+    ]
+  ]
+},
+  "qsms-055": {
+  "title": "Gestão de Documentos e Registros",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Informação documentada",
+      "example": "Setor utiliza três versões de um formulário.",
+      "topics": [
+        {
+          "title": "Documento",
+          "concept": "Orienta execução e deve ter revisão controlada."
+        },
+        {
+          "title": "Registro",
+          "concept": "Evidencia fato ou resultado já ocorrido."
+        },
+        {
+          "title": "Responsável",
+          "concept": "Defina autoridade para criar, revisar e aprovar."
+        }
+      ]
+    },
+    {
+      "name": "Ciclo de vida",
+      "example": "Procedimento passa por elaboração e revisão técnica.",
+      "topics": [
+        {
+          "title": "Criação",
+          "concept": "Identifique finalidade, escopo, usuários e requisito."
+        },
+        {
+          "title": "Aprovação",
+          "concept": "Confirme análise de adequação antes da distribuição."
+        },
+        {
+          "title": "Obsolescência",
+          "concept": "Retire versões substituídas dos pontos de uso."
+        }
+      ]
+    },
+    {
+      "name": "Identificação",
+      "example": "Dois procedimentos têm títulos iguais.",
+      "topics": [
+        {
+          "title": "Código",
+          "concept": "Use identificador único e regra consistente."
+        },
+        {
+          "title": "Metadados",
+          "concept": "Guarde revisão, data, área e situação."
+        },
+        {
+          "title": "Relacionamento",
+          "concept": "Vincule anexos, formulários e registros dependentes."
+        }
+      ]
+    },
+    {
+      "name": "Controle de revisão",
+      "example": "Mudança em formulário afeta cinco equipes.",
+      "topics": [
+        {
+          "title": "Histórico",
+          "concept": "Registre motivo, responsável e alterações relevantes."
+        },
+        {
+          "title": "Distribuição",
+          "concept": "Comunique o que mudou e onde acessar a versão oficial."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Confirme retirada de versões antigas, quando aplicável."
+        }
+      ]
+    },
+    {
+      "name": "Acesso",
+      "example": "Pasta de registros inclui informações pessoais.",
+      "topics": [
+        {
+          "title": "Permissões",
+          "concept": "Restrinja acesso conforme função e necessidade legítima."
+        },
+        {
+          "title": "Disponibilidade",
+          "concept": "Garanta acesso ao usuário autorizado no ponto de uso."
+        },
+        {
+          "title": "Confidencialidade",
+          "concept": "Evite compartilhamentos e cópias não autorizados."
+        }
+      ]
+    },
+    {
+      "name": "Registros",
+      "example": "Planilha mensal sofre alteração após fechamento.",
+      "topics": [
+        {
+          "title": "Integridade",
+          "concept": "Mantenha rastro de mudança e autoria identificada."
+        },
+        {
+          "title": "Correção",
+          "concept": "Preserve dado original e justificativa conforme política."
+        },
+        {
+          "title": "Legibilidade",
+          "concept": "Assegure formatos acessíveis durante a retenção."
+        }
+      ]
+    },
+    {
+      "name": "Arquivo e retenção",
+      "example": "Equipe possui arquivos de períodos diferentes.",
+      "topics": [
+        {
+          "title": "Tabela",
+          "concept": "Defina retenção por requisito legal, contratual e operacional aplicável."
+        },
+        {
+          "title": "Preservação",
+          "concept": "Proteja documentos e suporte contra perda e corrupção."
+        },
+        {
+          "title": "Descarte",
+          "concept": "Utilize procedimento autorizado, observando retenção obrigatória."
+        }
+      ]
+    },
+    {
+      "name": "Continuidade",
+      "example": "Servidor fica indisponível durante fechamento mensal.",
+      "topics": [
+        {
+          "title": "Backup",
+          "concept": "Planeje cópias conforme objetivos de recuperação."
+        },
+        {
+          "title": "Restauração",
+          "concept": "Teste recuperação real e integridade periodicamente."
+        },
+        {
+          "title": "Contingência",
+          "concept": "Defina fluxo temporário sem comprometer registros."
+        }
+      ]
+    },
+    {
+      "name": "Auditoria",
+      "example": "Amostra revela dados sem responsável definido.",
+      "topics": [
+        {
+          "title": "Amostra",
+          "concept": "Examine documentos vigentes e registros recentes."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Compare processo de revisão com critérios aprovados."
+        },
+        {
+          "title": "Ação",
+          "concept": "Corrija lacunas e teste eficácia do controle."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Modele biblioteca fictícia de dez registros e documentos.",
+      "topics": [
+        {
+          "title": "Matriz",
+          "concept": "Defina código, revisão, proprietário, acesso e retenção."
+        },
+        {
+          "title": "Fluxo",
+          "concept": "Desenhe aprovação, publicação e obsolescência."
+        },
+        {
+          "title": "Teste",
+          "concept": "Simule alteração e recuperação de cópia sem perder histórico."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.iso.org/quality-management/principles"
+    ]
+  ]
+},
+  "qsms-056": {
+  "title": "Indicadores de Desempenho (KPIs) de QSMS",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Indicadores e objetivos",
+      "example": "Gestor pretende reduzir falhas de documentação.",
+      "topics": [
+        {
+          "title": "Objetivo",
+          "concept": "Expresse resultado desejado com população e horizonte."
+        },
+        {
+          "title": "Indicador",
+          "concept": "Defina medida que representa o objetivo sem ambiguidade."
+        },
+        {
+          "title": "Meta",
+          "concept": "Estabeleça valor realista a partir de linha de base e recursos."
+        }
+      ]
+    },
+    {
+      "name": "Ficha técnica",
+      "example": "Equipe apresenta percentuais diferentes para a mesma atividade.",
+      "topics": [
+        {
+          "title": "Numerador",
+          "concept": "Defina eventos ou unidades que contam como ocorrência."
+        },
+        {
+          "title": "Denominador",
+          "concept": "Especifique população elegível e período."
+        },
+        {
+          "title": "Fonte",
+          "concept": "Registre origem, responsável, frequência e tratamento de ausência."
+        }
+      ]
+    },
+    {
+      "name": "Qualidade dos dados",
+      "example": "Uma planilha contém duplicidades e dias vazios.",
+      "topics": [
+        {
+          "title": "Duplicidade",
+          "concept": "Identifique chave única e critério antes de consolidar."
+        },
+        {
+          "title": "Ausência",
+          "concept": "Diferencie zero, desconhecido e não aplicável."
+        },
+        {
+          "title": "Validação",
+          "concept": "Reconcilie totais com fonte e registre correções."
+        }
+      ]
+    },
+    {
+      "name": "Indicador de resultado",
+      "example": "No mês ocorreram 9 registros divergentes em 300.",
+      "topics": [
+        {
+          "title": "Proporção",
+          "concept": "9/300 equivale a 3% sob definição adotada."
+        },
+        {
+          "title": "Comparabilidade",
+          "concept": "Use mesmo escopo, critério e denominador em série histórica."
+        },
+        {
+          "title": "Sensibilidade",
+          "concept": "Pequeno volume pode gerar grandes oscilações percentuais."
+        }
+      ]
+    },
+    {
+      "name": "Indicador de processo",
+      "example": "Setor monitora verificações e não somente falhas.",
+      "topics": [
+        {
+          "title": "Antecedente",
+          "concept": "Mede atividade que pode influenciar resultado."
+        },
+        {
+          "title": "Resultado",
+          "concept": "Mede consequência observada; não prova causalidade."
+        },
+        {
+          "title": "Combinação",
+          "concept": "Monitore processo e resultado para apoiar interpretação."
+        }
+      ]
+    },
+    {
+      "name": "Taxas e exposição",
+      "example": "Horas trabalhadas de dois contratos são diferentes.",
+      "topics": [
+        {
+          "title": "Exposição",
+          "concept": "Normalize eventos por base pertinente e consistente."
+        },
+        {
+          "title": "Fator",
+          "concept": "Utilize a constante definida no requisito aplicável."
+        },
+        {
+          "title": "Limites",
+          "concept": "Não confunda taxa contratual com outra definição de indicador."
+        }
+      ]
+    },
+    {
+      "name": "Visualização",
+      "example": "Dashboard mensal mostra cinco medidas e metas.",
+      "topics": [
+        {
+          "title": "Série",
+          "concept": "Use evolução temporal para detectar padrão e variação."
+        },
+        {
+          "title": "Comparação",
+          "concept": "Identifique meta e período sem distorcer escalas."
+        },
+        {
+          "title": "Contexto",
+          "concept": "Mostre denominador, fonte e última atualização."
+        }
+      ]
+    },
+    {
+      "name": "Análise crítica",
+      "example": "Meta foi atendida embora ocorrências tenham aumentado.",
+      "topics": [
+        {
+          "title": "Estratificação",
+          "concept": "Separe unidades e categorias para avaliar concentração."
+        },
+        {
+          "title": "Causa",
+          "concept": "Investigue hipótese usando dados adicionais."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Não trate indicador isolado como garantia de segurança ou qualidade."
+        }
+      ]
+    },
+    {
+      "name": "Plano de ação",
+      "example": "Indicador de atraso piorou por três períodos.",
+      "topics": [
+        {
+          "title": "Gatilho",
+          "concept": "Defina condição para iniciar investigação."
+        },
+        {
+          "title": "Ação",
+          "concept": "Vincule causa, responsável, prazo e resultado esperado."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Compare períodos e condições equivalentes pós-ação."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Construa painel fictício de quatro indicadores QSMS.",
+      "topics": [
+        {
+          "title": "Dicionário",
+          "concept": "Descreva cada fórmula, unidade, fonte e limite."
+        },
+        {
+          "title": "Painel",
+          "concept": "Apresente evolução, meta e notas sobre dados."
+        },
+        {
+          "title": "Análise",
+          "concept": "Priorize medida com justificativa e plano de revisão."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://asq.org/quality-resources/metrics"
+    ]
+  ]
+},
+  "qsms-057": {
+  "title": "Balanced Scorecard (BSC) aplicado ao SGI",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Estratégia e BSC",
+      "example": "Organização busca reduzir perdas e fortalecer confiança.",
+      "topics": [
+        {
+          "title": "Estratégia",
+          "concept": "Descreva escolhas e objetivos que orientam decisões."
+        },
+        {
+          "title": "BSC",
+          "concept": "Combina medidas para traduzir objetivos em acompanhamento."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Determine nível corporativo, contrato ou processo."
+        }
+      ]
+    },
+    {
+      "name": "Perspectiva financeira",
+      "example": "Retrabalho aumenta custo de operação.",
+      "topics": [
+        {
+          "title": "Resultado",
+          "concept": "Identifique custos evitáveis sem comprometer requisito."
+        },
+        {
+          "title": "Medida",
+          "concept": "Defina custo de falha, orçamento ou eficiência pertinente."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não incentive economia à custa de segurança ou conformidade."
+        }
+      ]
+    },
+    {
+      "name": "Clientes e partes interessadas",
+      "example": "Cliente reclama de entregas atrasadas.",
+      "topics": [
+        {
+          "title": "Valor",
+          "concept": "Defina requisito de serviço e percepção relevante."
+        },
+        {
+          "title": "Indicador",
+          "concept": "Meça satisfação, prazo e tratamento de reclamações."
+        },
+        {
+          "title": "Análise",
+          "concept": "Separe percepção de evidência objetiva de atendimento."
+        }
+      ]
+    },
+    {
+      "name": "Processos internos",
+      "example": "Fluxo de avaliação possui gargalo.",
+      "topics": [
+        {
+          "title": "Processo",
+          "concept": "Identifique etapa crítica e requisitos de saída."
+        },
+        {
+          "title": "Medida",
+          "concept": "Observe tempo, conformidade e retrabalho."
+        },
+        {
+          "title": "Prioridade",
+          "concept": "Foque mudanças com impacto demonstrável."
+        }
+      ]
+    },
+    {
+      "name": "Aprendizado e capacidade",
+      "example": "Equipe apresenta resultados desiguais de treinamento.",
+      "topics": [
+        {
+          "title": "Competência",
+          "concept": "Relacione habilidade necessária com objetivo de processo."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Avalie aplicação e não somente presença."
+        },
+        {
+          "title": "Desenvolvimento",
+          "concept": "Planeje lacunas, verificação e recursos."
+        }
+      ]
+    },
+    {
+      "name": "Mapa estratégico",
+      "example": "Objetivo de capacitação está associado à redução de erros.",
+      "topics": [
+        {
+          "title": "Relação",
+          "concept": "Formule hipótese de contribuição entre objetivos."
+        },
+        {
+          "title": "Indicadores",
+          "concept": "Associe resultado e fatores antecedentes."
+        },
+        {
+          "title": "Validação",
+          "concept": "Verifique relação com dados; não presuma causalidade."
+        }
+      ]
+    },
+    {
+      "name": "Metas e indicadores",
+      "example": "Qualidade e prazo têm linhas de base distintas.",
+      "topics": [
+        {
+          "title": "Ficha",
+          "concept": "Defina cálculo, fonte, responsável e revisão."
+        },
+        {
+          "title": "Meta",
+          "concept": "Considere desempenho anterior e restrições."
+        },
+        {
+          "title": "Conflito",
+          "concept": "Evite incentivos que favoreçam subnotificação ou atalhos."
+        }
+      ]
+    },
+    {
+      "name": "Iniciativas",
+      "example": "Três iniciativas competem pelo mesmo recurso.",
+      "topics": [
+        {
+          "title": "Portfólio",
+          "concept": "Priorize considerando contribuição, risco e viabilidade."
+        },
+        {
+          "title": "Responsabilidade",
+          "concept": "Vincule entregas e metas a funções autorizadas."
+        },
+        {
+          "title": "Dependência",
+          "concept": "Coordene recursos e interfaces entre iniciativas."
+        }
+      ]
+    },
+    {
+      "name": "Governança",
+      "example": "Reunião mensal revisa quadro de resultados.",
+      "topics": [
+        {
+          "title": "Ritmo",
+          "concept": "Defina periodicidade e fontes confiáveis."
+        },
+        {
+          "title": "Análise",
+          "concept": "Examine exceções, contexto e efeitos não pretendidos."
+        },
+        {
+          "title": "Ajuste",
+          "concept": "Registre decisão, responsável e revisão futura."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Desenvolva BSC fictício de contrato QSMS.",
+      "topics": [
+        {
+          "title": "Mapa",
+          "concept": "Defina objetivos e hipóteses de relação."
+        },
+        {
+          "title": "Painel",
+          "concept": "Inclua indicadores, metas e fontes por perspectiva."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Proponha agendas e decisões alinhadas à estratégia."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://balancedscorecard.org/bsc-basics-/"
+    ]
+  ]
+},
+  "qsms-058": {
+  "title": "Gestão de Competências e Matriz de Treinamentos",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Competência e função",
+      "example": "Equipe administrativa possui atribuições distintas.",
+      "topics": [
+        {
+          "title": "Competência",
+          "concept": "Capacidade demonstrada de aplicar conhecimentos e habilidades."
+        },
+        {
+          "title": "Função",
+          "concept": "Identifique tarefas e requisitos de desempenho esperados."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Diferencie comparecimento a curso de competência verificada."
+        }
+      ]
+    },
+    {
+      "name": "Matriz de requisitos",
+      "example": "Dois cargos compartilham alguns treinamentos.",
+      "topics": [
+        {
+          "title": "Requisito",
+          "concept": "Vincule competência ao cargo, atividade e condição."
+        },
+        {
+          "title": "Fonte",
+          "concept": "Registre norma, contrato ou procedimento aplicável quando existente."
+        },
+        {
+          "title": "Vigência",
+          "concept": "Use validade real definida pela fonte, sem inventar prazos."
+        }
+      ]
+    },
+    {
+      "name": "Diagnóstico",
+      "example": "Profissional novo tem experiência e lacunas específicas.",
+      "topics": [
+        {
+          "title": "Avaliação",
+          "concept": "Compare evidências disponíveis com requisitos da função."
+        },
+        {
+          "title": "Lacuna",
+          "concept": "Identifique diferença e impacto sobre desempenho."
+        },
+        {
+          "title": "Prioridade",
+          "concept": "Considere criticidade e recursos, sem autorizar atividade indevida."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento",
+      "example": "Equipe precisa de capacitação em procedimento atualizado.",
+      "topics": [
+        {
+          "title": "Objetivo",
+          "concept": "Defina comportamento verificável esperado após a aprendizagem."
+        },
+        {
+          "title": "Método",
+          "concept": "Escolha leitura, instrução, prática supervisionada ou avaliação adequada."
+        },
+        {
+          "title": "Recursos",
+          "concept": "Garanta instrutor competente e condições necessárias."
+        }
+      ]
+    },
+    {
+      "name": "Treinamento",
+      "example": "Participantes recebem aula sobre controle de registros.",
+      "topics": [
+        {
+          "title": "Conteúdo",
+          "concept": "Relacione tema a tarefas efetivas e exemplos."
+        },
+        {
+          "title": "Acessibilidade",
+          "concept": "Adapte comunicação a necessidades e linguagem."
+        },
+        {
+          "title": "Registro",
+          "concept": "Documente participação, conteúdo, data e responsável."
+        }
+      ]
+    },
+    {
+      "name": "Avaliação",
+      "example": "Aluno responde corretamente, mas erra ao preencher formulário.",
+      "topics": [
+        {
+          "title": "Teoria",
+          "concept": "Verifique compreensão por critérios predefinidos."
+        },
+        {
+          "title": "Prática",
+          "concept": "Observe execução simulada com rubrica pertinente."
+        },
+        {
+          "title": "Decisão",
+          "concept": "Registre resultado e necessidades de reforço; não presuma habilitação legal."
+        }
+      ]
+    },
+    {
+      "name": "Vencimentos",
+      "example": "Três evidências apresentam datas de renovação diferentes.",
+      "topics": [
+        {
+          "title": "Controle",
+          "concept": "Calcule prazo conforme condição específica de cada requisito."
+        },
+        {
+          "title": "Alerta",
+          "concept": "Avise antes de vencimento e encaminhe pendência."
+        },
+        {
+          "title": "Restrição",
+          "concept": "Aplique política de autorização e validação de competência."
+        }
+      ]
+    },
+    {
+      "name": "Tutor e supervisão",
+      "example": "Novo empregado acompanha profissional experiente.",
+      "topics": [
+        {
+          "title": "Plano",
+          "concept": "Defina objetivos, duração, observações e limites de atuação."
+        },
+        {
+          "title": "Tutor",
+          "concept": "Confirme competência e responsabilidade pelo acompanhamento."
+        },
+        {
+          "title": "Liberação",
+          "concept": "Exija evidência e decisão autorizada conforme regras reais."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores",
+      "example": "De 50 requisitos elegíveis, 45 têm evidência válida.",
+      "topics": [
+        {
+          "title": "Cobertura",
+          "concept": "45/50 equivale a 90% neste exemplo."
+        },
+        {
+          "title": "Lacunas",
+          "concept": "Priorize requisitos críticos além do percentual global."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Observe aplicação e resultados, não somente taxa de presença."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Modele matriz fictícia de três funções e seis competências.",
+      "topics": [
+        {
+          "title": "Cadastro",
+          "concept": "Registre requisitos, evidências e situação individual fictícia."
+        },
+        {
+          "title": "Plano",
+          "concept": "Proponha ações por lacuna e responsável."
+        },
+        {
+          "title": "Controle",
+          "concept": "Defina indicadores, verificação e governança."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.hse.gov.uk/humanfactors/topics/competence.htm"
+    ]
+  ]
+}
 };
