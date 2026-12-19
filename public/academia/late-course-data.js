@@ -7874,4 +7874,1349 @@ export const lateCourses = {
     ]
   ]
 }
+,
+  "qsms-064": {
+  "title": "Investigação de Incidentes e Acidentes",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Caso fictício de queda de objeto sem lesão em almoxarifado.",
+      "topics": [
+        {
+          "title": "Incidente",
+          "concept": "Evento que ocasionou ou poderia ocasionar dano."
+        },
+        {
+          "title": "Objetivo",
+          "concept": "Aprender e prevenir recorrência, não presumir culpa."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Defina ocorrência, local, circunstâncias e critérios de investigação."
+        }
+      ]
+    },
+    {
+      "name": "Resposta inicial",
+      "example": "Equipe comunica ocorrência e preserva área conforme procedimento.",
+      "topics": [
+        {
+          "title": "Prioridade",
+          "concept": "Atendimento e controle de risco antecedem coleta de dados."
+        },
+        {
+          "title": "Notificação",
+          "concept": "Siga fluxos aplicáveis e pessoas autorizadas."
+        },
+        {
+          "title": "Preservação",
+          "concept": "Evite alterações desnecessárias de evidência, sem prejudicar segurança."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento",
+      "example": "Investigação precisa analisar documentação e relatos.",
+      "topics": [
+        {
+          "title": "Equipe",
+          "concept": "Inclua competências pertinentes e declare conflitos."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Delimite perguntas, fontes e prazo."
+        },
+        {
+          "title": "Plano",
+          "concept": "Organize coleta, análise e revisão com responsáveis."
+        }
+      ]
+    },
+    {
+      "name": "Evidências",
+      "example": "Há foto, registro e relato sobre condição de armazenamento.",
+      "topics": [
+        {
+          "title": "Origem",
+          "concept": "Registre data, autoria e vínculo com ocorrência."
+        },
+        {
+          "title": "Observação",
+          "concept": "Separe o que foi visto de inferências."
+        },
+        {
+          "title": "Integridade",
+          "concept": "Preserve original, controle acesso e alterações."
+        }
+      ]
+    },
+    {
+      "name": "Entrevistas",
+      "example": "Dois trabalhadores lembram aspectos diferentes.",
+      "topics": [
+        {
+          "title": "Perguntas",
+          "concept": "Use questões abertas e não indutivas."
+        },
+        {
+          "title": "Contexto",
+          "concept": "Procure entender condições reais de execução."
+        },
+        {
+          "title": "Consistência",
+          "concept": "Compare relatos sem transformar divergência em acusação."
+        }
+      ]
+    },
+    {
+      "name": "Cronologia",
+      "example": "Registros têm horários aproximados e lacunas.",
+      "topics": [
+        {
+          "title": "Sequência",
+          "concept": "Organize fatos com fontes e grau de certeza."
+        },
+        {
+          "title": "Lacuna",
+          "concept": "Identifique informação ausente sem inventar."
+        },
+        {
+          "title": "Evento",
+          "concept": "Distinga condição anterior, ocorrência e resposta."
+        }
+      ]
+    },
+    {
+      "name": "Análise causal",
+      "example": "Armazenamento tem falhas de método e inspeção.",
+      "topics": [
+        {
+          "title": "Imediata",
+          "concept": "Identifique mecanismos verificáveis associados ao evento."
+        },
+        {
+          "title": "Subjacente",
+          "concept": "Examine organização, projeto, recursos e supervisão."
+        },
+        {
+          "title": "Validação",
+          "concept": "Teste hipóteses contra evidências e alternativas."
+        }
+      ]
+    },
+    {
+      "name": "Recomendações",
+      "example": "Relatório aponta falha de controle de armazenamento.",
+      "topics": [
+        {
+          "title": "Controle",
+          "concept": "Priorize medidas que atuem na causa e reduzam exposição."
+        },
+        {
+          "title": "Plano",
+          "concept": "Defina responsável, prazo, recurso e evidência."
+        },
+        {
+          "title": "Extensão",
+          "concept": "Avalie situações semelhantes sem copiar solução inadequada."
+        }
+      ]
+    },
+    {
+      "name": "Relatório e aprendizagem",
+      "example": "Gestor recebe proposta de encerramento.",
+      "topics": [
+        {
+          "title": "Relatório",
+          "concept": "Registre fatos, análise, limitações e recomendações."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Verifique implantação e resultados ao longo do tempo."
+        },
+        {
+          "title": "Aprendizagem",
+          "concept": "Comunique lições respeitando privacidade e contexto."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Simule investigação do caso fictício de objeto.",
+      "topics": [
+        {
+          "title": "Dossiê",
+          "concept": "Organize fontes, cronologia e hipóteses."
+        },
+        {
+          "title": "Plano",
+          "concept": "Vincule recomendações a causas demonstradas."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Identifique questões abertas e validação especializada para casos reais."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.hse.gov.uk/pubns/books/hsg245.htm"
+    ]
+  ]
+},
+  "qsms-065": {
+  "title": "Fatores Humanos e Organizacionais",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Equipe administrativa relata erros em horários de pico.",
+      "topics": [
+        {
+          "title": "Fatores humanos",
+          "concept": "Abrangem contexto da tarefa, organização e características relevantes."
+        },
+        {
+          "title": "Sistema",
+          "concept": "Desempenho emerge da interação entre pessoas, ferramentas e condições."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não reduza problema complexo a desatenção individual."
+        }
+      ]
+    },
+    {
+      "name": "Tarefa e interface",
+      "example": "Tela de aprovação mostra campos semelhantes.",
+      "topics": [
+        {
+          "title": "Usabilidade",
+          "concept": "Avalie clareza, feedback e propensão a erros."
+        },
+        {
+          "title": "Carga cognitiva",
+          "concept": "Examine quantidade de decisões e informações simultâneas."
+        },
+        {
+          "title": "Padronização",
+          "concept": "Teste desenho de interface com usuários reais autorizados."
+        }
+      ]
+    },
+    {
+      "name": "Erros e aprendizagem",
+      "example": "Duas opções de sistema têm nomes parecidos.",
+      "topics": [
+        {
+          "title": "Deslize",
+          "concept": "Ação diverge da intenção em tarefa familiar."
+        },
+        {
+          "title": "Equívoco",
+          "concept": "Plano ou interpretação adotada é inadequada ao contexto."
+        },
+        {
+          "title": "Investigação",
+          "concept": "Identifique condições que favorecem erros; não assuma intenção."
+        }
+      ]
+    },
+    {
+      "name": "Organização do trabalho",
+      "example": "Há atraso de entrega e sobreposição de demandas.",
+      "topics": [
+        {
+          "title": "Pressão",
+          "concept": "Avalie conflito entre metas, recursos e tempo."
+        },
+        {
+          "title": "Coordenação",
+          "concept": "Identifique interfaces e transferências de informação."
+        },
+        {
+          "title": "Prioridade",
+          "concept": "Ajuste condições organizacionais conforme avaliação e decisão autorizada."
+        }
+      ]
+    },
+    {
+      "name": "Fadiga",
+      "example": "Equipe relata dificuldade de concentração após jornada exigente.",
+      "topics": [
+        {
+          "title": "Risco",
+          "concept": "Fadiga pode reduzir atenção e desempenho; procure avaliação competente."
+        },
+        {
+          "title": "Fatores",
+          "concept": "Considere jornada, recuperação, deslocamento e demanda sem presumir causa."
+        },
+        {
+          "title": "Gestão",
+          "concept": "Encaminhe preocupação pelo programa aplicável, sem prescrever escala."
+        }
+      ]
+    },
+    {
+      "name": "Comunicação",
+      "example": "Mudança de procedimento chega incompleta a uma equipe.",
+      "topics": [
+        {
+          "title": "Clareza",
+          "concept": "Identifique informação essencial e destinatário."
+        },
+        {
+          "title": "Confirmação",
+          "concept": "Verifique entendimento antes de confiar em comunicação crítica."
+        },
+        {
+          "title": "Canal",
+          "concept": "Use recursos adequados e permitidos ao contexto."
+        }
+      ]
+    },
+    {
+      "name": "Competência",
+      "example": "Profissional conhece teoria mas não domina nova ferramenta.",
+      "topics": [
+        {
+          "title": "Conhecimento",
+          "concept": "Avalie conceitos relevantes à tarefa."
+        },
+        {
+          "title": "Habilidade",
+          "concept": "Observe execução em ambiente controlado."
+        },
+        {
+          "title": "Apoio",
+          "concept": "Planeje supervisão, instrução e condições de desempenho."
+        }
+      ]
+    },
+    {
+      "name": "Organização e cultura",
+      "example": "Gestores recebem relatos de dificuldades recorrentes.",
+      "topics": [
+        {
+          "title": "Sinais",
+          "concept": "Procure diferenças entre trabalho prescrito e realizado."
+        },
+        {
+          "title": "Confiança",
+          "concept": "Favoreça relatos sem punição injustificada."
+        },
+        {
+          "title": "Resposta",
+          "concept": "Mostre tratamento e retorno, não apenas contagem de relatos."
+        }
+      ]
+    },
+    {
+      "name": "Análise e desenho",
+      "example": "Sistema exige repetição manual de dados.",
+      "topics": [
+        {
+          "title": "Redução",
+          "concept": "Investigue eliminação de etapas desnecessárias."
+        },
+        {
+          "title": "Teste",
+          "concept": "Compare resultados antes e depois de mudanças autorizadas."
+        },
+        {
+          "title": "Limite",
+          "concept": "Mantenha controles críticos e não automatize decisões sem validação."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Avalie processo fictício de registro com erros repetidos.",
+      "topics": [
+        {
+          "title": "Diagnóstico",
+          "concept": "Relacione tarefa, ambiente e organização."
+        },
+        {
+          "title": "Melhoria",
+          "concept": "Proponha mudança sistêmica e teste controlado."
+        },
+        {
+          "title": "Evidência",
+          "concept": "Documente efeitos e limitações sem diagnóstico individual."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.hse.gov.uk/humanfactors/introduction.htm"
+    ]
+  ]
+},
+  "qsms-066": {
+  "title": "Cultura de Segurança e Liderança",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Cultura de segurança",
+      "example": "Unidade tem bons indicadores mas relatos de problemas são raros.",
+      "topics": [
+        {
+          "title": "Cultura",
+          "concept": "Padrões compartilhados de prioridades e práticas influenciam comportamento."
+        },
+        {
+          "title": "Clima",
+          "concept": "Percepções em momento específico, não equivalentes à cultura inteira."
+        },
+        {
+          "title": "Evidências",
+          "concept": "Compare relatos, decisões, recursos e resultados."
+        }
+      ]
+    },
+    {
+      "name": "Liderança",
+      "example": "Supervisor recebe alerta de condição não prevista.",
+      "topics": [
+        {
+          "title": "Exemplo",
+          "concept": "Decisões observáveis demonstram prioridades."
+        },
+        {
+          "title": "Escuta",
+          "concept": "Investigue obstáculos sem pressupor má-fé."
+        },
+        {
+          "title": "Coerência",
+          "concept": "Alinhe mensagens, recursos e critérios de decisão."
+        }
+      ]
+    },
+    {
+      "name": "Participação",
+      "example": "Equipe discute melhorias em reunião de rotina.",
+      "topics": [
+        {
+          "title": "Consulta",
+          "concept": "Inclua quem conhece o trabalho realizado."
+        },
+        {
+          "title": "Retorno",
+          "concept": "Informe andamento e fundamento das decisões."
+        },
+        {
+          "title": "Acessibilidade",
+          "concept": "Garanta canais apropriados a diferentes funções e turnos."
+        }
+      ]
+    },
+    {
+      "name": "Cultura justa",
+      "example": "Erro não intencional gera retrabalho e preocupação.",
+      "topics": [
+        {
+          "title": "Justiça",
+          "concept": "Diferencie condições sistêmicas, erro e violação conforme processo imparcial."
+        },
+        {
+          "title": "Aprendizagem",
+          "concept": "Examine ambiente e desenho do trabalho."
+        },
+        {
+          "title": "Confidencialidade",
+          "concept": "Respeite privacidade e tratamento autorizado."
+        }
+      ]
+    },
+    {
+      "name": "Autoridade e parada",
+      "example": "Trabalhador relata dúvida sobre condição de tarefa.",
+      "topics": [
+        {
+          "title": "Princípio",
+          "concept": "Preveja canal de interrupção e escalonamento segundo política vigente."
+        },
+        {
+          "title": "Resposta",
+          "concept": "Avalie situação com pessoas competentes antes de retomada."
+        },
+        {
+          "title": "Apoio",
+          "concept": "Não penalize relato de boa-fé conforme regras aplicáveis."
+        }
+      ]
+    },
+    {
+      "name": "Comunicação",
+      "example": "Campanha tem alta presença mas baixa compreensão.",
+      "topics": [
+        {
+          "title": "Diálogo",
+          "concept": "Utilize questões abertas e exemplos adequados ao trabalho."
+        },
+        {
+          "title": "Assimilação",
+          "concept": "Verifique compreensão por evidência apropriada."
+        },
+        {
+          "title": "Melhoria",
+          "concept": "Ajuste conteúdo com base em dificuldades observadas."
+        }
+      ]
+    },
+    {
+      "name": "Indicadores",
+      "example": "Relatos aumentam após melhoria de canal.",
+      "topics": [
+        {
+          "title": "Interpretação",
+          "concept": "Mais relatos podem refletir confiança ou maior exposição; investigue."
+        },
+        {
+          "title": "Combinação",
+          "concept": "Acompanhe qualidade de tratamento, ações e condições observadas."
+        },
+        {
+          "title": "Evitar meta perversa",
+          "concept": "Não use indicador isolado para incentivar silêncio."
+        }
+      ]
+    },
+    {
+      "name": "Aprendizagem",
+      "example": "Ocorrência semelhante aparece em duas equipes.",
+      "topics": [
+        {
+          "title": "Compartilhamento",
+          "concept": "Transmita mecanismo e lições sem expor dados pessoais."
+        },
+        {
+          "title": "Ação",
+          "concept": "Adapte aprendizagem ao contexto de cada unidade."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Verifique mudança real e recorrência."
+        }
+      ]
+    },
+    {
+      "name": "Governança",
+      "example": "Reunião de liderança discute orçamento e riscos.",
+      "topics": [
+        {
+          "title": "Prioridade",
+          "concept": "Considere riscos e requisitos em decisões de recursos."
+        },
+        {
+          "title": "Responsabilização",
+          "concept": "Acompanhe ações, obstáculos e resultados."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Ajuste estratégias a partir de evidências."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Planeje melhoria cultural em unidade fictícia.",
+      "topics": [
+        {
+          "title": "Diagnóstico",
+          "concept": "Combine fontes e hipóteses com limites."
+        },
+        {
+          "title": "Plano",
+          "concept": "Defina comportamentos de liderança e participação."
+        },
+        {
+          "title": "Avaliação",
+          "concept": "Proponha indicadores que não incentivem subnotificação."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.hse.gov.uk/humanfactors/topics/culture.htm"
+    ]
+  ]
+},
+  "qsms-067": {
+  "title": "Observação Comportamental e Aprendizagem",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Observação e propósito",
+      "example": "Equipe deseja aprender sobre dificuldades no fluxo de trabalho.",
+      "topics": [
+        {
+          "title": "Objetivo",
+          "concept": "Compreender práticas e condições para melhorar sistema."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Defina comportamento observável e situação autorizada."
+        },
+        {
+          "title": "Limites",
+          "concept": "Não substitua análise de risco nem inspeção técnica por observação."
+        }
+      ]
+    },
+    {
+      "name": "Preparação",
+      "example": "Observador acompanha atividade administrativa fictícia.",
+      "topics": [
+        {
+          "title": "Critério",
+          "concept": "Baseie roteiro em requisitos e práticas pertinentes."
+        },
+        {
+          "title": "Consentimento",
+          "concept": "Utilize procedimento e comunicação apropriados."
+        },
+        {
+          "title": "Contexto",
+          "concept": "Identifique atividade, condições e fatores que influenciam desempenho."
+        }
+      ]
+    },
+    {
+      "name": "Registro factual",
+      "example": "Campo de formulário não é preenchido em uma etapa.",
+      "topics": [
+        {
+          "title": "Observação",
+          "concept": "Descreva fato sem julgamento de personalidade."
+        },
+        {
+          "title": "Contexto",
+          "concept": "Registre demanda e recursos disponíveis."
+        },
+        {
+          "title": "Inferência",
+          "concept": "Separe hipótese de causa e fato observado."
+        }
+      ]
+    },
+    {
+      "name": "Conversa de aprendizagem",
+      "example": "Trabalhador explica dificuldade em localizar modelo atualizado.",
+      "topics": [
+        {
+          "title": "Pergunta aberta",
+          "concept": "Explore como trabalho é realizado e obstáculos."
+        },
+        {
+          "title": "Escuta",
+          "concept": "Confirme entendimento sem constranger participante."
+        },
+        {
+          "title": "Acordo",
+          "concept": "Identifique oportunidade de melhoria com responsabilidades legítimas."
+        }
+      ]
+    },
+    {
+      "name": "Condições organizacionais",
+      "example": "Sistema lento influencia execução de tarefa.",
+      "topics": [
+        {
+          "title": "Recursos",
+          "concept": "Avalie disponibilidade e adequação das ferramentas."
+        },
+        {
+          "title": "Metas",
+          "concept": "Investigue conflitos entre produtividade e critérios de qualidade."
+        },
+        {
+          "title": "Interface",
+          "concept": "Observe transferências e ambiguidades de responsabilidade."
+        }
+      ]
+    },
+    {
+      "name": "Feedback",
+      "example": "Observador identifica prática eficaz de conferência.",
+      "topics": [
+        {
+          "title": "Reconhecimento",
+          "concept": "Valorize contribuição concreta sem artificialidade."
+        },
+        {
+          "title": "Correção",
+          "concept": "Discuta desvio em relação a requisito e contexto."
+        },
+        {
+          "title": "Escalonamento",
+          "concept": "Encaminhe condição de risco pelo procedimento apropriado."
+        }
+      ]
+    },
+    {
+      "name": "Dados e privacidade",
+      "example": "Relatórios incluem comentários dos participantes.",
+      "topics": [
+        {
+          "title": "Minimização",
+          "concept": "Registre apenas informações necessárias e autorizadas."
+        },
+        {
+          "title": "Anonimização",
+          "concept": "Use consolidação quando identidade não é necessária."
+        },
+        {
+          "title": "Acesso",
+          "concept": "Controle divulgação e retenção conforme política."
+        }
+      ]
+    },
+    {
+      "name": "Tendências",
+      "example": "De 30 registros, oito mencionam mesma dificuldade.",
+      "topics": [
+        {
+          "title": "Frequência",
+          "concept": "Use definição e denominador consistentes."
+        },
+        {
+          "title": "Causa",
+          "concept": "Tendência indica hipótese, não prova causa."
+        },
+        {
+          "title": "Priorização",
+          "concept": "Considere relevância e risco, não somente volume."
+        }
+      ]
+    },
+    {
+      "name": "Ações",
+      "example": "Equipe propõe melhorar instrução e interface.",
+      "topics": [
+        {
+          "title": "Medida",
+          "concept": "Atue nas condições demonstradas e não apenas em pessoas."
+        },
+        {
+          "title": "Responsável",
+          "concept": "Defina ação, prazo e evidência."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Observe novamente e compare condições."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Elabore programa fictício de observação de processo.",
+      "topics": [
+        {
+          "title": "Roteiro",
+          "concept": "Inclua objetivos, perguntas e registro factual."
+        },
+        {
+          "title": "Análise",
+          "concept": "Consolide evidências sem identificação indevida."
+        },
+        {
+          "title": "Melhoria",
+          "concept": "Proponha ação sistêmica e revisão de resultados."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.hse.gov.uk/humanfactors/introduction.htm"
+    ]
+  ]
+},
+  "qsms-068": {
+  "title": "Permissão de Trabalho (PT) – Gestão e Interfaces",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Simulação de serviço que depende de autorização formal.",
+      "topics": [
+        {
+          "title": "PT",
+          "concept": "Instrumento de controle e comunicação de trabalho autorizado conforme procedimento."
+        },
+        {
+          "title": "Limite",
+          "concept": "Documento não elimina perigos nem substitui controles físicos e análise de risco."
+        },
+        {
+          "title": "Aplicabilidade",
+          "concept": "Consulte sistema vigente e requisitos locais."
+        }
+      ]
+    },
+    {
+      "name": "Escopo e interfaces",
+      "example": "Duas equipes têm tarefas interdependentes.",
+      "topics": [
+        {
+          "title": "Descrição",
+          "concept": "Delimite atividade, local, limites e condições autorizadas."
+        },
+        {
+          "title": "Interfaces",
+          "concept": "Identifique atividades que podem interferir umas nas outras."
+        },
+        {
+          "title": "Documentação",
+          "concept": "Vincule referências válidas e responsabilidades."
+        }
+      ]
+    },
+    {
+      "name": "Papéis",
+      "example": "Fluxo inclui requisitante, autorizador e executantes.",
+      "topics": [
+        {
+          "title": "Competência",
+          "concept": "Determine requisitos reais de cada papel."
+        },
+        {
+          "title": "Autoridade",
+          "concept": "Respeite limites e aprovações definidos localmente."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Garanta que participantes compreendam escopo e restrições."
+        }
+      ]
+    },
+    {
+      "name": "Análise de risco",
+      "example": "Mudança nas condições é identificada antes de tarefa simulada.",
+      "topics": [
+        {
+          "title": "Perigo",
+          "concept": "Identifique condição relevante ao cenário e encaminhe avaliação competente."
+        },
+        {
+          "title": "Controle",
+          "concept": "Registre requisito de barreiras conforme análise aprovada."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Exija evidência prevista pelo sistema antes de decisão."
+        }
+      ]
+    },
+    {
+      "name": "Autorização",
+      "example": "Pedido apresenta campo obrigatório incompleto.",
+      "topics": [
+        {
+          "title": "Completude",
+          "concept": "Confirme documentos, condições e assinaturas exigidos."
+        },
+        {
+          "title": "Incompatibilidade",
+          "concept": "Encaminhe conflitos entre permissões ao responsável."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não aceite autoestudo ou formulário genérico como autorização."
+        }
+      ]
+    },
+    {
+      "name": "Comunicação",
+      "example": "Equipe recebe instrução atualizada antes do serviço.",
+      "topics": [
+        {
+          "title": "Assimilação",
+          "concept": "Verifique entendimento com método apropriado."
+        },
+        {
+          "title": "Transferência",
+          "concept": "Registre informações relevantes para troca de turno."
+        },
+        {
+          "title": "Alteração",
+          "concept": "Reavalie condições modificadas conforme procedimento vigente."
+        }
+      ]
+    },
+    {
+      "name": "Suspensão",
+      "example": "Condição de trabalho difere do escopo autorizado.",
+      "topics": [
+        {
+          "title": "Critério",
+          "concept": "Interrompa e encaminhe conforme regras locais de segurança."
+        },
+        {
+          "title": "Registro",
+          "concept": "Documente motivo, situação e autoridade responsável."
+        },
+        {
+          "title": "Retomada",
+          "concept": "Somente mediante condições e autorizações exigidas."
+        }
+      ]
+    },
+    {
+      "name": "Encerramento",
+      "example": "Trabalho fictício é declarado finalizado.",
+      "topics": [
+        {
+          "title": "Condição",
+          "concept": "Compare estado final com requisitos do procedimento."
+        },
+        {
+          "title": "Pendências",
+          "concept": "Confirme encaminhamento de condições abertas."
+        },
+        {
+          "title": "Registro",
+          "concept": "Preserve rastreabilidade e evidências de devolução."
+        }
+      ]
+    },
+    {
+      "name": "Auditoria",
+      "example": "Dez permissões são revisadas por equipe competente.",
+      "topics": [
+        {
+          "title": "Amostra",
+          "concept": "Selecione registros considerando criticidade e mudanças."
+        },
+        {
+          "title": "Eficácia",
+          "concept": "Observe qualidade da comunicação e controles, não só campos preenchidos."
+        },
+        {
+          "title": "Melhoria",
+          "concept": "Trate lacunas sistêmicas conforme evidência."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Modele fluxo documental fictício de PT.",
+      "topics": [
+        {
+          "title": "Fluxo",
+          "concept": "Represente papéis, decisões e pontos de validação."
+        },
+        {
+          "title": "Caso",
+          "concept": "Analise solicitação incompleta sem emitir permissão real."
+        },
+        {
+          "title": "Limite",
+          "concept": "Curso não habilita a emitir ou executar PT; valide localmente com especialistas."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.hse.gov.uk/humanfactors/topics/ptw.htm"
+    ]
+  ]
+},
+  "qsms-069": {
+  "title": "Gestão de Trabalhos Simultâneos (SIMOPS)",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Duas equipes fictícias planejam atividades no mesmo setor.",
+      "topics": [
+        {
+          "title": "SIMOPS",
+          "concept": "Trabalhos concorrentes ou interdependentes que podem interferir."
+        },
+        {
+          "title": "Interface",
+          "concept": "Risco pode emergir da combinação, mesmo quando tarefas isoladas parecem controladas."
+        },
+        {
+          "title": "Escopo",
+          "concept": "Delimite espaço, período e operações envolvidas."
+        }
+      ]
+    },
+    {
+      "name": "Mapeamento",
+      "example": "Cronograma contém quatro frentes simultâneas.",
+      "topics": [
+        {
+          "title": "Inventário",
+          "concept": "Liste tarefas, áreas, dependências e responsáveis."
+        },
+        {
+          "title": "Sobreposição",
+          "concept": "Verifique coincidências espaciais e temporais."
+        },
+        {
+          "title": "Incerteza",
+          "concept": "Identifique atividades não confirmadas e atualização necessária."
+        }
+      ]
+    },
+    {
+      "name": "Análise de interfaces",
+      "example": "Duas frentes compartilham acesso e recursos.",
+      "topics": [
+        {
+          "title": "Interferência",
+          "concept": "Identifique mecanismos plausíveis de interação."
+        },
+        {
+          "title": "Controle",
+          "concept": "Avalie compatibilidade conforme análise e procedimento aprovados."
+        },
+        {
+          "title": "Escalonamento",
+          "concept": "Encaminhe conflito a autoridade competente sem improvisar."
+        }
+      ]
+    },
+    {
+      "name": "Matriz SIMOPS",
+      "example": "Equipe compara atividades fictícias A, B e C.",
+      "topics": [
+        {
+          "title": "Par",
+          "concept": "Considere combinações de atividades e condições."
+        },
+        {
+          "title": "Critério",
+          "concept": "Defina categorias conforme metodologia local."
+        },
+        {
+          "title": "Governança",
+          "concept": "Classificação requer avaliação real e não constitui autorização por si só."
+        }
+      ]
+    },
+    {
+      "name": "Coordenação",
+      "example": "Plano reúne responsáveis de diferentes contratadas.",
+      "topics": [
+        {
+          "title": "Papel",
+          "concept": "Defina autoridade e canal de coordenação conforme sistema."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Compartilhe escopo, restrições e mudanças relevantes."
+        },
+        {
+          "title": "Registro",
+          "concept": "Documente decisões, responsáveis e premissas."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento",
+      "example": "Um serviço depende de liberação de outro.",
+      "topics": [
+        {
+          "title": "Dependência",
+          "concept": "Identifique marcos, recursos e interfaces."
+        },
+        {
+          "title": "Sequência",
+          "concept": "Avalie alternativas de programação com pessoas competentes."
+        },
+        {
+          "title": "Conflito",
+          "concept": "Não priorize cronograma sobre condições seguras."
+        }
+      ]
+    },
+    {
+      "name": "Integração de permissões",
+      "example": "Duas solicitações referem mesma área fictícia.",
+      "topics": [
+        {
+          "title": "Vínculo",
+          "concept": "Identifique permissões relacionadas e incompatibilidades."
+        },
+        {
+          "title": "Revisão",
+          "concept": "Confirme controles e critérios do sistema local."
+        },
+        {
+          "title": "Autorização",
+          "concept": "Não use matriz acadêmica para liberar trabalho real."
+        }
+      ]
+    },
+    {
+      "name": "Mudanças",
+      "example": "Uma frente altera horário e escopo.",
+      "topics": [
+        {
+          "title": "Reavaliação",
+          "concept": "Verifique impacto sobre interfaces e premissas."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Atualize equipes afetadas e registro de decisão."
+        },
+        {
+          "title": "Suspensão",
+          "concept": "Trate condição não autorizada conforme procedimento local."
+        }
+      ]
+    },
+    {
+      "name": "Monitoramento",
+      "example": "Coordenação revisa atividades ao longo do período previsto.",
+      "topics": [
+        {
+          "title": "Visibilidade",
+          "concept": "Mantenha visão atualizada de frentes e estados."
+        },
+        {
+          "title": "Desvio",
+          "concept": "Registre incompatibilidades e encaminhe a responsável."
+        },
+        {
+          "title": "Aprendizagem",
+          "concept": "Analise falhas de interface e melhorias de coordenação."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Construa matriz hipotética para três serviços administrativos.",
+      "topics": [
+        {
+          "title": "Tabela",
+          "concept": "Compare interfaces, restrições e dados faltantes."
+        },
+        {
+          "title": "Plano",
+          "concept": "Liste responsáveis de revisão e comunicação."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não emitir liberação real; aplicação exige processo e análise competente."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.iogp.org/wp-content/uploads/2018/11/11SimultaneousOps_IOGP577version1.2.pdf"
+    ]
+  ]
+},
+  "qsms-070": {
+  "title": "Gestão de Emergências e Simulados",
+  "hours": 8,
+  "modules": [
+    {
+      "name": "Fundamentos",
+      "example": "Unidade fictícia prepara exercício de mesa para alerta de emergência.",
+      "topics": [
+        {
+          "title": "Emergência",
+          "concept": "Situação que exige resposta coordenada conforme plano local."
+        },
+        {
+          "title": "Objetivo",
+          "concept": "Proteger pessoas, ambiente e continuidade sem improvisação."
+        },
+        {
+          "title": "Limite",
+          "concept": "Conteúdo não substitui plano específico nem capacitação obrigatória."
+        }
+      ]
+    },
+    {
+      "name": "Cenários",
+      "example": "Gestão considera diferentes situações hipotéticas.",
+      "topics": [
+        {
+          "title": "Identificação",
+          "concept": "Use análise de risco e histórico pertinentes."
+        },
+        {
+          "title": "Abrangência",
+          "concept": "Defina áreas, pessoas potencialmente afetadas e interfaces."
+        },
+        {
+          "title": "Premissas",
+          "concept": "Registre recursos e condições consideradas."
+        }
+      ]
+    },
+    {
+      "name": "Plano de resposta",
+      "example": "Equipe revisa documento de emergência fictício.",
+      "topics": [
+        {
+          "title": "Papéis",
+          "concept": "Defina responsabilidades e autoridades conforme plano aprovado."
+        },
+        {
+          "title": "Comunicação",
+          "concept": "Identifique canais oficiais e referências de contato."
+        },
+        {
+          "title": "Recursos",
+          "concept": "Verifique disponibilidade e compatibilidade com cenários avaliados."
+        }
+      ]
+    },
+    {
+      "name": "Acessibilidade",
+      "example": "Exercício considera pessoas com necessidades distintas.",
+      "topics": [
+        {
+          "title": "Participação",
+          "concept": "Inclua necessidades de mobilidade e comunicação na avaliação."
+        },
+        {
+          "title": "Apoio",
+          "concept": "Planeje assistência conforme avaliação competente e autorização."
+        },
+        {
+          "title": "Confidencialidade",
+          "concept": "Respeite informações pessoais ao planejar suporte."
+        }
+      ]
+    },
+    {
+      "name": "Comunicação de emergência",
+      "example": "Informação inicial do exercício é incompleta.",
+      "topics": [
+        {
+          "title": "Mensagem",
+          "concept": "Use informações verificadas e apropriadas ao canal oficial."
+        },
+        {
+          "title": "Confirmação",
+          "concept": "Verifique entendimento segundo procedimento adotado."
+        },
+        {
+          "title": "Escalonamento",
+          "concept": "Encaminhe lacunas e atualização ao comando responsável."
+        }
+      ]
+    },
+    {
+      "name": "Planejamento de simulados",
+      "example": "Gestor organiza exercício de mesa com equipes.",
+      "topics": [
+        {
+          "title": "Objetivos",
+          "concept": "Defina competências e elementos do plano a testar."
+        },
+        {
+          "title": "Controle",
+          "concept": "Prepare condições seguras e autorização do exercício."
+        },
+        {
+          "title": "Observadores",
+          "concept": "Defina funções e critérios de registro."
+        }
+      ]
+    },
+    {
+      "name": "Avaliação",
+      "example": "Observadores identificam falha na confirmação de comunicação.",
+      "topics": [
+        {
+          "title": "Evidência",
+          "concept": "Registre fatos e condições do exercício."
+        },
+        {
+          "title": "Critério",
+          "concept": "Compare desempenho com objetivos e plano autorizado."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não conclua preparo integral a partir de um único exercício."
+        }
+      ]
+    },
+    {
+      "name": "Debriefing",
+      "example": "Participantes discutem aspectos eficazes e lacunas.",
+      "topics": [
+        {
+          "title": "Aprendizado",
+          "concept": "Escute diferentes funções e preserve contexto."
+        },
+        {
+          "title": "Ações",
+          "concept": "Defina melhoria, responsável, prazo e evidência."
+        },
+        {
+          "title": "Prioridade",
+          "concept": "Encaminhe lacunas críticas a autoridade competente."
+        }
+      ]
+    },
+    {
+      "name": "Manutenção do plano",
+      "example": "Mudança de equipe exige atualização documental.",
+      "topics": [
+        {
+          "title": "Revisão",
+          "concept": "Examine alterações de recursos, riscos e interfaces."
+        },
+        {
+          "title": "Treinamento",
+          "concept": "Atualize competência conforme funções e requisitos locais."
+        },
+        {
+          "title": "Verificação",
+          "concept": "Teste melhorias em condições autorizadas."
+        }
+      ]
+    },
+    {
+      "name": "Projeto",
+      "example": "Elabore roteiro de exercício de mesa fictício.",
+      "topics": [
+        {
+          "title": "Plano",
+          "concept": "Defina cenário, objetivos, papéis e critérios."
+        },
+        {
+          "title": "Avaliação",
+          "concept": "Produza lista de evidências e plano de ações."
+        },
+        {
+          "title": "Limite",
+          "concept": "Não realize simulado operacional com este material sem planejamento especializado e autorização."
+        }
+      ]
+    }
+  ],
+  "references": [
+    [
+      "Referência técnica de apoio",
+      "https://www.osha.gov/etools/evacuation-plans-procedures/eap/"
+    ]
+  ]
+}
 };
