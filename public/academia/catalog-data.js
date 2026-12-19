@@ -62,11 +62,15 @@ export const scheduledCourses = [
     "title": "Estudo de Perigos e Operabilidade (Hazard and Operability Study) - HAZOP",
     "scheduledDate": "2026-12-04",
     "scheduledAt": "2026-12-04T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-003/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-003/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-004",
@@ -74,11 +78,15 @@ export const scheduledCourses = [
     "title": "Identificação de Perigos (Hazard Identification) - HAZID",
     "scheduledDate": "2026-12-05",
     "scheduledAt": "2026-12-05T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-004/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-004/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-005",
