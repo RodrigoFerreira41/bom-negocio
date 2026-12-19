@@ -1,6 +1,7 @@
 import {now} from '../security.js';
 export const CERTIFICATE_WAIT_SECONDS=7*24*60*60;
 const families={
+ 'new-thematic':['academy_new_thematic_entitlements','academy_new_thematic_provider_payments','academy_new_thematic_payment_intents'],
  sgi:['academy_entitlements','academy_provider_payments','academy_payment_intents'],
  hazid:['academy_thematic_entitlements','academy_thematic_provider_payments','academy_thematic_payment_intents'],
  ishikawa:['academy_ishikawa_entitlements','academy_ishikawa_provider_payments','academy_ishikawa_payment_intents'],
