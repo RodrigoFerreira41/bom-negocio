@@ -379,11 +379,15 @@ export const scheduledCourses = [
     "title": "Diagrama do Processo de Decisão (Process Decision Program Chart) - PDPC",
     "scheduledDate": "2026-12-24",
     "scheduledAt": "2026-12-24T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-023/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-023/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-024",
@@ -391,11 +395,15 @@ export const scheduledCourses = [
     "title": "Diagrama de Setas",
     "scheduledDate": "2026-12-25",
     "scheduledAt": "2026-12-25T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-024/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-024/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-025",
@@ -403,11 +411,15 @@ export const scheduledCourses = [
     "title": "Introdução ao Sistema de Gestão da Qualidade (SGQ)",
     "scheduledDate": "2026-12-26",
     "scheduledAt": "2026-12-26T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-025/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-025/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-026",
@@ -415,11 +427,15 @@ export const scheduledCourses = [
     "title": "Introdução ao Lean",
     "scheduledDate": "2026-12-27",
     "scheduledAt": "2026-12-27T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-026/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-026/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-027",
@@ -427,11 +443,15 @@ export const scheduledCourses = [
     "title": "Introdução ao Six Sigma",
     "scheduledDate": "2026-12-28",
     "scheduledAt": "2026-12-28T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-027/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-027/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-028",
@@ -439,11 +459,15 @@ export const scheduledCourses = [
     "title": "Melhoria Contínua",
     "scheduledDate": "2026-12-29",
     "scheduledAt": "2026-12-29T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-028/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-028/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-029",
@@ -451,11 +475,15 @@ export const scheduledCourses = [
     "title": "Análise de Causa Raiz",
     "scheduledDate": "2026-12-30",
     "scheduledAt": "2026-12-30T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-029/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-029/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-030",
@@ -463,11 +491,15 @@ export const scheduledCourses = [
     "title": "5 Porquês: Aplicação e verificação de causas",
     "scheduledDate": "2026-12-31",
     "scheduledAt": "2026-12-31T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-030/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-030/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-031",
@@ -475,11 +507,15 @@ export const scheduledCourses = [
     "title": "Brainstorming / Brainwriting",
     "scheduledDate": "2027-01-01",
     "scheduledAt": "2027-01-01T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-031/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-031/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-032",
@@ -487,11 +523,15 @@ export const scheduledCourses = [
     "title": "Método de Análise e Solução de Problemas (MASP)",
     "scheduledDate": "2027-01-02",
     "scheduledAt": "2027-01-02T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-032/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-032/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-033",
@@ -499,11 +539,15 @@ export const scheduledCourses = [
     "title": "Priorização e Risco",
     "scheduledDate": "2027-01-03",
     "scheduledAt": "2027-01-03T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-033/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-033/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-034",
@@ -511,11 +555,15 @@ export const scheduledCourses = [
     "title": "Matriz de Gravidade, Urgência e Tendência (GUT)",
     "scheduledDate": "2027-01-04",
     "scheduledAt": "2027-01-04T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-034/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-034/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-035",
@@ -523,11 +571,15 @@ export const scheduledCourses = [
     "title": "Matriz de Riscos",
     "scheduledDate": "2027-01-05",
     "scheduledAt": "2027-01-05T08:00:00-03:00",
-    "status": "planned",
+    "status": "published",
     "commercialModel": "free_optional",
     "priceCents": 0,
     "certificatePriceCents": 3000,
-    "enrollmentEnabled": false
+    "enrollmentEnabled": false,
+    "readerURL": "/academia/cursos/qsms-035/previa/leitor/",
+    "readerUrl": "/academia/cursos/qsms-035/previa/leitor/",
+    "academicStatus": "reading-preview",
+    "readingPublishedDate": "2026-12-19"
   },
   {
     "id": "qsms-036",
