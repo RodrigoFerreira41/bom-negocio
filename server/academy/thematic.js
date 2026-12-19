@@ -31,6 +31,7 @@ const editions={
   'qsms-006':{edition:'porques-2026-01',prefix:'ACADEMY_PORQUES',rate:'porques'}
 };
 const pageCount=150;
+const enabled=(env,config,mode)=>newThematicPilot(config.id)?env.ACADEMY_NEW_THEMATIC_PILOTS_ENABLED==='true':env[config.prefix+'_'+mode+'_ENABLED']==='true';
 const json=data=>new Response(JSON.stringify(data),{headers:secureHeaders(new Headers({'Content-Type':'application/json'}),true)});
 const sql=(env,query,...args)=>env.DB.prepare(query).bind(...args);
 
@@ -55,13 +56,13 @@ export async function thematicAPI(request,env,user,rate,authorize){
   const [,api,academy,group,id,version,action,...rest]=new URL(request.url).pathname.split('/');
   const config=editions[id];
   if(api!=='api'||academy!=='academy'||group!=='thematic'||!config||version!==config.edition||rest.length
-    ||env[config.prefix+'_PILOT_ENABLED']!=='true')fail(404,'Edição acadêmica indisponível.');
+    ||!enabled(env,config,'PILOT'))fail(404,'Edição acadêmica indisponível.');
   if(action==='availability'&&request.method==='GET'){
     await rate(env,config.rate+'-availability:'+(request.headers.get('cf-connecting-ip')||'public'),60,60);
     const academic=Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first());
     const bankReady=Boolean(await privateBank(env,config));
     const practiceSchema=Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0008_thematic_practice'").first());
-    return json({courseId:id,edition:version,bankReady,assessmentAvailable:academic&&bankReady&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true',practiceAvailable:practiceSchema&&env[config.prefix+'_PRACTICE_ENABLED']==='true',commercialReleaseApproved:env[config.prefix+'_RELEASE_APPROVED']==='true'});
+    return json({courseId:id,edition:version,bankReady,assessmentAvailable:academic&&bankReady&&enabled(env,config,'ASSESSMENT'),practiceAvailable:practiceSchema&&enabled(env,config,'PRACTICE'),commercialReleaseApproved:env[config.prefix+'_RELEASE_APPROVED']==='true'});
   }
   if(!user)fail(401,'Entre na sua conta.');
   const schema=await sql(env,"SELECT version FROM academy_schema WHERE version='0006_thematic'").first();
@@ -78,7 +79,7 @@ export async function thematicAPI(request,env,user,rate,authorize){
     return json({bankReady:true,count:50,id:inserted.id});
   }
   if(['practice','review-practice'].includes(action)){
-    if(env[config.prefix+'_PRACTICE_ENABLED']!=='true')fail(404,'Prática oficial ainda indisponível.');
+    if(!enabled(env,config,'PRACTICE'))fail(404,'Prática oficial ainda indisponível.');
     return json(await thematicPractice(request,env,user,id,version,action,rate,authorize));
   }
   if((newThematicPilot(id)||['qsms-009','qsms-010','qsms-011','qsms-012','qsms-013'].includes(id))&&['eligibility','checkout','certificate'].includes(action)){
@@ -115,9 +116,9 @@ export async function thematicAPI(request,env,user,rate,authorize){
   if(action==='state'&&method==='GET'){
     const enrolled=Boolean(await enrollment());
     const {results}=enrolled?await sql(env,'SELECT page FROM academy_thematic_pages WHERE user_id=? AND course_id=? AND edition=? ORDER BY page',user.id,id,version).all():{results:[]};
-    return json({enrolled,courseId:id,edition:version,pages:results.map(x=>x.page),pageCount,assessmentAvailable:enrolled&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true'&&Boolean(await privateBank(env,config))&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first()),practiceAvailable:enrolled&&env[config.prefix+'_PRACTICE_ENABLED']==='true'&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0008_thematic_practice'").first()),certificateAvailable:false});
+    return json({enrolled,courseId:id,edition:version,pages:results.map(x=>x.page),pageCount,assessmentAvailable:enrolled&&enabled(env,config,'ASSESSMENT')&&Boolean(await privateBank(env,config))&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first()),practiceAvailable:enrolled&&enabled(env,config,'PRACTICE')&&Boolean(await sql(env,"SELECT version FROM academy_schema WHERE version='0008_thematic_practice'").first()),certificateAvailable:false});
   }
-  if(['exam','results'].includes(action)&&env[config.prefix+'_ASSESSMENT_ENABLED']==='true'){
+  if(['exam','results'].includes(action)&&enabled(env,config,'ASSESSMENT')){
     if(!await enrollment())fail(403,'Matricule-se nesta edição antes de realizar a avaliação.');
     const ready=await sql(env,"SELECT version FROM academy_schema WHERE version='0007_thematic_assessment'").first();
     if(!ready)fail(503,'Avaliação aguarda atualização do banco.');
