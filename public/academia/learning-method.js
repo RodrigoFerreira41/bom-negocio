@@ -5,7 +5,6 @@ export function pathwayFor(id){
  const n=Number(String(id).match(/^qsms-(\d{3})$/)?.[1]);return cases[n-1]||null;
 }
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const steps=['Modo Universidade','Modo Professor','Pensamento de Especialista','Acelerador de Aprendizagem','Simulação de Aula Interativa','Domine Qualquer Tema'];
 export function mountLearningMethod(root,{id,title,caseText,deliverable,promptId=id}){
  if(!root||root.querySelector('[data-sgi-learning]'))return;
  const base=pathwayFor(id);if(!base)return;
@@ -26,7 +25,7 @@ export function mountLearningMethod(root,{id,title,caseText,deliverable,promptId
  const status=find('[data-save-status]'),level=find('[data-level]'),minutes=find('[data-minutes]');level.value=state.level;minutes.value=state.minutes;
  const questions=[
   ['Qual deve ser o primeiro passo antes de propor uma solução para o caso?',['Escolher a solução mais rápida.','Delimitar o problema, identificar critérios e reunir evidências.','Concluir com base em uma única opinião.'],1,'Delimitar o contexto e reunir evidências reduz conclusões prematuras.'],
-  ['Como demonstrar que sua aplicação do tema foi adequada?',['Afirmar que o trabalho está completo.','Considerar somente a opinião do executor.','Apresentar critérios, dados verificáveis, limitações e uma forma de verificar o resultado.'],2,'A evidência rastreável e os critérios tornam o resultado verificável.'],
+  ['Qual entrega demonstra a aplicação do tema ao caso?',['Uma declaração de conclusão, sem registro dos dados ou critérios.','Uma lista de ações genéricas, sem relação com o problema.',product],2,'A entrega proposta deve refletir o método estudado e ser sustentada por critérios, dados verificáveis e limitações.'],
   ['Se uma hipótese ainda não estiver comprovada, o que fazer?',['Identificá-la como hipótese e definir como verificá-la.','Apresentá-la como conclusão confirmada.','Excluir toda a documentação anterior.'],0,'Uma hipótese exige verificação antes de ser tratada como fato.']
  ];
  function update(){
