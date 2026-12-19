@@ -82,7 +82,17 @@ export async function thematicAPI(request,env,user,rate,authorize){
     if(!enabled(env,config,'PRACTICE'))fail(404,'Prática oficial ainda indisponível.');
     return json(await thematicPractice(request,env,user,id,version,action,rate,authorize));
   }
-  if((newThematicPilot(id)||['qsms-009','qsms-010','qsms-011','qsms-012','qsms-013'].includes(id))&&['eligibility','checkout','certificate'].includes(action)){
+  if(newThematicPilot(id)&&['eligibility','checkout','certificate'].includes(action)){
+    if(!await sql(env,"SELECT version FROM academy_schema WHERE version='0019_new_thematic_commerce'").first())return action==='eligibility'&&request.method==='GET'?json({academicEligible:false,checkoutAvailable:false,certificateEligible:false,reasons:['Migração de conclusão acadêmica e financeira pendente.']}):fail(503,'Conclusão aguarda atualização do banco.');
+    if(!await privateBank(env,config))return action==='eligibility'&&request.method==='GET'?json({academicEligible:false,checkoutAvailable:false,certificateEligible:false,reasons:['Banco de avaliação aguarda importação do instrutor.']}):fail(503,'Banco oficial ainda indisponível.');
+    const completion={...config,prefix:'ACADEMY_NEW_THEMATIC',badgeLabel:id.toUpperCase(),disciplines:['Fundamentos','Aplicação prática','Análise e validação','QSMS'],modules:config.modules.map(title=>({title,objective:'Aplicar os conceitos e demonstrar a compreensão com evidências e exercícios.'}))};
+    const state=await thematicEligibility(env,user,completion);
+    if(action==='eligibility'&&request.method==='GET')return json(state);
+    if(action==='checkout'&&request.method==='POST'){await rate(env,config.rate+'-checkout:'+user.id,5,3600);return json(await thematicCheckout(request,env,user,state,fetch,completion));}
+    if(action==='certificate'&&request.method==='POST'){await rate(env,config.rate+'-certificate:'+user.id,5,3600);return json(await thematicCertificate(env,user,state,completion));}
+    fail(405,'Método indisponível.');
+  }
+  if(['qsms-009','qsms-010','qsms-011','qsms-012','qsms-013'].includes(id)&&['eligibility','checkout','certificate'].includes(action)){
     if(action!=='eligibility'||request.method!=='GET')fail(503,'Emissão e pagamento pendentes de integração e validação financeira.');
     const enrolled=Boolean(await sql(env,'SELECT enrolled_at FROM academy_thematic_enrollments WHERE user_id=? AND course_id=? AND edition=?',user.id,id,version).first());
     const read=await sql(env,'SELECT COUNT(*) AS total FROM academy_thematic_pages WHERE user_id=? AND course_id=? AND edition=?',user.id,id,version).first();
