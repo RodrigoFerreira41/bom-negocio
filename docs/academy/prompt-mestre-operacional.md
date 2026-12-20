@@ -393,3 +393,25 @@ Fontes públicas metodológicas iniciais: OSHA 1910.119, ASQ Supplier Quality, A
 Arquivos do lote: docs/academy/cursos/novos-049-055/ no repositório RodrigoFerreira41/bom-negocio. fontes-editoriais.json contém IDs, títulos, módulos, aulas, casos, objetivos, fontes e estados. README.md diferencia entregas iniciais e metas futuras.
 
 Prosseguir primeiro na produção substantiva e validação do QSMS-048 e deste lote, sem abandonar os cursos anteriores incompletos. Preservar Em produção e Prévia de leitura enquanto faltar validação, sem habilitar compra, nota oficial ou certificado a partir desta atualização documental.
+
+
+## Expansão de Meio Ambiente — 20/12/2026
+
+Aplicar este padrão aos 100 cursos MA-001 a MA-100, sendo 50 dedicados ao Meio Ambiente aplicado ao SGI e 50 técnicos, operacionais, legais e estratégicos. Catálogo: `public/academia/meio-ambiente/data.js`. Identificação e ementas preservadas; temas análogos aos QSMS existentes são aprofundamentos ambientais, não substituições de cursos nem equivalências de certificação. Evitar duplicidades de conteúdo. Cargas do catálogo ambiental são propostas, não validadas; adequar a carga de cada edição à validação pedagógica, sem alterar a regra geral dos cursos QSMS nem os históricos.
+
+### Seis prompts pedagógicos obrigatórios
+
+1. Modo Universidade: diagnóstico, progressão conceitual e competências observáveis.
+2. Modo Professor: explicação clara, analogias, exemplos offshore e exercícios resolvidos.
+3. Pensamento de Especialista: cenários, alternativas, critérios, evidências, riscos, incertezas e limites.
+4. Acelerador de Aprendizagem: recuperação ativa, prática, revisão espaçada em 1, 7 e 30 dias.
+5. Simulação de Aula Interativa: questões progressivas, feedback e correção formativa; avaliação oficial restrita ao servidor.
+6. Domine Qualquer Tema: projeto prático, rubrica, documentação, defesa técnica e revisão humana.
+
+### Produção e liberação
+
+- Aplicar todas as características Premium dos cursos de Qualidade: 150 leituras por curso, meta editorial de 300 páginas didáticas substantivas conforme padrão vigente, apostila e flipbook responsivos, recursos visuais em cada página, imagens offshore fotorrealistas variadas, exercícios, casos fictícios, modelos editáveis, vídeos verificados e fontes primárias atualizadas. Identidade azul-marinho, grafite, branco e dourado discreto; imagens ilustrativas identificadas, sem confundir com evidência real.
+- As 15.000 entradas atuais são roteiros planejados, não 15.000 leituras produzidas. Desenvolver integralmente e validar cada curso, com cinco questões teóricas por módulo no banco privado, média mínima 7,0, prática ≥ 70% avaliada pelo instrutor, conclusão das leituras e requisitos acadêmicos e financeiros. Não disponibilizar gabaritos públicos.
+- Manter o catálogo e as ementas acessíveis a clientes no domínio original quando a implantação estiver confirmada. Materiais incompletos permanecem identificados como Em produção/Prévia. Não habilitar pagamento, matrícula, aprovação ou certificado sem verificações correspondentes. Publicar progressivamente apenas versões efetivamente revisadas e testadas.
+- Preservar o produto principal Auditor Interno Integrado SGI por R$ 499,00, com certificado incluído após aprovação e oferta comercial vigente. Destacá-lo como formação integrada premium; nenhum curso temático ambiental equivale à formação integrada, outorga habilitação profissional ou oferece sua certificação. Auditor incluído apenas nos planos semestral e anual, quando liberados; não incluído no plano mensal. Não alterar preço, checkout, acesso ou direitos adquiridos. Não anunciar promoção ou bundle não autorizado.
+- Preservar domínio, repositório, usuários, permissões, histórico, dados, segurança e todas as funcionalidades. Validar a navegação, filtro, ementas, roteiros, imagens, links e implantação no domínio. Reutilizar recursos existentes e não criar custos adicionais. Se a Cloudflare falhar, registrar o erro e manter a publicação pendente até renovar a autorização; não declarar implantação sem confirmação.
