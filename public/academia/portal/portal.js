@@ -1,8 +1,8 @@
 import {scheduledCourses} from '../catalog-data.js';
 import {environmentalCourses,studyMethods,plannedStudies} from '../meio-ambiente/data.js';
-import {courseImage} from '../course-images.js';
+import {courseImage} from '../course-images.js?v=381';
 import {newCourses} from './new-courses.js';
-import {firstReadings,formativeCases} from './first-readings.js';
+import {firstReadings,formativeCases} from './first-readings.js?v=381';
 export const areas=[
 ['','SGI - Auditorias','Formação principal de Auditor Interno Integrado SGI','offshore-plataforma.webp'],
 ['qualidade','Qualidade','Ferramentas de gestão, qualidade e suas interfaces no SGI.','qsms-054.webp'],
