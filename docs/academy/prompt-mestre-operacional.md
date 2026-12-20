@@ -415,3 +415,9 @@ Aplicar este padrão aos 100 cursos MA-001 a MA-100, sendo 50 dedicados ao Meio 
 - Manter o catálogo e as ementas acessíveis a clientes no domínio original quando a implantação estiver confirmada. Materiais incompletos permanecem identificados como Em produção/Prévia. Não habilitar pagamento, matrícula, aprovação ou certificado sem verificações correspondentes. Publicar progressivamente apenas versões efetivamente revisadas e testadas.
 - Preservar o produto principal Auditor Interno Integrado SGI por R$ 499,00, com certificado incluído após aprovação e oferta comercial vigente. Destacá-lo como formação integrada premium; nenhum curso temático ambiental equivale à formação integrada, outorga habilitação profissional ou oferece sua certificação. Auditor incluído apenas nos planos semestral e anual, quando liberados; não incluído no plano mensal. Não alterar preço, checkout, acesso ou direitos adquiridos. Não anunciar promoção ou bundle não autorizado.
 - Preservar domínio, repositório, usuários, permissões, histórico, dados, segurança e todas as funcionalidades. Validar a navegação, filtro, ementas, roteiros, imagens, links e implantação no domínio. Reutilizar recursos existentes e não criar custos adicionais. Se a Cloudflare falhar, registrar o erro e manter a publicação pendente até renovar a autorização; não declarar implantação sem confirmação.
+
+
+## Diretriz geral vigente em 20/12/2026
+
+A Academia passa a ocupar a página principal, com sete áreas e seis catálogos de cem temas. Os seis métodos pedagógicos e os controles de publicação são consolidados em [Prompt Mestre Academia V38](prompt-mestre-academia-v38.md). Preservar as regras acadêmicas e financeiras específicas e os direitos existentes. O catálogo ampliado não implica liberação automática de cursos, provas, matrículas ou certificados.
+
