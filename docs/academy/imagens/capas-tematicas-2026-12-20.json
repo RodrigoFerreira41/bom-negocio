@@ -1,0 +1,1365 @@
+{
+  "date": "2026-12-20",
+  "count": 200,
+  "originalPreserved": 45,
+  "new": 155,
+  "format": "WebP",
+  "source": "OpenAI ImageGen; fictional illustrative offshore scenes; original 45 retained, 155 extracted from generated thematic contact sheets",
+  "assets": [
+    {
+      "id": "qsms-001",
+      "title": "Plano de Ação com Sete Perguntas: O Quê, Por Quê, Onde, Quando, Quem, Como e Quanto (5W2H)",
+      "path": "/academia/imagens/qsms-001.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-002",
+      "title": "Análise Preliminar de Riscos e Análise Preliminar de Perigos (APR / APP)",
+      "path": "/academia/imagens/qsms-002.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-003",
+      "title": "Estudo de Perigos e Operabilidade (Hazard and Operability Study) - HAZOP",
+      "path": "/academia/imagens/qsms-003.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-004",
+      "title": "Identificação de Perigos (Hazard Identification) - HAZID",
+      "path": "/academia/imagens/qsms-004.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-005",
+      "title": "Ishikawa - Espinha de Peixe: Fundamentos",
+      "path": "/academia/imagens/qsms-005.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-006",
+      "title": "Árvore dos Porquês: Estrutura e encadeamento causal",
+      "path": "/academia/imagens/qsms-006.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-007",
+      "title": "Oito Disciplinas (Eight Disciplines Problem Solving) - 8D",
+      "path": "/academia/imagens/qsms-007.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-008",
+      "title": "Árvore de Causas",
+      "path": "/academia/imagens/qsms-008.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-009",
+      "title": "Mapa de Processos",
+      "path": "/academia/imagens/qsms-009.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-010",
+      "title": "Fluxograma",
+      "path": "/academia/imagens/qsms-010.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-011",
+      "title": "Folha de Verificação (Check Sheet)",
+      "path": "/academia/imagens/qsms-011.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-012",
+      "title": "Diagrama de Ishikawa: Aplicação integrada em Qualidade, Segurança, Meio Ambiente e Saúde (QSMS)",
+      "path": "/academia/imagens/qsms-012.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-013",
+      "title": "Seis Categorias de Análise de Causas: Método, Máquina, Mão de Obra, Material, Meio Ambiente e Medição (6M)",
+      "path": "/academia/imagens/qsms-013.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-014",
+      "title": "Diagrama de Pareto",
+      "path": "/academia/imagens/qsms-014.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-015",
+      "title": "Histograma",
+      "path": "/academia/imagens/qsms-015.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-016",
+      "title": "Diagrama de Dispersão (Scatter Plot)",
+      "path": "/academia/imagens/qsms-016.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-017",
+      "title": "Carta de Controle e Controle Estatístico de Processo (CEP)",
+      "path": "/academia/imagens/qsms-017.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-018",
+      "title": "Diagrama de Afinidade",
+      "path": "/academia/imagens/qsms-018.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-019",
+      "title": "Diagrama de Relações",
+      "path": "/academia/imagens/qsms-019.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-020",
+      "title": "Diagrama de Árvore",
+      "path": "/academia/imagens/qsms-020.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-021",
+      "title": "Diagrama de Matriz",
+      "path": "/academia/imagens/qsms-021.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-022",
+      "title": "Análise Matricial de Dados",
+      "path": "/academia/imagens/qsms-022.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-023",
+      "title": "Diagrama do Processo de Decisão (Process Decision Program Chart) - PDPC",
+      "path": "/academia/imagens/qsms-023.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-024",
+      "title": "Diagrama de Setas",
+      "path": "/academia/imagens/qsms-024.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-025",
+      "title": "Introdução ao Sistema de Gestão da Qualidade (SGQ)",
+      "path": "/academia/imagens/qsms-025.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-026",
+      "title": "Introdução ao Lean",
+      "path": "/academia/imagens/qsms-026.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-027",
+      "title": "Introdução ao Six Sigma",
+      "path": "/academia/imagens/qsms-027.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-028",
+      "title": "Melhoria Contínua",
+      "path": "/academia/imagens/qsms-028.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-029",
+      "title": "Análise de Causa Raiz",
+      "path": "/academia/imagens/qsms-029.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-030",
+      "title": "5 Porquês: Aplicação e verificação de causas",
+      "path": "/academia/imagens/qsms-030.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-031",
+      "title": "Brainstorming / Brainwriting",
+      "path": "/academia/imagens/qsms-031.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-032",
+      "title": "Método de Análise e Solução de Problemas (MASP)",
+      "path": "/academia/imagens/qsms-032.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-033",
+      "title": "Priorização e Risco",
+      "path": "/academia/imagens/qsms-033.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-034",
+      "title": "Matriz de Gravidade, Urgência e Tendência (GUT)",
+      "path": "/academia/imagens/qsms-034.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-035",
+      "title": "Matriz de Riscos",
+      "path": "/academia/imagens/qsms-035.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-036",
+      "title": "Análise dos Modos de Falha e seus Efeitos e Aplicação ao Processo (FMEA / PFMEA)",
+      "path": "/academia/imagens/qsms-036.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-037",
+      "title": "Matriz de Portfólio do Boston Consulting Group (BCG)",
+      "path": "/academia/imagens/qsms-037.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-038",
+      "title": "Ciclo Planejar, Executar, Verificar e Agir (Plan, Do, Check, Act) - PDCA",
+      "path": "/academia/imagens/qsms-038.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-039",
+      "title": "Definir, Medir, Analisar, Melhorar e Controlar (Define, Measure, Analyze, Improve, Control) - DMAIC",
+      "path": "/academia/imagens/qsms-039.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-040",
+      "title": "Relatório A3",
+      "path": "/academia/imagens/qsms-040.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-041",
+      "title": "Mapeamento de Fornecedores, Entradas, Processo, Saídas e Clientes (Suppliers, Inputs, Process, Outputs, Customers) - SIPOC",
+      "path": "/academia/imagens/qsms-041.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-042",
+      "title": "Diagrama de Tartaruga",
+      "path": "/academia/imagens/qsms-042.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-043",
+      "title": "Programa dos Cinco Sensos: Utilização, Organização, Limpeza, Padronização e Disciplina (Seiri, Seiton, Seiso, Seiketsu e Shitsuke) - 5S",
+      "path": "/academia/imagens/qsms-043.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-044",
+      "title": "Kanban",
+      "path": "/academia/imagens/qsms-044.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-045",
+      "title": "Desdobramento da Função Qualidade (Quality Function Deployment) - QFD",
+      "path": "/academia/imagens/qsms-045.webp",
+      "source": "original dedicated cover"
+    },
+    {
+      "id": "qsms-046",
+      "title": "MSA – Análise dos Sistemas de Medição",
+      "path": "/academia/imagens/qsms-046.webp",
+      "sha256": "286b0f570a1e0f273838814a2ba43399bd84ef980885d8f72340f0f60d38ec45",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-047",
+      "title": "Capabilidade de Processos (Cp e Cpk)",
+      "path": "/academia/imagens/qsms-047.webp",
+      "sha256": "77f97b1fca5754b0b379a6f52eb47d68dd001c1438521da2ea56fffeb94b5dcc",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-048",
+      "title": "Amostragem de Aceitação (AQL)",
+      "path": "/academia/imagens/qsms-048.webp",
+      "sha256": "53acf73693d0244be62ad0e4a74ce5c0e4819f7b6f8d00b273579aedbe41ba75",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-049",
+      "title": "Metrologia, Calibração e Rastreabilidade",
+      "path": "/academia/imagens/qsms-049.webp",
+      "sha256": "f430bf84ef563170aa25d574f909e55de1a62391392f8c2b709ea37e80d77f42",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-050",
+      "title": "Gestão de Não Conformidades",
+      "path": "/academia/imagens/qsms-050.webp",
+      "sha256": "54f64cf7ce936691586fbb3425219465593f67b147e125cf7a37f0ad1f26cde5",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-051",
+      "title": "Ações Corretivas e Preventivas (CAPA)",
+      "path": "/academia/imagens/qsms-051.webp",
+      "sha256": "95b6e7b09c53ead5a9d131fb56887d8fc653ad55d14bc955ba296fa984fb5293",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-052",
+      "title": "Auditoria de Processos",
+      "path": "/academia/imagens/qsms-052.webp",
+      "sha256": "b047c3da8d8e57dd9806729badc06ea6aa7d618c81b56bb4083d55274fa75382",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-053",
+      "title": "Gestão de Fornecedores e Qualificação",
+      "path": "/academia/imagens/qsms-053.webp",
+      "sha256": "ee8d57ad15e06f3f69ddcc894176562eddd13b20d8c0c76c341d6e5ccdfeae5b",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-054",
+      "title": "Inspeção e Controle da Qualidade",
+      "path": "/academia/imagens/qsms-054.webp",
+      "sha256": "96af0bd673556935b29c77c28b9c494f015f55914f3bdd3ac30a5f34a541a640",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-055",
+      "title": "Gestão de Documentos e Registros",
+      "path": "/academia/imagens/qsms-055.webp",
+      "sha256": "bf6ab6767f97d91f24e1a07c318bd196a5a25f04b4ba1f2591587647240a3738",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-056",
+      "title": "Indicadores de Desempenho (KPIs) de QSMS",
+      "path": "/academia/imagens/qsms-056.webp",
+      "sha256": "00331b0a4bdd9261ef9d353be6865df6a428c3fe09217ade45b065360de912f2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-057",
+      "title": "Balanced Scorecard (BSC) aplicado ao SGI",
+      "path": "/academia/imagens/qsms-057.webp",
+      "sha256": "845b5f7dfaf99a2ddd11855dbd6a10674dc8d36cddfabd29724ad939b51833c2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-058",
+      "title": "Gestão de Competências e Matriz de Treinamentos",
+      "path": "/academia/imagens/qsms-058.webp",
+      "sha256": "b1953a93436e90392241500a5bfa5d832e1ebd9678efdd085dda2f8cee340243",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-059",
+      "title": "Gestão de Mudanças (MOC)",
+      "path": "/academia/imagens/qsms-059.webp",
+      "sha256": "c73c606b8117d057eb55dd87da8cfc9f93519fe14e2f1f9bd89cc54a684ba2c9",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-060",
+      "title": "Gestão de Barreiras (Bow-Tie)",
+      "path": "/academia/imagens/qsms-060.webp",
+      "sha256": "55293f600faa7252fece1632da9d4ddb8470485bad2113844f66cf8803df2b4c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-061",
+      "title": "LOPA – Análise de Camadas de Proteção",
+      "path": "/academia/imagens/qsms-061.webp",
+      "sha256": "cbe943b3175a85da8d5d60ecba8614984634ce12f66de48e6398a3e8d122e052",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-062",
+      "title": "Análise de Árvore de Falhas (FTA)",
+      "path": "/academia/imagens/qsms-062.webp",
+      "sha256": "e7c3c58a07ef5b16e16457c57b2d7c4bc79a763b2f6d9ff7e32aaba05cbdd6f4",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-063",
+      "title": "Análise de Árvore de Eventos (ETA)",
+      "path": "/academia/imagens/qsms-063.webp",
+      "sha256": "bc0c9a8c41600c56cd5ac73fe2951c67c4c43d872518b0e448118d916f707e84",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-064",
+      "title": "Investigação de Incidentes e Acidentes",
+      "path": "/academia/imagens/qsms-064.webp",
+      "sha256": "e6332be5d81a7ffb029b60b7b0faa86ea2f08785bb11e9447e9167ccf99aac7a",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-065",
+      "title": "Fatores Humanos e Organizacionais",
+      "path": "/academia/imagens/qsms-065.webp",
+      "sha256": "3f7f79e514e8ff5ed96810b69426aa449f2fff7882ffb30fe15349ab1a99c5a4",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-066",
+      "title": "Cultura de Segurança e Liderança",
+      "path": "/academia/imagens/qsms-066.webp",
+      "sha256": "59005d5e6c534242ff9419043669e63f0cb6dbf7cd7c5acd0eacc5519fa3a8cd",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-067",
+      "title": "Observação Comportamental e Aprendizagem",
+      "path": "/academia/imagens/qsms-067.webp",
+      "sha256": "35949ead94961d96bf24d0e03ad5f6a0a60ea410ade46b95f1cedbdaf84ae49a",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-068",
+      "title": "Permissão de Trabalho (PT) – Gestão e Interfaces",
+      "path": "/academia/imagens/qsms-068.webp",
+      "sha256": "a029059f9c988eb6b8c6d5d0b9211e5e0a3f707fec7e564ecf56b2ad4473f686",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-069",
+      "title": "Gestão de Trabalhos Simultâneos (SIMOPS)",
+      "path": "/academia/imagens/qsms-069.webp",
+      "sha256": "4ad5358c6bbc29bb7e2c5033aed7031dcea1328da9c3ec186ef3b6199a8885a0",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-070",
+      "title": "Gestão de Emergências e Simulados",
+      "path": "/academia/imagens/qsms-070.webp",
+      "sha256": "cd9aed68030007d082c5d3478b4402f68df2bda9700361fb7d300df7a5e7d288",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-071",
+      "title": "Gestão de Riscos Ocupacionais (GRO/PGR)",
+      "path": "/academia/imagens/qsms-071.webp",
+      "sha256": "9559e6a010ba57e5b8218e06d1ba8b2a78361e9ed49c1aa49add1bece373504d",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-072",
+      "title": "Higiene Ocupacional – Fundamentos",
+      "path": "/academia/imagens/qsms-072.webp",
+      "sha256": "2d84f4a0eb63380a8355f02abbad5fe5be8079aba4c7b2251916288584ccb6d2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-073",
+      "title": "Ergonomia e Organização do Trabalho",
+      "path": "/academia/imagens/qsms-073.webp",
+      "sha256": "0da9a48a3768fd0d0e16b457d42b267e53ea0c67331129fa9a3d94176155edd2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-074",
+      "title": "Gestão de EPIs e EPCs",
+      "path": "/academia/imagens/qsms-074.webp",
+      "sha256": "a08b63ab9b7de748b2bbb9059a4291e7017fa4dc76e7635f711393c1c0ba0d69",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-075",
+      "title": "Segurança de Processos – Fundamentos",
+      "path": "/academia/imagens/qsms-075.webp",
+      "sha256": "35db8e4bb65b5b558c78fa7436c9c07182c8c54288976621031e525f4b281cff",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-076",
+      "title": "Integridade de Ativos e Inspeção Baseada em Risco",
+      "path": "/academia/imagens/qsms-076.webp",
+      "sha256": "1893730cb7258ba0eed24c50d482e77ae14ac4369dd4a0fa4c7b47c76dcf15cc",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-077",
+      "title": "Gestão de Aspectos e Impactos Ambientais",
+      "path": "/academia/imagens/qsms-077.webp",
+      "sha256": "a60a3c601e661de38fda846448a0e70fb692e210dfde338659ae2d40d4bacf20",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-078",
+      "title": "Gestão de Resíduos Sólidos",
+      "path": "/academia/imagens/qsms-078.webp",
+      "sha256": "4396a93c2955526f48f9ab914a08f6b90abceeae3a5f5afb846427cdbad5a0c1",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-079",
+      "title": "Gestão de Produtos Químicos e FDS",
+      "path": "/academia/imagens/qsms-079.webp",
+      "sha256": "ecb05169cef9fbc977e02d5ac02d458961d534547fa0b74efc6c57660dc4df09",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-080",
+      "title": "Gestão de Efluentes e Recursos Hídricos",
+      "path": "/academia/imagens/qsms-080.webp",
+      "sha256": "7128a61a3b08f4a0281cbf13e017e664c5969caa20ea9d97bdf1b7011af01857",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-081",
+      "title": "Emissões Atmosféricas e Inventário de GEE",
+      "path": "/academia/imagens/qsms-081.webp",
+      "sha256": "e011ba0081dbdff14d104ce53805deb10e8c1a051bb6103b24de97b3ab03681b",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-082",
+      "title": "Gestão de Energia e Eficiência Energética",
+      "path": "/academia/imagens/qsms-082.webp",
+      "sha256": "9e3e31919e3ea3b470208d539f2f4fe3e6b330d694d1d605b25108c1608ccc61",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-083",
+      "title": "Licenciamento Ambiental e Gestão de Condicionantes",
+      "path": "/academia/imagens/qsms-083.webp",
+      "sha256": "fb93dffd61e2de6998991edde698d6822876c65ba03e07c6c55a03ea92324289",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-084",
+      "title": "Avaliação de Conformidade Legal em QSMS",
+      "path": "/academia/imagens/qsms-084.webp",
+      "sha256": "39b36ac14af342060ea68d5062d3fd360a6daa5e8898059b9b6caa3a53ed36bd",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-085",
+      "title": "ISO 9001 – Interpretação e Implementação do SGQ",
+      "path": "/academia/imagens/qsms-085.webp",
+      "sha256": "01a568c23723e2f98577b2a282a035dcf22f03765a15919a4238b766f6952e3d",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-086",
+      "title": "ISO 14001 – Interpretação e Implementação do SGA",
+      "path": "/academia/imagens/qsms-086.webp",
+      "sha256": "563b30a736ed301d7ae63f945cc3f83413b0094635d280e75c55febc50184a8c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-087",
+      "title": "ISO 45001 – Interpretação e Implementação do SGSST",
+      "path": "/academia/imagens/qsms-087.webp",
+      "sha256": "a317fcb6bc0b21d0382687b6a996b97607e9e0d923ae6c93b95c4fb665da0886",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-088",
+      "title": "Integração dos Sistemas ISO 9001, 14001 e 45001",
+      "path": "/academia/imagens/qsms-088.webp",
+      "sha256": "9b1f87c346f0c29ada012feb40f06b1227a08eaed957f5b0dfc88d9ba26d4a38",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-089",
+      "title": "Gestão de Riscos Corporativos (ISO 31000)",
+      "path": "/academia/imagens/qsms-089.webp",
+      "sha256": "3e4d35ceabd172864b52d72e8fe0ad78a15b3b4d75fa7876e0735fbfb4070eaf",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-090",
+      "title": "Análise Crítica pela Direção",
+      "path": "/academia/imagens/qsms-090.webp",
+      "sha256": "3023d3cae81400d39a4fab2e92c85350fa7fcdfedf20e704060d81fba09b25ee",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-091",
+      "title": "Gestão de Projetos aplicada ao QSMS",
+      "path": "/academia/imagens/qsms-091.webp",
+      "sha256": "c31cfd1612dfba3c50fad5a33b6799798793e92184be2ed1518dda516826c2ee",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-092",
+      "title": "VSM – Mapeamento do Fluxo de Valor",
+      "path": "/academia/imagens/qsms-092.webp",
+      "sha256": "8f090a47ce5b63e4179581b52a8dda17537879a79269152e29650a6879a99f55",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-093",
+      "title": "Poka-Yoke – Prevenção de Erros",
+      "path": "/academia/imagens/qsms-093.webp",
+      "sha256": "c368bf0f6de9c4160dd32f6ec7513a5b0e5ba96199d37cd9da100f0c61a34939",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-094",
+      "title": "Kaizen – Eventos de Melhoria",
+      "path": "/academia/imagens/qsms-094.webp",
+      "sha256": "6a2c7f7c9c814c0ac663e6c2d990c603a3d23fc79a753ad021d4ee37e2522687",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-095",
+      "title": "Gestão Visual e Trabalho Padronizado",
+      "path": "/academia/imagens/qsms-095.webp",
+      "sha256": "544abfd3f7c3652dcb748594615dd6f5cec7cfb5e2dda26cbed953b5e615f59f",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-096",
+      "title": "TPM e OEE – Fundamentos",
+      "path": "/academia/imagens/qsms-096.webp",
+      "sha256": "935741bd42e20a1215169772ff6985461ca77d9eb60396d0d738776f34e0dd88",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-097",
+      "title": "SMED – Redução de Tempo de Preparação",
+      "path": "/academia/imagens/qsms-097.webp",
+      "sha256": "4036a75c96f69add0b477d0fafa143caddf8cc91d0250be1a8969282901527e2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-098",
+      "title": "DOE – Planejamento de Experimentos",
+      "path": "/academia/imagens/qsms-098.webp",
+      "sha256": "c61e08e45336325f5fe6700df291efbc1ec4eb3f76e3ef325b899135dc8e8e05",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-099",
+      "title": "Gestão de Custos da Qualidade (COQ/COPQ)",
+      "path": "/academia/imagens/qsms-099.webp",
+      "sha256": "ec5a6d2278f62f079c98129a3b76250531a21ffeb717eb4614a6b41750ff0944",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "qsms-100",
+      "title": "Excel e Power BI aplicados aos Indicadores do SGI",
+      "path": "/academia/imagens/qsms-100.webp",
+      "sha256": "bd74eccdbcd6e576d670beefdaafa50a05eb3bdc97aedcfb5ddd805d7f045a3d",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-001",
+      "title": "Fundamentos do Sistema de Gestão Ambiental",
+      "path": "/academia/imagens/ma-001.webp",
+      "sha256": "df7580394becceccf2f3ce2dc93a2abfc55f043830420994228b759933a90eac",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-002",
+      "title": "ISO 14001 – Interpretação dos Requisitos",
+      "path": "/academia/imagens/ma-002.webp",
+      "sha256": "13522d4ef1a269ee14572c85f5ea05a1b4b7112f545233092246e69b0223e5d5",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-003",
+      "title": "ISO 14001 – Implementação",
+      "path": "/academia/imagens/ma-003.webp",
+      "sha256": "24bcff913c40c58b447d7002b8249fdd4e4d28dab3641508386f13aeef5b2d5b",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-004",
+      "title": "ISO 14001 – Formação de Auditor Interno Ambiental (módulo temático)",
+      "path": "/academia/imagens/ma-004.webp",
+      "sha256": "04f18d5352bb9d0a50330f0c46d21ff04851e181b6d9a4c054da8eee764d195c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-005",
+      "title": "ISO 19011 – Auditoria de Sistemas de Gestão (ênfase ambiental)",
+      "path": "/academia/imagens/ma-005.webp",
+      "sha256": "e488645ad5ff748e27a7e21e94d1cb33a7ea081561294bda1ff66510c718daae",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-006",
+      "title": "Gestão Ambiental Integrada às ISO 9001 e 45001",
+      "path": "/academia/imagens/ma-006.webp",
+      "sha256": "29c7f78d2c152656a8925ef79af69c7b039d5ca95da3494da8dd11697c768e53",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-007",
+      "title": "Identificação de Aspectos e Impactos Ambientais",
+      "path": "/academia/imagens/ma-007.webp",
+      "sha256": "69a45543149277ecb3b458cf25686682565411edc8be3abb973b39eec35fd83e",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-008",
+      "title": "Elaboração da Matriz de Aspectos e Impactos Ambientais",
+      "path": "/academia/imagens/ma-008.webp",
+      "sha256": "5d877457f83f9e4aac2d26f3e14ecb093881c657fd1433f4c6028601c36b07cc",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-009",
+      "title": "Gestão de Riscos e Oportunidades Ambientais",
+      "path": "/academia/imagens/ma-009.webp",
+      "sha256": "e561ce0a40e5d125c653a8f078d99a647cf1537dbe8b9de97ee27feddee4e32f",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-010",
+      "title": "Gestão de Requisitos Legais Ambientais",
+      "path": "/academia/imagens/ma-010.webp",
+      "sha256": "4c617075ccb5e4f6c2a05554b550bf3568ead0699b25eda4130e972ee5135b69",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-011",
+      "title": "Avaliação de Conformidade Legal Ambiental",
+      "path": "/academia/imagens/ma-011.webp",
+      "sha256": "00abf129c2b0ec667ab27a68d5f08c2edd584e374df172aaac58a3804da44350",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-012",
+      "title": "Política Ambiental e Diretrizes Corporativas",
+      "path": "/academia/imagens/ma-012.webp",
+      "sha256": "a4af3fb55bda94eb3456f125fc79cb362d22173a74a4c92eec07416adfe41669",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-013",
+      "title": "Planejamento Estratégico Ambiental",
+      "path": "/academia/imagens/ma-013.webp",
+      "sha256": "953ecaeb623ac5e48ac03b16f1ad8361823a4e8f1698421150a8ce6f9127eddc",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-014",
+      "title": "Objetivos, Metas e Programas Ambientais",
+      "path": "/academia/imagens/ma-014.webp",
+      "sha256": "8fc8a8a8cc7643aa8129460f7728e26a2a03aee9f7bc310d7c716f268e65c8d0",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-015",
+      "title": "Indicadores de Desempenho Ambiental",
+      "path": "/academia/imagens/ma-015.webp",
+      "sha256": "0a67c84d1a0a0685603e401268e6ee7f5d55dcfaf1370fe0bc38117709d77d0a",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-016",
+      "title": "Gestão de KPIs Ambientais e Dashboards",
+      "path": "/academia/imagens/ma-016.webp",
+      "sha256": "3bec6f711c2945e36a6a648099a09a0d4516667f9e9908e9d4f620e7b6cfe09e",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-017",
+      "title": "Controle Operacional Ambiental",
+      "path": "/academia/imagens/ma-017.webp",
+      "sha256": "7b9fd92875989f4f4bb973770374717161a6cf3b7dc7697322a2d02be2ad1635",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-018",
+      "title": "Gestão de Documentos e Registros Ambientais",
+      "path": "/academia/imagens/ma-018.webp",
+      "sha256": "febb9882bcfc73b1756c00686dbd49082156e4cb823e4174460b59266b9038e3",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-019",
+      "title": "Gestão de Não Conformidades Ambientais",
+      "path": "/academia/imagens/ma-019.webp",
+      "sha256": "0979b06f3d1595b4afbbbfff05ca3a48fbd351a65c8cc22192cb212d1d84723e",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-020",
+      "title": "Investigação de Incidentes Ambientais",
+      "path": "/academia/imagens/ma-020.webp",
+      "sha256": "9eecb6a299b683555441051d067922537089e7bb0cb5f02c30a591e7cdc58ccb",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-021",
+      "title": "Árvore de Causas aplicada ao Meio Ambiente",
+      "path": "/academia/imagens/ma-021.webp",
+      "sha256": "aa5326be4aac9f5a5fa32ab4e05eb9807501cc8b98a31fb57d0ed3f6df136213",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-022",
+      "title": "Árvore dos Porquês aplicada ao Meio Ambiente",
+      "path": "/academia/imagens/ma-022.webp",
+      "sha256": "a63a2b97ce296f612922e11c0ec8f479a66f12a6263d77ecf3f3c57a8c24d805",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-023",
+      "title": "Metodologia 8D aplicada ao Meio Ambiente",
+      "path": "/academia/imagens/ma-023.webp",
+      "sha256": "3df1786352ad658d7bb3fabf48e590476278b93b98948f103ad47a7b5c353f78",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-024",
+      "title": "PDCA aplicado à Gestão Ambiental",
+      "path": "/academia/imagens/ma-024.webp",
+      "sha256": "7a5368d81fc4b8d07346eebc4b7b5057fe2cc505e470c8607379fc38081b784c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-025",
+      "title": "FMEA Ambiental",
+      "path": "/academia/imagens/ma-025.webp",
+      "sha256": "b365f0ef9ab9fd526c629a138356001e3a33bae76a82ecdea165217166c83dd6",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-026",
+      "title": "Diagrama de Ishikawa aplicado ao Meio Ambiente",
+      "path": "/academia/imagens/ma-026.webp",
+      "sha256": "d7024ff3cf0bad212f3cfbe1e03fe9c599f59c9dd1f061b7a201672d8ce873c1",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-027",
+      "title": "Gestão de Planos de Ação Ambientais",
+      "path": "/academia/imagens/ma-027.webp",
+      "sha256": "490341f26ea11e5127bbd474d1a5a00f9642627fe776ef91e76c7b7ab6cfd648",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-028",
+      "title": "Gestão de Mudanças com Ênfase Ambiental",
+      "path": "/academia/imagens/ma-028.webp",
+      "sha256": "6183805be2ceec62320a5c612023637f6a1fa3d02cde8dd59f170551ff8e7150",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-029",
+      "title": "Gestão Ambiental de Fornecedores e Contratadas",
+      "path": "/academia/imagens/ma-029.webp",
+      "sha256": "d31c4630f64516ff2660a407adf8bcda9bfd4ca1d214c3b776dab4ddc11369e2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-030",
+      "title": "Avaliação de Desempenho Ambiental de Contratos",
+      "path": "/academia/imagens/ma-030.webp",
+      "sha256": "61164882183e5c3aab24062b67429d7864dca5c347dd88fec4438d6975d053d0",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-031",
+      "title": "Preparação e Resposta a Emergências Ambientais",
+      "path": "/academia/imagens/ma-031.webp",
+      "sha256": "eb79b003fd125352bd1bd699c1516e6ef976495edc5644216d3ee8a80580561f",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-032",
+      "title": "Elaboração de Procedimentos Ambientais",
+      "path": "/academia/imagens/ma-032.webp",
+      "sha256": "4ebd8728217ffecb3510476acadbd5a9e6e4c7f995a06ebf073bba4cd2562701",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-033",
+      "title": "Inspeções Ambientais Industriais",
+      "path": "/academia/imagens/ma-033.webp",
+      "sha256": "abbe9463ded45b916a967219773ba2cce524129b5e206ffe44073b25abb4dd4b",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-034",
+      "title": "Gestão de Competências e Treinamentos Ambientais",
+      "path": "/academia/imagens/ma-034.webp",
+      "sha256": "c972baf5aca82346030745e614396bedb6cf7ffaed95722cd823ca3932ced79d",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-035",
+      "title": "Comunicação e Conscientização Ambiental",
+      "path": "/academia/imagens/ma-035.webp",
+      "sha256": "a3f93f912492ea7d78d5c9273e24a8b4b080cd8471cf479b7f41760b0986c51c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-036",
+      "title": "Liderança e Cultura Ambiental",
+      "path": "/academia/imagens/ma-036.webp",
+      "sha256": "80b6b4edfc88b7b6427ccba60bb185daf05025ac47f6245dcc6e1e85abc5aca2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-037",
+      "title": "Análise Crítica do Sistema de Gestão Ambiental",
+      "path": "/academia/imagens/ma-037.webp",
+      "sha256": "216f2f7514d81021035678cde828307e4ea4d2f436ffa73529c48bfb29f46075",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-038",
+      "title": "Gestão de Partes Interessadas Ambientais",
+      "path": "/academia/imagens/ma-038.webp",
+      "sha256": "50944c1dd1fbda466216a54bbaaa11e41e43f81557e46bdd0de528e6e5ff9ab2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-039",
+      "title": "Planejamento e Programa de Auditorias Ambientais",
+      "path": "/academia/imagens/ma-039.webp",
+      "sha256": "da72af3c79c534ae3bddf89edf2955d60ff630ef25b01fa5918e923764c8fff4",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-040",
+      "title": "Tratamento de Constatações de Auditoria Ambiental",
+      "path": "/academia/imagens/ma-040.webp",
+      "sha256": "4271b61cab7ba4c692986b2b6ba284de0732f7a1b5f1c9fe0e9344d5901a186f",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-041",
+      "title": "Auditoria Ambiental de Fornecedores",
+      "path": "/academia/imagens/ma-041.webp",
+      "sha256": "443d03eb61d849ab40f1b4e25822b6b866137176b974311232c1d7a39c528739",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-042",
+      "title": "Auditoria de Conformidade Ambiental",
+      "path": "/academia/imagens/ma-042.webp",
+      "sha256": "f50428a42bf8fa49f7d6a603d33f0ebbd31cde06b6fb2b12bfebc38a45466d96",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-043",
+      "title": "ISO 14031 – Avaliação de Desempenho Ambiental",
+      "path": "/academia/imagens/ma-043.webp",
+      "sha256": "5a93e32568a9c7a626a6d3dcf1f1137738664d5e26915cb00338a8e23fefc3ae",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-044",
+      "title": "ISO 14040 e 14044 – Avaliação do Ciclo de Vida",
+      "path": "/academia/imagens/ma-044.webp",
+      "sha256": "758cd0630733cebf767ff9b02fa14f3efe06c8fddbbd789bb82f580a1441597c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-045",
+      "title": "ISO 14006 – Ecodesign",
+      "path": "/academia/imagens/ma-045.webp",
+      "sha256": "c78e77724cc1e66ef294e5e0feb12c9d64a0a465df92468173f60971b705360b",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-046",
+      "title": "ISO 14064 – Gestão de Gases de Efeito Estufa",
+      "path": "/academia/imagens/ma-046.webp",
+      "sha256": "37ac8d2405b5a64aa204ae33159cb19ef539dfe95978690cd3a0c34869aa35cf",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-047",
+      "title": "ISO 14067 – Pegada de Carbono de Produtos",
+      "path": "/academia/imagens/ma-047.webp",
+      "sha256": "2616e3f3e472a64d76182377aac3805a0cb952e8fe5f186415a910c7fc8d86a2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-048",
+      "title": "ISO 14046 – Pegada Hídrica",
+      "path": "/academia/imagens/ma-048.webp",
+      "sha256": "64d5909f3fd88271dabb73a46f92183a7ab03782e230addaffce7dfdb048c16c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-049",
+      "title": "ESG integrado ao Sistema de Gestão Ambiental",
+      "path": "/academia/imagens/ma-049.webp",
+      "sha256": "664bf6c53222b551c427f58e48b848d3000645fdc198caf7487588328878a3fc",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-050",
+      "title": "Formação de Gestor Ambiental de SGI (trilha temática)",
+      "path": "/academia/imagens/ma-050.webp",
+      "sha256": "3390f32f3aa2276ad1ae18d5f6c801ff7c39284c2131a01b4c68e9bcc0a5c7c2",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-051",
+      "title": "Fundamentos de Meio Ambiente e Sustentabilidade",
+      "path": "/academia/imagens/ma-051.webp",
+      "sha256": "5b7d38203d2476bbd9b08453ca20bd089bbb1a184031fafd2b9616fc8dc1d57a",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-052",
+      "title": "Legislação Ambiental Brasileira",
+      "path": "/academia/imagens/ma-052.webp",
+      "sha256": "fda6b3fec9390f760d0bc151d276c1a5c6e5f2c6a6881f770b2644c4a6492361",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-053",
+      "title": "Licenciamento Ambiental",
+      "path": "/academia/imagens/ma-053.webp",
+      "sha256": "bd415b5dc5bb7c19799308348823664709fb03c02c3b97c493a35f22ce290340",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-054",
+      "title": "Licenciamento Ambiental Offshore",
+      "path": "/academia/imagens/ma-054.webp",
+      "sha256": "bd4a966325f4442ce63c0f99621c3ac808ff5719c6de40c7fd10bc9e323ec5dd",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-055",
+      "title": "Licenciamento Ambiental na Construção Civil",
+      "path": "/academia/imagens/ma-055.webp",
+      "sha256": "6cd741f4718ea505e73f1d0620629a94761e2d21edfde86adbd932dfbc3ad692",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-056",
+      "title": "Estudos de Impacto Ambiental – EIA/RIMA",
+      "path": "/academia/imagens/ma-056.webp",
+      "sha256": "433b7cea2c937d92f4cd975f8e99c33d09102e63c050335daf1beee3a57ea1f8",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-057",
+      "title": "Relatório Ambiental Simplificado – RAS",
+      "path": "/academia/imagens/ma-057.webp",
+      "sha256": "86522311793de4749c239959c4d80c305a042c4576937d4fe4d436f15ee8b872",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-058",
+      "title": "Gestão de Condicionantes Ambientais",
+      "path": "/academia/imagens/ma-058.webp",
+      "sha256": "f11d5801e5f3257078adeedd9cc7b28beb76a4dfc2642add6af70a1e6cc86608",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-059",
+      "title": "Fiscalização e Crimes Ambientais",
+      "path": "/academia/imagens/ma-059.webp",
+      "sha256": "0cb17cf0badf89af635eb7e34a49607ca154150183807abb91fdaa5a37cbdefe",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-060",
+      "title": "Perícia Ambiental",
+      "path": "/academia/imagens/ma-060.webp",
+      "sha256": "f205c938eea5566c72547f3ada1a52f51a7310a25b82ed7eb4b3a4eebf244583",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-061",
+      "title": "Elaboração de Laudos e Pareceres Ambientais",
+      "path": "/academia/imagens/ma-061.webp",
+      "sha256": "bf56118bf456ccf250047d2e90972cf0e59791e5b047feccfde5d0f5a97f2789",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-062",
+      "title": "Gestão de Passivos Ambientais",
+      "path": "/academia/imagens/ma-062.webp",
+      "sha256": "38b69484c52123fc845eeb077b44cb8ca2977b55c9da3746b8a309765ed71f16",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-063",
+      "title": "Recuperação de Áreas Degradadas – PRAD",
+      "path": "/academia/imagens/ma-063.webp",
+      "sha256": "cf0fd720cb0144a8d172e44cd30c37a5b0e3a6f2cab4240f912cc834f73a2fb0",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-064",
+      "title": "Gestão de Resíduos Sólidos Industriais",
+      "path": "/academia/imagens/ma-064.webp",
+      "sha256": "978de6b57120c0b383be5bb853209414413c787cbd41d41e5cfcc61de807f454",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-065",
+      "title": "Classificação de Resíduos – ABNT NBR 10004",
+      "path": "/academia/imagens/ma-065.webp",
+      "sha256": "04c76e1b50d7abdb12a2a667c08f72fd632963db248c14ca6b06a73e7d2ece5c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-066",
+      "title": "Plano de Gerenciamento de Resíduos Sólidos – PGRS",
+      "path": "/academia/imagens/ma-066.webp",
+      "sha256": "1b9219c9bd1461776b97f5d221bed9ba6c26733f5ab71cd5c7cf3b517325b1d1",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-067",
+      "title": "Gerenciamento de Resíduos Offshore",
+      "path": "/academia/imagens/ma-067.webp",
+      "sha256": "55c31a770e70232dcf95d960c72f73f796d0e44cec6b5353dc299fa82eb1a8b9",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-068",
+      "title": "Manifesto de Transporte de Resíduos – MTR",
+      "path": "/academia/imagens/ma-068.webp",
+      "sha256": "f9d84de28a8671c2b939f108f05446cb0fa1aff618f116b083b5b794dcc4d518",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-069",
+      "title": "Gestão de Resíduos Perigosos",
+      "path": "/academia/imagens/ma-069.webp",
+      "sha256": "41decb5d5dea7186b230b637aab231fb050efbcd6fd1116a08279a6a23f792c6",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-070",
+      "title": "Logística Reversa",
+      "path": "/academia/imagens/ma-070.webp",
+      "sha256": "81f212170a13443e68a625d63ef59c21972f122b1b4db8ccf01a7d51c547672b",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-071",
+      "title": "Economia Circular",
+      "path": "/academia/imagens/ma-071.webp",
+      "sha256": "71540a630957d85e0858779aedda42617a39785fdf97d68d9fb9103ef4e7f196",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-072",
+      "title": "Coleta Seletiva e Reciclagem",
+      "path": "/academia/imagens/ma-072.webp",
+      "sha256": "3b3fd170c9f29fb6eadb5f8c6b9fcde7249b9b0d4b4051489a7ced38b55b2166",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-073",
+      "title": "Gestão Ambiental de Produtos Químicos",
+      "path": "/academia/imagens/ma-073.webp",
+      "sha256": "8e24e17cb522313ab296667b9e81a7639ee28a80950b093eb3298f1092b42afa",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-074",
+      "title": "Prevenção e Controle de Vazamentos",
+      "path": "/academia/imagens/ma-074.webp",
+      "sha256": "81aa36d20c56a4034751dc6a86f3694bf199d3d539fb3adacd4a56d0f2456c42",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-075",
+      "title": "Atendimento a Emergências com Derramamento de Óleo",
+      "path": "/academia/imagens/ma-075.webp",
+      "sha256": "97f09814ac7d0e4aa661e2f148d8e5a297e542e3dd6e286c07cb101437029edd",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-076",
+      "title": "Plano de Emergência Individual – PEI",
+      "path": "/academia/imagens/ma-076.webp",
+      "sha256": "66ef7725a81b392038b468f4f7adf44c7438a8f78a7ea9638fdd46e442f4bd1e",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-077",
+      "title": "Convenção MARPOL e Prevenção da Poluição Marinha",
+      "path": "/academia/imagens/ma-077.webp",
+      "sha256": "f6cb5bb42557683d638a9afd5547322768b05b2a565005f90ac606dfe5127cde",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-078",
+      "title": "Gestão Ambiental em Plataformas de Petróleo",
+      "path": "/academia/imagens/ma-078.webp",
+      "sha256": "1ef4d8ad0bb31bd26fb0e994351575cc8acdae5a6f70f3919e8958c32f1461f5",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-079",
+      "title": "Projeto de Controle da Poluição – PCP Offshore",
+      "path": "/academia/imagens/ma-079.webp",
+      "sha256": "9f3ea17286352831dda5761af303bd1d956ef49a8f6b4e5e4e827b890142b5d0",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-080",
+      "title": "Monitoramento Ambiental Marinho",
+      "path": "/academia/imagens/ma-080.webp",
+      "sha256": "79c9b8d9babcb48b18eafff6314998e071c619dd19f89491eedfb96eaf62886b",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-081",
+      "title": "Gestão Ambiental de Água Produzida",
+      "path": "/academia/imagens/ma-081.webp",
+      "sha256": "f3c1bb78b2d210d9c82ccef59b3ca256bb15b89988d2b88ddafda65c396def69",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-082",
+      "title": "Gestão Ambiental de Fluidos e Cascalhos de Perfuração",
+      "path": "/academia/imagens/ma-082.webp",
+      "sha256": "045f023ee67aef5e7529b2a0eeefde6ef1ccefba9872866f99abe4982fc50185",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-083",
+      "title": "Gestão Ambiental no Descomissionamento Offshore",
+      "path": "/academia/imagens/ma-083.webp",
+      "sha256": "f7de4fb158425a1f46484373547907134d4438120980ad1f84776beaaac9a967",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-084",
+      "title": "Gestão de Recursos Hídricos e Outorgas",
+      "path": "/academia/imagens/ma-084.webp",
+      "sha256": "9df3553e47766b8efa4e46690be518d2c995199eed16df8c6ae17252786c1f9a",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-085",
+      "title": "Tratamento de Água – ETA",
+      "path": "/academia/imagens/ma-085.webp",
+      "sha256": "40db9702dc7a0175ac62d9a32e666fde10ffd7b70d6138d81405b7d598b6b162",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-086",
+      "title": "Tratamento de Efluentes – ETE",
+      "path": "/academia/imagens/ma-086.webp",
+      "sha256": "fb8388e0ec82c1113c1af984091bd80986aedae618a1bf43b7e58b53af9f0371",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-087",
+      "title": "Monitoramento da Qualidade da Água",
+      "path": "/academia/imagens/ma-087.webp",
+      "sha256": "6d682589f378c528e72094fcd7db654235dc9ed4c1a3af2055a7a60788c46a71",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-088",
+      "title": "Controle da Poluição Atmosférica",
+      "path": "/academia/imagens/ma-088.webp",
+      "sha256": "781e29dab5fb09f3b74d44200080f0f253ca310d2f9256d6aa443131e89bcd73",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-089",
+      "title": "Monitoramento de Emissões Atmosféricas",
+      "path": "/academia/imagens/ma-089.webp",
+      "sha256": "95989451f8da1bcda972696b0dcf2d8187fc01fa06994a1669d8f8866297d694",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-090",
+      "title": "Controle de Ruídos Ambientais",
+      "path": "/academia/imagens/ma-090.webp",
+      "sha256": "9c8c2a1ee8ba45afea80d9dccb96654a53a38af79b4189dcebed9ec176292704",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-091",
+      "title": "Contaminação do Solo e das Águas Subterrâneas",
+      "path": "/academia/imagens/ma-091.webp",
+      "sha256": "c74426cc7d75e15e0eb8b6c16d9ffd84b2ed30d4f8c52445bba2765dce26ae62",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-092",
+      "title": "Biodiversidade e Conservação Ambiental",
+      "path": "/academia/imagens/ma-092.webp",
+      "sha256": "81630f3eeaf3bd3872881a5f73eba91bc5638ca06193aabec17e183f93dbfff0",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-093",
+      "title": "Educação Ambiental Corporativa",
+      "path": "/academia/imagens/ma-093.webp",
+      "sha256": "66b77f27dcba67299a4d8883340bffc84aaea268c6ae377551729f53e5505a7f",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-094",
+      "title": "Geoprocessamento Ambiental e QGIS",
+      "path": "/academia/imagens/ma-094.webp",
+      "sha256": "7c13366f014bf683f5d744ea7035a3cb99284f1582ae5e9e6e2d784a46b0b627",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-095",
+      "title": "Inventário de Gases de Efeito Estufa – GHG Protocol",
+      "path": "/academia/imagens/ma-095.webp",
+      "sha256": "06a33859e7eeb4946d4c866deebf0ee58358789789573c7154dfb1234c160358",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-096",
+      "title": "Mercado de Carbono e Descarbonização",
+      "path": "/academia/imagens/ma-096.webp",
+      "sha256": "a5dcaf1099b0f199d8f1afff812022b9f15d8af2977ec446663a8fe49141dd97",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-097",
+      "title": "Mudanças Climáticas e Gestão de Riscos Climáticos",
+      "path": "/academia/imagens/ma-097.webp",
+      "sha256": "da9de0e5c32f656dfe8c0582105f5b08bc4cc7ea1e28280beb3bf011451ea309",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-098",
+      "title": "Relatórios de Sustentabilidade – GRI",
+      "path": "/academia/imagens/ma-098.webp",
+      "sha256": "fcc50727a074f18653af16e8c5800e574f98c8bf4d7881db64eb314901bf1569",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-099",
+      "title": "Produção Mais Limpa e Ecoeficiência Industrial",
+      "path": "/academia/imagens/ma-099.webp",
+      "sha256": "75cb24bb329a5df3d1fb5e775926ce2423fa514d82912fc3c244d2fcb5203b9c",
+      "source": "new synthetic illustrative cover"
+    },
+    {
+      "id": "ma-100",
+      "title": "Formação de Especialista em Gestão Ambiental Industrial (trilha temática)",
+      "path": "/academia/imagens/ma-100.webp",
+      "sha256": "8d7036de6bc4f60d2460aa95eab72f166f8aa92cd74a0012a774ead7be4a9a15",
+      "source": "new synthetic illustrative cover"
+    }
+  ]
+}

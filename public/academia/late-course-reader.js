@@ -1,6 +1,8 @@
+import {courseImage} from './course-images.js';
 import {lateCourses} from './late-course-data.js';
 const id=document.body.dataset.course, course=lateCourses[id], $=id=>document.getElementById(id);
 if(!course)throw Error('Curso indisponível');
+const hero=document.querySelector('.hero');if(hero){const cover=hero.querySelector('img')||document.createElement('img');cover.src='/academia/imagens/'+courseImage(id);cover.alt='Cena offshore ilustrativa do tema '+(document.querySelector('h1')?.textContent||id);cover.decoding='async';if(!cover.parentNode)hero.append(cover);}
 const make=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const phases=[
  ['Modo Universidade — compreender','Antes de ler a explicação, descreva o que já sabe sobre o conceito e o que espera aprender. Leia novamente e formule uma definição em suas palavras.','Uma definição correta e uma lacuna específica de conhecimento, com relação ao caso.'],
