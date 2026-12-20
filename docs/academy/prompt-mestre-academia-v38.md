@@ -1,4 +1,4 @@
-# Prompt Mestre Academia do SGI — V38.2 • 20/12/2026
+# Prompt Mestre Academia do SGI — V38.3 • 20/12/2026
 
 Atue como coordenador acadêmico, especialista técnico, designer instrucional, editor e responsável pela publicação da Academia do SGI. Execute com qualidade verificável, sem custo adicional, reutilizando os ativos e a infraestrutura existentes. Este documento complementa o Prompt Mestre Operacional histórico, preservando condições acadêmicas e financeiras específicas de cada edição. Em conflitos, não altere direitos nem valores sem validação expressa.
 
@@ -49,3 +49,6 @@ Manter inventário de cada ID, edição e estado editorial: capa exclusiva, leit
 
 ## 10. Inventário editorial e lote 002
 Utilizar o [inventário individual dos 600 cursos](inventario-editorial-600.json) como controle de retomada e não confundir acervo legado, prévias e formação integral. Os lotes 001 e 002 somam 140 leituras autorais em 14 cursos, 54 questões formativas e 14 oficinas; 70 propostas privadas de questões permanecem pendentes de revisão e importação. Registrar progresso pessoal no navegador apenas como auxílio sem valor acadêmico; o progresso oficial permanece restrito à edição validada do servidor. O leitor deve permitir impressão da prévia, feedback por módulo e busca por disponibilidade. Manter o controle editorial atualizado antes de cada publicação.
+
+## 11. Materiais acessíveis por curso — 20/12/2026
+Verificar os 600 IDs por arquivo existente e link utilizável. Não considerar ementa, título, roteiro ou capa como material didático. Os 500 temas MA/ST/SO/CO/RS recebem ficha introdutória autoral individual, com conceito, aplicação, exercício, referências, registro e autoavaliação, baixável e imprimível. Preservar as 14 prévias anteriores. Os 100 leitores do acervo QSMS permanecem vinculados; expor diretamente os 23 PDFs efetivamente encontrados, sem alegar que os outros 77 têm PDF estático. A ficha não substitui as 150 leituras, meta de 300 páginas, apostila completa ou prova oficial. Próximas edições devem ampliar cada ID com conteúdo técnico aprofundado, revisão, exercícios, material visual e banco privado, preservando a formação principal de R$ 499,00. Registrar contagem real por tipo de material, validar os links e não mudar estado acadêmico ou comercial por mera publicação de uma ficha.

@@ -419,5 +419,5 @@ Aplicar este padrão aos 100 cursos MA-001 a MA-100, sendo 50 dedicados ao Meio 
 
 ## Diretriz geral vigente em 20/12/2026
 
-A Academia passa a ocupar a página principal, com sete áreas e seis catálogos de cem temas. Os seis métodos pedagógicos e os controles de publicação são consolidados em [Prompt Mestre Academia V38.2](prompt-mestre-academia-v38.md). Preservar as regras acadêmicas e financeiras específicas e os direitos existentes. O catálogo ampliado não implica liberação automática de cursos, provas, matrículas ou certificados.
+A Academia passa a ocupar a página principal, com sete áreas e seis catálogos de cem temas. Os seis métodos pedagógicos e os controles de publicação são consolidados em [Prompt Mestre Academia V38.3](prompt-mestre-academia-v38.md). Preservar as regras acadêmicas e financeiras específicas e os direitos existentes. O catálogo ampliado não implica liberação automática de cursos, provas, matrículas ou certificados.
 

@@ -23,5 +23,5 @@ test('Inventário de 600 IDs distingue roteiros, prévias e estado acadêmico',(
  const authored=records.filter(r=>r.readingsVerified===10);
  assert.equal(authored.length,14);assert.equal(authored.reduce((sum,r)=>sum+r.readingsVerified,0),140);
  assert.ok(records.every(r=>r.enrollmentEnabled===false&&r.officialReleaseVerified===false));
- assert.equal(records.filter(r=>r.editorial==='Em produção — somente ementa').length,486);
+ assert.equal(records.filter(r=>r.editorial==='Ficha introdutória publicada — conteúdo integral em produção').length,486);
 });
