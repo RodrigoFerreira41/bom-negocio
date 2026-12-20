@@ -18,3 +18,11 @@ ST-001, SO-001, CO-001 e RS-001: 10 leituras autorais cada, organizadas em cinco
 4. Preparar e revisar banco de questões integral; selar ou importar no servidor por canal administrativo protegido.
 5. Testar do cadastro até avaliação e certificação, com contas de teste controladas; publicar só o que foi aprovado.
 6. Atualizar separadamente o estado do catálogo, conteúdo, banco, prática, matrícula e certificado. Preservar cursos e edições já existentes, sem substituições automáticas.
+
+## Lote 002 — 20/12/2026
+- Dez cursos adicionais: MA-001/002, ST-002/003, SO-002/003, CO-002/003, RS-002/003.
+- 100 leituras autorais, 10 oficinas com rubrica proposta e 50 perguntas formativas com feedback, cinco por curso.
+- 50 propostas privadas distintas para módulo inicial, cinco por curso, guardadas separadamente; sem integração ao banco oficial.
+- Leitor com marcação pessoal de leituras neste navegador, impressão da prévia, testes por módulo e filtro de disponibilidade. Nenhuma marca local vale como comprovação acadêmica.
+- Acumulado dos lotes 001/002: 14 cursos com 140 leituras, 14 oficinas e 54 questões formativas; 70 propostas privadas iniciais.
+- Inventário individual dos [600 IDs](inventario-editorial-600.json): 100 registros de Qualidade com acervo existente (91 prévias, oito pilotos e uma leitura publicada, contagem integral não auditada neste lote); 14 cursos com prévia autoral nos demais eixos; 486 em ementa. Nenhuma nova liberação oficial, certificação ou pagamento foi ativada. Preservar os leitores originais.
